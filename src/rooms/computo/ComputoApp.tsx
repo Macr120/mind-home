@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { lazy, Suspense, useEffect, useState } from 'react'
 import { useAjustes } from '../../core/state/ajustesStore'
 import { intencionApp } from '../../core/state/intencionApp'
 import { Calculadora } from './Calculadora'
@@ -8,17 +8,23 @@ import { esModo, type Modo } from './modos'
 import { retraducirFormulario, sembrarComputo } from './siembra'
 import { PestanasCarpeta, type ItemPestana } from '../_shared/PestanasCarpeta'
 import { COLOR } from './constantes'
+import { Spinner } from '../_shared/ui'
+
+// La ruta de aprendizaje trae sus generadores y su teoría: chunk aparte.
+const AprenderTab = lazy(() => import('./aprender/AprenderTab').then((m) => ({ default: m.AprenderTab })))
 
 /**
- * La sala de cómputo en dos tiempos: la CALCULADORA —con sus ocho modos, entre
- * ellos la gráfica y el formulario— y las HOJAS para todo lo tabular.
+ * La sala de cómputo en tres tiempos: la CALCULADORA —con sus ocho modos, entre
+ * ellos la gráfica y el formulario—, las HOJAS para todo lo tabular y APRENDER,
+ * la ruta de matemáticas con teoría y práctica (kit de `core/aprendizaje`).
  */
 
-type Tab = 'calculadora' | 'hojas'
+type Tab = 'calculadora' | 'hojas' | 'aprender'
 
 const TABS: ItemPestana<Tab>[] = [
   { id: 'calculadora', icono: 'calculadora', labelEs: 'Calculadora' },
   { id: 'hojas', icono: 'hoja', labelEs: 'Hojas de cálculo' },
+  { id: 'aprender', icono: 'cuaderno', labelEs: 'Aprender' },
 ]
 
 /**
@@ -28,8 +34,10 @@ const TABS: ItemPestana<Tab>[] = [
  * enlaces siguen valiendo sin caso especial. «formulario» sigue siendo un menú y
  * abre el suyo. Ningún id de sección guardado puede dejar de existir.
  */
-function destinoInicial(): { tab: Tab; modo: Modo; formulario: boolean } {
-  const seccion = intencionApp('computo')?.seccion
+function destinoInicial(): { tab: Tab; modo: Modo; formulario: boolean; leccion?: string } {
+  const intencion = intencionApp('computo')
+  const seccion = intencion?.seccion
+  if (seccion === 'aprender') return { tab: 'aprender', modo: 'normal', formulario: false, leccion: intencion?.dato }
   if (seccion === 'hojas') return { tab: 'hojas', modo: 'normal', formulario: false }
   if (seccion === 'formulario') return { tab: 'calculadora', modo: 'normal', formulario: true }
   if (esModo(seccion)) return { tab: 'calculadora', modo: seccion, formulario: false }
@@ -43,6 +51,14 @@ export function ComputoApp() {
   const [inicio] = useState(destinoInicial)
   const [tab, setTab] = useState<Tab>(inicio.tab)
   const [plegado, setPlegado] = useState(false)
+  // «Probar en la herramienta» de una lección: la calculadora se REMONTA en el
+  // modo pedido (su modo es estado interno que solo lee al montar).
+  const [calc, setCalc] = useState({ modo: inicio.modo, vez: 0 })
+  const irAHerramienta = (seccion: string) => {
+    if (seccion === 'hojas') return setTab('hojas')
+    setCalc((c) => ({ modo: esModo(seccion) ? seccion : 'normal', vez: c.vez + 1 }))
+    setTab('calculadora')
+  }
 
   // El motor se pide al montar: cuando el usuario llega a la calculadora, ya
   // está caliente. Si falla, cada pestaña enseña su propio aviso.
@@ -82,8 +98,21 @@ export function ComputoApp() {
 
       {!plegado && (
         <>
-          {tab === 'calculadora' && <Calculadora modoInicial={inicio.modo} formularioInicial={inicio.formulario} />}
+          {tab === 'calculadora' && (
+            <Calculadora key={calc.vez} modoInicial={calc.modo} formularioInicial={calc.vez === 0 && inicio.formulario} />
+          )}
           {tab === 'hojas' && <HojasTab />}
+          {tab === 'aprender' && (
+            <Suspense
+              fallback={
+                <div className="grid place-items-center py-10">
+                  <Spinner />
+                </div>
+              }
+            >
+              <AprenderTab leccionInicial={inicio.leccion} onHerramienta={irAHerramienta} />
+            </Suspense>
+          )}
         </>
       )}
     </div>

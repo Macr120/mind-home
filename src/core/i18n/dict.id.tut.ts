@@ -890,8 +890,7 @@ export const ID_TUT: Dict = {
   'tut.app-cocina--esencial.8.texto':
     'Statistik dari semua di atas untuk periode yang kamu pilih: kalori dan makro, air, dan kurva berat badanmu. Di bawah, kalender berwarna menunjukkan sekali lihat hari mana kamu tetap dalam target.',
   'tut.app-computo--esencial.1.titulo': 'Komputasi',
-  'tut.app-computo--esencial.1.texto':
-    'Di sinilah apa pun yang perlu dihitung diselesaikan, dalam dua menu: Kalkulator, dengan mode-modenya dan buku rumusmu, dan Spreadsheet untuk semua yang berbentuk tabel.',
+  'tut.app-computo--esencial.1.texto': 'Di sini semua yang perlu dihitung diselesaikan, dalam tiga menu: Kalkulator dengan mode dan buku rumusmu; Spreadsheet untuk semua yang masuk ke tabel; dan Belajar, untuk mempelajari dan berlatih matematika.',
   'tut.app-computo--esencial.2.titulo': 'Kalkulator',
   'tut.app-computo--esencial.2.texto':
     'Kalkulator ilmiah yang menampilkan hasil saat kamu mengetik dan menyimpan semua hitunganmu dalam riwayat. Tombol di bawah membebaskanmu dari keyboard ponsel, dan notasi menuliskan hal ilmiah di mana pun kursormu berada.',
@@ -1460,4 +1459,14 @@ export const ID_TUT: Dict = {
     'Katalognya dikelompokkan dalam keluarga — papan, asah otak, arcade, kartu, dan ramai-ramai — masing-masing dengan warnanya sendiri. Ketuk kartu mana pun untuk membuka game dalam layar penuh.',
   'tut.app-entretenimiento--juegos.2.texto':
     'Papan, Asah otak, Arcade, Kartu, Ramai-ramai: tiap keluarga punya warnanya sendiri. Catur, dam, domino, solitaire, tetris, minesweeper, dan belasan lainnya.',
+  'tut.app-computo--esencial.6.titulo': 'Belajar',
+  'tut.app-computo--esencial.6.texto': 'Jalur matematika dengan sepuluh unit, dari hitung cepat di kepala sampai tingkat universitas. Setiap pelajaran berisi teori singkat dan satu putaran latihan yang dinilai otomatis, lengkap dengan penyelesaian langkah demi langkah.',
+  'tut.app-computo--aprender.1.titulo': 'Jalur matematika',
+  'tut.app-computo--aprender.1.texto': 'Sepuluh unit, dari hitung cepat di kepala sampai kalkulus, aljabar linear, dan logika. Semuanya terbuka: urutannya hanya saran, dan kamu bisa langsung ke yang kamu perlukan.',
+  'tut.app-computo--aprender.2.titulo': 'Kemajuanmu',
+  'tut.app-computo--aprender.2.texto': '«Lanjutkan» membuka pelajaran berikutnya yang belum lulus. Yang sudah lulus muncul lagi nanti di «Ulasan hari ini», dengan jarak yang makin panjang, supaya tidak lupa.',
+  'tut.app-computo--aprender.3.titulo': 'Unit dan panduan',
+  'tut.app-computo--aprender.3.texto': 'Setiap unit terbuka dengan pelajaran dan panduannya: isinya tentang apa, rumus penting dalam satu tempat, kesalahan yang paling sering, dan cara mempelajarinya.',
+  'tut.app-computo--aprender.4.titulo': 'Di dalam pelajaran',
+  'tut.app-computo--aprender.4.texto': 'Pertama teori dengan contoh yang sudah diselesaikan; lalu satu putaran 8 latihan yang makin sulit. Dengan 6 jawaban benar, pelajaran lulus. «Lihat langkah» menunjukkan penyelesaian secara gratis, dan «Minta petunjuk» meminta petunjuk dari tutor tanpa membocorkan jawaban (memakai kredit). «Coba di alatnya» membuka kalkulator di mode pelajaran itu.',
 }

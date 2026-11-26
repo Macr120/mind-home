@@ -1,4 +1,6 @@
 import { useDeferredValue, useEffect, useMemo, useRef, useState } from 'react'
+import { abrirAppOPlantilla } from '../../core/abrirApp'
+import { PRACTICA_POR_PILAR, PRACTICA_POR_TEMA } from '../../core/aprendizaje/progreso'
 import { VACIO, conversacionesBiblioRepo, entradasBiblioRepo } from '../../core/data/repository'
 import type { EntradaBiblio } from '../../core/data/db'
 import { iaActiva, type MensajeIA } from '../../core/chat/ia'
@@ -90,6 +92,8 @@ function NodoDiagrama({ nodo, raiz, ctx }: { nodo: NodoDiag; raiz?: boolean; ctx
   const abierto = ctx.buscando || ctx.expandidos.has(nodo.id)
   const tieneHijos = nodo.hijos.length > 0
   const marcado = ctx.resaltado === nodo.id
+  // Los temas con ruta práctica en otro cuarto (matemáticas → Cómputo · Aprender).
+  const practica = nodo.nodo ? (PRACTICA_POR_TEMA[nodo.id] ?? PRACTICA_POR_PILAR[nodo.id]) : undefined
   const refFila = useRef<HTMLDivElement>(null)
 
   // Al llegar desde un enlace de la charla, la fila se enseña sola.
@@ -273,6 +277,17 @@ function NodoDiagrama({ nodo, raiz, ctx }: { nodo: NodoDiag; raiz?: boolean; ctx
           title={ctx.t('biblioteca.enc.charlarTema', 'Charlar sobre esto con el Sabio')}
         >
           <Icono nombre="chat" />
+        </button>
+      )}
+      {!ctx.edicion && nodo.nodo && practica && (
+        <button
+          type="button"
+          onClick={() => abrirAppOPlantilla(practica.plantillaId, practica.seccion)}
+          className="shrink-0 rounded-lg bg-white/5 px-2 py-1 text-xs transition hover:bg-white/10"
+          title={ctx.t('biblioteca.enc.practicar', 'Practicar con ejercicios')}
+          aria-label={ctx.t('biblioteca.enc.practicar', 'Practicar con ejercicios')}
+        >
+          <Icono nombre="objetivo" />
         </button>
       )}
     </>

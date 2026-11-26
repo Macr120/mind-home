@@ -13,11 +13,10 @@ import type { ModoEjercicio } from './ejercicios'
  * la caja por presión de tiempo corrompería los intervalos de repaso.
  */
 
-const PUNTOS_BASE = 10
+export { multiplicador, puntosRespuesta } from '../../core/aprendizaje/juego'
+
 export const VIDAS_INICIALES = 3
 export const SEGUNDOS_CONTRARRELOJ = 60
-/** Bajo este tiempo por respuesta hay bonus de rapidez (solo contrarreloj). */
-const MS_RAPIDO = 4000
 /** Preguntas por ronda en el modo libre (los otros retos son abiertos). */
 export const PREGUNTAS_RONDA = 10
 /** Lote que se pide al generador en los retos abiertos. */
@@ -39,18 +38,6 @@ export const ahoraMs = (): number => Date.now()
 export const restanteS = (finMs: number): number => Math.max(0, Math.ceil((finMs - Date.now()) / 1000))
 /** Milisegundos desde que apareció la pregunta (bonus de rapidez). */
 export const transcurridoMs = (desdeMs: number): number => Date.now() - desdeMs
-
-/** Multiplicador por combo: 1× hasta 2 seguidas, +0,5 cada 3 más, tope 3×. */
-export function multiplicador(combo: number): number {
-  if (combo < 3) return 1
-  return Math.min(3, 1 + Math.floor(combo / 3) * 0.5)
-}
-
-/** Puntos de un acierto. El bonus de rapidez solo cuenta si se midió el tiempo. */
-export function puntosRespuesta(combo: number, msRespuesta?: number): number {
-  const bonus = msRespuesta != null && msRespuesta < MS_RAPIDO ? 5 : 0
-  return Math.round(PUNTOS_BASE * multiplicador(combo)) + bonus
-}
 
 /** Lo que hay que saber de una partida para puntuarla y medallarla. */
 export interface ResumenPartida {

@@ -269,7 +269,7 @@ export const cuerpoEsencial: CuerpoTutorial = {
       titulo: T('tut.app-computo--esencial.1.titulo', 'La sala de cómputo'),
       texto: T(
         'tut.app-computo--esencial.1.texto',
-        'Aquí se resuelve lo que hay que calcular, en dos menús: la Calculadora, con sus modos y tu formulario de fórmulas, y las Hojas de cálculo para todo lo que va en tablas.',
+        'Aquí se resuelve lo que hay que calcular, en tres menús: la Calculadora, con sus modos y tu formulario de fórmulas; las Hojas de cálculo para todo lo que va en tablas, y Aprender, para estudiar y practicar matemáticas.',
       ),
     },
     {
@@ -317,6 +317,71 @@ export const cuerpoEsencial: CuerpoTutorial = {
         clickTut('computo.tab.hojas')
       },
     },
+    {
+      sel: 'computo.tab.aprender',
+      titulo: T('tut.app-computo--esencial.6.titulo', 'Aprender'),
+      texto: T(
+        'tut.app-computo--esencial.6.texto',
+        'Una ruta de matemáticas de diez unidades, del cálculo mental a la universidad. Cada lección trae teoría corta y una ronda de ejercicios que se corrigen solos, con la solución paso a paso.',
+      ),
+      alEntrar: () => {
+        clickTut('computo.tab.aprender')
+      },
+    },
   ],
 }
 
+
+/**
+ * Aprender: la ruta, el avance con el repaso del día, las unidades con su guía
+ * y lo que pasa dentro de una lección. Solo pulsa la pestaña (idempotente).
+ */
+export const cuerpoAprender: CuerpoTutorial = {
+  preparar: () => {
+    abrirApp('computo', 'aprender')
+  },
+  pasos: [
+    {
+      sel: 'computo.tab.aprender',
+      titulo: T('tut.app-computo--aprender.1.titulo', 'Una ruta de matemáticas'),
+      texto: T(
+        'tut.app-computo--aprender.1.texto',
+        'Diez unidades, del cálculo mental al cálculo, el álgebra lineal y la lógica. Todo está abierto: el orden es una sugerencia, y puedes saltar a lo que necesites.',
+      ),
+      alEntrar: async () => {
+        await esperarTut('computo.tab.aprender', 4000)
+        clickTut('computo.tab.aprender')
+      },
+    },
+    {
+      sel: 'aprender.ruta.avance',
+      titulo: T('tut.app-computo--aprender.2.titulo', 'Tu avance'),
+      texto: T(
+        'tut.app-computo--aprender.2.texto',
+        '«Continuar» abre la siguiente lección sin aprobar. Lo que apruebas vuelve después en el «Repaso de hoy», cada vez más espaciado, para que no se olvide.',
+      ),
+      alEntrar: async () => {
+        clickTut('computo.tab.aprender')
+        await esperarTut('aprender.ruta.avance', 4000)
+      },
+    },
+    {
+      sel: 'aprender.ruta.unidad',
+      titulo: T('tut.app-computo--aprender.3.titulo', 'Unidades y guías'),
+      texto: T(
+        'tut.app-computo--aprender.3.texto',
+        'Cada unidad se despliega con sus lecciones y su guía: de qué va, las fórmulas clave juntas, los errores más comunes y cómo estudiarla.',
+      ),
+      alEntrar: () => {
+        clickTut('computo.tab.aprender')
+      },
+    },
+    {
+      titulo: T('tut.app-computo--aprender.4.titulo', 'Dentro de una lección'),
+      texto: T(
+        'tut.app-computo--aprender.4.texto',
+        'Primero la teoría con un ejemplo resuelto; luego una ronda de 8 ejercicios que suben de nivel. Con 6 aciertos se aprueba. «Ver pasos» enseña la solución gratis, y «Pedir pista» le pide al tutor una pista sin darte la respuesta (usa créditos). «Probar en la herramienta» abre la calculadora en el modo de esa lección.',
+      ),
+    },
+  ],
+}

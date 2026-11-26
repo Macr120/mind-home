@@ -889,8 +889,7 @@ export const NL_TUT: Dict = {
   'tut.app-cocina--esencial.8.texto':
     'De statistieken van dat alles over de periode die je kiest: calorieën en macro\'s, water en je gewichtscurve. Onderaan laat een gekleurde kalender in één oogopslag zien op welke dagen je binnen je doel bleef.',
   'tut.app-computo--esencial.1.titulo': 'De computerkamer',
-  'tut.app-computo--esencial.1.texto':
-    'Hier los je op wat er berekend moet worden, in twee menu\'s: de Rekenmachine, met zijn modi en jouw formuleboek, en Spreadsheets voor alles wat in tabellen gaat.',
+  'tut.app-computo--esencial.1.texto': 'Hier reken je alles uit wat uitgerekend moet worden, in drie menu\'s: de Rekenmachine, met haar modi en je formuleboek; de Spreadsheets voor alles wat in een tabel hoort; en Leren, om wiskunde te studeren en te oefenen.',
   'tut.app-computo--esencial.2.titulo': 'Rekenmachine',
   'tut.app-computo--esencial.2.texto':
     'Een wetenschappelijke rekenmachine die het resultaat toont terwijl je typt en alles wat je berekent bewaart in de geschiedenis. Het toetsenbord onderaan bespaart je dat van de telefoon, en de notaties schrijven het wetenschappelijke gedeelte waar je cursor ook staat.',
@@ -1458,4 +1457,14 @@ export const NL_TUT: Dict = {
     'De catalogus is verdeeld in families — bordspel, denkwerk, arcade, kaarten en voor de groep — elk met een eigen kleur. Tik op een kaartje om het spel schermvullend te openen.',
   'tut.app-entretenimiento--juegos.2.texto':
     'Bordspel, Denkwerk, Arcade, Kaarten, Voor de groep: elke familie met een eigen kleur. Schaken, dammen, domino, patience, tetris, mijnenveger en nog ruim een dozijn meer.',
+  'tut.app-computo--esencial.6.titulo': 'Leren',
+  'tut.app-computo--esencial.6.texto': 'Een wiskundepad van tien eenheden, van hoofdrekenen tot de universiteit. Elke les brengt korte theorie en een oefenronde die zichzelf nakijkt, met de oplossing stap voor stap.',
+  'tut.app-computo--aprender.1.titulo': 'Een wiskundepad',
+  'tut.app-computo--aprender.1.texto': 'Tien eenheden, van hoofdrekenen tot analyse, lineaire algebra en logica. Alles staat open: de volgorde is een suggestie, en je kunt meteen naar wat je nodig hebt.',
+  'tut.app-computo--aprender.2.titulo': 'Je voortgang',
+  'tut.app-computo--aprender.2.texto': '\'Verder\' opent de volgende les die je nog niet hebt gehaald. Wat je haalt, komt later terug in de \'Herhaling van vandaag\', telkens met meer tussentijd, zodat je het niet vergeet.',
+  'tut.app-computo--aprender.3.titulo': 'Eenheden en gidsen',
+  'tut.app-computo--aprender.3.texto': 'Elke eenheid klapt open met haar lessen en haar gids: waar het over gaat, de belangrijke formules bij elkaar, de meest gemaakte fouten en hoe je het bestudeert.',
+  'tut.app-computo--aprender.4.titulo': 'In een les',
+  'tut.app-computo--aprender.4.texto': 'Eerst de theorie met een uitgewerkt voorbeeld; daarna een ronde van 8 oefeningen die steeds moeilijker worden. Met 6 goede antwoorden heb je hem gehaald. \'Stappen tonen\' laat de oplossing gratis zien, en \'Om een hint vragen\' vraagt de tutor om een hint zonder het antwoord te verklappen (kost credits). \'Probeer het in de tool\' opent de rekenmachine in de modus van die les.',
 }

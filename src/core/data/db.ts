@@ -3243,6 +3243,52 @@ export interface PartidaEjercicio {
   creadoEn: string
 }
 
+// ----- Kit de aprendizaje (core/aprendizaje) · común a los cuartos que enseñan -----
+
+/**
+ * Progreso de UNA lección de una ruta (Cómputo hoy; otros cuartos mañana).
+ * `ambito` es el id de la plantilla que la lleva. La lección entra al Leitner
+ * (`caja`/`proximaISO`) cuando se aprueba por primera vez (`completadaEn`).
+ */
+export interface ProgresoLeccion {
+  id?: number
+  ambito: string
+  leccionId: string
+  /** Pilar y tema de la Biblioteca (`matematicas`, `mat-algebra`). */
+  pilarId: string
+  temaPilar: string
+  caja: number
+  /** yyyy-mm-dd; '9999-12-31' mientras no se aprueba (no vence). */
+  proximaISO: string
+  ultimaISO?: string
+  intentos: number
+  aciertos: number
+  preguntas: number
+  mejorPuntaje: number
+  /** yyyy-mm-dd de la primera vez que se aprobó. */
+  completadaEn?: string
+}
+
+/** Una ronda de práctica (una lección o el repaso del día). */
+export interface PracticaAprender {
+  id?: number
+  ambito: string
+  /** La lección, o 'repaso' si mezclaba varias. */
+  leccionId: string
+  pilarId: string
+  /** yyyy-mm-dd local. */
+  fecha: string
+  preguntas: number
+  aciertos: number
+  comboMax: number
+  puntos: number
+  segundos: number
+  medallas: string[]
+  /** Pistas pedidas al tutor con IA. */
+  pistasIA: number
+  creadoEn: string
+}
+
 // ----- Ideas · diario, mapas conceptuales y diagramas de decisión -----
 
 /**
@@ -4868,6 +4914,8 @@ class MindHomeDB extends Dexie {
   materialesIdioma!: Table<MaterialIdioma, number>
   repasosIdioma!: Table<RepasoIdioma, number>
   partidasEjercicio!: Table<PartidaEjercicio, number>
+  progresoLeccion!: Table<ProgresoLeccion, number>
+  practicasAprender!: Table<PracticaAprender, number>
   caminos!: Table<CaminoCelda, number>
   cultivos!: Table<CultivoCelda, number>
   animales!: Table<AnimalGranja, number>
@@ -6658,6 +6706,11 @@ class MindHomeDB extends Dexie {
       if (!mental.miembros.includes('archivos')) {
         await tabla.update(mental.id, { miembros: [...mental.miembros, 'archivos'] })
       }
+    })
+    // Kit de aprendizaje: progreso por lección y rondas de práctica, por ámbito.
+    this.version(152).stores({
+      progresoLeccion: '++id, &[ambito+leccionId], ambito, pilarId, proximaISO, &uid',
+      practicasAprender: '++id, ambito, fecha, [ambito+fecha], creadoEn, &uid',
     })
   }
 }

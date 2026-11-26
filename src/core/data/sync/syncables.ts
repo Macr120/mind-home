@@ -144,6 +144,8 @@ export const TABLAS_SYNC: string[] = [
   'ajustesSemilla',
   'carpetasIdea',
   'partidasEjercicio',
+  'progresoLeccion',
+  'practicasAprender',
   'visitasWeb',
   // Navegador v2: la ficha de cada sitio (categoría, favorito, límite) y las
   // categorías propias viajan siempre; `historialWeb` (lo más íntimo que guarda
@@ -401,6 +403,8 @@ export const ORDEN_TOPO: string[] = [
   'tarjetasIdioma',
   'repasosIdioma',
   'partidasEjercicio',
+  'progresoLeccion',
+  'practicasAprender',
   'temasIdioma',
   'ajustesTemario',
   'materialesIdioma',
@@ -530,6 +534,7 @@ export const CLAVES_UNICAS: Record<string, string[]> = {
   // se puede renombrar distinto en el inglés y en el japonés.
   ajustesTemario: ['idiomaId', 'temaId'],
   repasosIdioma: ['idiomaId', 'fecha'],
+  progresoLeccion: ['ambito', 'leccionId'],
   grafitis: ['superficie'],
   // Por app Y objetivo: con solo `plantillaId`, dos objetivos distintos de la
   // misma app se tomarían por la misma fila y uno borraría al otro al fusionar.

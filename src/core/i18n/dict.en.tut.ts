@@ -745,8 +745,7 @@ export const EN_TUT: Dict = {
   'tut.app-cocina--esencial.8.texto':
     'The statistics for all of the above over the period you pick: calories and macros, water and your weight curve. Below, a colored calendar shows at a glance which days stayed within the target.',
   'tut.app-computo--esencial.1.titulo': 'The computer room',
-  'tut.app-computo--esencial.1.texto':
-    'This is where you work out whatever needs calculating, in two menus: the Calculator, with its modes and your formula book, and Spreadsheets for anything that goes in a table.',
+  'tut.app-computo--esencial.1.texto': 'This is where you work out whatever needs calculating, in three menus: the Calculator, with its modes and your formula book; Spreadsheets for anything that goes in a table; and Learn, to study and practice math.',
   'tut.app-computo--esencial.2.titulo': 'Calculator',
   'tut.app-computo--esencial.2.texto':
     'A scientific calculator that shows the result as you type and keeps everything you work out in the history. The keypad below saves you from the phone keyboard, and the notations write the scientific stuff wherever your cursor is.',
@@ -1312,4 +1311,14 @@ export const EN_TUT: Dict = {
     'The wizard brings world, tech and economy at 7:30. Laika delivers the light stuff whenever she feels like it. Each assistant picks their sections and their mode.',
   'tut.app-entretenimiento--esencial.3.texto': "The catalog is grouped into families — board, puzzle, arcade, cards and for the group — each with its own color. Tap any card to open the game full screen.",
   'tut.app-entretenimiento--juegos.2.texto': "Board, Puzzle, Arcade, Cards, For the group: each family has its own color. Chess, checkers, dominoes, solitaire, tetris, minesweeper and over a dozen more.",
+  'tut.app-computo--esencial.6.titulo': 'Learn',
+  'tut.app-computo--esencial.6.texto': 'A ten-unit math path, from mental arithmetic to university. Each lesson brings short theory and a round of exercises that grade themselves, with the step-by-step solution.',
+  'tut.app-computo--aprender.1.titulo': 'A math path',
+  'tut.app-computo--aprender.1.texto': 'Ten units, from mental arithmetic to calculus, linear algebra and logic. Everything is open: the order is a suggestion, and you can jump to whatever you need.',
+  'tut.app-computo--aprender.2.titulo': 'Your progress',
+  'tut.app-computo--aprender.2.texto': '"Continue" opens the next lesson you haven\'t passed. What you pass comes back later in "Today\'s review", spaced further apart each time so you don\'t forget it.',
+  'tut.app-computo--aprender.3.titulo': 'Units and guides',
+  'tut.app-computo--aprender.3.texto': 'Each unit unfolds with its lessons and its guide: what it\'s about, the key formulas together, the most common mistakes and how to study it.',
+  'tut.app-computo--aprender.4.titulo': 'Inside a lesson',
+  'tut.app-computo--aprender.4.texto': 'First the theory with a worked example; then a round of 8 exercises that get harder. 6 right answers pass it. "Show steps" shows the solution for free, and "Ask for a hint" asks the tutor for a hint without giving away the answer (it uses credits). "Try it in the tool" opens the calculator in that lesson\'s mode.',
 }

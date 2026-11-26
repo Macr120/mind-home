@@ -629,7 +629,7 @@ export const JA_TUT: Dict = {
   'tut.app-cocina--esencial.8.titulo': '進捗',
   'tut.app-cocina--esencial.8.texto': '選んだ期間の統計です。カロリーと栄養素、水分、体重の推移がわかります。下には色分けされたカレンダーがあり、どの日が目標の範囲内だったかがひと目で読めます。',
   'tut.app-computo--esencial.1.titulo': '計算室',
-  'tut.app-computo--esencial.1.texto': '計算が必要なことはここで片づきます。メニューは2つ。モードと数式帳がついた電卓と、表になるものを扱う表計算です。',
+  'tut.app-computo--esencial.1.texto': '計算が必要なことはここで解決します。メニューは 3 つ：モードと公式集のある電卓、表にするもの全部のための表計算、そして数学を学んで練習するための「学ぶ」。',
   'tut.app-computo--esencial.2.titulo': '電卓',
   'tut.app-computo--esencial.2.texto':
     '入力しながら結果が出る関数電卓で、計算したものは履歴に残ります。下のキーパッドを使えばスマホのキーボードは要らず、記法ボタンはカーソルの位置に科学記号を書き込みます。',
@@ -1086,4 +1086,14 @@ export const JA_TUT: Dict = {
     'カタログはボードゲーム、パズル、アーケード、カード、みんなで、の5つのグループに分かれ、それぞれに色がついています。カードをタップすると、ゲームが全画面で開きます。',
   'tut.app-entretenimiento--juegos.2.texto':
     'ボードゲーム、パズル、アーケード、カード、みんなで。グループごとに色が違います。チェス、チェッカー、ドミノ、ソリティア、テトリス、マインスイーパ、ほかにも十数種類。',
+  'tut.app-computo--esencial.6.titulo': '学ぶ',
+  'tut.app-computo--esencial.6.texto': '暗算から大学レベルまで、10 単元の数学の道のり。各レッスンには短い解説と、自動で採点される練習ラウンドがあり、解き方も一歩ずつ見られます。',
+  'tut.app-computo--aprender.1.titulo': '数学の道のり',
+  'tut.app-computo--aprender.1.texto': '暗算から微積分、線形代数、論理まで 10 の単元。すべて開いていて、順番は目安です。必要なところへすぐ進めます。',
+  'tut.app-computo--aprender.2.titulo': 'あなたの進み具合',
+  'tut.app-computo--aprender.2.texto': '「続ける」でまだ合格していない次のレッスンが開きます。合格したものは「今日の復習」に、だんだん間隔をあけてまた出てくるので忘れません。',
+  'tut.app-computo--aprender.3.titulo': '単元とガイド',
+  'tut.app-computo--aprender.3.texto': '各単元を開くと、レッスンとガイドが出てきます。ガイドには内容の説明、重要な公式のまとめ、よくある間違い、学び方のコツがあります。',
+  'tut.app-computo--aprender.4.titulo': 'レッスンの中',
+  'tut.app-computo--aprender.4.texto': 'まず例題つきの解説、次にだんだん難しくなる 8 問の練習ラウンド。6 問正解で合格です。「手順を見る」で解き方を無料で見られ、「ヒントをもらう」では答えを明かさずにチューターがヒントをくれます（クレジットを使います）。「ツールで試す」はそのレッスンのモードで電卓を開きます。',
 }

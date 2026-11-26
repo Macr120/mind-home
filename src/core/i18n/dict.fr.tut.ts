@@ -890,8 +890,7 @@ export const FR_TUT: Dict = {
   'tut.app-cocina--esencial.8.texto':
     'Les statistiques de tout ce qui précède sur la période de ton choix : calories et macros, eau et courbe de poids. En bas, un calendrier coloré indique d’un coup d’œil les jours où tu es resté dans l’objectif.',
   'tut.app-computo--esencial.1.titulo': 'La salle de calcul',
-  'tut.app-computo--esencial.1.texto':
-    'C’est ici que se résout tout ce qu’il faut calculer, en deux menus : la Calculatrice, avec ses modes et ton formulaire de formules, et les Feuilles de calcul pour tout ce qui va en tableaux.',
+  'tut.app-computo--esencial.1.texto': 'Ici, on calcule tout ce qui doit l\'être, en trois menus : la Calculatrice, avec ses modes et ton formulaire ; les Feuilles de calcul pour tout ce qui va dans un tableau ; et Apprendre, pour étudier et pratiquer les maths.',
   'tut.app-computo--esencial.2.titulo': 'Calculatrice',
   'tut.app-computo--esencial.2.texto':
     'Une calculatrice scientifique qui donne le résultat pendant que tu écris et garde chaque calcul dans l’historique. Le clavier du bas t’évite celui du téléphone, et les notations écrivent le scientifique là où se trouve ton curseur.',
@@ -1459,4 +1458,14 @@ export const FR_TUT: Dict = {
     'Le catalogue est regroupé en familles — plateau, réflexion, arcade, cartes et à plusieurs — chacune avec sa couleur. Touche n\'importe quelle carte pour ouvrir le jeu en plein écran.',
   'tut.app-entretenimiento--juegos.2.texto':
     'Plateau, Réflexion, Arcade, Cartes, À plusieurs : chaque famille a sa couleur. Échecs, dames, dominos, solitaire, tetris, démineur et plus d\'une douzaine d\'autres.',
+  'tut.app-computo--esencial.6.titulo': 'Apprendre',
+  'tut.app-computo--esencial.6.texto': 'Un parcours de maths en dix unités, du calcul mental à l\'université. Chaque leçon apporte une théorie courte et une série d\'exercices corrigés automatiquement, avec la solution pas à pas.',
+  'tut.app-computo--aprender.1.titulo': 'Un parcours de maths',
+  'tut.app-computo--aprender.1.texto': 'Dix unités, du calcul mental à l\'analyse, l\'algèbre linéaire et la logique. Tout est ouvert : l\'ordre est une suggestion, et tu peux aller directement à ce dont tu as besoin.',
+  'tut.app-computo--aprender.2.titulo': 'Ta progression',
+  'tut.app-computo--aprender.2.texto': '« Continuer » ouvre la prochaine leçon non réussie. Ce que tu réussis revient plus tard dans la « Révision du jour », de plus en plus espacée, pour ne pas l\'oublier.',
+  'tut.app-computo--aprender.3.titulo': 'Unités et guides',
+  'tut.app-computo--aprender.3.texto': 'Chaque unité se déplie avec ses leçons et son guide : de quoi elle parle, les formules clés réunies, les erreurs les plus fréquentes et comment l\'étudier.',
+  'tut.app-computo--aprender.4.titulo': 'Dans une leçon',
+  'tut.app-computo--aprender.4.texto': 'D\'abord la théorie avec un exemple résolu ; puis une série de 8 exercices de plus en plus difficiles. Avec 6 bonnes réponses, c\'est réussi. « Voir les étapes » montre la solution gratuitement, et « Demander un indice » demande au tuteur un indice sans donner la réponse (cela utilise des crédits). « Essayer dans l\'outil » ouvre la calculatrice dans le mode de la leçon.',
 }

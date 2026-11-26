@@ -889,8 +889,7 @@ export const PL_TUT: Dict = {
   'tut.app-cocina--esencial.8.texto':
     'Statystyki tego wszystkiego za wybrany okres: kalorie i makroskładniki, wodę i krzywą twojej wagi. Poniżej kolorowy kalendarz pokazuje jednym rzutem oka, w które dni zmieściłeś się w celu.',
   'tut.app-computo--esencial.1.titulo': 'Pokój obliczeniowy',
-  'tut.app-computo--esencial.1.texto':
-    'Tutaj rozwiązujesz to, co trzeba policzyć, w dwóch podmenu: Kalkulator, z jego trybami i twoim skoroszytem wzorów, oraz Arkusze kalkulacyjne dla wszystkiego, co tabelaryczne.',
+  'tut.app-computo--esencial.1.texto': 'Tu liczy się wszystko, co trzeba policzyć, w trzech menu: Kalkulator z trybami i twoim zbiorem wzorów, Arkusze do wszystkiego, co trafia do tabeli, i Nauka, żeby uczyć się matematyki i ją ćwiczyć.',
   'tut.app-computo--esencial.2.titulo': 'Kalkulator',
   'tut.app-computo--esencial.2.texto':
     'Kalkulator naukowy, który podaje wynik w trakcie pisania i zapisuje wszystko, co obliczysz, w historii. Klawiatura poniżej oszczędza ci tej z telefonu, a notacje wpisują treść naukową tam, gdzie masz kursor.',
@@ -1458,4 +1457,14 @@ export const PL_TUT: Dict = {
     'Katalog dzieli się na rodziny — planszowe, łamigłówki, zręcznościowe, karciane i do gry w grupie — każda ma swój kolor. Dotknij dowolnej karty, aby otworzyć grę na pełnym ekranie.',
   'tut.app-entretenimiento--juegos.2.texto':
     'Planszowe, Łamigłówki, Zręcznościowe, Karciane, Do gry w grupie: każda rodzina ma swój kolor. Szachy, warcaby, domino, pasjans, tetris, saper i jeszcze kilkanaście innych.',
+  'tut.app-computo--esencial.6.titulo': 'Nauka',
+  'tut.app-computo--esencial.6.texto': 'Ścieżka matematyki z dziesięcioma działami, od liczenia w pamięci do poziomu studiów. Każda lekcja to krótka teoria i seria ćwiczeń, które same się sprawdzają, z rozwiązaniem krok po kroku.',
+  'tut.app-computo--aprender.1.titulo': 'Ścieżka matematyki',
+  'tut.app-computo--aprender.1.texto': 'Dziesięć działów: od liczenia w pamięci po analizę, algebrę liniową i logikę. Wszystko jest otwarte: kolejność to tylko propozycja i możesz od razu przejść do tego, czego potrzebujesz.',
+  'tut.app-computo--aprender.2.titulo': 'Twoje postępy',
+  'tut.app-computo--aprender.2.texto': '„Dalej” otwiera następną niezaliczoną lekcję. To, co zaliczysz, wraca później w „Dzisiejszej powtórce”, z coraz większymi odstępami, żeby się nie zapomniało.',
+  'tut.app-computo--aprender.3.titulo': 'Działy i przewodniki',
+  'tut.app-computo--aprender.3.texto': 'Każdy dział rozwija się z lekcjami i przewodnikiem: o czym jest, najważniejsze wzory w jednym miejscu, najczęstsze błędy i jak się go uczyć.',
+  'tut.app-computo--aprender.4.titulo': 'W lekcji',
+  'tut.app-computo--aprender.4.texto': 'Najpierw teoria z rozwiązanym przykładem, potem seria 8 ćwiczeń coraz trudniejszych. 6 poprawnych odpowiedzi to zaliczenie. „Pokaż kroki” pokazuje rozwiązanie za darmo, a „Poproś o wskazówkę” prosi tutora o podpowiedź bez zdradzania odpowiedzi (zużywa kredyty). „Wypróbuj w narzędziu” otwiera kalkulator w trybie tej lekcji.',
 }

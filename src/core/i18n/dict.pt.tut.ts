@@ -888,8 +888,7 @@ export const PT_TUT: Dict = {
   'tut.app-cocina--esencial.8.texto':
     'As estatísticas de tudo isso no período que você escolher: calorias e macros, água e a curva do seu peso. Embaixo, um calendário colorido mostra num relance em quais dias você ficou dentro da meta.',
   'tut.app-computo--esencial.1.titulo': 'A sala de computação',
-  'tut.app-computo--esencial.1.texto':
-    'Aqui você resolve o que precisa ser calculado, em dois menus: a Calculadora, com seus modos e seu formulário de fórmulas, e as Planilhas para tudo que vai em tabelas.',
+  'tut.app-computo--esencial.1.texto': 'Aqui se resolve tudo o que precisa ser calculado, em três menus: a Calculadora, com seus modos e seu formulário; as Planilhas para tudo o que vai em tabelas; e Aprender, para estudar e praticar matemática.',
   'tut.app-computo--esencial.2.titulo': 'Calculadora',
   'tut.app-computo--esencial.2.texto':
     'Uma calculadora científica que dá o resultado enquanto você digita e guarda o que calculou no histórico. O teclado de baixo evita o do telefone, e as notações escrevem o conteúdo científico onde estiver o cursor.',
@@ -1457,4 +1456,14 @@ export const PT_TUT: Dict = {
     'O catálogo é agrupado em famílias — tabuleiro, raciocínio, arcade, cartas e para o grupo — cada uma com sua própria cor. Toque em qualquer cartão para abrir o jogo em tela cheia.',
   'tut.app-entretenimiento--juegos.2.texto':
     'Tabuleiro, Raciocínio, Arcade, Cartas, Para o grupo: cada família com sua própria cor. Xadrez, damas, dominó, paciência, tetris, campo minado e mais de uma dúzia de outros.',
+  'tut.app-computo--esencial.6.titulo': 'Aprender',
+  'tut.app-computo--esencial.6.texto': 'Uma trilha de matemática com dez unidades, do cálculo mental à universidade. Cada lição traz teoria curta e uma rodada de exercícios que se corrigem sozinhos, com a solução passo a passo.',
+  'tut.app-computo--aprender.1.titulo': 'Uma trilha de matemática',
+  'tut.app-computo--aprender.1.texto': 'Dez unidades, do cálculo mental ao cálculo, à álgebra linear e à lógica. Tudo está aberto: a ordem é uma sugestão, e você pode pular para o que precisar.',
+  'tut.app-computo--aprender.2.titulo': 'Seu progresso',
+  'tut.app-computo--aprender.2.texto': '«Continuar» abre a próxima lição ainda não aprovada. O que você aprova volta depois na «Revisão de hoje», cada vez mais espaçada, para não esquecer.',
+  'tut.app-computo--aprender.3.titulo': 'Unidades e guias',
+  'tut.app-computo--aprender.3.texto': 'Cada unidade se abre com suas lições e seu guia: do que trata, as fórmulas-chave juntas, os erros mais comuns e como estudá-la.',
+  'tut.app-computo--aprender.4.titulo': 'Dentro de uma lição',
+  'tut.app-computo--aprender.4.texto': 'Primeiro a teoria com um exemplo resolvido; depois uma rodada de 8 exercícios que vão ficando mais difíceis. Com 6 acertos, está aprovada. «Ver passos» mostra a solução de graça, e «Pedir uma dica» pede ao tutor uma dica sem entregar a resposta (usa créditos). «Testar na ferramenta» abre a calculadora no modo daquela lição.',
 }

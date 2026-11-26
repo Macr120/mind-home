@@ -110,6 +110,8 @@ export const FUENTES: Record<string, () => Promise<string[]>> = {
     ...new Set(
       (await filas(db.hojasCalculo)).filter((h) => !esSeedIntacta(h)).map((r) => r.actualizadoEn.slice(0, 10)),
     ),
+    // Cada ronda de la pestaña Aprender (lección o repaso) es una actividad.
+    ...(await filas(db.practicasAprender)).filter((p) => p.ambito === 'computo').map((p) => p.fecha),
   ],
   // El día que apuntas o palomeas algo, no el día para el que lo agendaste:
   // reservar el dentista para el mes que viene no es actividad de hoy.

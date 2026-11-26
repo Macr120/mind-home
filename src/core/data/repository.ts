@@ -276,6 +276,9 @@ export const materialesIdiomaRepo = createRepository(db.materialesIdioma, 'cread
 export const repasosIdiomaRepo = createRepository(db.repasosIdioma, 'fecha')
 /** Partidas de ejercicios terminadas (récords, historial y misiones del día). */
 export const partidasEjercicioRepo = createRepository(db.partidasEjercicio, 'creadoEn')
+// Kit de aprendizaje (core/aprendizaje/progreso.ts).
+export const progresoLeccionRepo = createRepository(db.progresoLeccion, 'proximaISO', false)
+export const practicasAprenderRepo = createRepository(db.practicasAprender, 'creadoEn')
 
 /** Mensajes de una charla de idiomas, del más antiguo al más nuevo. */
 export function useMensajesConversacionIdioma(conversacionId: number | null) {

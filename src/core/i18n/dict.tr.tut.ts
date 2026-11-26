@@ -885,8 +885,7 @@ export const TR_TUT: Dict = {
   'tut.app-cocina--esencial.8.texto':
     'Seçtiğin dönem için yukarıdakilerin tamamının istatistikleri: kalori ve makrolar, su ve kilo eğrin. Aşağıda, renkli bir takvim hangi günlerde hedefin içinde kaldığını tek bakışta gösterir.',
   'tut.app-computo--esencial.1.titulo': 'Bilgi İşlem',
-  'tut.app-computo--esencial.1.texto':
-    'Hesaplanması gereken her şey burada, iki bölümde çözülür: modları ve formül defterinle Hesap Makinesi, ve tablo halindeki her şey için E-Tablolar.',
+  'tut.app-computo--esencial.1.texto': 'Hesaplanması gereken her şey burada, üç menüde çözülür: modları ve formül defterinle Hesap makinesi; tabloya giren her şey için Tablolar; matematik çalışmak ve pratik yapmak için Öğren.',
   'tut.app-computo--esencial.2.titulo': 'Hesap Makinesi',
   'tut.app-computo--esencial.2.texto':
     'Yazarken sonucu gösteren ve hesapladığın her şeyi geçmişte tutan bilimsel bir hesap makinesi. Alttaki tuş takımı seni telefon klavyesinden kurtarır, ve gösterimler imlecin nerede olursa olsun bilimsel şeyleri yazar.',
@@ -1453,4 +1452,14 @@ export const TR_TUT: Dict = {
     'Katalog ailelere ayrılır: masa oyunu, zeka, arcade, kart ve grup için; her biri kendi rengiyle. Oyunu tam ekran açmak için herhangi bir karta dokun.',
   'tut.app-entretenimiento--juegos.2.texto':
     'Masa oyunu, Zeka, Arcade, Kart, Grup için: her ailenin kendi rengi var. Satranç, dama, domino, solitaire, tetris, mayın tarlası ve bir düzineden fazlası.',
+  'tut.app-computo--esencial.6.titulo': 'Öğren',
+  'tut.app-computo--esencial.6.texto': 'Zihinden işlemden üniversiteye on üniteli bir matematik yolu. Her derste kısa bir teori ve adım adım çözümüyle kendi kendini düzelten bir alıştırma turu var.',
+  'tut.app-computo--aprender.1.titulo': 'Bir matematik yolu',
+  'tut.app-computo--aprender.1.texto': 'On ünite: zihinden işlemden kalkülüse, lineer cebire ve mantığa. Her şey açık: sıra sadece bir öneri, ihtiyacın olana doğrudan geçebilirsin.',
+  'tut.app-computo--aprender.2.titulo': 'İlerlemen',
+  'tut.app-computo--aprender.2.texto': '«Devam et» henüz geçmediğin sonraki dersi açar. Geçtiklerin daha sonra «Bugünün tekrarı»nda, her seferinde daha aralıklı olarak geri gelir; böylece unutmazsın.',
+  'tut.app-computo--aprender.3.titulo': 'Üniteler ve rehberler',
+  'tut.app-computo--aprender.3.texto': 'Her ünite dersleri ve rehberiyle açılır: neyle ilgili olduğu, temel formüller bir arada, en sık yapılan hatalar ve nasıl çalışılacağı.',
+  'tut.app-computo--aprender.4.titulo': 'Bir dersin içinde',
+  'tut.app-computo--aprender.4.texto': 'Önce çözülmüş bir örnekle teori; sonra giderek zorlaşan 8 alıştırmalık bir tur. 6 doğru cevapla ders geçilir. «Adımları göster» çözümü ücretsiz gösterir, «İpucu iste» ise öğretmenden cevabı vermeden bir ipucu ister (kredi kullanır). «Araçta dene» hesap makinesini o dersin modunda açar.',
 }

@@ -115,6 +115,11 @@ const computo: Plantilla = {
       soloChat: true,
     },
     {
+      seccion: 'aprender',
+      etiqueta: 'Aprender matemáticas',
+      nombres: ['aprender matematicas', 'practicar matematicas', 'lecciones de matematicas', 'ejercicios de matematicas', 'practicar algebra', 'estudiar matematicas'],
+    },
+    {
       seccion: 'hojas',
       etiqueta: 'Hojas de cálculo',
       nombres: ['hoja de calculo', 'hojas de calculo', 'hoja', 'hojas'],

@@ -1,4 +1,6 @@
 import { useMemo } from 'react'
+import { abrirAppOPlantilla } from '../../core/abrirApp'
+import { PRACTICA_POR_PILAR, useProgresoPorPilar } from '../../core/aprendizaje/progreso'
 import { VACIO, conversacionesBiblioRepo, entradasBiblioRepo, sesionesEstudioRepo, temasArbolRepo } from '../../core/data/repository'
 import { useT } from '../../core/i18n/useT'
 import { vivo } from '../../core/ui/estilos'
@@ -140,6 +142,8 @@ export function ResumenTab() {
         </div>
       )}
 
+      <PracticaPorPilar />
+
       <div data-tut="biblioteca.r.heatmap">
         <HeatmapEstudio minPorDia={minPorDia} color={COLOR} />
       </div>
@@ -151,6 +155,56 @@ export function ResumenTab() {
           {t('biblioteca.r.vacio', 'Tu biblioteca está esperando: charla con el Sabio, destila entradas y estudia con el temporizador para ver crecer estas gráficas.')}
         </p>
       )}
+    </div>
+  )
+}
+
+/**
+ * Lo que practicaste en los cuartos que enseñan, por campo. Siempre se ven los
+ * campos que TIENEN ruta práctica, aunque aún no la hayas empezado: así se
+ * descubre que existe.
+ */
+function PracticaPorPilar() {
+  const t = useT()
+  const progreso = useProgresoPorPilar()
+  const ids = [...new Set([...Object.keys(PRACTICA_POR_PILAR), ...Object.keys(progreso ?? {})])]
+  if (!progreso || ids.length === 0) return null
+  return (
+    <div className="space-y-2 rounded-xl border border-white/10 bg-white/5 p-4">
+      <p className="text-sm font-semibold">{t('biblioteca.r.practica', 'Práctica por campo')}</p>
+      {ids.map((id) => {
+        const pilar = getPilar(id)
+        const p = progreso[id]
+        const ir = PRACTICA_POR_PILAR[id]
+        return (
+          <div key={id} className="flex items-center gap-3">
+            <span className="min-w-0 flex-1">
+              <span className="block truncate text-sm text-white/85">
+                <Icono emoji={pilar.icon} /> {pilar.titulo}
+              </span>
+              <span className="block text-xs text-white/45">
+                {p
+                  ? t('biblioteca.r.practicaDetalle', '{a} lecciones aprobadas · {d} dominadas · {m}', {
+                      a: String(p.aprobadas),
+                      d: String(p.dominadas),
+                      m: fmtMin(p.minutos),
+                    })
+                  : t('biblioteca.r.practicaNueva', 'Ruta con teoría y ejercicios, aún sin empezar')}
+              </span>
+            </span>
+            {ir && (
+              <button
+                type="button"
+                onClick={() => abrirAppOPlantilla(ir.plantillaId, ir.seccion)}
+                className="shrink-0 rounded-lg px-3 py-1.5 text-xs font-semibold transition hover:brightness-110"
+                style={{ background: rgba(COLOR, 0.35) }}
+              >
+                {p ? t('biblioteca.r.practicaSeguir', 'Seguir') : t('biblioteca.r.practicaEmpezar', 'Empezar')}
+              </button>
+            )}
+          </div>
+        )
+      })}
     </div>
   )
 }

@@ -53,14 +53,24 @@ const flujoHojas = tour(
   'cuerpoHojas',
 )
 
-export const flujosComputo: TutorialDef[] = [flujoFormulario, flujoCalculadora, flujoHojas]
+const flujoAprender = tour(
+  'app-computo--aprender',
+  T('tut.app-computo--aprender.titulo', 'Aprender matemáticas'),
+  T(
+    'tut.app-computo--aprender.resumen',
+    'Una ruta de matemáticas desde el cálculo mental hasta la universidad: teoría corta, un ejemplo resuelto y rondas de ejercicios que se corrigen solos. Lo aprobado vuelve en el repaso de cada día.',
+  ),
+  'cuerpoAprender',
+)
+
+export const flujosComputo: TutorialDef[] = [flujoFormulario, flujoCalculadora, flujoHojas, flujoAprender]
 
 /** Esencial: recorre las dos pestañas en la casa real, sin necesitar datos. */
 export const esencialComputo: TutorialDef = fichaEsencial(
   'computo',
   T(
     'tut.app-computo--esencial.resumen',
-    'La sala de cómputo tiene dos menús. La Calculadora hace las cuentas de siempre y cambia de modo para graficar, trabajar con bases numéricas, matrices, sistemas de ecuaciones, unidades, propina y regla de tres; de ella cuelga el formulario, tu libro de fórmulas con Matemáticas, Física y Química ya puestas. Las Hojas de cálculo llevan lo tabular, con fórmulas en español y exportación a Excel o PDF.',
+    'La sala de cómputo tiene tres menús. La Calculadora hace las cuentas de siempre y cambia de modo para graficar, trabajar con bases numéricas, matrices, sistemas de ecuaciones, unidades, propina y regla de tres; de ella cuelga el formulario, tu libro de fórmulas con Matemáticas, Física y Química ya puestas. Las Hojas de cálculo llevan lo tabular, con fórmulas en español y exportación a Excel o PDF. Y Aprender es una ruta de matemáticas con teoría y ejercicios que se corrigen solos.',
   ),
   () => import('./tutorial').then((m) => m.cuerpoEsencial as CuerpoTutorial),
 )

@@ -681,8 +681,7 @@ export const KO_TUT: Dict = {
   'tut.app-cocina--esencial.8.texto':
     '고른 기간 동안 위의 모든 것에 대한 통계예요. 칼로리와 영양 성분, 수분, 그리고 체중 곡선이 나와요. 아래에는 색이 칠해진 캘린더가 있어서 어느 날 목표 안에 머물렀는지 한눈에 보여요.',
   'tut.app-computo--esencial.1.titulo': '전산실',
-  'tut.app-computo--esencial.1.texto':
-    '계산할 일은 여기서 해결돼요. 메뉴는 두 가지예요. 여러 모드와 나만의 공식집이 딸린 계산기, 그리고 표로 다룰 것들을 맡는 스프레드시트예요.',
+  'tut.app-computo--esencial.1.texto': '계산할 것은 모두 여기서 세 개의 메뉴로 해결합니다: 모드와 공식집이 있는 계산기, 표에 들어가는 모든 것을 위한 스프레드시트, 그리고 수학을 공부하고 연습하는 배우기.',
   'tut.app-computo--esencial.2.titulo': '계산기',
   'tut.app-computo--esencial.2.texto':
     '입력하는 동안 결과를 보여주고 계산한 것을 기록에 남기는 공학용 계산기예요. 아래쪽 키패드 덕분에 휴대폰 키보드를 쓰지 않아도 되고, 표기 버튼은 커서가 있는 자리에 과학 기호를 넣어 줘요.',
@@ -1184,4 +1183,14 @@ export const KO_TUT: Dict = {
     '카탈로그는 보드, 퍼즐, 아케이드, 카드, 여럿이 함께 다섯 갈래로 나뉘고 각각 고유한 색을 가져요. 아무 카드나 누르면 게임이 전체 화면으로 열려요.',
   'tut.app-entretenimiento--juegos.2.texto':
     '보드, 퍼즐, 아케이드, 카드, 여럿이 함께: 갈래마다 고유한 색이 있어요. 체스, 체커, 도미노, 솔리테어, 테트리스, 지뢰찾기에 열 개가 넘는 게임이 더 있어요.',
+  'tut.app-computo--esencial.6.titulo': '배우기',
+  'tut.app-computo--esencial.6.texto': '암산부터 대학 수준까지 10개 단원으로 된 수학 학습 경로. 레슨마다 짧은 이론과 자동으로 채점되는 연습 라운드가 있고, 단계별 풀이도 볼 수 있습니다.',
+  'tut.app-computo--aprender.1.titulo': '수학 학습 경로',
+  'tut.app-computo--aprender.1.texto': '암산부터 미적분, 선형대수, 논리까지 10개 단원. 모두 열려 있습니다: 순서는 제안일 뿐이니 필요한 곳으로 바로 가세요.',
+  'tut.app-computo--aprender.2.titulo': '나의 진도',
+  'tut.app-computo--aprender.2.texto': '「계속하기」는 아직 통과하지 못한 다음 레슨을 엽니다. 통과한 내용은 나중에 「오늘의 복습」에서 점점 간격을 넓혀 다시 나와 잊지 않게 해 줍니다.',
+  'tut.app-computo--aprender.3.titulo': '단원과 가이드',
+  'tut.app-computo--aprender.3.texto': '각 단원을 펼치면 레슨과 가이드가 나옵니다: 무엇을 배우는지, 핵심 공식 모음, 가장 흔한 실수, 공부하는 방법.',
+  'tut.app-computo--aprender.4.titulo': '레슨 안에서',
+  'tut.app-computo--aprender.4.texto': '먼저 예제가 있는 이론, 그다음 점점 어려워지는 8문제 연습 라운드. 6문제를 맞히면 통과입니다. 「풀이 단계 보기」는 풀이를 무료로 보여 주고, 「힌트 요청」은 답을 알려 주지 않고 튜터에게 힌트를 받습니다(크레딧 사용). 「도구에서 해 보기」는 그 레슨의 모드로 계산기를 엽니다.',
 }

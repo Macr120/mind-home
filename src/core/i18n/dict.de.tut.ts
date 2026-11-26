@@ -891,8 +891,7 @@ export const DE_TUT: Dict = {
   'tut.app-cocina--esencial.8.texto':
     'Die Statistiken von allem Vorherigen im Zeitraum deiner Wahl: Kalorien und Makros, Wasser und deine Gewichtskurve. Unten zeigt ein farbiger Kalender auf einen Blick, an welchen Tagen du im Ziel geblieben bist.',
   'tut.app-computo--esencial.1.titulo': 'Der Rechenraum',
-  'tut.app-computo--esencial.1.texto':
-    'Hier wird gelöst, was berechnet werden muss, in zwei Tabs: der Rechner, mit seinen Modi und deinem Formelbuch, und die Tabellen für alles, was in Tabellenform gehört.',
+  'tut.app-computo--esencial.1.texto': 'Hier wird alles berechnet, was zu berechnen ist, in drei Menüs: der Rechner mit seinen Modi und deiner Formelsammlung, die Tabellen für alles, was in eine Tabelle gehört, und Lernen, um Mathe zu lernen und zu üben.',
   'tut.app-computo--esencial.2.titulo': 'Rechner',
   'tut.app-computo--esencial.2.texto':
     'Ein wissenschaftlicher Rechner, der das Ergebnis zeigt, während du tippst, und jede Berechnung im Verlauf speichert. Die Tastatur unten erspart dir die des Telefons, und die Notationen schreiben das Wissenschaftliche genau dort, wo dein Cursor steht.',
@@ -1460,4 +1459,14 @@ export const DE_TUT: Dict = {
     'Der Katalog ist in Familien gruppiert – Brett, Knobeln, Arcade, Karten und für die Gruppe – jede mit eigener Farbe. Tippe auf eine Karte, um das Spiel im Vollbild zu öffnen.',
   'tut.app-entretenimiento--juegos.2.texto':
     'Brett, Knobeln, Arcade, Karten, Für die Gruppe: jede Familie mit eigener Farbe. Schach, Dame, Domino, Solitär, Tetris, Minesweeper und mehr als ein Dutzend weitere.',
+  'tut.app-computo--esencial.6.titulo': 'Lernen',
+  'tut.app-computo--esencial.6.texto': 'Ein Mathe-Pfad mit zehn Einheiten, vom Kopfrechnen bis zur Uni. Jede Lektion bringt kurze Theorie und eine Übungsrunde, die sich selbst korrigiert, mit Lösung Schritt für Schritt.',
+  'tut.app-computo--aprender.1.titulo': 'Ein Mathe-Pfad',
+  'tut.app-computo--aprender.1.texto': 'Zehn Einheiten, vom Kopfrechnen bis zu Analysis, linearer Algebra und Logik. Alles ist offen: Die Reihenfolge ist ein Vorschlag, und du kannst direkt zu dem springen, was du brauchst.',
+  'tut.app-computo--aprender.2.titulo': 'Dein Fortschritt',
+  'tut.app-computo--aprender.2.texto': '„Weiter“ öffnet die nächste noch nicht bestandene Lektion. Was du bestehst, kommt später in der „Wiederholung für heute“ zurück, mit immer größerem Abstand, damit du es nicht vergisst.',
+  'tut.app-computo--aprender.3.titulo': 'Einheiten und Leitfäden',
+  'tut.app-computo--aprender.3.texto': 'Jede Einheit klappt mit ihren Lektionen und ihrem Leitfaden auf: worum es geht, die wichtigen Formeln zusammen, die häufigsten Fehler und wie man sie lernt.',
+  'tut.app-computo--aprender.4.titulo': 'In einer Lektion',
+  'tut.app-computo--aprender.4.texto': 'Zuerst die Theorie mit einem gelösten Beispiel, dann eine Runde mit 8 Übungen, die schwieriger werden. Mit 6 richtigen Antworten ist sie bestanden. „Schritte zeigen“ zeigt die Lösung kostenlos, und „Um einen Tipp bitten“ bittet den Tutor um einen Hinweis, ohne die Antwort zu verraten (kostet Credits). „Im Werkzeug ausprobieren“ öffnet den Rechner im Modus der Lektion.',
 }

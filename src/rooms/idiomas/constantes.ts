@@ -12,11 +12,8 @@ export const COLOR = `var(--ui-app, ${COLOR_FABRICA})`
 /** Niveles MCER, de principiante a maestría. */
 export const NIVELES = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']
 
-/** Días de espera por caja Leitner (0 = vuelve a entrar hoy mismo). */
-export const INTERVALOS_DIAS = [0, 1, 2, 4, 8, 16, 32]
-export const CAJA_MAX = INTERVALOS_DIAS.length - 1
-/** Desde esta caja la tarjeta cuenta como dominada. */
-export const CAJA_DOMINADA = 5
+/** Cajas Leitner: viven en el kit común de aprendizaje. */
+export { INTERVALOS_DIAS, CAJA_MAX, CAJA_DOMINADA } from '../../core/aprendizaje/srs'
 
 export const TIPOS_TARJETA: { id: TipoTarjeta; labelEs: string }[] = [
   { id: 'palabra', labelEs: 'Palabra' },

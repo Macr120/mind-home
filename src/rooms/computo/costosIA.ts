@@ -39,4 +39,13 @@ export const OP_ANALIZAR: OperacionIA = {
   partes: [{ op: 'texto' }],
 }
 
-export const OPERACIONES_IA: OperacionIA[] = [OP_FORMULA, OP_EXPLICAR, OP_HOJA, OP_ANALIZAR]
+export const OP_TUTOR: OperacionIA = {
+  id: 'computo.tutor',
+  clave: 'ia.op.computo.tutor',
+  es: 'Pista del tutor en un ejercicio',
+  dondeClave: 'ia.donde.computo.aprender',
+  dondeEs: 'Aprender · Práctica',
+  partes: [{ op: 'texto' }],
+}
+
+export const OPERACIONES_IA: OperacionIA[] = [OP_FORMULA, OP_EXPLICAR, OP_HOJA, OP_ANALIZAR, OP_TUTOR]
