@@ -169,6 +169,41 @@ const GLIFOS: Record<string, ReactNode> = {
       <circle cx="24" cy="40" r="2.6" fill={R} />
     </>
   ),
+  // Laboratorio: matraz con líquido y burbujas.
+  '🧪': (
+    <>
+      <rect x="18" y="3" width="12" height="5" rx="2.5" fill={M} />
+      <path d="M20 8h8v11l13 18.5A4.5 4.5 0 0 1 37.3 45H10.7A4.5 4.5 0 0 1 7 37.5L20 19z" fill={M} />
+      <path d="M13.4 30h21.2l6.4 8.6A4 4 0 0 1 37.8 44H10.2A4 4 0 0 1 7 38.6z" fill={N} />
+      <circle cx="21" cy="37" r="2.6" fill={R} />
+      <circle cx="28.5" cy="34" r="2" fill={R} />
+    </>
+  ),
+  // Museo: templo con frontón y columnas.
+  '🏛️': (
+    <>
+      <path d="M24 3L44 13.5H4z" fill={R} />
+      <rect x="5" y="15.5" width="38" height="4" rx="2" fill={N} />
+      <rect x="8" y="21.5" width="6" height="16" rx="2" fill={M} />
+      <rect x="17" y="21.5" width="6" height="16" rx="2" fill={M} />
+      <rect x="26" y="21.5" width="6" height="16" rx="2" fill={M} />
+      <rect x="35" y="21.5" width="6" height="16" rx="2" fill={M} />
+      <rect x="3" y="39.5" width="42" height="5.5" rx="2.75" fill={N} />
+    </>
+  ),
+  // Taller: martillo cruzado con destornillador.
+  '🛠️': (
+    <g transform="translate(24 24) scale(0.86) translate(-24 -24)">
+      <g transform="rotate(-45 24 24)">
+        <rect x="21" y="14" width="6" height="32" rx="3" fill={N} />
+        <rect x="11" y="4" width="26" height="10" rx="3.5" fill={R} />
+      </g>
+      <g transform="rotate(45 24 24)">
+        <rect x="22" y="2" width="4" height="22" rx="1.5" fill={N} />
+        <rect x="19" y="24" width="10" height="20" rx="4" fill={M} />
+      </g>
+    </g>
+  ),
   // Escritura: hoja con pluma.
   '📝': (
     <>

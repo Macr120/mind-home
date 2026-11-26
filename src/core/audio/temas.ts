@@ -60,6 +60,9 @@ const MOOD_PLANTILLA: Record<string, MoodMusica> = {
   huerto: 'campo',
   granja: 'campo',
   paintball: 'tactico',
+  laboratorio: 'estudio',
+  museo: 'lectura',
+  taller: 'taller',
 }
 
 const MOOD_CATEGORIA: Record<string, MoodMusica> = {

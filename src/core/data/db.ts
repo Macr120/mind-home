@@ -3034,7 +3034,7 @@ export interface GrupoPlantilla {
  */
 export const GRUPOS_PLANTILLA_BASE: { nombre: string; emoji: string; miembros: string[] }[] = [
   { nombre: 'Cuerpo', emoji: '💪', miembros: ['ejercicio', 'cocina', 'descanso'] },
-  { nombre: 'Estudio', emoji: '📚', miembros: ['biblioteca', 'idiomas', 'ideas', 'computo'] },
+  { nombre: 'Estudio', emoji: '📚', miembros: ['biblioteca', 'idiomas', 'ideas', 'computo', 'laboratorio', 'museo', 'taller'] },
   { nombre: 'Administración', emoji: '🗂️', miembros: ['despacho', 'garage', 'agenda', 'sala'] },
   { nombre: 'Pasatiempos', emoji: '🎉', miembros: ['entretenimiento', 'diario', 'hobbies'] },
   { nombre: 'Salud mental', emoji: '🧠', miembros: ['anecdotario', 'jardin', 'metas', 'archivos'] },
@@ -6711,6 +6711,18 @@ class MindHomeDB extends Dexie {
     this.version(152).stores({
       progresoLeccion: '++id, &[ambito+leccionId], ambito, pilarId, proximaISO, &uid',
       practicasAprender: '++id, ambito, fecha, [ambito+fecha], creadoEn, &uid',
+    })
+    // v153: los cuartos de aprender (Laboratorio, Museo, Taller) entran a ESTUDIO
+    // en vez de caer en la primera carpeta por la reconciliación de huérfanas.
+    // Mismo criterio que la v117: la carpeta base por posición, y si el usuario
+    // ya tenía la app en alguna carpeta, se respeta.
+    this.version(153).upgrade(async (tx) => {
+      const tabla = tx.table('gruposPlantilla')
+      const filas = (await tabla.toArray()) as GrupoPlantilla[]
+      const estudio = filas.filter((g) => g.esBase).sort((a, b) => a.orden - b.orden)[1]
+      if (estudio?.id == null) return
+      const nuevas = ['laboratorio', 'museo', 'taller'].filter((id) => !filas.some((g) => g.miembros.includes(id)))
+      if (nuevas.length) await tabla.update(estudio.id, { miembros: [...estudio.miembros, ...nuevas] })
     })
   }
 }

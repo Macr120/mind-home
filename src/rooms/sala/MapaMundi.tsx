@@ -23,6 +23,14 @@ interface Props {
   resaltarPaises?: boolean
   /** Dibuja las fronteras de estados/provincias (se cargan bajo demanda). */
   verEstados?: boolean
+  /** Coropleta: color de cada país por su ISO alfa-3 (null = sin dato). Manda sobre `resaltarPaises`. */
+  rellenoPais?: (iso3: string) => string | null
+  /** Texto del tooltip nativo de cada país. */
+  tituloPais?: (iso3: string) => string
+  /** País con contorno remarcado. */
+  paisSeleccionado?: string | null
+  /** Toque/click (sin arrastrar) sobre un país. */
+  onClickPais?: (iso3: string) => void
   className?: string
 }
 
@@ -54,6 +62,10 @@ export function MapaMundi({
   onClickPin,
   resaltarPaises,
   verEstados,
+  rellenoPais,
+  tituloPais,
+  paisSeleccionado,
+  onClickPais,
   className = '',
 }: Props) {
   const [vista, setVista] = useState<Vista>(VISTA0)
@@ -151,6 +163,10 @@ export function MapaMundi({
         const { lat, lng } = desproyectar(x, y)
         onClickMapa(Math.round(lat * 1e4) / 1e4, Math.round(lng * 1e4) / 1e4)
       }
+    } else if (arrastre.current < 6 && onClickPais && punteros.current.size === 0) {
+      // La captura del puntero no altera elementFromPoint: sigue dando el path bajo el dedo.
+      const path = document.elementFromPoint(e.clientX, e.clientY)?.closest<SVGPathElement>('path[data-pais]')
+      if (path) onClickPais(path.dataset.pais!.split(':')[0])
     }
   }
 
@@ -210,6 +226,14 @@ export function MapaMundi({
       // territorios en disputa), así que la identidad de cada path lleva el índice.
       PAISES_MUNDO.map((p, i) => {
         const pid = `${p.id}:${i}`
+        if (rellenoPais) {
+          const relleno = rellenoPais(p.id)
+          return (
+            <path key={pid} data-pais={pid} d={p.d} fill={relleno ?? tierraFill(claro)} stroke={tierraStroke(claro)}>
+              {tituloPais && <title>{tituloPais(p.id)}</title>}
+            </path>
+          )
+        }
         const color = paisesConPin.has(pid) ? colorDe(p.nombre, claro) : null
         return (
           <path
@@ -224,7 +248,7 @@ export function MapaMundi({
           />
         )
       }),
-    [paisesConPin, verEstados, claro],
+    [paisesConPin, verEstados, claro, rellenoPais, tituloPais],
   )
 
   // Fronteras de estados visibles. La vista se cuantiza a pasos de 100 unidades
@@ -279,6 +303,18 @@ export function MapaMundi({
         strokeWidth={vista.w / 1500}
       >
         {paths}
+        {paisSeleccionado &&
+          PAISES_MUNDO.filter((p) => p.id === paisSeleccionado).map((p, i) => (
+            <path
+              key={i}
+              d={p.d}
+              fill="none"
+              className="pointer-events-none"
+              stroke="var(--ui-ink)"
+              strokeWidth={vista.w / 450}
+              strokeLinejoin="round"
+            />
+          ))}
         {pathsEstados && (
           <g fill="none" className="pointer-events-none stroke-white/25" strokeWidth={vista.w / 2800}>
             {pathsEstados}

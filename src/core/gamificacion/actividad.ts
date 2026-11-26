@@ -113,6 +113,10 @@ export const FUENTES: Record<string, () => Promise<string[]>> = {
     // Cada ronda de la pestaña Aprender (lección o repaso) es una actividad.
     ...(await filas(db.practicasAprender)).filter((p) => p.ambito === 'computo').map((p) => p.fecha),
   ],
+  // Los cuartos de aprender sin datos propios: cada ronda es una actividad.
+  laboratorio: async () => (await filas(db.practicasAprender)).filter((p) => p.ambito === 'laboratorio').map((p) => p.fecha),
+  museo: async () => (await filas(db.practicasAprender)).filter((p) => p.ambito === 'museo').map((p) => p.fecha),
+  taller: async () => (await filas(db.practicasAprender)).filter((p) => p.ambito === 'taller').map((p) => p.fecha),
   // El día que apuntas o palomeas algo, no el día para el que lo agendaste:
   // reservar el dentista para el mes que viene no es actividad de hoy.
   agenda: async () => [
@@ -153,9 +157,11 @@ export const FUENTES: Record<string, () => Promise<string[]>> = {
   // mañana (mismo motivo que `metas`).
   // `esSeedIntacta`: los dos dibujos de fábrica no cuentan hasta que se editan.
   arte: async () => [
-    ...new Set(
-      (await filas(db.dibujos)).filter((d) => !esSeedIntacta(d)).map((d) => fechaLocalISO(new Date(d.actualizadoEn))),
-    ),
+    ...new Set([
+      ...(await filas(db.dibujos)).filter((d) => !esSeedIntacta(d)).map((d) => fechaLocalISO(new Date(d.actualizadoEn))),
+      // Cada ronda de la pestaña Aprender también cuenta.
+      ...(await filas(db.practicasAprender)).filter((p) => p.ambito === 'arte').map((p) => p.fecha),
+    ]),
   ],
   escritura: async () => [
     ...new Set((await filas(db.documentos)).map((d) => fechaLocalISO(new Date(d.actualizadoEn)))),

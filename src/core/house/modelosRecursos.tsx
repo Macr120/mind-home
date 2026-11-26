@@ -1592,6 +1592,32 @@ export const SIEMBRA: Record<string, Siembra[]> = {
   ],
   // Archivo (la nube): los racks al centro hacen de principal —lejos de los
   // muros por la misma razón que los del Studio— y el puesto de trabajo al este.
+  // Los cuartos de aprender: sin objeto especial propio, la app la abre su mueble principal.
+  laboratorio: [
+    { recurso: 21, x: -1.2, z: -1.7, principal: true },
+    { recurso: 22, x: 2.3, z: -2.35 },
+    { recurso: 48, x: 1.4, z: 0.9, rotY: 270 },
+    { recurso: 50, x: 1.4, z: 0.9, rotY: 270 },
+    { recurso: 49, x: 0.6, z: 0.9, rotY: 90 },
+    { recurso: 31, x: -2.4, z: 1.6 },
+    { recurso: 104, x: -2.4, z: 2.4 },
+  ],
+  museo: [
+    { recurso: 67, x: 0, z: -0.6, principal: true },
+    { recurso: 22, x: -2.3, z: -2.35 },
+    { recurso: 22, x: 2.3, z: -2.35 },
+    { recurso: 30, x: 1.5, z: 1.4, rotY: 205 },
+    { recurso: 31, x: 2.4, z: 2.3 },
+    { recurso: 107, x: -2.4, z: 2.4 },
+  ],
+  taller: [
+    { recurso: 21, x: -1.2, z: -1.8, principal: true },
+    { recurso: 22, x: 2.3, z: -2.35 },
+    { recurso: 88, x: -2.3, z: 1.2 },
+    { recurso: 89, x: 2.3, z: 2.3 },
+    { recurso: 89, x: 1.6, z: 2.4 },
+    { recurso: 31, x: 0.4, z: -2.4 },
+  ],
   archivos: [
     { recurso: 88, x: -0.6, z: -1.2, principal: true },
     { recurso: 89, x: -2.3, z: -2.3 },

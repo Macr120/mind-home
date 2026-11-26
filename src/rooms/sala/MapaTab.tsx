@@ -14,6 +14,8 @@ import { MapaMundi } from './MapaMundi'
 
 // El globo arrastra three.js: solo se descarga cuando lo piden.
 const Globo3D = lazy(() => import('./Globo3D'))
+// El atlas trae su tabla de indicadores: también va aparte.
+const AtlasMundi = lazy(() => import('./atlas/AtlasMundi'))
 
 interface Props {
   lugares: LugarViaje[]
@@ -24,8 +26,8 @@ interface Props {
 export function MapaTab({ lugares, onIrABitacora }: Props) {
   const t = useT()
   const [verEstados, setVerEstados] = useState(false)
-  /** Cómo se mira el mundo: extendido o hecho esfera. */
-  const [vista, setVista] = useState<'plano' | 'globo'>('plano')
+  /** Cómo se mira el mundo: extendido, hecho esfera o como atlas de estadísticas. */
+  const [vista, setVista] = useState<'plano' | 'globo' | 'atlas'>('plano')
   /** Tipo de pin por colocar: 1 visitado, 0 por conocer, null sin modo. */
   const [modoPin, setModoPin] = useState<0 | 1 | null>(null)
   const [nuevoPin, setNuevoPin] = useState<{ lat: number; lng: number; visitado: 0 | 1 } | null>(null)
@@ -105,6 +107,7 @@ export function MapaTab({ lugares, onIrABitacora }: Props) {
         items={[
           { id: 'plano', icono: 'mapa', labelEs: 'Plano', clave: 'sala.mapa.vistaPlano' },
           { id: 'globo', icono: 'mundo', labelEs: 'Globo', clave: 'sala.mapa.vistaGlobo' },
+          { id: 'atlas', icono: 'grafica', labelEs: 'Atlas', clave: 'sala.mapa.vistaAtlas' },
         ]}
         activo={vista}
         onCambio={setVista}
@@ -113,6 +116,18 @@ export function MapaTab({ lugares, onIrABitacora }: Props) {
         prefijoTut="sala.mapa.vista"
       />
 
+      {vista === 'atlas' ? (
+        <Suspense
+          fallback={
+            <div className="flex aspect-[2/1] items-center justify-center rounded-xl border border-white/10 bg-black/30 text-sm text-white/40">
+              {t('sala.mapa.cargandoAtlas', 'Abriendo el atlas…')}
+            </div>
+          }
+        >
+          <AtlasMundi />
+        </Suspense>
+      ) : (
+      <>
       <div className="flex flex-wrap items-center gap-2">
         <button
           onClick={() => {
@@ -208,6 +223,8 @@ export function MapaTab({ lugares, onIrABitacora }: Props) {
           {t('sala.mapa.leyPendiente', 'Por conocer')}
         </span>
       </div>
+      </>
+      )}
 
       {/* Lista desplegada bajo el mapa */}
       {lista === 'paises' && (

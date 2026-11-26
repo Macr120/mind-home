@@ -22,4 +22,14 @@ const OP_REINTERPRETAR: OperacionIA = {
   partes: [{ op: 'imagen' }],
 }
 
-export const OPERACIONES_IA: OperacionIA[] = [OP_GENERAR, OP_REINTERPRETAR]
+/** La pista socrática del tutor en un ejercicio de Aprender. */
+export const OP_TUTOR: OperacionIA = {
+  id: 'arte.tutor',
+  clave: 'ia.op.arte.tutor',
+  es: 'Pista del tutor en un ejercicio',
+  dondeClave: 'ia.donde.arte.aprender',
+  dondeEs: 'Aprender · Práctica',
+  partes: [{ op: 'texto' }],
+}
+
+export const OPERACIONES_IA: OperacionIA[] = [OP_GENERAR, OP_REINTERPRETAR, OP_TUTOR]

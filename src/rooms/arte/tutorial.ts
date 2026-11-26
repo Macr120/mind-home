@@ -21,14 +21,19 @@ async function dibujoParaAbrir(): Promise<number | null> {
   return (dibujos.find((d) => d.uid?.startsWith('seed-dibujos-')) ?? dibujos[0])?.id ?? null
 }
 
-/** A la galería: el tour puede lanzarse con un dibujo abierto (el «?» de la app) o volver con «Atrás». */
+/**
+ * A la galería: el tour puede lanzarse con un dibujo abierto (el «?» de la app),
+ * en la pestaña Aprender o volver con «Atrás».
+ */
 const aLaGaleria = async () => {
-  if (clickTut('arte.volver')) await esperarTut('arte.galeria', 3000)
+  if (clickTut('arte.volver')) await esperarTut('arte.tab.galeria', 3000)
+  if (clickTut('arte.tab.galeria')) await esperarTut('arte.galeria', 3000)
 }
 
 /** Al editor. Idempotente: con la barra ya a la vista no hace nada; sin dibujos, se queda en la galería. */
 const alEditor = async () => {
   if (elTut('arte.barra')) return
+  if (clickTut('arte.tab.galeria')) await esperarTut('arte.galeria', 3000)
   const id = await dibujoParaAbrir()
   if (id == null) return
   const tarjeta = `arte.dibujo.${id}`
@@ -115,6 +120,73 @@ export const cuerpoEsencial: CuerpoTutorial = {
         'Describe lo que quieres ver y la IA lo pinta en la capa activa, o reinterpreta tu lienzo tomándolo como referencia. Cada opción muestra antes cuántos créditos cuesta, y el resultado se puede deshacer.',
       ),
       alEntrar: alEditor,
+    },
+    {
+      sel: 'arte.tab.aprender',
+      titulo: T('tut.app-arte--esencial.8.titulo', 'Aprender'),
+      texto: T(
+        'tut.app-arte--esencial.8.texto',
+        'Una ruta de artes plásticas: dibujo, color, fotografía e historia del arte. Cada lección trae teoría, preguntas y una guía para dibujar que se abre en el lienzo.',
+      ),
+      alEntrar: async () => {
+        if (clickTut('arte.volver')) await esperarTut('arte.tab.aprender', 3000)
+        clickTut('arte.tab.aprender')
+      },
+    },
+  ],
+}
+
+/**
+ * Aprender: la ruta, el avance con el repaso del día, las unidades con su guía
+ * y lo que pasa dentro de una lección. Solo pulsa la pestaña (idempotente).
+ */
+export const cuerpoAprender: CuerpoTutorial = {
+  preparar: () => {
+    abrirApp('arte', 'aprender')
+  },
+  pasos: [
+    {
+      sel: 'arte.tab.aprender',
+      titulo: T('tut.app-arte--aprender.1.titulo', 'Aprender arte'),
+      texto: T(
+        'tut.app-arte--aprender.1.texto',
+        'Cuatro unidades: Dibujo, Color y pintura, Fotografía e Historia del arte. Todo está abierto: el orden es una sugerencia y puedes saltar a lo que te interese.',
+      ),
+      alEntrar: async () => {
+        if (clickTut('arte.volver')) await esperarTut('arte.tab.aprender', 3000)
+        await esperarTut('arte.tab.aprender', 4000)
+        clickTut('arte.tab.aprender')
+      },
+    },
+    {
+      sel: 'aprender.ruta.avance',
+      titulo: T('tut.app-arte--aprender.2.titulo', 'Tu avance'),
+      texto: T(
+        'tut.app-arte--aprender.2.texto',
+        '«Continuar» abre la siguiente lección sin aprobar. Lo que apruebas vuelve después en el «Repaso de hoy», cada vez más espaciado, para que no se olvide.',
+      ),
+      alEntrar: async () => {
+        clickTut('arte.tab.aprender')
+        await esperarTut('aprender.ruta.avance', 4000)
+      },
+    },
+    {
+      sel: 'aprender.ruta.unidad',
+      titulo: T('tut.app-arte--aprender.3.titulo', 'Unidades y guías'),
+      texto: T(
+        'tut.app-arte--aprender.3.texto',
+        'Cada unidad se despliega con sus lecciones y su guía: de qué va, los errores más comunes y cómo estudiarla.',
+      ),
+      alEntrar: () => {
+        clickTut('arte.tab.aprender')
+      },
+    },
+    {
+      titulo: T('tut.app-arte--aprender.4.titulo', 'Dentro de una lección'),
+      texto: T(
+        'tut.app-arte--aprender.4.texto',
+        'Primero la teoría con un ejemplo; luego una ronda de 8 preguntas, y con 6 aciertos se aprueba. Abajo está la guía para dibujar, paso a paso: «Dibujar con esta guía» crea un dibujo con la guía en una capa tenue y otra encima para ti. «Pedir pista» le pide al tutor una pista (usa créditos).',
+      ),
     },
   ],
 }

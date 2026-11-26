@@ -1,0 +1,101 @@
+<title>Enlace de descarga en bios</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Lista de pendientes para el celular: una tarjeta por cuenta, copiar y marcar */
+:root{
+  --bg:#f5f6fa; --panel:#ffffff; --fg:#1b1d2a; --muted:#5d6177; --line:#dfe1ea;
+  --accent:#5b4bdb; --accent-fg:#ffffff; --ok:#18855a; --ok-bg:#e3f4ec; --warn:#9a5b00; --warn-bg:#fdf1dc;
+  --display:"Space Grotesk",system-ui,sans-serif; --body:"Inter",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0f1115; --panel:#181b23; --fg:#e9eaf2; --muted:#9a9eb3; --line:#2a2e3b;
+  --accent:#8f83ff; --accent-fg:#0f1115; --ok:#4fd39a; --ok-bg:#12291f; --warn:#f2b45a; --warn-bg:#2b2112; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1115; --panel:#181b23; --fg:#e9eaf2; --muted:#9a9eb3; --line:#2a2e3b;
+  --accent:#8f83ff; --accent-fg:#0f1115; --ok:#4fd39a; --ok-bg:#12291f; --warn:#f2b45a; --warn-bg:#2b2112; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.5}
+.wrap{max-width:720px;margin:0 auto;padding-block:20px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:28px}
+h1{font-family:var(--display);font-size:1.7rem;margin:0;text-wrap:balance}
+h2{font-family:var(--display);font-size:1.2rem;margin:0;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+h2 small{font-family:var(--body);font-weight:500;font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
+p{margin:0;color:var(--muted)}
+section{display:flex;flex-direction:column;gap:12px}
+ol.pasos{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:4px}
+ol.pasos b{color:var(--fg)}
+.aviso{background:var(--warn-bg);color:var(--warn);border-radius:10px;padding:10px 12px;font-size:.9rem}
+.aviso b{color:inherit}
+.lista{display:flex;flex-direction:column;gap:8px}
+.cuenta{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px;display:grid;grid-template-columns:auto 1fr auto;gap:4px 12px;align-items:center}
+.cuenta.hecha{background:var(--ok-bg);border-color:transparent}
+.cuenta input{width:22px;height:22px;accent-color:var(--ok);margin:0}
+.datos{min-width:0;display:flex;flex-direction:column}
+.handle{font-weight:600;color:var(--fg)}
+.idioma{font-size:.8rem;color:var(--muted)}
+.url{grid-column:2 / 4;font-family:ui-monospace,Consolas,monospace;font-size:.82rem;color:var(--muted);overflow-wrap:anywhere;user-select:all}
+.extra{grid-column:2 / 4;font-size:.85rem;color:var(--warn)}
+button{font:600 .9rem var(--body);background:var(--accent);color:var(--accent-fg);border:0;border-radius:8px;padding:8px 14px;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button.copiado{background:var(--ok);color:var(--accent-fg)}
+a{color:var(--accent)}
+</style>
+
+<div class="wrap">
+  <header style="display:flex;flex-direction:column;gap:8px">
+    <h1>Enlace de descarga en las bios</h1>
+    <p>Una tarjeta por cuenta. Copia el enlace, pégalo en el perfil desde la app y marca la casilla. Cada enlace abre la tienda correcta según el teléfono y queda medido por red e idioma.</p>
+  </header>
+
+  <section>
+    <h2>Instagram <small id="cuenta-ig"></small></h2>
+    <ol class="pasos">
+      <li>En la app, cambia a la cuenta (toca tu nombre arriba).</li>
+      <li><b>Editar perfil → Enlaces → Agregar enlace externo</b>.</li>
+      <li>Pega el enlace, título <b>MindHaOS</b> y guarda.</li>
+    </ol>
+    <div class="lista" id="ig"></div>
+  </section>
+
+  <section>
+    <h2>TikTok <small id="cuenta-tt"></small></h2>
+    <ol class="pasos">
+      <li>En la app, cambia a la cuenta (Perfil → tu nombre arriba).</li>
+      <li><b>Editar perfil → Sitio web</b>, pega el enlace y guarda.</li>
+    </ol>
+    <p class="aviso">Si no aparece <b>Sitio web</b>: TikTok solo lo da a cuentas de empresa (o con 1,000 seguidores). Ve a <b>Configuración → Cuenta → Cambiar a cuenta de empresa</b> y vuelve a Editar perfil.</p>
+    <div class="lista" id="tt"></div>
+    <p>Sin cuenta conectada todavía (no hay bio que editar): chino, italiano, coreano, neerlandés, polaco y ruso.</p>
+  </section>
+</div>
+
+<script>
+const base = (id, red) => `https://mindhaos.com/${id === 'es' ? '' : id + '/'}download?r=${red}`
+const IG = [['es','Español','mindhaos.es'],['en','Inglés','mindhaos'],['pt','Portugués','mindhaos.pt'],['fr','Francés','mindhaos.fr'],['de','Alemán','mindhaos.de'],['it','Italiano','mindhaos.it'],['nl','Neerlandés','mindhaos.nl'],['pl','Polaco','mindhaos.pl'],['tr','Turco','mindhaos.tr'],['id','Indonesio','mindhaos.id'],['ru','Ruso','mindhaos.ru'],['ja','Japonés','mindhaos.ja'],['zh','Chino','mindhaos.zh'],['ko','Coreano','mindhaos.ko'],['ar','Árabe','mindhaos.ar']]
+const TT = [['es','Español','mindhaos.es'],['en','Inglés','mindhaos.app'],['pt','Portugués','mindhaos.pt','Su nombre visible dice «MindHaOS.id»: cámbialo a «MindHaOS.pt» de una vez.'],['fr','Francés','mindhaos.fr'],['de','Alemán','mindhaos.de'],['ja','Japonés','mindhaos.ja'],['tr','Turco','mindhaos.tr'],['id','Indonesio','mindhaos.id'],['ar','Árabe','mindhaos.ar'],['hi','Hindi','mindhaos.hi']]
+const leer = () => { try { return JSON.parse(localStorage.getItem('bios-hechas') || '{}') } catch { return {} } }
+const hechas = leer()
+const guardar = () => { try { localStorage.setItem('bios-hechas', JSON.stringify(hechas)) } catch {} }
+function pintar(red, cuentas, idLista, idCuenta) {
+  const lista = document.getElementById(idLista)
+  const contar = () => { document.getElementById(idCuenta).textContent = `${cuentas.filter(([id]) => hechas[red + id]).length} de ${cuentas.length}` }
+  for (const [id, nombre, handle, extra] of cuentas) {
+    const url = base(id, red)
+    const el = document.createElement('div')
+    el.className = 'cuenta' + (hechas[red + id] ? ' hecha' : '')
+    el.innerHTML = `<input type="checkbox" id="${red}-${id}" aria-label="Hecho: ${handle}"><label class="datos" for="${red}-${id}"><span class="handle">@${handle}</span><span class="idioma">${nombre}</span></label><button type="button">Copiar</button><span class="url">${url}</span>${extra ? `<span class="extra">${extra}</span>` : ''}`
+    const caja = el.querySelector('input')
+    caja.checked = !!hechas[red + id]
+    caja.addEventListener('change', () => { hechas[red + id] = caja.checked; el.classList.toggle('hecha', caja.checked); guardar(); contar() })
+    const boton = el.querySelector('button')
+    boton.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(url) } catch { const r = document.createRange(); r.selectNodeContents(el.querySelector('.url')); const s = getSelection(); s.removeAllRanges(); s.addRange(r) }
+      boton.textContent = 'Copiado'; boton.classList.add('copiado')
+      setTimeout(() => { boton.textContent = 'Copiar'; boton.classList.remove('copiado') }, 1600)
+    })
+    lista.append(el)
+  }
+  contar()
+}
+pintar('instagram', IG, 'ig', 'cuenta-ig')
+pintar('tiktok', TT, 'tt', 'cuenta-tt')
+</script>

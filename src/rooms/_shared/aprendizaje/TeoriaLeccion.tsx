@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react'
 import type { ProgresoLeccion } from '../../../core/data/db'
 import { estadoLeccion } from '../../../core/aprendizaje/progreso'
 import { useT } from '../../../core/i18n/useT'
@@ -19,6 +20,7 @@ export function TeoriaLeccion({
   onVolver,
   onPracticar,
   onHerramienta,
+  children,
 }: {
   contenido: ContenidoLeccion
   progreso?: ProgresoLeccion
@@ -28,6 +30,8 @@ export function TeoriaLeccion({
   onPracticar: () => void
   /** Abrir la herramienta del cuarto donde se usa esto. */
   onHerramienta?: () => void
+  /** Lo propio del cuarto entre el ejemplo y los botones (la guía de dibujo de Arte). */
+  children?: ReactNode
 }) {
   const t = useT()
   const estado = estadoLeccion(progreso)
@@ -93,6 +97,8 @@ export function TeoriaLeccion({
           </ol>
         </div>
       )}
+
+      {children}
 
       <div className="flex flex-wrap gap-2">
         <BotonPrimario color={color} onClick={onPracticar}>

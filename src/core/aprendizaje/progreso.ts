@@ -148,11 +148,30 @@ export const PRACTICA_POR_TEMA: Record<string, { plantillaId: string; seccion: s
   'mat-discreta': { plantillaId: 'computo', seccion: 'aprender' },
   'mat-log-formal': { plantillaId: 'computo', seccion: 'aprender' },
   'mat-log-comput': { plantillaId: 'computo', seccion: 'aprender' },
+  'nat-mecanica': { plantillaId: 'laboratorio', seccion: 'aprender' },
+  'nat-inorg': { plantillaId: 'laboratorio', seccion: 'aprender' },
+  'nat-celula': { plantillaId: 'laboratorio', seccion: 'aprender' },
+  'nat-genetica': { plantillaId: 'laboratorio', seccion: 'aprender' },
+  'hum-antigua': { plantillaId: 'museo', seccion: 'aprender' },
+  'hum-moderna': { plantillaId: 'museo', seccion: 'aprender' },
+  'hum-metodo': { plantillaId: 'museo', seccion: 'aprender' },
+  'hum-museos': { plantillaId: 'museo', seccion: 'aprender' },
+  'hum-mito': { plantillaId: 'museo', seccion: 'aprender' },
+  'tec-electrica': { plantillaId: 'taller', seccion: 'aprender' },
+  'tec-mecanica': { plantillaId: 'taller', seccion: 'aprender' },
+  'tec-civil': { plantillaId: 'taller', seccion: 'aprender' },
+  'art-pintura': { plantillaId: 'arte', seccion: 'aprender' },
+  'art-fotografia': { plantillaId: 'arte', seccion: 'aprender' },
+  'art-escultura': { plantillaId: 'arte', seccion: 'aprender' },
 }
 
 /** Pilares que tienen una ruta práctica en algún cuarto. */
 export const PRACTICA_POR_PILAR: Record<string, { plantillaId: string; seccion: string }> = {
   matematicas: { plantillaId: 'computo', seccion: 'aprender' },
+  naturales: { plantillaId: 'laboratorio', seccion: 'aprender' },
+  humanidades: { plantillaId: 'museo', seccion: 'aprender' },
+  tecnologia: { plantillaId: 'taller', seccion: 'aprender' },
+  artes: { plantillaId: 'arte', seccion: 'aprender' },
 }
 
 /** `progresoPorPilar` reactivo (la tarjeta de la Biblioteca). */

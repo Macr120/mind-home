@@ -5,7 +5,7 @@ import { registrarProveedorCompartible } from '../../core/buzon/compartibles'
 import { registrarAterrizaje } from '../../core/espacios/enlaces'
 import { COLOR_FABRICA } from './constantes'
 import { OPERACIONES_IA } from './costosIA'
-import { esencialArte } from './tutorial.meta'
+import { esencialArte, flujosArte } from './tutorial.meta'
 
 // El Studio de video trae los dibujos como imágenes (registro eager, datos con import()).
 registrarProveedorRecursos({
@@ -49,14 +49,20 @@ const arte: Plantilla = {
   color: COLOR_FABRICA,
   App: ArteApp,
   esencial: esencialArte,
+  flujos: flujosArte,
   operacionesIA: OPERACIONES_IA,
   comandos: [
     {
       seccion: 'galeria',
       etiqueta: 'Galería',
       nombres: ['dibujo', 'dibujos', 'dibujar', 'pintar', 'lienzo', 'paint', 'galeria de arte'],
-      // Alias de la portada: la app no tiene menús. Solo por chat.
+      // Alias de la portada. Solo por chat.
       soloChat: true,
+    },
+    {
+      seccion: 'aprender',
+      etiqueta: 'Aprender arte',
+      nombres: ['aprender arte', 'aprender a dibujar', 'clases de dibujo', 'guias de dibujo', 'practicar dibujo', 'aprender a pintar', 'lecciones de arte'],
     },
   ],
 }

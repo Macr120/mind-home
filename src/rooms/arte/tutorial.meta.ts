@@ -18,3 +18,16 @@ export const esencialArte: TutorialDef = fichaEsencial(
   ),
   () => import('./tutorial').then((m) => m.cuerpoEsencial as CuerpoTutorial),
 )
+
+/** Aprender: la ruta de artes plásticas, el avance, las unidades y una lección por dentro. */
+export const flujosArte: TutorialDef[] = [
+  {
+    id: 'app-arte--aprender',
+    titulo: T('tut.app-arte--aprender.titulo', 'Aprender arte'),
+    resumen: T(
+      'tut.app-arte--aprender.resumen',
+      'Una ruta de artes plásticas con cuatro unidades —Dibujo, Color y pintura, Fotografía e Historia del arte— con teoría corta, preguntas que se corrigen solas y, en cada lección, una guía para dibujar que se abre en tu galería.',
+    ),
+    cargar: () => import('./tutorial').then((m) => m.cuerpoAprender as CuerpoTutorial),
+  },
+]

@@ -19,6 +19,7 @@
 import { db } from '../../core/data/db'
 import { aplicarPisoExteriorCeldas } from '../../core/data/repository'
 import { asignarPlantillaACuarto } from '../../core/gamificacion/plantillaBundle'
+import { claveSubceldaOff } from '../../core/house/formasLoseta'
 import type { PisoTipoId } from '../../core/house/pisos'
 import type { TechoFormaId, TechoParams, TechoTipoId } from '../../core/house/techos'
 import { getPlantilla } from '../../core/registry'
@@ -74,6 +75,42 @@ const ALA_STUDIO: {
   { app: 'arte', col: 4, row: 2, nivel: 1, piso: 'parquet' },
 ]
 
+// Los cuartos de aprender, en las tres celdas que quedaban libres del piso 1:
+// el Laboratorio encima de Agenda, el Taller encima del Garage y el Museo en el
+// ala del Studio, encima de Video. Con ellos la columna 3 se cubre entera.
+const ALA_APRENDER: { app: string; col: number; row: number; piso: PisoTipoId; pisoColor?: string }[] = [
+  { app: 'laboratorio', col: 3, row: 2, piso: 'mosaico', pisoColor: '#dfe7ec' },
+  { app: 'taller', col: 3, row: 3, piso: 'cemento', pisoColor: '#8b949e' },
+  { app: 'museo', col: 4, row: 3, piso: 'parquet' },
+]
+
+/**
+ * Un cuarto de aprender con su piso. El Taller queda pegado al lado este de
+ * Ideas, que llevaba el recorte triangular SE: con vecino ya no es fachada y
+ * el chaflán dejaba un muro traslapado tras la puerta (lo que en la v52 mudó
+ * al Arte de esa celda), así que se le quita.
+ */
+async function crearCuartoAprender(c: (typeof ALA_APRENDER)[number], idIdeas?: string) {
+  const D = useDiseño.getState()
+  const id = await crearCuartoApp(c.app, c.col, c.row, 1)
+  await D.setRoomPisoTipo(id, c.piso)
+  if (c.pisoColor) await D.setRoomPisoColor(id, c.pisoColor)
+  if (c.app === 'taller' && idIdeas) await quitarChaflanIdeas(idIdeas)
+  return id
+}
+
+/**
+ * Se escribe en la BD y no por `pintarSubformaCelda`: sobre el snapshot recién
+ * restaurado `useLayout` aún no tiene las formas de Ideas y no habría qué quitar.
+ */
+async function quitarChaflanIdeas(idIdeas: string) {
+  const fila = await db.layout.where('roomId').equals(idIdeas).first()
+  if (fila?.id == null || !fila.formasCelda) return
+  const formas = { ...fila.formasCelda }
+  delete formas[claveSubceldaOff(0, 0, 3)]
+  await db.layout.update(fila.id, { formasCelda: formas })
+}
+
 /**
  * Un cuarto del Studio con su piso; los de la fila 1 (planta y piso) llevan la
  * curva NE. Todo aquí y no en `construirCasa`: `completarCuartosDeApps` lo
@@ -122,6 +159,8 @@ export async function completarCuartosDeApps(): Promise<void> {
   for (const c of PLANTA_BAJA) if (!puestas.has(c.app)) await crearCuartoApp(c.app, c.col, c.row, 0)
   for (const c of PISO_UNO) if (!puestas.has(c.app)) await crearCuartoApp(c.app, c.col, c.row, 1)
   for (const c of ALA_STUDIO) if (!puestas.has(c.app)) await crearCuartoStudio(c)
+  const idIdeas = (await db.objetosCuarto.toArray()).find((o) => o.plantillaId === 'ideas')?.roomId
+  for (const c of ALA_APRENDER) if (!puestas.has(c.app)) await crearCuartoAprender(c, idIdeas)
 }
 
 export async function construirCasa({
@@ -151,13 +190,14 @@ export async function construirCasa({
   const archivero = D().objetos.find((o) => o.roomId === ids.idiomas && (o.tipoOriginal ?? o.tipo) === 'recurso:22')
   if (archivero?.id != null) await D().removeObjeto(archivero.id)
 
-  // ── Figuras: tres esquinas redondeadas y dos chaflanes rectos (la NE la
+  // ── Figuras: tres esquinas redondeadas y un chaflán recto (la NE la
   // pone `crearCuartoStudio`: audio abajo y escritura encima con la misma
   // curva — sin ella su losa volaría sobre el vacío) ─────────────────────────
   await L().pintarSubformaCelda(ids.cocina, 0, 0, 0, 'circular') // NO de la casa
   await L().pintarSubformaCelda(ids.ejercicio, 0, 0, 2, 'circular') // SO
   await L().pintarSubformaCelda(ids.hobbies, 0, 0, 2, 'triangular') // SO del piso 1
-  await L().pintarSubformaCelda(ids.ideas, 0, 0, 3, 'triangular') // SE del piso 1
+  // Ideas ya no lleva chaflán SE: desde la v53 el Taller es su vecino del este.
+  for (const c of ALA_APRENDER) ids[c.app] = await crearCuartoAprender(c)
 
   // ── Techos: tejas rojas de base + acentos por cuarto ─────────────────────
   await D().setTechoTipo('tejas_rojas')
@@ -178,8 +218,8 @@ export async function construirCasa({
   await techo(ids.hobbies, 'dos_aguas', { aguas: 2, dir: 0 })
   // Con recorte fino solo se fabrican plano, faldones y tienda (`cupula`).
   await techo(ids.ideas, 'cupula', { altura: 1.1 })
-  // De la columna 3 solo la esquina NE ganó piso (Metas): los otros dos techos
-  // siguen a la vista.
+  // La columna 3 ya tiene piso 1 entero (Metas, Laboratorio, Taller): los
+  // techos de Agenda y Garage quedan bajo ellos.
   await techo(ids.metas, 'cupula', { altura: 1.15 }, 'losa_pizarra')
   await techo(ids.agenda, 'dos_aguas', { aguas: 1, dir: 1 })
   await techo(ids.garage, 'plano', { inclinacion: 0.4, dir: 2 }, 'metal')
