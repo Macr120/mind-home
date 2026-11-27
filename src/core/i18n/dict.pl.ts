@@ -12303,4 +12303,13 @@ export const PL: Dict = {
   'biblioteca.ap.imc.calc': 'Osoba waży {p} kg i ma {t} m wzrostu. Jakie ma BMI? (zaokrąglij do jednego miejsca po przecinku)',
   'biblioteca.ap.rcp.ciclos': 'Ile uciśnięć wykonujesz w {c} cyklach po 30 uciśnięć i 2 oddechy?',
   'biblioteca.ap.rcp.ritmo': 'Przy tempie {r} uciśnięć na minutę: ile wykonasz ich w {s} sekund?',
+  'biblioteca.ap.repaso.doble': 'Powtarzasz 1 dzień po nauce, a każdy odstęp jest dwa razy dłuższy od poprzedniego. Ile dni po nauce przypada powtórka numer {n}?',
+  'biblioteca.ap.repaso.triple': 'Powtarzasz 1 dzień po nauce, a każdy odstęp jest trzy razy dłuższy od poprzedniego. Ile dni po nauce przypada powtórka numer {n}?',
+  'idiomas.tab.lengua': 'Język i literatura',
+  'idiomas.irLengua': 'Albo ucz się języka i literatury →',
+  'ideas.tab.filosofia': 'Filozofia',
+  'ia.donde.idiomas.lengua': 'Język i literatura · Ćwiczenia',
+  'ia.donde.ideas.filosofia': 'Filozofia · Ćwiczenia',
+  'ia.op.idiomas.tutor': 'Wskazówka tutora do zadania',
+  'ia.op.ideas.tutor': 'Wskazówka tutora do zadania',
 }

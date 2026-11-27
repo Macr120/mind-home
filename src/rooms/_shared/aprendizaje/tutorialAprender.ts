@@ -1,5 +1,5 @@
 import { abrirApp } from '../../../core/abrirApp'
-import { esperarTut } from '../../../core/tutorial/dom'
+import { clickTut, esperarTut } from '../../../core/tutorial/dom'
 import type { CuerpoTutorial, TextoTut } from '../../../core/tutorial/tipos'
 
 const T = (clave: string, es: string): TextoTut => ({ clave, es })
@@ -31,6 +31,8 @@ export function cuerpoAprender(
           '«Continuar» abre la siguiente lección sin aprobar. Lo que apruebas vuelve después en el «Repaso de hoy», cada vez más espaciado, para que no se olvide.',
         ),
         alEntrar: async () => {
+          // Con el cuarto ya abierto en otra pestaña, `abrirApp` no lo remonta: se pulsa la pestaña.
+          if (seccion) clickTut(`${plantillaId}.tab.${seccion}`)
           await esperarTut('aprender.ruta.avance', 4000)
         },
       },

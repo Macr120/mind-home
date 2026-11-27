@@ -11916,4 +11916,13 @@ export const KO: Dict = {
   'biblioteca.ap.imc.calc': '체중 {p} kg, 키 {t} m인 사람의 BMI는? (소수 첫째 자리까지 반올림)',
   'biblioteca.ap.rcp.ciclos': '가슴 압박 30회와 인공호흡 2회를 {c}주기 하면 가슴 압박은 몇 번일까요?',
   'biblioteca.ap.rcp.ritmo': '1분에 {r}회 속도로 누르면 {s}초 동안 몇 번 누를까요?',
+  'biblioteca.ap.repaso.doble': '공부하고 1일 뒤에 복습하고, 간격은 매번 두 배가 됩니다. {n}번째 복습은 공부하고 며칠 뒤일까요?',
+  'biblioteca.ap.repaso.triple': '공부하고 1일 뒤에 복습하고, 간격은 매번 세 배가 됩니다. {n}번째 복습은 공부하고 며칠 뒤일까요?',
+  'idiomas.tab.lengua': '언어와 문학',
+  'idiomas.irLengua': '또는 언어와 문학 배우기 →',
+  'ideas.tab.filosofia': '철학',
+  'ia.donde.idiomas.lengua': '언어와 문학 · 연습',
+  'ia.donde.ideas.filosofia': '철학 · 연습',
+  'ia.op.idiomas.tutor': '연습 문제에서 튜터 힌트',
+  'ia.op.ideas.tutor': '연습 문제에서 튜터 힌트',
 }

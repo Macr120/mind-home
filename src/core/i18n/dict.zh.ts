@@ -11841,4 +11841,13 @@ export const ZH: Dict = {
   'biblioteca.ap.imc.calc': '一个人体重 {p} 千克，身高 {t} 米。他的 BMI 是多少？（保留一位小数）',
   'biblioteca.ap.rcp.ciclos': '做 {c} 个“30 次按压 + 2 次人工呼吸”的循环，一共按压多少次？',
   'biblioteca.ap.rcp.ritmo': '以每分钟 {r} 次的频率按压，{s} 秒内按压多少次？',
+  'biblioteca.ap.repaso.doble': '学习后 1 天进行第一次复习，之后每个间隔都是前一个的两倍。第 {n} 次复习在学习后第几天？',
+  'biblioteca.ap.repaso.triple': '学习后 1 天进行第一次复习，之后每个间隔都是前一个的三倍。第 {n} 次复习在学习后第几天？',
+  'idiomas.tab.lengua': '语文',
+  'idiomas.irLengua': '或者学习语言与文学 →',
+  'ideas.tab.filosofia': '哲学',
+  'ia.donde.idiomas.lengua': '语文 · 练习',
+  'ia.donde.ideas.filosofia': '哲学 · 练习',
+  'ia.op.idiomas.tutor': '练习题的导师提示',
+  'ia.op.ideas.tutor': '练习题的导师提示',
 }

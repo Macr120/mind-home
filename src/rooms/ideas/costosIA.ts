@@ -22,4 +22,14 @@ export const OP_EXPANDIR: OperacionIA = {
   partes: [{ op: 'texto' }],
 }
 
-export const OPERACIONES_IA: OperacionIA[] = [OP_MAPA, OP_EXPANDIR]
+/** La pista socrática del tutor en un ejercicio de Filosofía. */
+export const OP_TUTOR: OperacionIA = {
+  id: 'ideas.tutor',
+  clave: 'ia.op.ideas.tutor',
+  es: 'Pista del tutor en un ejercicio',
+  dondeClave: 'ia.donde.ideas.filosofia',
+  dondeEs: 'Filosofía · Práctica',
+  partes: [{ op: 'texto' }],
+}
+
+export const OPERACIONES_IA: OperacionIA[] = [OP_MAPA, OP_EXPANDIR, OP_TUTOR]

@@ -2,6 +2,9 @@ import { useState, type ComponentType } from 'react'
 import { useT } from '../../core/i18n/useT'
 import { Icono } from '../../core/ui/iconos/Icono'
 import { PestanaAprender } from '../_shared/aprendizaje/PestanaAprender'
+import { GEN_PSICOLOGIA } from './aprender/psicologia/generadores'
+import { useContenidoPsicologia } from './aprender/psicologia/contenidoI18n'
+import { RUTA_PSICOLOGIA } from './aprender/psicologia/ruta'
 import { GEN_SALUD } from './aprender/salud/generadores'
 import { useContenidoSalud } from './aprender/salud/contenidoI18n'
 import { RUTA_SALUD } from './aprender/salud/ruta'
@@ -26,6 +29,21 @@ function AprenderSalud({ leccion }: { leccion?: string }) {
   )
 }
 
+function AprenderPsicologia({ leccion }: { leccion?: string }) {
+  const t = useT()
+  return (
+    <PestanaAprender
+      ruta={RUTA_PSICOLOGIA}
+      generadores={GEN_PSICOLOGIA}
+      contenido={useContenidoPsicologia()}
+      tituloPilar={t('biblioteca.nodo.psicologia', 'Psicología y mente humana')}
+      color={COLOR}
+      opTutor={OP_TUTOR}
+      leccionInicial={leccion}
+    />
+  )
+}
+
 /**
  * Los campos que aprende la propia Biblioteca (los que no tienen un cuarto
  * que los enseñe). Todos comparten el ámbito `biblioteca`: sus lecciones
@@ -33,6 +51,7 @@ function AprenderSalud({ leccion }: { leccion?: string }) {
  */
 export const CAMPOS_APRENDER: { pilarId: string; prefijo: string; Ruta: RutaCampo }[] = [
   { pilarId: 'salud', prefijo: 'sal-', Ruta: AprenderSalud },
+  { pilarId: 'psicologia', prefijo: 'psi-', Ruta: AprenderPsicologia },
 ]
 
 /** `inicial`: el id de un campo o de una lección (`abrirApp('biblioteca', 'aprender', …)`). */

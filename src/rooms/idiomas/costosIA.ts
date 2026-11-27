@@ -61,6 +61,16 @@ const OP_IMAGEN_TARJETA: OperacionIA = {
   partes: [{ op: 'imagen' }],
 }
 
+/** La pista socrática del tutor en un ejercicio de Lengua. */
+export const OP_TUTOR: OperacionIA = {
+  id: 'idiomas.tutor',
+  clave: 'ia.op.idiomas.tutor',
+  es: 'Pista del tutor en un ejercicio',
+  dondeClave: 'ia.donde.idiomas.lengua',
+  dondeEs: 'Lengua · Práctica',
+  partes: [{ op: 'texto' }],
+}
+
 export const OPERACIONES_IA: OperacionIA[] = [
   OP_CHARLA,
   OP_CHARLA_NUEVA,
@@ -68,4 +78,5 @@ export const OPERACIONES_IA: OperacionIA[] = [
   OP_EXTRAER_TARJETAS,
   OP_GENERAR_TARJETAS,
   OP_IMAGEN_TARJETA,
+  OP_TUTOR,
 ]

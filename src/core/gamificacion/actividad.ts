@@ -92,11 +92,15 @@ export const FUENTES: Record<string, () => Promise<string[]>> = {
   idiomas: async () => [
     ...(await filas(db.repasosIdioma)).map((r) => r.fecha),
     ...(await filas(db.tarjetasIdioma)).map((r) => r.creadoEn.slice(0, 10)),
+    // Cada ronda de la ruta de lengua (pestaña Lengua) es una actividad.
+    ...(await filas(db.practicasAprender)).filter((p) => p.ambito === 'idiomas').map((p) => p.fecha),
   ],
   // `carpetasIdea` tampoco: ordenar el diario no es tener una idea.
   ideas: async () => [
     ...(await filas(db.ideas)).map((r) => r.fecha),
     ...(await filas(db.nodosMapa)).map((r) => r.fecha),
+    // Cada ronda de la ruta de filosofía es una actividad.
+    ...(await filas(db.practicasAprender)).filter((p) => p.ambito === 'ideas').map((p) => p.fecha),
   ],
   // Cuenta el día que resolviste algo o guardaste una fórmula. Las hojas cuentan
   // por DÍA de edición, no por celda: teclear una tabla no son cien actividades.

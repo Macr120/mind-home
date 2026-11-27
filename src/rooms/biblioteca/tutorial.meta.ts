@@ -68,8 +68,8 @@ const flujoAprender: TutorialDef = {
   id: 'app-biblioteca--aprender',
   titulo: T('tut.app-biblioteca--aprender.titulo', 'Aprender y practicar'),
   resumen: T(
-    'tut.app-biblioteca--aprender.resumen',
-    'Rutas con teoría y ejercicios de los campos que no tienen cuarto propio, empezando por Salud: el cuerpo humano, nutrición, y prevención y primeros auxilios.',
+    'tut.app-biblioteca--aprender.resumen2',
+    'Rutas con teoría y ejercicios de los campos que no tienen cuarto propio, como Salud y Psicología: unidades con su guía y rondas que se corrigen solas.',
   ),
   cargar: () =>
     import('../_shared/aprendizaje/tutorialAprender').then(
@@ -78,11 +78,11 @@ const flujoAprender: TutorialDef = {
           'biblioteca',
           [
             T('tut.app-biblioteca--aprender.1.titulo', 'Aprender en la Biblioteca'),
-            T('tut.app-biblioteca--aprender.1.texto', 'Arriba eliges el campo; por ahora, Salud, con tres unidades: el cuerpo humano, nutrición, y prevención y primeros auxilios. Todo está abierto: el orden es una sugerencia.'),
+            T('tut.app-biblioteca--aprender.1.texto2', 'Arriba eliges el campo, como Salud o Psicología; cada uno tiene su ruta por unidades, con su guía. Todo está abierto: el orden es una sugerencia.'),
           ],
           [
             T('tut.app-computo--aprender.4.titulo', 'Dentro de una lección'),
-            T('tut.app-biblioteca--aprender.4.texto', 'Primero la teoría con un ejemplo resuelto; luego una ronda de 8 preguntas y cálculos (pulso, calorías, IMC…), y con 6 aciertos se aprueba. «Ver pasos» enseña la solución gratis, y «Pedir pista» le pide al tutor una pista sin darte la respuesta (usa créditos).'),
+            T('tut.app-biblioteca--aprender.4.texto2', 'Primero la teoría con un ejemplo resuelto; luego una ronda de 8 preguntas y cálculos (cálculos como el pulso o el repaso espaciado), y con 6 aciertos se aprueba. «Ver pasos» enseña la solución gratis, y «Pedir pista» le pide al tutor una pista sin darte la respuesta (usa créditos).'),
           ],
           'aprender',
         ),

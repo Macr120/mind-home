@@ -191,6 +191,28 @@ export const PRACTICA_POR_TEMA: Record<string, { plantillaId: string; seccion: s
   'sal-nutricion': { plantillaId: 'biblioteca', seccion: 'aprender' },
   'sal-prevencion': { plantillaId: 'biblioteca', seccion: 'aprender' },
   'sal-salud-pub': { plantillaId: 'biblioteca', seccion: 'aprender' },
+  'psi-percepcion': { plantillaId: 'biblioteca', seccion: 'aprender' },
+  'psi-memoria': { plantillaId: 'biblioteca', seccion: 'aprender' },
+  'psi-infancia': { plantillaId: 'biblioteca', seccion: 'aprender' },
+  'psi-personalidad': { plantillaId: 'biblioteca', seccion: 'aprender' },
+  'psi-social-psi': { plantillaId: 'biblioteca', seccion: 'aprender' },
+  'psi-clinica-gen': { plantillaId: 'biblioteca', seccion: 'aprender' },
+  'len-sintaxis': { plantillaId: 'idiomas', seccion: 'lengua' },
+  'len-semantica': { plantillaId: 'idiomas', seccion: 'lengua' },
+  'len-generos': { plantillaId: 'idiomas', seccion: 'lengua' },
+  'len-teoria-lit': { plantillaId: 'idiomas', seccion: 'lengua' },
+  'len-mundo': { plantillaId: 'idiomas', seccion: 'lengua' },
+  'len-retorica': { plantillaId: 'idiomas', seccion: 'lengua' },
+  'len-periodismo': { plantillaId: 'idiomas', seccion: 'lengua' },
+  'fil-ser': { plantillaId: 'ideas', seccion: 'filosofia' },
+  'fil-mente': { plantillaId: 'ideas', seccion: 'filosofia' },
+  'fil-libre': { plantillaId: 'ideas', seccion: 'filosofia' },
+  'fil-conocimiento': { plantillaId: 'ideas', seccion: 'filosofia' },
+  'fil-escepticismo': { plantillaId: 'ideas', seccion: 'filosofia' },
+  'fil-ciencia-fil': { plantillaId: 'ideas', seccion: 'filosofia' },
+  'fil-moral': { plantillaId: 'ideas', seccion: 'filosofia' },
+  'fil-justicia': { plantillaId: 'ideas', seccion: 'filosofia' },
+  'fil-bioetica': { plantillaId: 'ideas', seccion: 'filosofia' },
 }
 
 /** Pilares que tienen una ruta práctica en algún cuarto. */
@@ -203,6 +225,9 @@ export const PRACTICA_POR_PILAR: Record<string, { plantillaId: string; seccion: 
   idiomas: { plantillaId: 'idiomas', seccion: 'repaso' },
   // La propia Biblioteca enseña los campos sin cuarto propio (pestaña Aprender).
   salud: { plantillaId: 'biblioteca', seccion: 'aprender' },
+  psicologia: { plantillaId: 'biblioteca', seccion: 'aprender' },
+  lengua: { plantillaId: 'idiomas', seccion: 'lengua' },
+  filosofia: { plantillaId: 'ideas', seccion: 'filosofia' },
 }
 
 /** `progresoPorPilar` reactivo (la tarjeta de la Biblioteca). */

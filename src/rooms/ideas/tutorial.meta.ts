@@ -53,7 +53,33 @@ const flujoDecidir = tour(
   'cuerpoDecidir',
 )
 
-export const flujosIdeas: TutorialDef[] = [flujoDiario, flujoMapas, flujoDecidir]
+/** Filosofia: los pasos son los comunes de las rutas (`_shared/aprendizaje/tutorialAprender.ts`). */
+const flujoAprender: TutorialDef = {
+  id: 'app-ideas--aprender',
+  titulo: T('tut.app-ideas--aprender.titulo', 'Aprender filosofía'),
+  resumen: T(
+    'tut.app-ideas--aprender.resumen',
+    'Una ruta de filosofía con tres unidades —Las grandes preguntas, Conocer y razonar, y Ética y sociedad— con teoría corta, preguntas y una línea del tiempo de pensadores.',
+  ),
+  cargar: () =>
+    import('../_shared/aprendizaje/tutorialAprender').then(
+      (m): CuerpoTutorial =>
+        m.cuerpoAprender(
+          'ideas',
+          [
+            T('tut.app-ideas--aprender.1.titulo', 'Filosofía'),
+            T('tut.app-ideas--aprender.1.texto', 'La pestaña Filosofía es una ruta para aprender a pensar: las grandes preguntas, la lógica y el conocimiento, y la ética. Todo está abierto: el orden es una sugerencia.'),
+          ],
+          [
+            T('tut.app-computo--aprender.4.titulo', 'Dentro de una lección'),
+            T('tut.app-ideas--aprender.4.texto', 'Primero la teoría con un ejemplo resuelto; luego una ronda de 8 preguntas, y con 6 aciertos se aprueba. «Pedir pista» le pide al tutor una pista sin darte la respuesta (usa créditos).'),
+          ],
+          'filosofia',
+        ),
+    ),
+}
+
+export const flujosIdeas: TutorialDef[] = [flujoDiario, flujoMapas, flujoDecidir, flujoAprender]
 
 /** Esencial: recorre los tres menús en la casa real, sin necesitar datos. */
 export const esencialIdeas: TutorialDef = fichaEsencial(

@@ -12380,4 +12380,13 @@ export const IT: Dict = {
   'biblioteca.ap.imc.calc': 'Una persona pesa {p} kg ed è alta {t} m. Qual è il suo IMC? (arrotonda a un decimale)',
   'biblioteca.ap.rcp.ciclos': 'Quante compressioni fai in {c} cicli da 30 compressioni e 2 ventilazioni?',
   'biblioteca.ap.rcp.ritmo': 'A un ritmo di {r} compressioni al minuto, quante ne fai in {s} secondi?',
+  'biblioteca.ap.repaso.doble': 'Ripassi 1 giorno dopo aver studiato e ogni intervallo dura il doppio del precedente. Quanti giorni dopo lo studio cade il ripasso numero {n}?',
+  'biblioteca.ap.repaso.triple': 'Ripassi 1 giorno dopo aver studiato e ogni intervallo dura il triplo del precedente. Quanti giorni dopo lo studio cade il ripasso numero {n}?',
+  'idiomas.tab.lengua': 'Lingua e lettere',
+  'idiomas.irLengua': 'Oppure studia lingua e letteratura →',
+  'ideas.tab.filosofia': 'Filosofia',
+  'ia.donde.idiomas.lengua': 'Lingua e lettere · Pratica',
+  'ia.donde.ideas.filosofia': 'Filosofia · Pratica',
+  'ia.op.idiomas.tutor': 'Indizio del tutor su un esercizio',
+  'ia.op.ideas.tutor': 'Indizio del tutor su un esercizio',
 }

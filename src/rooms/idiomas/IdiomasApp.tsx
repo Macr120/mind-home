@@ -1,10 +1,11 @@
-import { useState } from 'react'
+import { lazy, Suspense, useState } from 'react'
 import { claveLS } from '../../core/edicion'
 import { useT } from '../../core/i18n/useT'
-import { tabInicial } from '../../core/state/intencionApp'
+import { intencionApp, tabInicial } from '../../core/state/intencionApp'
 import { VACIO, idiomasRepo } from '../../core/data/repository'
 import { BarraEjemplo } from '../_shared/ejemplos/BarraEjemplo'
 import { PestanasCarpeta, type ItemPestana } from '../_shared/PestanasCarpeta'
+import { Spinner } from '../_shared/ui'
 import { COLOR } from './constantes'
 import { ejemploIdiomas } from './ejemplos'
 import { AltaIdioma, SelectorIdiomas } from './SelectorIdiomas'
@@ -14,15 +15,20 @@ import { TemarioTab } from './TemarioTab'
 import { ProgresoTab } from './ProgresoTab'
 import type { AnclaTema } from './arbol'
 
-// Cuatro menús: se charla, se estudia el temario (donde vive el vocabulario),
-// se repasa con ejercicios y se mira el avance.
-type Tab = 'charlas' | 'temario' | 'repaso' | 'progreso'
+// La ruta de lengua y literatura trae su teoría y sus bancos: chunk aparte.
+const AprenderLengua = lazy(() => import('./lengua/AprenderLengua').then((m) => ({ default: m.AprenderLengua })))
+
+// Cinco menús: se charla, se estudia el temario (donde vive el vocabulario),
+// se repasa con ejercicios, se mira el avance y, aparte del idioma que se
+// aprende, la ruta de lengua y literatura.
+type Tab = 'charlas' | 'temario' | 'repaso' | 'progreso' | 'lengua'
 
 const TABS: ItemPestana<Tab>[] = [
   { id: 'charlas', icono: 'chat', labelEs: 'Charlas' },
   { id: 'temario', icono: 'idiomas', labelEs: 'Temario' },
   { id: 'repaso', icono: 'repetir', labelEs: 'Repaso' },
   { id: 'progreso', icono: 'progreso', labelEs: 'Progreso' },
+  { id: 'lengua', icono: 'cuaderno', labelEs: 'Lengua' },
 ]
 
 const LS_IDIOMA = claveLS('mh.idiomaActivo')
@@ -35,6 +41,11 @@ export function IdiomasApp() {
     return v ? Number(v) : null
   })
   const [tab, setTab] = useState<Tab>(() => tabInicial('idiomas', TABS.map((x) => x.id), 'charlas'))
+  // La lección que pidió un enlace (`abrirApp('idiomas', 'lengua', '<lección>')`); la intención caduca, se lee una vez.
+  const [leccionLengua] = useState(() => {
+    const i = intencionApp('idiomas')
+    return i?.seccion === 'lengua' ? i.dato : undefined
+  })
   const [plegado, setPlegado] = useState(false)
   const [charlaAbierta, setCharlaAbierta] = useState<number | 'nueva' | null>(null)
   const [borradorInicial, setBorradorInicial] = useState('')
@@ -75,12 +86,44 @@ export function IdiomasApp() {
 
   return (
     <div className="mx-auto max-w-2xl space-y-4">
-      {idiomas.length === 0 ? (
+      {/* La ruta de lengua no depende de ningún idioma dado de alta. */}
+      {tab === 'lengua' ? (
+        <>
+          <PestanasCarpeta
+            items={TABS}
+            activo={tab}
+            onCambio={setTab}
+            prefijoClave="idiomas.tab"
+            color={COLOR}
+            variante="raiz"
+            plegado={plegado}
+            onAlternarPliegue={() => setPlegado((v) => !v)}
+          />
+          {!plegado && (
+            <Suspense
+              fallback={
+                <div className="grid place-items-center py-10">
+                  <Spinner />
+                </div>
+              }
+            >
+              <AprenderLengua leccionInicial={leccionLengua} />
+            </Suspense>
+          )}
+        </>
+      ) : idiomas.length === 0 ? (
         <div className="rounded-2xl border border-white/10 bg-white/5 p-4">
           <p className="mb-3 text-sm font-semibold">
             {t('idiomas.onboarding', '¿Qué idioma quieres aprender?')}
           </p>
           <AltaIdioma existentes={idiomas} onCreado={elegirIdioma} />
+          <button
+            type="button"
+            onClick={() => setTab('lengua')}
+            className="mt-3 text-xs text-white/60 underline-offset-2 transition hover:text-white hover:underline"
+          >
+            {t('idiomas.irLengua', 'O aprende lengua y literatura →')}
+          </button>
         </div>
       ) : (
         <>

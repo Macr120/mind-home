@@ -12356,4 +12356,13 @@ export const ID: Dict = {
   'biblioteca.ap.imc.calc': 'Seseorang berbobot {p} kg dan tingginya {t} m. Berapa IMT-nya? (bulatkan ke satu desimal)',
   'biblioteca.ap.rcp.ciclos': 'Berapa tekanan yang kamu berikan dalam {c} siklus berisi 30 tekanan dan 2 napas bantuan?',
   'biblioteca.ap.rcp.ritmo': 'Dengan kecepatan {r} tekanan per menit, berapa tekanan yang kamu berikan dalam {s} detik?',
+  'biblioteca.ap.repaso.doble': 'Kamu mengulang 1 hari setelah belajar dan setiap jeda dua kali lebih panjang dari sebelumnya. Berapa hari setelah belajar ulangan ke-{n}?',
+  'biblioteca.ap.repaso.triple': 'Kamu mengulang 1 hari setelah belajar dan setiap jeda tiga kali lebih panjang dari sebelumnya. Berapa hari setelah belajar ulangan ke-{n}?',
+  'idiomas.tab.lengua': 'Bahasa & Sastra',
+  'idiomas.irLengua': 'Atau pelajari bahasa dan sastra →',
+  'ideas.tab.filosofia': 'Filsafat',
+  'ia.donde.idiomas.lengua': 'Bahasa & Sastra · Latihan',
+  'ia.donde.ideas.filosofia': 'Filsafat · Latihan',
+  'ia.op.idiomas.tutor': 'Petunjuk tutor pada satu soal',
+  'ia.op.ideas.tutor': 'Petunjuk tutor pada satu soal',
 }

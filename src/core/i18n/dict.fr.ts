@@ -12434,4 +12434,13 @@ export const FR: Dict = {
   'biblioteca.ap.imc.calc': 'Une personne pèse {p} kg et mesure {t} m. Quel est son IMC ? (arrondis à une décimale)',
   'biblioteca.ap.rcp.ciclos': 'Combien de compressions fais-tu en {c} cycles de 30 compressions et 2 insufflations ?',
   'biblioteca.ap.rcp.ritmo': 'À un rythme de {r} compressions par minute, combien en fais-tu en {s} secondes ?',
+  'biblioteca.ap.repaso.doble': 'Tu révises 1 jour après avoir étudié et chaque intervalle dure le double du précédent. Combien de jours après l’étude tombe la révision numéro {n} ?',
+  'biblioteca.ap.repaso.triple': 'Tu révises 1 jour après avoir étudié et chaque intervalle dure le triple du précédent. Combien de jours après l’étude tombe la révision numéro {n} ?',
+  'idiomas.tab.lengua': 'Langue & litt.',
+  'idiomas.irLengua': 'Ou apprends la langue et la littérature →',
+  'ideas.tab.filosofia': 'Philosophie',
+  'ia.donde.idiomas.lengua': 'Langue & litt. · Pratique',
+  'ia.donde.ideas.filosofia': 'Philosophie · Pratique',
+  'ia.op.idiomas.tutor': 'Indice du tuteur sur un exercice',
+  'ia.op.ideas.tutor': 'Indice du tuteur sur un exercice',
 }

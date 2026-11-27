@@ -12127,4 +12127,13 @@ export const AR: Dict = {
   'biblioteca.ap.imc.calc': 'شخص وزنه {p} kg وطوله {t} m. كم مؤشر كتلة جسمه؟ (قرّب إلى منزلة عشرية واحدة)',
   'biblioteca.ap.rcp.ciclos': 'كم ضغطة تجري في {c} دورات من 30 ضغطة ونفسين؟',
   'biblioteca.ap.rcp.ritmo': 'بمعدل {r} ضغطة في الدقيقة، كم ضغطة تجري في {s} ثانية؟',
+  'biblioteca.ap.repaso.doble': 'تراجع بعد يوم واحد من الدراسة، وكل فترة ضعف التي قبلها. بعد كم يومًا من الدراسة تقع المراجعة رقم {n}؟',
+  'biblioteca.ap.repaso.triple': 'تراجع بعد يوم واحد من الدراسة، وكل فترة ثلاثة أضعاف التي قبلها. بعد كم يومًا من الدراسة تقع المراجعة رقم {n}؟',
+  'idiomas.tab.lengua': 'اللغة والأدب',
+  'idiomas.irLengua': 'أو تعلّم اللغة والأدب ←',
+  'ideas.tab.filosofia': 'الفلسفة',
+  'ia.donde.idiomas.lengua': 'اللغة والأدب · تدريب',
+  'ia.donde.ideas.filosofia': 'الفلسفة · تدريب',
+  'ia.op.idiomas.tutor': 'تلميح من المعلم في تمرين',
+  'ia.op.ideas.tutor': 'تلميح من المعلم في تمرين',
 }

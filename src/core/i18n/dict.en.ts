@@ -12387,4 +12387,13 @@ export const EN: Dict = {
   'biblioteca.ap.imc.calc': 'A person weighs {p} kg and is {t} m tall. What is their BMI? (round to one decimal place)',
   'biblioteca.ap.rcp.ciclos': 'How many compressions do you give in {c} cycles of 30 compressions and 2 breaths?',
   'biblioteca.ap.rcp.ritmo': 'At a rate of {r} compressions per minute, how many do you give in {s} seconds?',
+  'biblioteca.ap.repaso.doble': 'You review 1 day after studying and each interval is twice as long as the last. How many days after studying is review number {n}?',
+  'biblioteca.ap.repaso.triple': 'You review 1 day after studying and each interval is three times as long as the last. How many days after studying is review number {n}?',
+  'idiomas.tab.lengua': 'Language & Lit',
+  'idiomas.irLengua': 'Or learn language and literature →',
+  'ideas.tab.filosofia': 'Philosophy',
+  'ia.donde.idiomas.lengua': 'Language & Lit · Practice',
+  'ia.donde.ideas.filosofia': 'Philosophy · Practice',
+  'ia.op.idiomas.tutor': 'Tutor hint on an exercise',
+  'ia.op.ideas.tutor': 'Tutor hint on an exercise',
 }

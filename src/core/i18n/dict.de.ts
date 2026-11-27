@@ -12461,4 +12461,13 @@ export const DE: Dict = {
   'biblioteca.ap.imc.calc': 'Eine Person wiegt {p} kg und ist {t} m groß. Wie hoch ist ihr BMI? (auf eine Nachkommastelle runden)',
   'biblioteca.ap.rcp.ciclos': 'Wie viele Kompressionen gibst du in {c} Zyklen aus 30 Kompressionen und 2 Beatmungen?',
   'biblioteca.ap.rcp.ritmo': 'Bei {r} Kompressionen pro Minute: Wie viele gibst du in {s} Sekunden?',
+  'biblioteca.ap.repaso.doble': 'Du wiederholst 1 Tag nach dem Lernen, und jeder Abstand ist doppelt so lang wie der vorige. Wie viele Tage nach dem Lernen ist Wiederholung Nummer {n}?',
+  'biblioteca.ap.repaso.triple': 'Du wiederholst 1 Tag nach dem Lernen, und jeder Abstand ist dreimal so lang wie der vorige. Wie viele Tage nach dem Lernen ist Wiederholung Nummer {n}?',
+  'idiomas.tab.lengua': 'Sprache & Lit.',
+  'idiomas.irLengua': 'Oder lerne Sprache und Literatur →',
+  'ideas.tab.filosofia': 'Philosophie',
+  'ia.donde.idiomas.lengua': 'Sprache & Lit. · Übung',
+  'ia.donde.ideas.filosofia': 'Philosophie · Übung',
+  'ia.op.idiomas.tutor': 'Tipp des Tutors bei einer Übung',
+  'ia.op.ideas.tutor': 'Tipp des Tutors bei einer Übung',
 }

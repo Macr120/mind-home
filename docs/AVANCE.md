@@ -68,11 +68,12 @@ un cuarto: vive en el reloj del HUD.
 **Aprender (nov 2026)**: kit común `core/aprendizaje` + `rooms/_shared/aprendizaje/` (rutas
 por unidades, rondas de 8 con banco, fechas y generadores numéricos, Leitner, guías, tutor IA
 con créditos), en los 16 idiomas. Rutas: Cómputo (matemáticas), Laboratorio (ciencias
-naturales), Museo (historia), Taller (oficios) y Arte (dibujo, color, fotografía, historia
-del arte). La Biblioteca muestra la práctica por pilar; Idiomas suma su vocabulario. Los
+naturales), Museo (historia), Taller (oficios), Arte (dibujo, color, fotografía, historia
+del arte), Idiomas (pestaña Lengua: gramática, literatura y argumentación) e Ideas (pestaña
+Filosofía). La Biblioteca muestra la práctica por pilar; Idiomas suma su vocabulario. Los
 pilares sin cuarto propio se aprenden en la pestaña **Aprender de la Biblioteca** (selector de
-campo, ámbito `biblioteca`): ya está **Salud** (`rooms/biblioteca/aprender/salud/`); faltan
-filosofía, Tierra, sociales, psicología y lengua.
+campo, ámbito `biblioteca`): ya están **Salud** y **Psicología**
+(`rooms/biblioteca/aprender/<campo>/`); faltan Ciencias de la Tierra y sociales.
 
 De infraestructura (se construyen en el mapa, `tipo: 'infraestructura'`): Caminos, Canchas,
 Huerto, Granja y Paintball.

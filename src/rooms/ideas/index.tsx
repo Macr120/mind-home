@@ -132,6 +132,11 @@ const ideas: Plantilla = {
       etiqueta: 'Diagramas',
       nombres: ['diagramas', 'foda', 'ishikawa', 'ventajas y desventajas', 'pros y contras'],
     },
+    {
+      seccion: 'filosofia',
+      etiqueta: 'Filosofía',
+      nombres: ['filosofia', 'aprender filosofia', 'logica', 'etica', 'filosofos', 'clases de filosofia'],
+    },
   ],
 }
 

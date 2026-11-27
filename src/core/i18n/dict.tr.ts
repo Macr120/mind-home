@@ -12272,4 +12272,13 @@ export const TR: Dict = {
   'biblioteca.ap.imc.calc': 'Bir kişi {p} kg ve boyu {t} m. VKİ’si kaçtır? (bir ondalık basamağa yuvarla)',
   'biblioteca.ap.rcp.ciclos': '30 bası ve 2 soluktan oluşan {c} döngüde kaç bası yaparsın?',
   'biblioteca.ap.rcp.ritmo': 'Dakikada {r} bası hızıyla {s} saniyede kaç bası yaparsın?',
+  'biblioteca.ap.repaso.doble': 'Çalıştıktan 1 gün sonra tekrar ediyorsun ve her aralık bir öncekinin iki katı sürüyor. {n}. tekrar, çalıştıktan kaç gün sonra gelir?',
+  'biblioteca.ap.repaso.triple': 'Çalıştıktan 1 gün sonra tekrar ediyorsun ve her aralık bir öncekinin üç katı sürüyor. {n}. tekrar, çalıştıktan kaç gün sonra gelir?',
+  'idiomas.tab.lengua': 'Dil ve Edebiyat',
+  'idiomas.irLengua': 'Ya da dil ve edebiyat öğren →',
+  'ideas.tab.filosofia': 'Felsefe',
+  'ia.donde.idiomas.lengua': 'Dil ve Edebiyat · Alıştırma',
+  'ia.donde.ideas.filosofia': 'Felsefe · Alıştırma',
+  'ia.op.idiomas.tutor': 'Bir alıştırmada eğitmenden ipucu',
+  'ia.op.ideas.tutor': 'Bir alıştırmada eğitmenden ipucu',
 }

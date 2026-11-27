@@ -63,7 +63,33 @@ const flujoCharlas = tour(
   'cuerpoCharlas',
 )
 
-export const flujosIdiomas: TutorialDef[] = [flujoRepaso, flujoVocabulario, flujoTemario, flujoCharlas]
+/** Lengua: los pasos son los comunes de las rutas (`_shared/aprendizaje/tutorialAprender.ts`). */
+const flujoAprender: TutorialDef = {
+  id: 'app-idiomas--aprender',
+  titulo: T('tut.app-idiomas--aprender.titulo', 'Aprender lengua y literatura'),
+  resumen: T(
+    'tut.app-idiomas--aprender.resumen',
+    'Una ruta de lengua y literatura con tres unidades —Las palabras y la oración, Literatura, y Comunicación y argumentación— con teoría corta y preguntas que se corrigen solas.',
+  ),
+  cargar: () =>
+    import('../_shared/aprendizaje/tutorialAprender').then(
+      (m): CuerpoTutorial =>
+        m.cuerpoAprender(
+          'idiomas',
+          [
+            T('tut.app-idiomas--aprender.1.titulo', 'Lengua y literatura'),
+            T('tut.app-idiomas--aprender.1.texto', 'Aparte del idioma que aprendes, esta ruta enseña cómo funciona el lenguaje: gramática, literatura y cómo argumentar. No necesita ningún idioma dado de alta, y todo está abierto: el orden es una sugerencia.'),
+          ],
+          [
+            T('tut.app-computo--aprender.4.titulo', 'Dentro de una lección'),
+            T('tut.app-idiomas--aprender.4.texto', 'Primero la teoría con un ejemplo resuelto; luego una ronda de 8 preguntas, y con 6 aciertos se aprueba. «Pedir pista» le pide al tutor una pista sin darte la respuesta (usa créditos).'),
+          ],
+          'lengua',
+        ),
+    ),
+}
+
+export const flujosIdiomas: TutorialDef[] = [flujoRepaso, flujoVocabulario, flujoTemario, flujoCharlas, flujoAprender]
 
 /** Esencial: recorre los cuatro menús en la casa real, sin necesitar datos. */
 export const esencialIdiomas: TutorialDef = fichaEsencial(

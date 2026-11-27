@@ -11896,4 +11896,13 @@ export const JA: Dict = {
   'biblioteca.ap.imc.calc': '体重 {p} kg、身長 {t} m の人のBMIは？（小数第1位まで四捨五入）',
   'biblioteca.ap.rcp.ciclos': '胸骨圧迫30回と人工呼吸2回を {c} サイクル行うと、胸骨圧迫は何回？',
   'biblioteca.ap.rcp.ritmo': '1分間に {r} 回のテンポで、{s} 秒間に何回押す？',
+  'biblioteca.ap.repaso.doble': '勉強の1日後に復習し、そのあとの間隔は毎回2倍になる。{n} 回目の復習は勉強の何日後？',
+  'biblioteca.ap.repaso.triple': '勉強の1日後に復習し、そのあとの間隔は毎回3倍になる。{n} 回目の復習は勉強の何日後？',
+  'idiomas.tab.lengua': '言語と文学',
+  'idiomas.irLengua': 'または、言語と文学を学ぶ →',
+  'ideas.tab.filosofia': '哲学',
+  'ia.donde.idiomas.lengua': '言語と文学 · 練習',
+  'ia.donde.ideas.filosofia': '哲学 · 練習',
+  'ia.op.idiomas.tutor': '練習問題での講師のヒント',
+  'ia.op.ideas.tutor': '練習問題での講師のヒント',
 }

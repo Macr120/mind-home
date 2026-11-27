@@ -205,6 +205,11 @@ const idiomas: Plantilla = {
     // sus temas: la palabra sigue llevando ahí.
     { seccion: 'temario', etiqueta: 'Temario', nombres: ['temario', 'vocabulario', 'tarjetas'] },
     { seccion: 'progreso', etiqueta: 'Progreso', nombres: ['progreso de idiomas'] },
+    {
+      seccion: 'lengua',
+      etiqueta: 'Lengua y literatura',
+      nombres: ['lengua', 'lengua y literatura', 'gramatica', 'literatura', 'aprender literatura', 'figuras literarias', 'redaccion', 'argumentar'],
+    },
   ],
 }
 

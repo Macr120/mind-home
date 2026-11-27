@@ -12395,4 +12395,13 @@ export const NL: Dict = {
   'biblioteca.ap.imc.calc': 'Iemand weegt {p} kg en is {t} m lang. Wat is de BMI? (rond af op één decimaal)',
   'biblioteca.ap.rcp.ciclos': 'Hoeveel compressies geef je in {c} cycli van 30 compressies en 2 beademingen?',
   'biblioteca.ap.rcp.ritmo': 'In een tempo van {r} compressies per minuut: hoeveel geef je er in {s} seconden?',
+  'biblioteca.ap.repaso.doble': 'Je herhaalt 1 dag na het leren en elke tussenpoos duurt twee keer zo lang als de vorige. Hoeveel dagen na het leren valt herhaling nummer {n}?',
+  'biblioteca.ap.repaso.triple': 'Je herhaalt 1 dag na het leren en elke tussenpoos duurt drie keer zo lang als de vorige. Hoeveel dagen na het leren valt herhaling nummer {n}?',
+  'idiomas.tab.lengua': 'Taal & literatuur',
+  'idiomas.irLengua': 'Of leer over taal en literatuur →',
+  'ideas.tab.filosofia': 'Filosofie',
+  'ia.donde.idiomas.lengua': 'Taal & literatuur · Oefenen',
+  'ia.donde.ideas.filosofia': 'Filosofie · Oefenen',
+  'ia.op.idiomas.tutor': 'Hint van de tutor bij een opgave',
+  'ia.op.ideas.tutor': 'Hint van de tutor bij een opgave',
 }
