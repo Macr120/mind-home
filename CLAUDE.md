@@ -106,13 +106,18 @@ src/
 | I | Metas | El planificador de TODA la casa en tres menús: **Metas** (la lista, agrupada por la app que las lleva), **Planes** (los cronogramas que propone la IA) y **Cronograma** (el eje del tiempo). Desde una meta se abre su hoja, y desde ella su eje acotado. No registra datos propios: lee las metas (`rutinas` con `esMeta`) y los planes (`planesMeta`) de las demás apps | ✅ |
 | J | Archivo (id `archivos`) | La nube Pro tipo Drive: carpetas y archivos de cualquier tipo con vista previa (imagen, video, audio, PDF, texto), 10/30/100 GB según el nivel. Los bytes viven en Cloudflare R2 (Edge Function `almacen`, `core/cuenta/almacen.ts`); las filas `archivosNube`/`carpetasArchivo` solo llevan metadatos y viajan por el sync. Con la forma de Google Drive: menú lateral (Mi Archivo, **Cuartos**, Recientes, Destacados, Papelera), cuadrícula o lista, selección múltiple, clic derecho, buscador y orden; arrastrar y soltar con el gesto de la casa (`core/ui/comun/arrastre.tsx`, vale en táctil) y carpetas enteras desde el sistema. Cada cuarto de la casa tiene su carpeta: arriba lo que su app ya guarda (`rooms/archivos/fuentes.ts`, solo lectura) y debajo tus archivos. Los medios del Studio suben SOLOS a la nube (`core/studio/nubeStudio.ts`) y se bajan al usarlos en otro dispositivo. Papelera de 30 días (`core/cuenta/papelera.ts`) y enlaces públicos `mindhaos.com/d/<token>` (función `archivo-publico`). Sin plan: 90 días de solo lectura y luego `almacen-purga`. Ver `docs/BACKEND.md` §4 | ✅ |
 
-| K | Laboratorio | Aprender ciencias naturales (materia, movimiento y energía, la vida): teoría, bancos de preguntas y cálculos | 🟡 etapa A |
-| L | Museo | Aprender historia (mundo antiguo, edad moderna, patrimonio): teoría, preguntas y «¿qué ocurrió primero?» | 🟡 etapa A |
-| M | Taller | Aprender oficios (electricidad de casa, medir, herramientas y pintura): teoría, preguntas y cálculos | 🟡 etapa A |
+| K | Laboratorio | Aprender ciencias naturales en 5 unidades y 14 lecciones (materia, movimiento y energía, la vida, reacciones químicas, calor-ondas-luz): teoría, bancos de preguntas y cálculos | ✅ |
+| L | Museo | Aprender historia en 5 unidades y 15 lecciones (mundo antiguo, Edad Media, edad moderna, el mundo desde 1945, patrimonio): teoría, preguntas y «¿qué ocurrió primero?» | ✅ |
+| M | Taller | Aprender oficios en 4 unidades y 12 lecciones (electricidad de casa; medir, cortar y pintar; agua, madera y concreto; energía y redes): teoría, preguntas y cálculos | ✅ |
 
 Los tres últimos son solo la pestaña Aprender sobre el kit común (`core/aprendizaje` +
 `rooms/_shared/aprendizaje/PestanaAprender.tsx`, con banco de preguntas y fechas en
 `banco.ts`); su progreso va en las tablas genéricas del kit por `ambito`, sin tablas propias.
+Cada unidad lleva guía (intro, errores típicos, consejo) y cada cuarto su tutorial «Lo
+esencial» (`_shared/aprendizaje/tutorialAprender.ts`). Usan el mismo kit **Cómputo**
+(matemáticas) y **Arte** (pestaña Aprender: dibujo, color, fotografía e historia del arte).
+La Biblioteca suma la práctica de todos por pilar (`PRACTICA_POR_PILAR`/`PRACTICA_POR_TEMA`
+en `core/aprendizaje/progreso.ts`); Idiomas entra ahí con su propio vocabulario Leitner.
 
 **Infraestructura** (plantillas `tipo: 'infraestructura'`: se construyen directo en el
 mapa 3D, no ocupan un cuarto): Caminos (pistas, rieles, montañas rusas), Canchas (fútbol,

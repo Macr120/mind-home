@@ -12107,6 +12107,7 @@ export const NL: Dict = {
   'biblioteca.r.practica': 'Oefening per vakgebied',
   'biblioteca.r.practicaDetalle': '{a} lessen gehaald · {d} beheerst · {m}',
   'biblioteca.r.practicaNueva': 'Leerpad met theorie en oefeningen, nog niet begonnen',
+  'biblioteca.r.practicaPalabras': '{a} woorden geleerd · {d} beheerst · {m}',
   'biblioteca.r.practicaSeguir': 'Verder',
   'biblioteca.r.practicaEmpezar': 'Beginnen',
   'biblioteca.enc.practicar': 'Oefenen met opgaven',

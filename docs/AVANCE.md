@@ -61,8 +61,16 @@ persistencia real; el grado de pulido «premium» varía por app.
 
 De cuarto: Cocina, Ejercicio, Recámara (descanso), Anecdotario, Despacho, Biblioteca,
 Entretenimiento, Sala, Jardín, Garage, Diario (noticias), Hobbies, Idiomas, Ideas, Agenda,
-Sala de cómputo, Metas y las cuatro del **Studio** (Escritura, Arte, Audio y Video). El
-calendario no es un cuarto: vive en el reloj del HUD.
+Sala de cómputo, Metas, Archivo, los tres cuartos para aprender (**Laboratorio**, **Museo** y
+**Taller**) y las cuatro del **Studio** (Escritura, Arte, Audio y Video). El calendario no es
+un cuarto: vive en el reloj del HUD.
+
+**Aprender (nov 2026)**: kit común `core/aprendizaje` + `rooms/_shared/aprendizaje/` (rutas
+por unidades, rondas de 8 con banco, fechas y generadores numéricos, Leitner, guías, tutor IA
+con créditos), en los 16 idiomas. Rutas: Cómputo (matemáticas), Laboratorio (ciencias
+naturales), Museo (historia), Taller (oficios) y Arte (dibujo, color, fotografía, historia
+del arte). La Biblioteca muestra la práctica por pilar; Idiomas suma su vocabulario. Faltan
+los pilares de filosofía, Tierra, sociales, psicología, lengua y salud.
 
 De infraestructura (se construyen en el mapa, `tipo: 'infraestructura'`): Caminos, Canchas,
 Huerto, Granja y Paintball.

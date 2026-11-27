@@ -11989,6 +11989,7 @@ export const RU: Dict = {
   'biblioteca.r.practica': 'Практика по областям',
   'biblioteca.r.practicaDetalle': 'Пройдено уроков: {a} · освоено: {d} · {m}',
   'biblioteca.r.practicaNueva': 'Курс с теорией и упражнениями, ещё не начат',
+  'biblioteca.r.practicaPalabras': 'Слов выучено: {a} · освоено: {d} · {m}',
   'biblioteca.r.practicaSeguir': 'Продолжить',
   'biblioteca.r.practicaEmpezar': 'Начать',
   'biblioteca.enc.practicar': 'Тренироваться на задачах',

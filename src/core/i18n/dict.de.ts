@@ -12173,6 +12173,7 @@ export const DE: Dict = {
   'biblioteca.r.practica': 'Übung nach Bereich',
   'biblioteca.r.practicaDetalle': '{a} Lektionen bestanden · {d} gemeistert · {m}',
   'biblioteca.r.practicaNueva': 'Lernpfad mit Theorie und Übungen, noch nicht begonnen',
+  'biblioteca.r.practicaPalabras': '{a} Wörter gelernt · {d} beherrscht · {m}',
   'biblioteca.r.practicaSeguir': 'Weiter',
   'biblioteca.r.practicaEmpezar': 'Starten',
   'biblioteca.enc.practicar': 'Mit Übungen trainieren',

@@ -12017,6 +12017,7 @@ export const PT: Dict = {
   'biblioteca.r.practica': 'Prática por área',
   'biblioteca.r.practicaDetalle': '{a} lições aprovadas · {d} dominadas · {m}',
   'biblioteca.r.practicaNueva': 'Trilha com teoria e exercícios, ainda não iniciada',
+  'biblioteca.r.practicaPalabras': '{a} palavras aprendidas · {d} dominadas · {m}',
   'biblioteca.r.practicaSeguir': 'Continuar',
   'biblioteca.r.practicaEmpezar': 'Começar',
   'biblioteca.enc.practicar': 'Praticar com exercícios',

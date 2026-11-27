@@ -12068,6 +12068,7 @@ export const ID: Dict = {
   'biblioteca.r.practica': 'Latihan per bidang',
   'biblioteca.r.practicaDetalle': '{a} pelajaran lulus · {d} dikuasai · {m}',
   'biblioteca.r.practicaNueva': 'Jalur dengan teori dan latihan, belum dimulai',
+  'biblioteca.r.practicaPalabras': '{a} kata dipelajari · {d} dikuasai · {m}',
   'biblioteca.r.practicaSeguir': 'Lanjutkan',
   'biblioteca.r.practicaEmpezar': 'Mulai',
   'biblioteca.enc.practicar': 'Berlatih dengan soal',

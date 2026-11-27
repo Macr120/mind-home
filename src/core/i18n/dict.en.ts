@@ -12099,6 +12099,7 @@ export const EN: Dict = {
   'biblioteca.r.practica': 'Practice by field',
   'biblioteca.r.practicaDetalle': '{a} lessons passed · {d} mastered · {m}',
   'biblioteca.r.practicaNueva': 'A path with theory and exercises, not started yet',
+  'biblioteca.r.practicaPalabras': '{a} words learned · {d} mastered · {m}',
   'biblioteca.r.practicaSeguir': 'Continue',
   'biblioteca.r.practicaEmpezar': 'Start',
   'biblioteca.enc.practicar': 'Practice with exercises',

@@ -11608,6 +11608,7 @@ export const JA: Dict = {
   'biblioteca.r.practica': '分野別の練習',
   'biblioteca.r.practicaDetalle': '合格{a}レッスン · 習得{d}レッスン · {m}',
   'biblioteca.r.practicaNueva': '理論と練習問題のコース（未開始）',
+  'biblioteca.r.practicaPalabras': '覚えた単語 {a} · 定着 {d} · {m}',
   'biblioteca.r.practicaSeguir': '続ける',
   'biblioteca.r.practicaEmpezar': '始める',
   'biblioteca.enc.practicar': '練習問題で練習する',

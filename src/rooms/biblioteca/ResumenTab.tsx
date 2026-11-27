@@ -183,7 +183,13 @@ function PracticaPorPilar() {
                 <Icono emoji={pilar.icon} /> {pilar.titulo}
               </span>
               <span className="block text-xs text-white/45">
-                {p
+                {p?.palabras
+                  ? t('biblioteca.r.practicaPalabras', '{a} palabras aprendidas · {d} dominadas · {m}', {
+                      a: String(p.aprobadas),
+                      d: String(p.dominadas),
+                      m: fmtMin(p.minutos),
+                    })
+                  : p
                   ? t('biblioteca.r.practicaDetalle', '{a} lecciones aprobadas · {d} dominadas · {m}', {
                       a: String(p.aprobadas),
                       d: String(p.dominadas),

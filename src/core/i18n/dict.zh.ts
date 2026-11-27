@@ -11553,6 +11553,7 @@ export const ZH: Dict = {
   'biblioteca.r.practica': '按领域练习',
   'biblioteca.r.practicaDetalle': '已通过 {a} 课 · 已掌握 {d} 课 · {m}',
   'biblioteca.r.practicaNueva': '含理论与练习的路线，尚未开始',
+  'biblioteca.r.practicaPalabras': '已学单词 {a} 个 · 已掌握 {d} 个 · {m}',
   'biblioteca.r.practicaSeguir': '继续',
   'biblioteca.r.practicaEmpezar': '开始',
   'biblioteca.enc.practicar': '做题练习',

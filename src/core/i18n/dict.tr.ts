@@ -11984,6 +11984,7 @@ export const TR: Dict = {
   'biblioteca.r.practica': 'Alana göre pratik',
   'biblioteca.r.practicaDetalle': '{a} ders geçildi · {d} ustalaşıldı · {m}',
   'biblioteca.r.practicaNueva': 'Teori ve alıştırmalı bir yol, henüz başlanmadı',
+  'biblioteca.r.practicaPalabras': '{a} kelime öğrenildi · {d} pekişti · {m}',
   'biblioteca.r.practicaSeguir': 'Devam et',
   'biblioteca.r.practicaEmpezar': 'Başla',
   'biblioteca.enc.practicar': 'Alıştırmalarla pratik yap',

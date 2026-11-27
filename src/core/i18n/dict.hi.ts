@@ -11979,6 +11979,7 @@ export const HI: Dict = {
   'biblioteca.r.practica': 'क्षेत्र के अनुसार अभ्यास',
   'biblioteca.r.practicaDetalle': '{a} पाठ पास · {d} में महारत · {m}',
   'biblioteca.r.practicaNueva': 'सिद्धांत और अभ्यास वाला पथ, अभी शुरू नहीं हुआ',
+  'biblioteca.r.practicaPalabras': '{a} शब्द सीखे · {d} पक्के · {m}',
   'biblioteca.r.practicaSeguir': 'जारी रखें',
   'biblioteca.r.practicaEmpezar': 'शुरू करें',
   'biblioteca.enc.practicar': 'अभ्यास प्रश्नों से अभ्यास करें',

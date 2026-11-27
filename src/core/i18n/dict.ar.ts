@@ -11839,6 +11839,7 @@ export const AR: Dict = {
   'biblioteca.r.practica': 'التدريب حسب المجال',
   'biblioteca.r.practicaDetalle': '{a} دروس مجتازة · {d} متقَنة · {m}',
   'biblioteca.r.practicaNueva': 'مسار فيه شرح وتمارين، لم يبدأ بعد',
+  'biblioteca.r.practicaPalabras': '{a} كلمة مُتعلَّمة · {d} متقَنة · {m}',
   'biblioteca.r.practicaSeguir': 'متابعة',
   'biblioteca.r.practicaEmpezar': 'ابدأ',
   'biblioteca.enc.practicar': 'تدرّب بالتمارين',

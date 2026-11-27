@@ -11628,6 +11628,7 @@ export const KO: Dict = {
   'biblioteca.r.practica': '분야별 연습',
   'biblioteca.r.practicaDetalle': '통과 {a}개 · 익힘 {d}개 · {m}',
   'biblioteca.r.practicaNueva': '이론과 연습 문제가 있는 경로, 아직 시작하지 않음',
+  'biblioteca.r.practicaPalabras': '익힌 단어 {a}개 · 완전히 익힘 {d}개 · {m}',
   'biblioteca.r.practicaSeguir': '계속하기',
   'biblioteca.r.practicaEmpezar': '시작하기',
   'biblioteca.enc.practicar': '문제로 연습하기',

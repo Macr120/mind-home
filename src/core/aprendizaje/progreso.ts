@@ -116,6 +116,8 @@ export interface ProgresoPilar {
   minutos: number
   /** Ámbitos (cuartos) que aportan a este pilar. */
   ambitos: string[]
+  /** Idiomas: las «lecciones» son palabras del vocabulario. */
+  palabras?: boolean
 }
 
 /** Lo practicado en TODOS los cuartos, sumado por pilar de la Biblioteca. */
@@ -131,6 +133,17 @@ export async function progresoPorPilar(): Promise<Record<string, ProgresoPilar>>
     if (!p.ambitos.includes(f.ambito)) p.ambitos.push(f.ambito)
   }
   for (const r of rondas) de(r.pilarId).minutos += r.segundos / 60
+  // El cuarto Idiomas lleva su propio Leitner por palabra: cuenta palabras, no lecciones.
+  const [tarjetas, partidas] = await Promise.all([db.tarjetasIdioma.toArray(), db.partidasEjercicio.toArray()])
+  if (tarjetas.length || partidas.length) {
+    const p = de('idiomas')
+    p.palabras = true
+    p.lecciones += tarjetas.length
+    p.aprobadas += tarjetas.filter((x) => x.caja > 0).length
+    p.dominadas += tarjetas.filter((x) => esDominada(x.caja)).length
+    p.minutos += partidas.reduce((a, x) => a + x.segundos, 0) / 60
+    if (!p.ambitos.includes('idiomas')) p.ambitos.push('idiomas')
+  }
   for (const p of Object.values(out)) p.minutos = Math.round(p.minutos)
   return out
 }
@@ -170,6 +183,9 @@ export const PRACTICA_POR_TEMA: Record<string, { plantillaId: string; seccion: s
   'art-pintura': { plantillaId: 'arte', seccion: 'aprender' },
   'art-fotografia': { plantillaId: 'arte', seccion: 'aprender' },
   'art-escultura': { plantillaId: 'arte', seccion: 'aprender' },
+  'idi-vocabulario': { plantillaId: 'idiomas', seccion: 'temario' },
+  'idi-gramatica': { plantillaId: 'idiomas', seccion: 'temario' },
+  'idi-conversacion': { plantillaId: 'idiomas', seccion: 'charlas' },
 }
 
 /** Pilares que tienen una ruta práctica en algún cuarto. */
@@ -179,6 +195,7 @@ export const PRACTICA_POR_PILAR: Record<string, { plantillaId: string; seccion: 
   humanidades: { plantillaId: 'museo', seccion: 'aprender' },
   tecnologia: { plantillaId: 'taller', seccion: 'aprender' },
   artes: { plantillaId: 'arte', seccion: 'aprender' },
+  idiomas: { plantillaId: 'idiomas', seccion: 'repaso' },
 }
 
 /** `progresoPorPilar` reactivo (la tarjeta de la Biblioteca). */
