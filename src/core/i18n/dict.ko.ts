@@ -11902,4 +11902,18 @@ export const KO: Dict = {
   'taller.ap.solar.paneles': '집에서 하루 {e} kWh를 씁니다. {w} W 패널 하나에 해가 {h}시간 비칩니다. 패널이 최소 몇 장 필요할까요?',
   'taller.ap.ahorro.kwh': '{a} W 전구 {n}개를 {b} W LED로 바꾸고 하루 {h}시간 씁니다. 30일 동안 몇 kWh를 아낄까요?',
   'taller.ap.ahorro.dinero': '{a} W 전구 {n}개를 {b} W LED로 바꾸고 하루 {h}시간 씁니다. 1 kWh가 {precio}이면 30일 동안 얼마를 아낄까요?',
+  // Biblioteca · Aprender (Salud)
+  'biblioteca.tab.aprender': '배우기',
+  'ia.op.biblioteca.tutor': '연습 문제에서 튜터 힌트',
+  'ia.donde.biblioteca.aprender': '배우기 · 연습',
+  'biblioteca.ap.campo': '분야',
+  'biblioteca.ap.pulso.contar': '15초 동안 {b}번 뛰었습니다. 1분에 몇 번일까요?',
+  'biblioteca.ap.pulso.max': '220 − 나이 공식으로 {e}세의 최대 심박수 추정값은?',
+  'biblioteca.ap.pulso.zona': '{e}세(최대 심박수 = 220 − 나이)일 때, 최대 심박수의 {pct} %는 1분에 몇 번일까요?',
+  'biblioteca.ap.kcal.grasa': '지방 {g} g은 몇 kcal일까요? (지방 1 g = 9 kcal)',
+  'biblioteca.ap.kcal.total': '어떤 음식에 탄수화물 {c} g, 단백질 {p} g, 지방 {g} g이 들어 있습니다. 몇 kcal일까요? (그램당 4, 4, 9 kcal)',
+  'biblioteca.ap.imc.peso': '키가 {t} m일 때 BMI 25가 되는 체중은 몇 kg일까요?',
+  'biblioteca.ap.imc.calc': '체중 {p} kg, 키 {t} m인 사람의 BMI는? (소수 첫째 자리까지 반올림)',
+  'biblioteca.ap.rcp.ciclos': '가슴 압박 30회와 인공호흡 2회를 {c}주기 하면 가슴 압박은 몇 번일까요?',
+  'biblioteca.ap.rcp.ritmo': '1분에 {r}회 속도로 누르면 {s}초 동안 몇 번 누를까요?',
 }

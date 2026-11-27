@@ -1491,4 +1491,9 @@ export const NL_TUT: Dict = {
   'tut.app-taller--esencial.1.titulo': 'Je werkplaats',
   'tut.app-taller--esencial.1.texto': 'Vier eenheden praktische vaardigheden voor in huis: elektriciteit; meten, zagen en schilderen; water, hout en beton; en energie en netwerken. Alles is open: de volgorde is maar een suggestie.',
   'tut.app-taller--esencial.4.texto': 'Eerst de theorie met de formule en een voorbeeld; daarna een ronde van 8 vragen en berekeningen voor in huis (liters verf, stukken per plank, zonnepanelen…), waarvoor je met 6 goede antwoorden slaagt. ‘Stappen tonen’ toont de oplossing gratis, en ‘Om een hint vragen’ vraagt de tutor om een hint (kost credits).',
+  'tut.app-biblioteca--aprender.titulo': 'Leren en oefenen',
+  'tut.app-biblioteca--aprender.resumen': 'Leerroutes met theorie en oefeningen voor de vakgebieden zonder eigen kamer, te beginnen met Gezondheid: het menselijk lichaam, voeding, en preventie en eerste hulp.',
+  'tut.app-biblioteca--aprender.1.titulo': 'Leren in de Bibliotheek',
+  'tut.app-biblioteca--aprender.1.texto': 'Bovenaan kies je het vakgebied; voorlopig Gezondheid, met drie eenheden: het menselijk lichaam, voeding, en preventie en eerste hulp. Alles is open: de volgorde is maar een suggestie.',
+  'tut.app-biblioteca--aprender.4.texto': 'Eerst de theorie met een uitgewerkt voorbeeld; daarna een ronde van 8 vragen en berekeningen (hartslag, calorieën, BMI…), waarvoor je met 6 goede antwoorden slaagt. ‘Stappen tonen’ toont de oplossing gratis, en ‘Om een hint vragen’ vraagt de tutor om een hint zonder het antwoord te geven (kost credits).',
 }

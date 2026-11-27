@@ -186,6 +186,11 @@ export const PRACTICA_POR_TEMA: Record<string, { plantillaId: string; seccion: s
   'idi-vocabulario': { plantillaId: 'idiomas', seccion: 'temario' },
   'idi-gramatica': { plantillaId: 'idiomas', seccion: 'temario' },
   'idi-conversacion': { plantillaId: 'idiomas', seccion: 'charlas' },
+  'sal-cuerpo': { plantillaId: 'biblioteca', seccion: 'aprender' },
+  'sal-neuro': { plantillaId: 'biblioteca', seccion: 'aprender' },
+  'sal-nutricion': { plantillaId: 'biblioteca', seccion: 'aprender' },
+  'sal-prevencion': { plantillaId: 'biblioteca', seccion: 'aprender' },
+  'sal-salud-pub': { plantillaId: 'biblioteca', seccion: 'aprender' },
 }
 
 /** Pilares que tienen una ruta práctica en algún cuarto. */
@@ -196,6 +201,8 @@ export const PRACTICA_POR_PILAR: Record<string, { plantillaId: string; seccion: 
   tecnologia: { plantillaId: 'taller', seccion: 'aprender' },
   artes: { plantillaId: 'arte', seccion: 'aprender' },
   idiomas: { plantillaId: 'idiomas', seccion: 'repaso' },
+  // La propia Biblioteca enseña los campos sin cuarto propio (pestaña Aprender).
+  salud: { plantillaId: 'biblioteca', seccion: 'aprender' },
 }
 
 /** `progresoPorPilar` reactivo (la tarjeta de la Biblioteca). */

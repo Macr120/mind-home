@@ -12447,4 +12447,18 @@ export const DE: Dict = {
   'taller.ap.solar.paneles': 'Dein Haus verbraucht {e} kWh am Tag. Jedes {w}-W-Modul bekommt {h} Sonnenstunden. Wie viele Module brauchst du mindestens?',
   'taller.ap.ahorro.kwh': 'Du ersetzt {n} Glühbirnen mit {a} W durch LEDs mit {b} W und nutzt sie {h} h am Tag. Wie viele kWh sparst du in 30 Tagen?',
   'taller.ap.ahorro.dinero': 'Du ersetzt {n} Glühbirnen mit {a} W durch LEDs mit {b} W und nutzt sie {h} h am Tag. Wenn eine kWh {precio} kostet, wie viel sparst du in 30 Tagen?',
+  // Biblioteca · Aprender (Salud)
+  'biblioteca.tab.aprender': 'Lernen',
+  'ia.op.biblioteca.tutor': 'Tipp des Tutors bei einer Übung',
+  'ia.donde.biblioteca.aprender': 'Lernen · Üben',
+  'biblioteca.ap.campo': 'Fachgebiet',
+  'biblioteca.ap.pulso.contar': 'Du zählst {b} Schläge in 15 Sekunden. Wie viele Schläge pro Minute sind das?',
+  'biblioteca.ap.pulso.max': 'Wie hoch ist nach der Formel 220 − Alter die geschätzte maximale Herzfrequenz mit {e} Jahren?',
+  'biblioteca.ap.pulso.zona': 'Mit {e} Jahren (HFmax = 220 − Alter): Wie viele Schläge pro Minute sind {pct} % der maximalen Herzfrequenz?',
+  'biblioteca.ap.kcal.grasa': 'Wie viele kcal liefern {g} g Fett? (1 g Fett = 9 kcal)',
+  'biblioteca.ap.kcal.total': 'Ein Gericht hat {c} g Kohlenhydrate, {p} g Eiweiß und {g} g Fett. Wie viele kcal liefert es? (4, 4 und 9 kcal pro Gramm)',
+  'biblioteca.ap.imc.peso': 'Bei einer Größe von {t} m: Welches Gewicht in kg ergibt einen BMI von 25?',
+  'biblioteca.ap.imc.calc': 'Eine Person wiegt {p} kg und ist {t} m groß. Wie hoch ist ihr BMI? (auf eine Nachkommastelle runden)',
+  'biblioteca.ap.rcp.ciclos': 'Wie viele Kompressionen gibst du in {c} Zyklen aus 30 Kompressionen und 2 Beatmungen?',
+  'biblioteca.ap.rcp.ritmo': 'Bei {r} Kompressionen pro Minute: Wie viele gibst du in {s} Sekunden?',
 }

@@ -12253,4 +12253,18 @@ export const HI: Dict = {
   'taller.ap.solar.paneles': 'तुम्हारा घर रोज़ {e} kWh इस्तेमाल करता है। हर {w} W पैनल को {h} घंटे धूप मिलती है। कम से कम कितने पैनल चाहिए?',
   'taller.ap.ahorro.kwh': 'तुम {a} W के {n} बल्ब बदलकर {b} W के LED लगाते हो और उन्हें रोज़ {h} घंटे जलाते हो। 30 दिन में कितने kWh बचेंगे?',
   'taller.ap.ahorro.dinero': 'तुम {a} W के {n} बल्ब बदलकर {b} W के LED लगाते हो और उन्हें रोज़ {h} घंटे जलाते हो। अगर 1 kWh की क़ीमत {precio} है, तो 30 दिन में कितनी बचत होगी?',
+  // Biblioteca · Aprender (Salud)
+  'biblioteca.tab.aprender': 'सीखें',
+  'ia.op.biblioteca.tutor': 'किसी अभ्यास प्रश्न में ट्यूटर का संकेत',
+  'ia.donde.biblioteca.aprender': 'सीखें · अभ्यास',
+  'biblioteca.ap.campo': 'क्षेत्र',
+  'biblioteca.ap.pulso.contar': 'तुम 15 सेकंड में {b} धड़कनें गिनते हो। यह प्रति मिनट कितनी धड़कनें हैं?',
+  'biblioteca.ap.pulso.max': '220 − उम्र सूत्र से {e} साल की उम्र में अनुमानित अधिकतम हृदय गति कितनी है?',
+  'biblioteca.ap.pulso.zona': '{e} साल की उम्र में (अधिकतम = 220 − उम्र), अधिकतम हृदय गति का {pct} % प्रति मिनट कितनी धड़कनें है?',
+  'biblioteca.ap.kcal.grasa': '{g} g वसा कितनी kcal देती है? (1 g वसा = 9 kcal)',
+  'biblioteca.ap.kcal.total': 'एक व्यंजन में {c} g कार्बोहाइड्रेट, {p} g प्रोटीन और {g} g वसा है। यह कितनी kcal देता है? (प्रति ग्राम 4, 4 और 9 kcal)',
+  'biblioteca.ap.imc.peso': '{t} m लंबाई वाले व्यक्ति के लिए कितने kg वज़न पर BMI 25 होगा?',
+  'biblioteca.ap.imc.calc': 'एक व्यक्ति का वज़न {p} kg और लंबाई {t} m है। उसका BMI कितना है? (एक दशमलव तक गोल करो)',
+  'biblioteca.ap.rcp.ciclos': '30 दबाव और 2 साँसों वाले {c} चक्रों में तुम कितने दबाव दोगे?',
+  'biblioteca.ap.rcp.ritmo': 'प्रति मिनट {r} दबाव की गति से, {s} सेकंड में कितने दबाव दोगे?',
 }

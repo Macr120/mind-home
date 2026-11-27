@@ -69,8 +69,10 @@ un cuarto: vive en el reloj del HUD.
 por unidades, rondas de 8 con banco, fechas y generadores numéricos, Leitner, guías, tutor IA
 con créditos), en los 16 idiomas. Rutas: Cómputo (matemáticas), Laboratorio (ciencias
 naturales), Museo (historia), Taller (oficios) y Arte (dibujo, color, fotografía, historia
-del arte). La Biblioteca muestra la práctica por pilar; Idiomas suma su vocabulario. Faltan
-los pilares de filosofía, Tierra, sociales, psicología, lengua y salud.
+del arte). La Biblioteca muestra la práctica por pilar; Idiomas suma su vocabulario. Los
+pilares sin cuarto propio se aprenden en la pestaña **Aprender de la Biblioteca** (selector de
+campo, ámbito `biblioteca`): ya está **Salud** (`rooms/biblioteca/aprender/salud/`); faltan
+filosofía, Tierra, sociales, psicología y lengua.
 
 De infraestructura (se construyen en el mapa, `tipo: 'infraestructura'`): Caminos, Canchas,
 Huerto, Granja y Paintball.

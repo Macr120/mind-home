@@ -12342,4 +12342,18 @@ export const ID: Dict = {
   'taller.ap.solar.paneles': 'Rumahmu memakai {e} kWh per hari. Setiap panel {w} W mendapat {h} jam matahari. Berapa paling sedikit panel yang kamu perlukan?',
   'taller.ap.ahorro.kwh': 'Kamu mengganti {n} lampu {a} W dengan LED {b} W dan memakainya {h} jam sehari. Berapa kWh yang kamu hemat dalam 30 hari?',
   'taller.ap.ahorro.dinero': 'Kamu mengganti {n} lampu {a} W dengan LED {b} W dan memakainya {h} jam sehari. Jika 1 kWh seharga {precio}, berapa yang kamu hemat dalam 30 hari?',
+  // Biblioteca · Aprender (Salud)
+  'biblioteca.tab.aprender': 'Belajar',
+  'ia.op.biblioteca.tutor': 'Petunjuk tutor pada satu soal',
+  'ia.donde.biblioteca.aprender': 'Belajar · Latihan',
+  'biblioteca.ap.campo': 'Bidang',
+  'biblioteca.ap.pulso.contar': 'Kamu menghitung {b} denyut dalam 15 detik. Berapa denyut per menit itu?',
+  'biblioteca.ap.pulso.max': 'Menurut rumus 220 − usia, berapa perkiraan denyut jantung maksimum pada usia {e} tahun?',
+  'biblioteca.ap.pulso.zona': 'Pada usia {e} tahun (DJmaks = 220 − usia), berapa denyut per menit yang setara dengan {pct} % denyut maksimum?',
+  'biblioteca.ap.kcal.grasa': 'Berapa kkal yang diberikan {g} g lemak? (1 g lemak = 9 kkal)',
+  'biblioteca.ap.kcal.total': 'Sebuah hidangan berisi {c} g karbohidrat, {p} g protein, dan {g} g lemak. Berapa kkal yang diberikannya? (4, 4, dan 9 kkal per gram)',
+  'biblioteca.ap.imc.peso': 'Dengan tinggi {t} m, berat berapa kg yang menghasilkan IMT 25?',
+  'biblioteca.ap.imc.calc': 'Seseorang berbobot {p} kg dan tingginya {t} m. Berapa IMT-nya? (bulatkan ke satu desimal)',
+  'biblioteca.ap.rcp.ciclos': 'Berapa tekanan yang kamu berikan dalam {c} siklus berisi 30 tekanan dan 2 napas bantuan?',
+  'biblioteca.ap.rcp.ritmo': 'Dengan kecepatan {r} tekanan per menit, berapa tekanan yang kamu berikan dalam {s} detik?',
 }

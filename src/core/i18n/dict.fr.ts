@@ -12420,4 +12420,18 @@ export const FR: Dict = {
   'taller.ap.solar.paneles': 'Ta maison consomme {e} kWh par jour. Chaque panneau de {w} W reçoit {h} heures de soleil. Combien de panneaux te faut-il au minimum ?',
   'taller.ap.ahorro.kwh': 'Tu remplaces {n} ampoules de {a} W par des LED de {b} W et tu les utilises {h} h par jour. Combien de kWh économises-tu en 30 jours ?',
   'taller.ap.ahorro.dinero': 'Tu remplaces {n} ampoules de {a} W par des LED de {b} W et tu les utilises {h} h par jour. Si le kWh coûte {precio}, combien économises-tu en 30 jours ?',
+  // Biblioteca · Aprender (Salud)
+  'biblioteca.tab.aprender': 'Apprendre',
+  'ia.op.biblioteca.tutor': 'Indice du tuteur sur un exercice',
+  'ia.donde.biblioteca.aprender': 'Apprendre · Entraînement',
+  'biblioteca.ap.campo': 'Domaine',
+  'biblioteca.ap.pulso.contar': 'Tu comptes {b} battements en 15 secondes. Combien de battements par minute cela fait-il ?',
+  'biblioteca.ap.pulso.max': 'Avec la formule 220 − âge, quelle est la fréquence cardiaque maximale estimée à {e} ans ?',
+  'biblioteca.ap.pulso.zona': 'À {e} ans (FCmax = 220 − âge), combien de battements par minute représentent {pct} % de la fréquence maximale ?',
+  'biblioteca.ap.kcal.grasa': 'Combien de kcal apportent {g} g de lipides ? (1 g de lipides = 9 kcal)',
+  'biblioteca.ap.kcal.total': 'Un plat contient {c} g de glucides, {p} g de protéines et {g} g de lipides. Combien de kcal apporte-t-il ? (4, 4 et 9 kcal par gramme)',
+  'biblioteca.ap.imc.peso': 'Pour une taille de {t} m, quel poids en kg correspond à un IMC de 25 ?',
+  'biblioteca.ap.imc.calc': 'Une personne pèse {p} kg et mesure {t} m. Quel est son IMC ? (arrondis à une décimale)',
+  'biblioteca.ap.rcp.ciclos': 'Combien de compressions fais-tu en {c} cycles de 30 compressions et 2 insufflations ?',
+  'biblioteca.ap.rcp.ritmo': 'À un rythme de {r} compressions par minute, combien en fais-tu en {s} secondes ?',
 }

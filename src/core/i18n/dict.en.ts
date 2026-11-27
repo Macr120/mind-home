@@ -12373,4 +12373,18 @@ export const EN: Dict = {
   'taller.ap.solar.paneles': 'Your home uses {e} kWh a day. Each {w} W panel gets {h} hours of sun. What is the minimum number of panels you need?',
   'taller.ap.ahorro.kwh': 'You swap {n} bulbs of {a} W for {b} W LEDs and use them {h} h a day. How many kWh do you save in 30 days?',
   'taller.ap.ahorro.dinero': 'You swap {n} bulbs of {a} W for {b} W LEDs and use them {h} h a day. If a kWh costs {precio}, how much do you save in 30 days?',
+  // Biblioteca · Aprender (Salud)
+  'biblioteca.tab.aprender': 'Learn',
+  'ia.op.biblioteca.tutor': 'Tutor hint on an exercise',
+  'ia.donde.biblioteca.aprender': 'Learn · Practice',
+  'biblioteca.ap.campo': 'Field',
+  'biblioteca.ap.pulso.contar': 'You count {b} beats in 15 seconds. How many beats per minute is that?',
+  'biblioteca.ap.pulso.max': 'Using 220 − age, what is the estimated maximum heart rate at age {e}?',
+  'biblioteca.ap.pulso.zona': 'At age {e} (HRmax = 220 − age), how many beats per minute are {pct} % of the maximum heart rate?',
+  'biblioteca.ap.kcal.grasa': 'How many kcal do {g} g of fat provide? (1 g of fat = 9 kcal)',
+  'biblioteca.ap.kcal.total': 'A dish has {c} g of carbohydrates, {p} g of protein and {g} g of fat. How many kcal does it provide? (4, 4 and 9 kcal per gram)',
+  'biblioteca.ap.imc.peso': 'With a height of {t} m, what weight in kg gives a BMI of 25?',
+  'biblioteca.ap.imc.calc': 'A person weighs {p} kg and is {t} m tall. What is their BMI? (round to one decimal place)',
+  'biblioteca.ap.rcp.ciclos': 'How many compressions do you give in {c} cycles of 30 compressions and 2 breaths?',
+  'biblioteca.ap.rcp.ritmo': 'At a rate of {r} compressions per minute, how many do you give in {s} seconds?',
 }

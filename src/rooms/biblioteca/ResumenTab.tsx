@@ -13,7 +13,7 @@ import { HistorialSesiones } from './HistorialSesiones'
 import { fmtMin, inicioSemana, minutosPorDia, rachaActual, rgba } from './stats'
 
 /** Panorama de la enciclopedia (cobertura por campo) y del tiempo de estudio. */
-export function ResumenTab() {
+export function ResumenTab({ onAprender }: { onAprender?: (dato: string) => void }) {
   const t = useT()
   const entradas = entradasBiblioRepo.useAll() ?? VACIO
   const sesiones = sesionesEstudioRepo.useAll() ?? VACIO
@@ -142,7 +142,7 @@ export function ResumenTab() {
         </div>
       )}
 
-      <PracticaPorPilar />
+      <PracticaPorPilar onAprender={onAprender} />
 
       <div data-tut="biblioteca.r.heatmap">
         <HeatmapEstudio minPorDia={minPorDia} color={COLOR} />
@@ -164,7 +164,7 @@ export function ResumenTab() {
  * campos que TIENEN ruta práctica, aunque aún no la hayas empezado: así se
  * descubre que existe.
  */
-function PracticaPorPilar() {
+function PracticaPorPilar({ onAprender }: { onAprender?: (dato: string) => void }) {
   const t = useT()
   const progreso = useProgresoPorPilar()
   const ids = [...new Set([...Object.keys(PRACTICA_POR_PILAR), ...Object.keys(progreso ?? {})])]
@@ -201,7 +201,9 @@ function PracticaPorPilar() {
             {ir && (
               <button
                 type="button"
-                onClick={() => abrirAppOPlantilla(ir.plantillaId, ir.seccion)}
+                onClick={() =>
+                  ir.plantillaId === 'biblioteca' && onAprender ? onAprender(id) : abrirAppOPlantilla(ir.plantillaId, ir.seccion)
+                }
                 className="shrink-0 rounded-lg px-3 py-1.5 text-xs font-semibold transition hover:brightness-110"
                 style={{ background: rgba(COLOR, 0.35) }}
               >

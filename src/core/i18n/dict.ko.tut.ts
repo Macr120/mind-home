@@ -1217,4 +1217,9 @@ export const KO_TUT: Dict = {
   'tut.app-taller--esencial.1.titulo': '나의 공방',
   'tut.app-taller--esencial.1.texto': '생활 기술 네 단원: 전기, 재고 자르고 칠하기, 물·나무·콘크리트, 에너지와 네트워크. 모두 열려 있고, 순서는 추천일 뿐입니다.',
   'tut.app-taller--esencial.4.texto': '먼저 공식과 예제가 있는 이론을 보고, 이어서 문제와 집안 계산(페인트 리터 수, 판재 한 장에서 나오는 조각 수, 태양광 패널…) 8개를 풉니다. 6개를 맞히면 통과입니다. ‘풀이 단계 보기’는 풀이를 무료로 보여 주고, ‘힌트 요청’은 튜터에게 힌트를 받습니다(크레딧 사용).',
+  'tut.app-biblioteca--aprender.titulo': '배우고 연습하기',
+  'tut.app-biblioteca--aprender.resumen': '자기 방이 없는 분야를 위한 이론과 연습 문제 과정. 먼저 건강: 사람의 몸, 영양, 예방과 응급처치.',
+  'tut.app-biblioteca--aprender.1.titulo': '도서관에서 배우기',
+  'tut.app-biblioteca--aprender.1.texto': '위에서 분야를 고릅니다. 지금은 건강이며 세 단원이 있습니다: 사람의 몸, 영양, 예방과 응급처치. 모두 열려 있고, 순서는 추천일 뿐입니다.',
+  'tut.app-biblioteca--aprender.4.texto': '먼저 풀이 예제가 있는 이론을 보고, 이어서 문제와 계산(맥박, 칼로리, BMI…) 8개를 풉니다. 6개를 맞히면 통과입니다. ‘풀이 단계 보기’는 풀이를 무료로 보여 주고, ‘힌트 요청’은 답을 알려 주지 않고 튜터에게 힌트를 받습니다(크레딧 사용).',
 }

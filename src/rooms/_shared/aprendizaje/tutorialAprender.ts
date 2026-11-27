@@ -10,10 +10,16 @@ const T = (clave: string, es: string): TextoTut => ({ clave, es })
  * lección por dentro. El primer y el último paso son del cuarto; los del
  * medio dicen lo mismo en todos y reutilizan los textos de Cómputo y Arte.
  */
-export function cuerpoAprender(plantillaId: string, intro: [TextoTut, TextoTut], leccion: [TextoTut, TextoTut]): CuerpoTutorial {
+export function cuerpoAprender(
+  plantillaId: string,
+  intro: [TextoTut, TextoTut],
+  leccion: [TextoTut, TextoTut],
+  /** La pestaña, en los cuartos donde Aprender no es la única (Biblioteca). */
+  seccion?: string,
+): CuerpoTutorial {
   return {
     preparar: () => {
-      abrirApp(plantillaId)
+      abrirApp(plantillaId, seccion)
     },
     pasos: [
       { titulo: intro[0], texto: intro[1] },

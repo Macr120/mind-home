@@ -11827,4 +11827,18 @@ export const ZH: Dict = {
   'taller.ap.solar.paneles': '你家每天用电 {e} kWh。每块 {w} W 的光伏板能照 {h} 小时太阳。至少需要几块光伏板？',
   'taller.ap.ahorro.kwh': '你把 {n} 个 {a} W 的灯泡换成 {b} W 的 LED，每天用 {h} 小时。30 天能省多少 kWh？',
   'taller.ap.ahorro.dinero': '你把 {n} 个 {a} W 的灯泡换成 {b} W 的 LED，每天用 {h} 小时。如果每 kWh {precio}，30 天能省多少钱？',
+  // Biblioteca · Aprender (Salud)
+  'biblioteca.tab.aprender': '学习',
+  'ia.op.biblioteca.tutor': '练习题的导师提示',
+  'ia.donde.biblioteca.aprender': '学习 · 练习',
+  'biblioteca.ap.campo': '领域',
+  'biblioteca.ap.pulso.contar': '你在 15 秒内数到 {b} 次心跳。每分钟是多少次？',
+  'biblioteca.ap.pulso.max': '按 220 − 年龄计算，{e} 岁时的估算最大心率是多少？',
+  'biblioteca.ap.pulso.zona': '{e} 岁时（最大心率 = 220 − 年龄），最大心率的 {pct} % 是每分钟多少次？',
+  'biblioteca.ap.kcal.grasa': '{g} 克脂肪提供多少千卡？（1 克脂肪 = 9 千卡）',
+  'biblioteca.ap.kcal.total': '一道菜含 {c} 克碳水化合物、{p} 克蛋白质和 {g} 克脂肪。它提供多少千卡？（每克分别为 4、4、9 千卡）',
+  'biblioteca.ap.imc.peso': '身高 {t} 米时，多少千克的体重对应 BMI 25？',
+  'biblioteca.ap.imc.calc': '一个人体重 {p} 千克，身高 {t} 米。他的 BMI 是多少？（保留一位小数）',
+  'biblioteca.ap.rcp.ciclos': '做 {c} 个“30 次按压 + 2 次人工呼吸”的循环，一共按压多少次？',
+  'biblioteca.ap.rcp.ritmo': '以每分钟 {r} 次的频率按压，{s} 秒内按压多少次？',
 }

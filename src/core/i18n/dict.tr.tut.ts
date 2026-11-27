@@ -1486,4 +1486,9 @@ export const TR_TUT: Dict = {
   'tut.app-taller--esencial.1.titulo': 'Atölyen',
   'tut.app-taller--esencial.1.texto': 'Dört ev becerileri ünitesi: elektrik; ölç, kes ve boya; su, ahşap ve beton; ve enerji ve ağlar. Her şey açık: sıralama yalnızca bir öneri.',
   'tut.app-taller--esencial.4.texto': 'Önce formülü ve örneğiyle teori; sonra 8 soru ve ev hesabından (litre boya, tahta başına parça, güneş panelleri…) oluşan bir tur, 6 doğru cevapla geçilir. “Adımları göster” çözümü ücretsiz gösterir, “İpucu iste” ise öğretmenden ipucu ister (kredi harcar).',
+  'tut.app-biblioteca--aprender.titulo': 'Öğren ve alıştırma yap',
+  'tut.app-biblioteca--aprender.resumen': 'Kendine ait bir odası olmayan alanlar için teori ve alıştırmalı yollar; ilki Sağlık: insan vücudu, beslenme ve korunma ile ilk yardım.',
+  'tut.app-biblioteca--aprender.1.titulo': 'Kütüphanede öğrenmek',
+  'tut.app-biblioteca--aprender.1.texto': 'Yukarıdan alanı seçersin; şimdilik üç üniteli Sağlık: insan vücudu, beslenme ve korunma ile ilk yardım. Her şey açık: sıralama yalnızca bir öneri.',
+  'tut.app-biblioteca--aprender.4.texto': 'Önce çözümlü bir örnekle teori; sonra 8 soru ve hesaptan (nabız, kalori, VKİ…) oluşan bir tur, 6 doğru cevapla geçilir. “Adımları göster” çözümü ücretsiz gösterir, “İpucu iste” ise cevabı vermeden öğretmenden ipucu ister (kredi harcar).',
 }

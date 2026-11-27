@@ -12113,4 +12113,18 @@ export const AR: Dict = {
   'taller.ap.solar.paneles': 'يستهلك بيتك {e} kWh يوميًا. كل لوح قدرته {w} W يحصل على {h} ساعات شمس. ما أقل عدد من الألواح تحتاجه؟',
   'taller.ap.ahorro.kwh': 'تستبدل {n} مصابيح قدرة كل منها {a} W بمصابيح LED قدرتها {b} W وتستعملها {h} ساعات يوميًا. كم kWh توفر في 30 يومًا؟',
   'taller.ap.ahorro.dinero': 'تستبدل {n} مصابيح قدرة كل منها {a} W بمصابيح LED قدرتها {b} W وتستعملها {h} ساعات يوميًا. إذا كان سعر kWh {precio}، فكم توفر في 30 يومًا؟',
+  // Biblioteca · Aprender (Salud)
+  'biblioteca.tab.aprender': 'تعلّم',
+  'ia.op.biblioteca.tutor': 'تلميح من المعلم في تمرين',
+  'ia.donde.biblioteca.aprender': 'تعلّم · تدريب',
+  'biblioteca.ap.campo': 'المجال',
+  'biblioteca.ap.pulso.contar': 'تعدّ {b} نبضة في 15 ثانية. كم نبضة في الدقيقة؟',
+  'biblioteca.ap.pulso.max': 'وفق معادلة 220 − العمر، كم أقصى معدل تقديري للقلب في سن {e}؟',
+  'biblioteca.ap.pulso.zona': 'في سن {e} (أقصى معدل = 220 − العمر)، كم نبضة في الدقيقة تساوي {pct} % من أقصى معدل للقلب؟',
+  'biblioteca.ap.kcal.grasa': 'كم kcal يعطي {g} g من الدهون؟ (1 g دهون = 9 kcal)',
+  'biblioteca.ap.kcal.total': 'في طبق {c} g كربوهيدرات و{p} g بروتين و{g} g دهون. كم kcal يعطي؟ (4 و4 و9 kcal لكل غرام)',
+  'biblioteca.ap.imc.peso': 'لطول {t} m، ما الوزن بالكيلوغرام الذي يعطي مؤشر كتلة 25؟',
+  'biblioteca.ap.imc.calc': 'شخص وزنه {p} kg وطوله {t} m. كم مؤشر كتلة جسمه؟ (قرّب إلى منزلة عشرية واحدة)',
+  'biblioteca.ap.rcp.ciclos': 'كم ضغطة تجري في {c} دورات من 30 ضغطة ونفسين؟',
+  'biblioteca.ap.rcp.ritmo': 'بمعدل {r} ضغطة في الدقيقة، كم ضغطة تجري في {s} ثانية؟',
 }

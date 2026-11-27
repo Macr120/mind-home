@@ -68,6 +68,7 @@ export const FUENTES: Record<string, () => Promise<string[]>> = {
   biblioteca: async () => [
     ...(await filas(db.sesionesEstudio)).map((r) => r.fecha),
     ...(await filas(db.entradasBiblio)).map((r) => r.creadoEn.slice(0, 10)),
+    ...(await filas(db.practicasAprender)).filter((p) => p.ambito === 'biblioteca').map((p) => p.fecha),
   ],
   entretenimiento: async () => [
     ...(await filas(db.mediaArchivo)).map((r) => r.creadoEn.slice(0, 10)),

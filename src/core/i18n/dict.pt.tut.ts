@@ -1490,4 +1490,9 @@ export const PT_TUT: Dict = {
   'tut.app-taller--esencial.1.titulo': 'Sua oficina',
   'tut.app-taller--esencial.1.texto': 'Quatro unidades de habilidades práticas para a casa: eletricidade; medir, cortar e pintar; água, madeira e concreto; e energia e redes. Tudo está aberto: a ordem é só uma sugestão.',
   'tut.app-taller--esencial.4.texto': 'Primeiro a teoria com sua fórmula e um exemplo; depois uma rodada de 8 perguntas e cálculos da casa (litros de tinta, peças por tábua, painéis solares…), que você passa com 6 acertos. «Ver passos» mostra a solução de graça, e «Pedir uma dica» pede uma dica ao tutor (usa créditos).',
+  'tut.app-biblioteca--aprender.titulo': 'Aprender e praticar',
+  'tut.app-biblioteca--aprender.resumen': 'Trilhas com teoria e exercícios para os campos que não têm um cômodo próprio, começando pela Saúde: o corpo humano, nutrição, e prevenção e primeiros socorros.',
+  'tut.app-biblioteca--aprender.1.titulo': 'Aprender na Biblioteca',
+  'tut.app-biblioteca--aprender.1.texto': 'No alto você escolhe o campo; por enquanto, Saúde, com três unidades: o corpo humano, nutrição, e prevenção e primeiros socorros. Tudo está aberto: a ordem é só uma sugestão.',
+  'tut.app-biblioteca--aprender.4.texto': 'Primeiro a teoria com um exemplo resolvido; depois uma rodada de 8 perguntas e cálculos (pulso, calorias, IMC…), que você passa com 6 acertos. «Ver passos» mostra a solução de graça, e «Pedir uma dica» pede uma dica ao tutor sem dar a resposta (usa créditos).',
 }

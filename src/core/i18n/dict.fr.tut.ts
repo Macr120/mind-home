@@ -1492,4 +1492,9 @@ export const FR_TUT: Dict = {
   'tut.app-taller--esencial.1.titulo': 'Ton atelier',
   'tut.app-taller--esencial.1.texto': 'Quatre unités de savoir-faire pour la maison : l’électricité ; mesurer, couper et peindre ; eau, bois et béton ; et énergie et réseaux. Tout est ouvert : l’ordre n’est qu’une suggestion.',
   'tut.app-taller--esencial.4.texto': 'D’abord la théorie avec sa formule et un exemple ; puis une série de 8 questions et calculs de la maison (litres de peinture, pièces par planche, panneaux solaires…), réussie avec 6 bonnes réponses. « Voir les étapes » montre la solution gratuitement, et « Demander un indice » demande un indice au tuteur (utilise des crédits).',
+  'tut.app-biblioteca--aprender.titulo': 'Apprendre et s’entraîner',
+  'tut.app-biblioteca--aprender.resumen': 'Des parcours avec théorie et exercices pour les domaines qui n’ont pas de pièce à eux, en commençant par la Santé : le corps humain, la nutrition, et prévention et premiers secours.',
+  'tut.app-biblioteca--aprender.1.titulo': 'Apprendre à la Bibliothèque',
+  'tut.app-biblioteca--aprender.1.texto': 'En haut, tu choisis le domaine ; pour l’instant, la Santé, en trois unités : le corps humain, la nutrition, et prévention et premiers secours. Tout est ouvert : l’ordre n’est qu’une suggestion.',
+  'tut.app-biblioteca--aprender.4.texto': 'D’abord la théorie avec un exemple résolu ; puis une série de 8 questions et calculs (pouls, calories, IMC…), réussie avec 6 bonnes réponses. « Voir les étapes » montre la solution gratuitement, et « Demander un indice » demande un indice au tuteur sans te donner la réponse (utilise des crédits).',
 }

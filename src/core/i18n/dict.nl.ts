@@ -12381,4 +12381,18 @@ export const NL: Dict = {
   'taller.ap.solar.paneles': 'Je huis verbruikt {e} kWh per dag. Elk paneel van {w} W krijgt {h} zonuren. Hoeveel panelen heb je minstens nodig?',
   'taller.ap.ahorro.kwh': 'Je vervangt {n} lampen van {a} W door leds van {b} W en gebruikt ze {h} uur per dag. Hoeveel kWh bespaar je in 30 dagen?',
   'taller.ap.ahorro.dinero': 'Je vervangt {n} lampen van {a} W door leds van {b} W en gebruikt ze {h} uur per dag. Als een kWh {precio} kost, hoeveel bespaar je in 30 dagen?',
+  // Biblioteca · Aprender (Salud)
+  'biblioteca.tab.aprender': 'Leren',
+  'ia.op.biblioteca.tutor': 'Hint van de tutor bij een opgave',
+  'ia.donde.biblioteca.aprender': 'Leren · Oefenen',
+  'biblioteca.ap.campo': 'Vakgebied',
+  'biblioteca.ap.pulso.contar': 'Je telt {b} slagen in 15 seconden. Hoeveel slagen per minuut is dat?',
+  'biblioteca.ap.pulso.max': 'Wat is volgens 220 − leeftijd de geschatte maximale hartslag op {e}-jarige leeftijd?',
+  'biblioteca.ap.pulso.zona': 'Op {e}-jarige leeftijd (HFmax = 220 − leeftijd): hoeveel slagen per minuut is {pct} % van de maximale hartslag?',
+  'biblioteca.ap.kcal.grasa': 'Hoeveel kcal levert {g} g vet? (1 g vet = 9 kcal)',
+  'biblioteca.ap.kcal.total': 'Een gerecht heeft {c} g koolhydraten, {p} g eiwit en {g} g vet. Hoeveel kcal levert het? (4, 4 en 9 kcal per gram)',
+  'biblioteca.ap.imc.peso': 'Bij een lengte van {t} m: welk gewicht in kg geeft een BMI van 25?',
+  'biblioteca.ap.imc.calc': 'Iemand weegt {p} kg en is {t} m lang. Wat is de BMI? (rond af op één decimaal)',
+  'biblioteca.ap.rcp.ciclos': 'Hoeveel compressies geef je in {c} cycli van 30 compressies en 2 beademingen?',
+  'biblioteca.ap.rcp.ritmo': 'In een tempo van {r} compressies per minuut: hoeveel geef je er in {s} seconden?',
 }

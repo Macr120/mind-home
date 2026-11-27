@@ -1001,4 +1001,9 @@ export const ZH_TUT: Dict = {
   'tut.app-taller--esencial.1.titulo': '你的工坊',
   'tut.app-taller--esencial.1.texto': '四个居家实用技能单元：用电；测量、切割与刷漆；水、木工与混凝土；以及能源与网络。全部开放：顺序只是建议。',
   'tut.app-taller--esencial.4.texto': '先看带公式和例子的理论；然后做一轮 8 道题目和家庭计算（几升油漆、一块木板能切几块、光伏板……），答对 6 道就通过。“查看步骤”可免费显示解法，“请求提示”会让导师给你提示（消耗积分）。',
+  'tut.app-biblioteca--aprender.titulo': '学习与练习',
+  'tut.app-biblioteca--aprender.resumen': '为没有专属房间的领域准备的理论和练习课程，第一个是健康：人体、营养，以及预防与急救。',
+  'tut.app-biblioteca--aprender.1.titulo': '在图书馆学习',
+  'tut.app-biblioteca--aprender.1.texto': '在上方选择领域；目前是健康，共三个单元：人体、营养，以及预防与急救。全部开放：顺序只是建议。',
+  'tut.app-biblioteca--aprender.4.texto': '先看带讲解例题的理论；然后做一轮 8 道题目和计算（脉搏、热量、BMI……），答对 6 道就通过。“查看步骤”可免费显示解法，“请求提示”会让导师给你提示而不直接给出答案（消耗积分）。',
 }

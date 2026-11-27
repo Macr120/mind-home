@@ -11882,4 +11882,18 @@ export const JA: Dict = {
   'taller.ap.solar.paneles': '家で1日 {e} kWh 使います。{w} W のパネル1枚に {h} 時間日が当たります。パネルは最低何枚必要？',
   'taller.ap.ahorro.kwh': '{a} W の電球 {n} 個を {b} W の LED に替え、1日 {h} 時間使います。30日で何 kWh 節約できる？',
   'taller.ap.ahorro.dinero': '{a} W の電球 {n} 個を {b} W の LED に替え、1日 {h} 時間使います。1 kWh が {precio} なら、30日でいくら節約できる？',
+  // Biblioteca · Aprender (Salud)
+  'biblioteca.tab.aprender': '学ぶ',
+  'ia.op.biblioteca.tutor': '練習問題での講師のヒント',
+  'ia.donde.biblioteca.aprender': '学ぶ · 練習',
+  'biblioteca.ap.campo': '分野',
+  'biblioteca.ap.pulso.contar': '15秒間に {b} 回の拍動を数えた。1分間に何回？',
+  'biblioteca.ap.pulso.max': '220 − 年齢の式で、{e} 歳の最大心拍数の目安は？',
+  'biblioteca.ap.pulso.zona': '{e} 歳（最大心拍数 = 220 − 年齢）で、最大心拍数の {pct} % は1分間に何回？',
+  'biblioteca.ap.kcal.grasa': '脂質 {g} g は何kcal？（脂質1 g = 9 kcal）',
+  'biblioteca.ap.kcal.total': 'ある料理に炭水化物 {c} g、たんぱく質 {p} g、脂質 {g} g が含まれる。何kcal？（1グラムあたり4、4、9 kcal）',
+  'biblioteca.ap.imc.peso': '身長 {t} m の人で、BMI 25 になる体重は何kg？',
+  'biblioteca.ap.imc.calc': '体重 {p} kg、身長 {t} m の人のBMIは？（小数第1位まで四捨五入）',
+  'biblioteca.ap.rcp.ciclos': '胸骨圧迫30回と人工呼吸2回を {c} サイクル行うと、胸骨圧迫は何回？',
+  'biblioteca.ap.rcp.ritmo': '1分間に {r} 回のテンポで、{s} 秒間に何回押す？',
 }

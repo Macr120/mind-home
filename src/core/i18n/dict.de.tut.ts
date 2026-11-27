@@ -1493,4 +1493,9 @@ export const DE_TUT: Dict = {
   'tut.app-taller--esencial.1.titulo': 'Deine Werkstatt',
   'tut.app-taller--esencial.1.texto': 'Vier Einheiten mit praktischem Können für zu Hause: Strom; messen, sägen und streichen; Wasser, Holz und Beton; sowie Energie und Netze. Alles ist offen: Die Reihenfolge ist nur ein Vorschlag.',
   'tut.app-taller--esencial.4.texto': 'Zuerst die Theorie mit Formel und Beispiel; dann eine Runde mit 8 Fragen und Rechnungen fürs Haus (Liter Farbe, Teile pro Brett, Solarmodule…), und 6 richtige Antworten reichen zum Bestehen. „Schritte zeigen“ zeigt die Lösung kostenlos, und „Um einen Tipp bitten“ holt dir einen Tipp vom Tutor (kostet Credits).',
+  'tut.app-biblioteca--aprender.titulo': 'Lernen und üben',
+  'tut.app-biblioteca--aprender.resumen': 'Lernpfade mit Theorie und Übungen für die Fachgebiete ohne eigenen Raum, beginnend mit Gesundheit: der menschliche Körper, Ernährung sowie Vorbeugung und Erste Hilfe.',
+  'tut.app-biblioteca--aprender.1.titulo': 'Lernen in der Bibliothek',
+  'tut.app-biblioteca--aprender.1.texto': 'Oben wählst du das Fachgebiet; vorerst Gesundheit, mit drei Einheiten: der menschliche Körper, Ernährung sowie Vorbeugung und Erste Hilfe. Alles ist offen: Die Reihenfolge ist nur ein Vorschlag.',
+  'tut.app-biblioteca--aprender.4.texto': 'Zuerst die Theorie mit einem gelösten Beispiel; dann eine Runde mit 8 Fragen und Rechnungen (Puls, Kalorien, BMI…), und 6 richtige Antworten reichen zum Bestehen. „Schritte zeigen“ zeigt die Lösung kostenlos, und „Um einen Tipp bitten“ holt dir einen Tipp vom Tutor, ohne die Antwort zu verraten (kostet Credits).',
 }

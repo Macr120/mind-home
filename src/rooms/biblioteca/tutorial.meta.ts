@@ -63,7 +63,33 @@ const flujoResumen = tour(
   'cuerpoResumen',
 )
 
-export const flujosBiblioteca: TutorialDef[] = [flujoEnciclopedia, flujoCharlas, flujoEstudio, flujoResumen]
+/** Aprender: los pasos son los comunes de las rutas (`_shared/aprendizaje/tutorialAprender.ts`). */
+const flujoAprender: TutorialDef = {
+  id: 'app-biblioteca--aprender',
+  titulo: T('tut.app-biblioteca--aprender.titulo', 'Aprender y practicar'),
+  resumen: T(
+    'tut.app-biblioteca--aprender.resumen',
+    'Rutas con teoría y ejercicios de los campos que no tienen cuarto propio, empezando por Salud: el cuerpo humano, nutrición, y prevención y primeros auxilios.',
+  ),
+  cargar: () =>
+    import('../_shared/aprendizaje/tutorialAprender').then(
+      (m): CuerpoTutorial =>
+        m.cuerpoAprender(
+          'biblioteca',
+          [
+            T('tut.app-biblioteca--aprender.1.titulo', 'Aprender en la Biblioteca'),
+            T('tut.app-biblioteca--aprender.1.texto', 'Arriba eliges el campo; por ahora, Salud, con tres unidades: el cuerpo humano, nutrición, y prevención y primeros auxilios. Todo está abierto: el orden es una sugerencia.'),
+          ],
+          [
+            T('tut.app-computo--aprender.4.titulo', 'Dentro de una lección'),
+            T('tut.app-biblioteca--aprender.4.texto', 'Primero la teoría con un ejemplo resuelto; luego una ronda de 8 preguntas y cálculos (pulso, calorías, IMC…), y con 6 aciertos se aprueba. «Ver pasos» enseña la solución gratis, y «Pedir pista» le pide al tutor una pista sin darte la respuesta (usa créditos).'),
+          ],
+          'aprender',
+        ),
+    ),
+}
+
+export const flujosBiblioteca: TutorialDef[] = [flujoEnciclopedia, flujoCharlas, flujoEstudio, flujoAprender, flujoResumen]
 
 /** Esencial: recorre los cuatro menús en la casa real, sin necesitar datos. */
 export const esencialBiblioteca: TutorialDef = fichaEsencial(

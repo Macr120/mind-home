@@ -1345,4 +1345,9 @@ export const EN_TUT: Dict = {
   'tut.app-taller--esencial.1.titulo': 'Your workshop',
   'tut.app-taller--esencial.1.texto': 'Four units of practical skills for the home: electricity; measure, cut and paint; water, wood and concrete; and energy and networks. Everything is open: the order is a suggestion.',
   'tut.app-taller--esencial.4.texto': 'First the theory with its formula and an example; then a round of 8 questions and home calculations (litres of paint, pieces per board, solar panels…), and 6 correct answers pass it. «Show steps» reveals the solution for free, and «Ask for a hint» asks the tutor for a hint (uses credits).',
+  'tut.app-biblioteca--aprender.titulo': 'Learn and practice',
+  'tut.app-biblioteca--aprender.resumen': 'Paths with theory and exercises for the fields that have no room of their own, starting with Health: the human body, nutrition, and prevention and first aid.',
+  'tut.app-biblioteca--aprender.1.titulo': 'Learning in the Library',
+  'tut.app-biblioteca--aprender.1.texto': 'Pick the field at the top; for now, Health, with three units: the human body, nutrition, and prevention and first aid. Everything is open: the order is a suggestion.',
+  'tut.app-biblioteca--aprender.4.texto': 'First the theory with a worked example; then a round of 8 questions and calculations (pulse, calories, BMI…), and 6 correct answers pass it. «Show steps» reveals the solution for free, and «Ask for a hint» asks the tutor for a hint without giving you the answer (uses credits).',
 }

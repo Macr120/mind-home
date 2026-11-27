@@ -68,6 +68,8 @@ interface NodoDiag {
 }
 
 interface CtxDiag {
+  /** Practicar un campo que enseña la propia Biblioteca (pestaña Aprender). */
+  aprender?: (dato: string) => void
   expandidos: Set<string>
   toggle: (id: string) => void
   buscando: boolean
@@ -282,7 +284,11 @@ function NodoDiagrama({ nodo, raiz, ctx }: { nodo: NodoDiag; raiz?: boolean; ctx
       {!ctx.edicion && nodo.nodo && practica && (
         <button
           type="button"
-          onClick={() => abrirAppOPlantilla(practica.plantillaId, practica.seccion)}
+          onClick={() =>
+            practica.plantillaId === 'biblioteca' && ctx.aprender
+              ? ctx.aprender(nodo.id)
+              : abrirAppOPlantilla(practica.plantillaId, practica.seccion)
+          }
           className="shrink-0 rounded-lg bg-white/5 px-2 py-1 text-xs transition hover:bg-white/10"
           title={ctx.t('biblioteca.enc.practicar', 'Practicar con ejercicios')}
           aria-label={ctx.t('biblioteca.enc.practicar', 'Practicar con ejercicios')}
@@ -338,12 +344,14 @@ export function EnciclopediaTab({
   onAbrirCharla,
   foco,
   onFocoUsado,
+  onAprender,
 }: {
   onConversar: (texto: string, ancla?: AnclaTema) => void
   onAbrirCharla: (id: number) => void
   /** A qué se llega desde una charla: un nodo del árbol o una entrada. */
   foco?: { nodoId?: string; entradaId?: number } | null
   onFocoUsado?: () => void
+  onAprender?: (dato: string) => void
 }) {
   const t = useT()
   const entradas = entradasBiblioRepo.useAll() ?? VACIO
@@ -452,6 +460,7 @@ export function EnciclopediaTab({
   }, [campos, q])
 
   const ctx: CtxDiag = {
+    aprender: onAprender,
     expandidos: expandidosVista,
     toggle: (id) => {
       soltarFoco()

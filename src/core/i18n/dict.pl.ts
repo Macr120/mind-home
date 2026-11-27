@@ -12289,4 +12289,18 @@ export const PL: Dict = {
   'taller.ap.solar.paneles': 'Twój dom zużywa {e} kWh dziennie. Każdy panel {w} W ma {h} godzin słońca. Ile co najmniej paneli potrzebujesz?',
   'taller.ap.ahorro.kwh': 'Wymieniasz {n} żarówek {a} W na LED-y {b} W i używasz ich {h} h dziennie. Ile kWh oszczędzasz w 30 dni?',
   'taller.ap.ahorro.dinero': 'Wymieniasz {n} żarówek {a} W na LED-y {b} W i używasz ich {h} h dziennie. Jeśli kWh kosztuje {precio}, ile oszczędzasz w 30 dni?',
+  // Biblioteca · Aprender (Salud)
+  'biblioteca.tab.aprender': 'Nauka',
+  'ia.op.biblioteca.tutor': 'Wskazówka tutora do zadania',
+  'ia.donde.biblioteca.aprender': 'Nauka · Ćwiczenia',
+  'biblioteca.ap.campo': 'Dziedzina',
+  'biblioteca.ap.pulso.contar': 'Liczysz {b} uderzeń w 15 sekund. Ile to uderzeń na minutę?',
+  'biblioteca.ap.pulso.max': 'Jakie jest szacowane tętno maksymalne w wieku {e} lat według wzoru 220 − wiek?',
+  'biblioteca.ap.pulso.zona': 'W wieku {e} lat (HRmax = 220 − wiek): ile uderzeń na minutę to {pct} % tętna maksymalnego?',
+  'biblioteca.ap.kcal.grasa': 'Ile kcal dostarcza {g} g tłuszczu? (1 g tłuszczu = 9 kcal)',
+  'biblioteca.ap.kcal.total': 'Danie ma {c} g węglowodanów, {p} g białka i {g} g tłuszczu. Ile kcal dostarcza? (4, 4 i 9 kcal na gram)',
+  'biblioteca.ap.imc.peso': 'Przy wzroście {t} m: jaka waga w kg daje BMI równe 25?',
+  'biblioteca.ap.imc.calc': 'Osoba waży {p} kg i ma {t} m wzrostu. Jakie ma BMI? (zaokrąglij do jednego miejsca po przecinku)',
+  'biblioteca.ap.rcp.ciclos': 'Ile uciśnięć wykonujesz w {c} cyklach po 30 uciśnięć i 2 oddechy?',
+  'biblioteca.ap.rcp.ritmo': 'Przy tempie {r} uciśnięć na minutę: ile wykonasz ich w {s} sekund?',
 }

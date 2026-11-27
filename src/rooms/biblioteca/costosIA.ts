@@ -74,7 +74,18 @@ const OP_ILUSTRAR: OperacionIA = {
   partes: [{ op: 'imagen' }],
 }
 
+/** La pista socrática en un ejercicio de la pestaña Aprender. */
+export const OP_TUTOR: OperacionIA = {
+  id: 'biblioteca.tutor',
+  clave: 'ia.op.biblioteca.tutor',
+  es: 'Pista del tutor en un ejercicio',
+  dondeClave: 'ia.donde.biblioteca.aprender',
+  dondeEs: 'Aprender · Práctica',
+  partes: [{ op: 'texto' }],
+}
+
 export const OPERACIONES_IA: OperacionIA[] = [
+  OP_TUTOR,
   OP_CHARLA,
   OP_CHARLA_NUEVA,
   OP_CLASIFICAR,

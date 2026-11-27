@@ -12366,4 +12366,18 @@ export const IT: Dict = {
   'taller.ap.solar.paneles': 'La tua casa consuma {e} kWh al giorno. Ogni pannello da {w} W riceve {h} ore di sole. Quanti pannelli ti servono come minimo?',
   'taller.ap.ahorro.kwh': 'Sostituisci {n} lampadine da {a} W con LED da {b} W e le usi {h} h al giorno. Quanti kWh risparmi in 30 giorni?',
   'taller.ap.ahorro.dinero': 'Sostituisci {n} lampadine da {a} W con LED da {b} W e le usi {h} h al giorno. Se un kWh costa {precio}, quanto risparmi in 30 giorni?',
+  // Biblioteca · Aprender (Salud)
+  'biblioteca.tab.aprender': 'Impara',
+  'ia.op.biblioteca.tutor': 'Indizio del tutor su un esercizio',
+  'ia.donde.biblioteca.aprender': 'Impara · Pratica',
+  'biblioteca.ap.campo': 'Campo',
+  'biblioteca.ap.pulso.contar': 'Conti {b} battiti in 15 secondi. Quanti battiti al minuto sono?',
+  'biblioteca.ap.pulso.max': 'Con la formula 220 − età, qual è la frequenza cardiaca massima stimata a {e} anni?',
+  'biblioteca.ap.pulso.zona': 'A {e} anni (FCmax = 220 − età), quanti battiti al minuto sono il {pct} % della frequenza massima?',
+  'biblioteca.ap.kcal.grasa': 'Quante kcal forniscono {g} g di grassi? (1 g di grassi = 9 kcal)',
+  'biblioteca.ap.kcal.total': 'Un piatto ha {c} g di carboidrati, {p} g di proteine e {g} g di grassi. Quante kcal fornisce? (4, 4 e 9 kcal per grammo)',
+  'biblioteca.ap.imc.peso': 'Con un’altezza di {t} m, quale peso in kg corrisponde a un IMC di 25?',
+  'biblioteca.ap.imc.calc': 'Una persona pesa {p} kg ed è alta {t} m. Qual è il suo IMC? (arrotonda a un decimale)',
+  'biblioteca.ap.rcp.ciclos': 'Quante compressioni fai in {c} cicli da 30 compressioni e 2 ventilazioni?',
+  'biblioteca.ap.rcp.ritmo': 'A un ritmo di {r} compressioni al minuto, quante ne fai in {s} secondi?',
 }

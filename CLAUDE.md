@@ -118,6 +118,9 @@ esencial» (`_shared/aprendizaje/tutorialAprender.ts`). Usan el mismo kit **Cóm
 (matemáticas) y **Arte** (pestaña Aprender: dibujo, color, fotografía e historia del arte).
 La Biblioteca suma la práctica de todos por pilar (`PRACTICA_POR_PILAR`/`PRACTICA_POR_TEMA`
 en `core/aprendizaje/progreso.ts`); Idiomas entra ahí con su propio vocabulario Leitner.
+Los pilares sin cuarto propio se aprenden en la pestaña **Aprender de la Biblioteca**
+(`rooms/biblioteca/AprenderTab.tsx`: `CAMPOS_APRENDER`, una ruta por campo en
+`rooms/biblioteca/aprender/<campo>/`, todas con ámbito `biblioteca`); hoy, Salud.
 
 **Infraestructura** (plantillas `tipo: 'infraestructura'`: se construyen directo en el
 mapa 3D, no ocupan un cuarto): Caminos (pistas, rieles, montañas rusas), Canchas (fútbol,

@@ -1492,4 +1492,9 @@ export const IT_TUT: Dict = {
   'tut.app-taller--esencial.1.titulo': 'La tua officina',
   'tut.app-taller--esencial.1.texto': 'Quattro unità di abilità pratiche per la casa: l’elettricità; misurare, tagliare e dipingere; acqua, legno e calcestruzzo; ed energia e reti. È tutto aperto: l’ordine è solo un suggerimento.',
   'tut.app-taller--esencial.4.texto': 'Prima la teoria con la sua formula e un esempio; poi un giro di 8 domande e calcoli di casa (litri di pittura, pezzi per tavola, pannelli solari…), che superi con 6 risposte giuste. «Vedi i passaggi» mostra la soluzione gratis, e «Chiedi un indizio» chiede un indizio al tutor (usa crediti).',
+  'tut.app-biblioteca--aprender.titulo': 'Imparare ed esercitarsi',
+  'tut.app-biblioteca--aprender.resumen': 'Percorsi con teoria ed esercizi per i campi che non hanno una stanza propria, a cominciare dalla Salute: il corpo umano, la nutrizione, e prevenzione e primo soccorso.',
+  'tut.app-biblioteca--aprender.1.titulo': 'Imparare in Biblioteca',
+  'tut.app-biblioteca--aprender.1.texto': 'In alto scegli il campo; per ora la Salute, con tre unità: il corpo umano, la nutrizione, e prevenzione e primo soccorso. È tutto aperto: l’ordine è solo un suggerimento.',
+  'tut.app-biblioteca--aprender.4.texto': 'Prima la teoria con un esempio risolto; poi un giro di 8 domande e calcoli (polso, calorie, IMC…), che superi con 6 risposte giuste. «Vedi i passaggi» mostra la soluzione gratis, e «Chiedi un indizio» chiede un indizio al tutor senza darti la risposta (usa crediti).',
 }

@@ -12258,4 +12258,18 @@ export const TR: Dict = {
   'taller.ap.solar.paneles': 'Evin günde {e} kWh harcıyor. Her {w} W’lık panel {h} saat güneş alıyor. En az kaç panele ihtiyacın var?',
   'taller.ap.ahorro.kwh': '{a} W’lık {n} ampulü {b} W’lık LED’lerle değiştiriyor ve günde {h} saat kullanıyorsun. 30 günde kaç kWh tasarruf edersin?',
   'taller.ap.ahorro.dinero': '{a} W’lık {n} ampulü {b} W’lık LED’lerle değiştiriyor ve günde {h} saat kullanıyorsun. kWh {precio} ise 30 günde ne kadar tasarruf edersin?',
+  // Biblioteca · Aprender (Salud)
+  'biblioteca.tab.aprender': 'Öğren',
+  'ia.op.biblioteca.tutor': 'Bir alıştırmada eğitmenden ipucu',
+  'ia.donde.biblioteca.aprender': 'Öğren · Pratik',
+  'biblioteca.ap.campo': 'Alan',
+  'biblioteca.ap.pulso.contar': '15 saniyede {b} atım sayıyorsun. Bu dakikada kaç atım eder?',
+  'biblioteca.ap.pulso.max': '220 − yaş formülüne göre {e} yaşında tahmini en yüksek kalp atım hızı kaçtır?',
+  'biblioteca.ap.pulso.zona': '{e} yaşında (MaksKAH = 220 − yaş), en yüksek kalp atım hızının %{pct}’i dakikada kaç atımdır?',
+  'biblioteca.ap.kcal.grasa': '{g} g yağ kaç kcal verir? (1 g yağ = 9 kcal)',
+  'biblioteca.ap.kcal.total': 'Bir yemekte {c} g karbonhidrat, {p} g protein ve {g} g yağ var. Kaç kcal verir? (gram başına 4, 4 ve 9 kcal)',
+  'biblioteca.ap.imc.peso': 'Boyu {t} m olan biri için hangi kilo (kg) 25 VKİ’ye karşılık gelir?',
+  'biblioteca.ap.imc.calc': 'Bir kişi {p} kg ve boyu {t} m. VKİ’si kaçtır? (bir ondalık basamağa yuvarla)',
+  'biblioteca.ap.rcp.ciclos': '30 bası ve 2 soluktan oluşan {c} döngüde kaç bası yaparsın?',
+  'biblioteca.ap.rcp.ritmo': 'Dakikada {r} bası hızıyla {s} saniyede kaç bası yaparsın?',
 }

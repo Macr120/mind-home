@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { lazy, Suspense, useState } from 'react'
 import { useT } from '../../core/i18n/useT'
 import { intencionApp, tabInicial } from '../../core/state/intencionApp'
 import { BarraEjemplo } from '../_shared/ejemplos/BarraEjemplo'
@@ -12,12 +12,16 @@ import { ResumenTab } from './ResumenTab'
 import { useEstudio, useAutoCierreEstudio } from './estudioStore'
 import type { AnclaTema } from './arbol'
 
-type Tab = 'charlas' | 'enciclopedia' | 'estudio' | 'resumen'
+// La pestaña Aprender (rutas de los campos sin cuarto propio) baja solo al abrirla.
+const AprenderTab = lazy(() => import('./AprenderTab').then((m) => ({ default: m.AprenderTab })))
+
+type Tab = 'charlas' | 'enciclopedia' | 'estudio' | 'aprender' | 'resumen'
 
 const TABS: ItemPestana<Tab>[] = [
   { id: 'charlas', icono: 'chat', labelEs: 'Charlas' },
   { id: 'enciclopedia', icono: 'cuarto-biblioteca', labelEs: 'Enciclopedia' },
   { id: 'estudio', icono: 'alarma', labelEs: 'Estudio' },
+  { id: 'aprender', icono: 'cuaderno', labelEs: 'Aprender' },
   { id: 'resumen', icono: 'progreso', labelEs: 'Resumen' },
 ]
 
@@ -42,6 +46,11 @@ export function BibliotecaApp() {
     if (dato.startsWith('entrada:')) return { entradaId: Number(dato.slice(8)) }
     return null
   })
+  // Qué campo o lección abre Aprender (`abrirApp('biblioteca', 'aprender', '<pilar|lección>')`).
+  const [aprender, setAprender] = useState(() => {
+    const i = intencionApp('biblioteca')
+    return { dato: i?.seccion === 'aprender' ? i.dato : undefined, vez: 0 }
+  })
   const estudioActivo = useEstudio((s) => s.activa)
 
   /** Abre una charla (o una nueva, prellenada y/o anclada a un tema del árbol). */
@@ -59,6 +68,13 @@ export function BibliotecaApp() {
     setFoco(f)
     setPlegado(false)
     setTab('enciclopedia')
+  }
+
+  /** Abre Aprender en ese campo o lección (la Enciclopedia y el Resumen enlazan aquí). */
+  const irAAprender = (dato: string) => {
+    setAprender((a) => ({ dato, vez: a.vez + 1 }))
+    setPlegado(false)
+    setTab('aprender')
   }
 
   return (
@@ -103,10 +119,16 @@ export function BibliotecaApp() {
               onAbrirCharla={(id) => abrirCharla(id)}
               foco={foco}
               onFocoUsado={() => setFoco(null)}
+              onAprender={irAAprender}
             />
           )}
           {tab === 'estudio' && <EstudioTab />}
-          {tab === 'resumen' && <ResumenTab />}
+          {tab === 'aprender' && (
+            <Suspense fallback={<div className="py-10 text-center text-xs text-white/40">…</div>}>
+              <AprenderTab key={aprender.vez} inicial={aprender.dato} />
+            </Suspense>
+          )}
+          {tab === 'resumen' && <ResumenTab onAprender={irAAprender} />}
 
           <BarraEjemplo paquete={ejemploBiblioteca} />
         </>

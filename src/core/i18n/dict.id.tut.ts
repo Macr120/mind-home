@@ -1493,4 +1493,9 @@ export const ID_TUT: Dict = {
   'tut.app-taller--esencial.1.titulo': 'Bengkelmu',
   'tut.app-taller--esencial.1.texto': 'Empat unit keterampilan praktis untuk rumah: listrik; mengukur, memotong, dan mengecat; air, kayu, dan beton; serta energi dan jaringan. Semuanya terbuka: urutannya hanya saran.',
   'tut.app-taller--esencial.4.texto': 'Pertama teori dengan rumus dan contoh; lalu satu putaran 8 soal dan hitungan rumah (liter cat, potongan per papan, panel surya…), lulus dengan 6 jawaban benar. “Lihat langkah” menampilkan penyelesaian secara gratis, dan “Minta petunjuk” meminta petunjuk dari tutor (memakai kredit).',
+  'tut.app-biblioteca--aprender.titulo': 'Belajar dan berlatih',
+  'tut.app-biblioteca--aprender.resumen': 'Jalur berisi teori dan latihan untuk bidang yang tidak punya ruangan sendiri, dimulai dari Kesehatan: tubuh manusia, gizi, serta pencegahan dan pertolongan pertama.',
+  'tut.app-biblioteca--aprender.1.titulo': 'Belajar di Perpustakaan',
+  'tut.app-biblioteca--aprender.1.texto': 'Di atas kamu memilih bidang; untuk sekarang Kesehatan, dengan tiga unit: tubuh manusia, gizi, serta pencegahan dan pertolongan pertama. Semuanya terbuka: urutannya hanya saran.',
+  'tut.app-biblioteca--aprender.4.texto': 'Pertama teori dengan contoh yang diselesaikan; lalu satu putaran 8 soal dan hitungan (denyut nadi, kalori, IMT…), lulus dengan 6 jawaban benar. “Lihat langkah” menampilkan penyelesaian secara gratis, dan “Minta petunjuk” meminta petunjuk dari tutor tanpa memberi jawabannya (memakai kredit).',
 }
