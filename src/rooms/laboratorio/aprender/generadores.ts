@@ -88,4 +88,80 @@ const energia: Generador = (rng, nivel) => {
   })
 }
 
-export const GEN_LABORATORIO: Record<string, Generador> = { densidad, velocidad, fuerza, energia }
+/** Compuestos con su masa molar (g/mol); la fórmula no se traduce. */
+const COMPUESTOS: [string, number][] = [
+  ['H₂O', 18],
+  ['CO₂', 44],
+  ['NaCl', 58.5],
+  ['O₂', 32],
+  ['CH₄', 16],
+  ['NH₃', 17],
+  ['C₆H₁₂O₆', 180],
+]
+
+/** n = m / M; en el nivel 3 se despeja la masa. */
+const moles: Generador = (rng, nivel) => {
+  const [f, M] = rng.elegir(COMPUESTOS)
+  const n = nivel === 1 ? rng.entero(1, 5) : redondo(rng.entero(1, 20) / 4, 2)
+  const m = redondo(n * M, 2)
+  if (nivel === 3) {
+    return num(m, 'g', {
+      pregunta: tx('moles.m', '¿Cuántos gramos pesan {n} mol de {f}? (masa molar {M} g/mol)', { n, f, M }),
+      pasos: [{ tex: 'm = n · M' }, { tex: `m = ${n} · ${M} = ${m} g` }],
+    })
+  }
+  return num(n, 'mol', {
+    pregunta: tx('moles.n', '¿Cuántos moles hay en {m} g de {f}? (masa molar {M} g/mol)', { m, f, M }),
+    pasos: [{ tex: 'n = m / M' }, { tex: `n = ${m} / ${M} = ${n} mol` }],
+  })
+}
+
+/** Cada unidad de pH es un factor 10: veces más ácida = 10^(diferencia). */
+const ph: Generador = (rng, nivel) => {
+  const dif = nivel
+  const a = rng.entero(1, 13 - dif)
+  const b = a + dif
+  const veces = 10 ** dif
+  return num(veces, '×', {
+    pregunta: tx('ph.veces', '¿Cuántas veces más ácida es una solución de pH {a} que una de pH {b}?', { a, b }),
+    pasos: [{ tex: `${b} − ${a} = ${dif}` }, { tex: `10^${dif} = ${veces}` }],
+  })
+}
+
+/** Calor para el agua: Q = m · c · ΔT con c = 4.18 J/(g·°C); en el nivel 3 se despeja ΔT. */
+const calor: Generador = (rng, nivel) => {
+  const m = rng.entero(1, nivel === 1 ? 10 : 50) * 10
+  const dt = rng.entero(2, nivel === 1 ? 20 : 60)
+  const q = redondo(m * 4.18 * dt)
+  if (nivel === 3) {
+    return num(dt, '°C', {
+      pregunta: tx('calor.dt', 'Le das {q} J a {m} g de agua. ¿Cuántos grados sube su temperatura? (c = 4.18 J/g·°C)', { q, m }),
+      pasos: [{ tex: 'ΔT = Q / (m · c)' }, { tex: `ΔT = ${q} / (${m} · 4.18) = ${dt} °C` }],
+    })
+  }
+  return num(q, 'J', {
+    pregunta: tx('calor.q', '¿Cuántos julios hacen falta para calentar {m} g de agua {dt} °C? (c = 4.18 J/g·°C)', { m, dt }),
+    pasos: [{ tex: 'Q = m · c · ΔT' }, { tex: `Q = ${m} · 4.18 · ${dt} = ${q} J` }],
+  })
+}
+
+/** v = f · λ: la longitud de un sonido en el aire (340 m/s) o la velocidad de una onda. */
+const ondas: Generador = (rng, nivel) => {
+  if (nivel === 1) {
+    const f = rng.elegir([85, 100, 170, 200, 340, 500, 680, 1000])
+    const l = redondo(340 / f, 2)
+    return num(l, 'm', {
+      pregunta: tx('ondas.lambda', 'Un sonido de {f} Hz viaja por el aire a 340 m/s. ¿Cuál es su longitud de onda en metros?', { f }),
+      pasos: [{ tex: 'λ = v / f' }, { tex: `λ = 340 / ${f} = ${l} m` }],
+    })
+  }
+  const l = nivel === 2 ? rng.entero(1, 20) : redondo(rng.entero(1, 50) / 10, 1)
+  const f = rng.entero(2, nivel === 2 ? 30 : 400)
+  const v = redondo(l * f)
+  return num(v, 'm/s', {
+    pregunta: tx('ondas.v', 'Una onda mide {l} m de longitud y tiene una frecuencia de {f} Hz. ¿A qué velocidad viaja, en m/s?', { l, f }),
+    pasos: [{ tex: 'v = f · λ' }, { tex: `v = ${f} · ${l} = ${v} m/s` }],
+  })
+}
+
+export const GEN_LABORATORIO: Record<string, Generador> = { densidad, velocidad, fuerza, energia, moles, ph, calor, ondas }

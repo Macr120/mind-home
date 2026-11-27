@@ -1,0 +1,42 @@
+import { abrirApp } from '../../../core/abrirApp'
+import { esperarTut } from '../../../core/tutorial/dom'
+import type { CuerpoTutorial, TextoTut } from '../../../core/tutorial/tipos'
+
+const T = (clave: string, es: string): TextoTut => ({ clave, es })
+
+/**
+ * «Lo esencial» de los cuartos que son solo la pestaña Aprender (Laboratorio,
+ * Museo, Taller): qué se aprende ahí, el avance, las unidades con su guía y una
+ * lección por dentro. El primer y el último paso son del cuarto; los del
+ * medio dicen lo mismo en todos y reutilizan los textos de Cómputo y Arte.
+ */
+export function cuerpoAprender(plantillaId: string, intro: [TextoTut, TextoTut], leccion: [TextoTut, TextoTut]): CuerpoTutorial {
+  return {
+    preparar: () => {
+      abrirApp(plantillaId)
+    },
+    pasos: [
+      { titulo: intro[0], texto: intro[1] },
+      {
+        sel: 'aprender.ruta.avance',
+        titulo: T('tut.app-computo--aprender.2.titulo', 'Tu avance'),
+        texto: T(
+          'tut.app-computo--aprender.2.texto',
+          '«Continuar» abre la siguiente lección sin aprobar. Lo que apruebas vuelve después en el «Repaso de hoy», cada vez más espaciado, para que no se olvide.',
+        ),
+        alEntrar: async () => {
+          await esperarTut('aprender.ruta.avance', 4000)
+        },
+      },
+      {
+        sel: 'aprender.ruta.unidad',
+        titulo: T('tut.app-arte--aprender.3.titulo', 'Unidades y guías'),
+        texto: T(
+          'tut.app-arte--aprender.3.texto',
+          'Cada unidad se despliega con sus lecciones y su guía: de qué va, los errores más comunes y cómo estudiarla.',
+        ),
+      },
+      { titulo: leccion[0], texto: leccion[1] },
+    ],
+  }
+}

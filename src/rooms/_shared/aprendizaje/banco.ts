@@ -112,8 +112,25 @@ export function crearRondas(ruta: Ruta, generadores: Record<string, Generador>) 
 
   function ejercicio(l: LeccionRuta, gen: string, rng: Rng, nivel: Nivel, c: ContenidoLeccion | undefined, usadas: Set<string>): Ejercicio {
     if (gen === GEN_FECHAS && c?.fechas) {
-      const e = deFechas(c.fechas, rng, nivel)
-      if (e) return e
+      // Con pocos hechos se repiten tríos: se busca uno no salido en la ronda,
+      // y mejor si su respuesta tampoco ha salido.
+      let mejor: Ejercicio | null = null
+      for (let i = 0; i < 12; i++) {
+        const e = deFechas(c.fechas, rng, nivel)
+        if (!e) break
+        const clave = `${l.id}:f:${[...(e.opciones ?? [])].sort().join('|')}`
+        if (usadas.has(clave)) continue
+        mejor ??= e
+        if (!usadas.has(`${l.id}:r:${e.respuestaTex}`)) {
+          mejor = e
+          break
+        }
+      }
+      if (mejor) {
+        usadas.add(`${l.id}:f:${[...(mejor.opciones ?? [])].sort().join('|')}`)
+        usadas.add(`${l.id}:r:${mejor.respuestaTex}`)
+        return mejor
+      }
     }
     if (gen === GEN_BANCO || gen === GEN_FECHAS) {
       const banco = c?.preguntas ?? []
@@ -122,7 +139,11 @@ export function crearRondas(ruta: Ruta, generadores: Record<string, Generador>) 
       usadas.add(`${l.id}:${q.p}`)
       return deBanco(q, rng)
     }
-    return generadores[gen](rng, nivel)
+    // Los generadores con rangos chicos repiten a veces los mismos números: se pide otro.
+    let e = generadores[gen](rng, nivel)
+    for (let i = 0; i < 8 && usadas.has(`${l.id}:g:${JSON.stringify(e.pregunta)}`); i++) e = generadores[gen](rng, nivel)
+    usadas.add(`${l.id}:g:${JSON.stringify(e.pregunta)}`)
+    return e
   }
 
   return {

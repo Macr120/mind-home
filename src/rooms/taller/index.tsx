@@ -1,6 +1,7 @@
 import { lazy } from 'react'
 import type { Plantilla } from '../../core/appContrato'
 import { COLOR_FABRICA, OPERACIONES_IA } from './costosIA'
+import { esencialTaller } from './tutorial.meta'
 
 // La app 2D (con su ruta y su contenido) se descarga al entrar al cuarto.
 const TallerApp = lazy(() => import('./TallerApp').then((m) => ({ default: m.TallerApp })))
@@ -18,6 +19,7 @@ const taller: Plantilla = {
   categoria: 'mente',
   color: COLOR_FABRICA,
   App: TallerApp,
+  esencial: esencialTaller,
   operacionesIA: OPERACIONES_IA,
   comandos: [
     {
