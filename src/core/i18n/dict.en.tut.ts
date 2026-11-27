@@ -1347,8 +1347,6 @@ export const EN_TUT: Dict = {
   'tut.app-taller--esencial.4.texto': 'First the theory with its formula and an example; then a round of 8 questions and home calculations (litres of paint, pieces per board, solar panels…), and 6 correct answers pass it. «Show steps» reveals the solution for free, and «Ask for a hint» asks the tutor for a hint (uses credits).',
   'tut.app-biblioteca--aprender.titulo': 'Learn and practice',
   'tut.app-biblioteca--aprender.1.titulo': 'Learning in the Library',
-  'tut.app-biblioteca--aprender.resumen2': 'Paths with theory and exercises for the fields that have no room of their own, such as Health and Psychology: units with their guide and rounds that mark themselves.',
-  'tut.app-biblioteca--aprender.1.texto2': 'Pick the field at the top, such as Health or Psychology; each has its own path in units, with a guide. Everything is open: the order is a suggestion.',
   'tut.app-biblioteca--aprender.4.texto2': 'First the theory with a worked example; then a round of 8 questions and calculations (such as pulse or spaced repetition), and 6 correct answers pass it. «Show steps» reveals the solution for free, and «Ask for a hint» asks the tutor for a hint without giving you the answer (uses credits).',
   'tut.app-idiomas--aprender.titulo': 'Learn language and literature',
   'tut.app-idiomas--aprender.resumen': 'A language and literature path with three units (Words and sentences, Literature, and Communication and argument), with short theory and self-marking questions.',
@@ -1360,4 +1358,6 @@ export const EN_TUT: Dict = {
   'tut.app-ideas--aprender.1.titulo': 'Philosophy',
   'tut.app-ideas--aprender.1.texto': 'The Philosophy tab is a path for learning to think: the big questions, logic and knowledge, and ethics. Everything is unlocked: the order is just a suggestion.',
   'tut.app-ideas--aprender.4.texto': 'First the theory with a worked example; then a round of 8 questions, and 6 correct answers is a pass. “Get a hint” asks the tutor for a clue without giving you the answer (uses credits).',
+  'tut.app-biblioteca--aprender.resumen3': 'The 12 fields of knowledge in one place: each with its own path of theory and exercises, units with their guide and rounds that mark themselves.',
+  'tut.app-biblioteca--aprender.1.texto3': 'When you come in, you see the 12 fields with your progress; tap one to open its path in units, with its guide. Everything is open: the order is a suggestion, and what you practice in other rooms counts here too.',
 }

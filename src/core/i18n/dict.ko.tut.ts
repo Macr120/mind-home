@@ -1219,8 +1219,6 @@ export const KO_TUT: Dict = {
   'tut.app-taller--esencial.4.texto': '먼저 공식과 예제가 있는 이론을 보고, 이어서 문제와 집안 계산(페인트 리터 수, 판재 한 장에서 나오는 조각 수, 태양광 패널…) 8개를 풉니다. 6개를 맞히면 통과입니다. ‘풀이 단계 보기’는 풀이를 무료로 보여 주고, ‘힌트 요청’은 튜터에게 힌트를 받습니다(크레딧 사용).',
   'tut.app-biblioteca--aprender.titulo': '배우고 연습하기',
   'tut.app-biblioteca--aprender.1.titulo': '도서관에서 배우기',
-  'tut.app-biblioteca--aprender.resumen2': '건강과 심리학처럼 자기 방이 없는 분야를 위한 이론과 연습 문제 과정. 단원마다 가이드가 있고 자동으로 채점되는 라운드가 있습니다.',
-  'tut.app-biblioteca--aprender.1.texto2': '위에서 건강이나 심리학 같은 분야를 고릅니다. 분야마다 가이드가 있는 단원별 과정이 있습니다. 모두 열려 있고, 순서는 추천일 뿐입니다.',
   'tut.app-biblioteca--aprender.4.texto2': '먼저 풀이 예제가 있는 이론을 보고, 이어서 문제와 계산(맥박이나 간격 반복 등) 8개를 풉니다. 6개를 맞히면 통과입니다. ‘풀이 단계 보기’는 풀이를 무료로 보여 주고, ‘힌트 요청’은 답을 알려 주지 않고 튜터에게 힌트를 받습니다(크레딧 사용).',
   'tut.app-idiomas--aprender.titulo': '언어와 문학 배우기',
   'tut.app-idiomas--aprender.resumen': '언어와 문학 학습 경로입니다. ‘단어와 문장’, ‘문학’, ‘의사소통과 논증’ 세 단원으로 되어 있으며, 짧은 이론과 자동으로 채점되는 문제로 배웁니다.',
@@ -1232,4 +1230,6 @@ export const KO_TUT: Dict = {
   'tut.app-ideas--aprender.1.titulo': '철학',
   'tut.app-ideas--aprender.1.texto': '‘철학’ 탭은 생각하는 법을 배우는 경로입니다. 큰 물음들, 논리와 지식, 그리고 윤리를 다룹니다. 모든 내용이 열려 있으며 순서는 권장 사항일 뿐입니다.',
   'tut.app-ideas--aprender.4.texto': '먼저 풀이 예시가 있는 이론을 보고, 이어서 8문제 한 판을 풉니다. 6문제를 맞히면 통과입니다. ‘힌트 요청’을 누르면 튜터가 답을 알려 주지 않고 힌트를 줍니다(크레딧 사용).',
+  'tut.app-biblioteca--aprender.resumen3': '지식의 12개 분야를 한곳에. 분야마다 이론과 연습 문제 과정이 있고, 단원별 가이드와 자동으로 채점되는 라운드가 있습니다.',
+  'tut.app-biblioteca--aprender.1.texto3': '들어가면 12개 분야와 진행 상황이 보입니다. 하나를 누르면 가이드가 있는 단원별 과정이 열립니다. 모두 열려 있고, 순서는 추천일 뿐이며 다른 방에서 연습한 내용도 여기에 반영됩니다.',
 }

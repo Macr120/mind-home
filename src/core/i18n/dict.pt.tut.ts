@@ -1492,8 +1492,6 @@ export const PT_TUT: Dict = {
   'tut.app-taller--esencial.4.texto': 'Primeiro a teoria com sua fórmula e um exemplo; depois uma rodada de 8 perguntas e cálculos da casa (litros de tinta, peças por tábua, painéis solares…), que você passa com 6 acertos. «Ver passos» mostra a solução de graça, e «Pedir uma dica» pede uma dica ao tutor (usa créditos).',
   'tut.app-biblioteca--aprender.titulo': 'Aprender e praticar',
   'tut.app-biblioteca--aprender.1.titulo': 'Aprender na Biblioteca',
-  'tut.app-biblioteca--aprender.resumen2': 'Trilhas com teoria e exercícios para os campos que não têm um cômodo próprio, como Saúde e Psicologia: unidades com seu guia e rodadas que se corrigem sozinhas.',
-  'tut.app-biblioteca--aprender.1.texto2': 'No alto você escolhe o campo, como Saúde ou Psicologia; cada um tem sua trilha por unidades, com seu guia. Tudo está aberto: a ordem é só uma sugestão.',
   'tut.app-biblioteca--aprender.4.texto2': 'Primeiro a teoria com um exemplo resolvido; depois uma rodada de 8 perguntas e cálculos (como o pulso ou a revisão espaçada), que você passa com 6 acertos. «Ver passos» mostra a solução de graça, e «Pedir uma dica» pede uma dica ao tutor sem dar a resposta (usa créditos).',
   'tut.app-idiomas--aprender.titulo': 'Aprender língua e literatura',
   'tut.app-idiomas--aprender.resumen': 'Uma trilha de língua e literatura com três unidades — As palavras e a oração, Literatura, e Comunicação e argumentação — com teoria curta e perguntas que se corrigem sozinhas.',
@@ -1505,4 +1503,6 @@ export const PT_TUT: Dict = {
   'tut.app-ideas--aprender.1.titulo': 'Filosofia',
   'tut.app-ideas--aprender.1.texto': 'A aba Filosofia é uma trilha para aprender a pensar: as grandes perguntas, a lógica e o conhecimento, e a ética. Tudo está liberado: a ordem é só uma sugestão.',
   'tut.app-ideas--aprender.4.texto': 'Primeiro a teoria com um exemplo resolvido; depois uma rodada de 8 perguntas, e com 6 acertos você passa. “Pedir dica” pede ao tutor uma dica sem entregar a resposta (usa créditos).',
+  'tut.app-biblioteca--aprender.resumen3': 'Os 12 campos do conhecimento em um só lugar: cada um com sua trilha de teoria e exercícios, unidades com seu guia e rodadas que se corrigem sozinhas.',
+  'tut.app-biblioteca--aprender.1.texto3': 'Ao entrar, você vê os 12 campos com seu progresso; toque em um para abrir sua trilha por unidades, com seu guia. Tudo está aberto: a ordem é só uma sugestão, e o que você pratica em outros cômodos também conta aqui.',
 }

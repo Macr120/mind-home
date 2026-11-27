@@ -1495,8 +1495,6 @@ export const ID_TUT: Dict = {
   'tut.app-taller--esencial.4.texto': 'Pertama teori dengan rumus dan contoh; lalu satu putaran 8 soal dan hitungan rumah (liter cat, potongan per papan, panel surya…), lulus dengan 6 jawaban benar. “Lihat langkah” menampilkan penyelesaian secara gratis, dan “Minta petunjuk” meminta petunjuk dari tutor (memakai kredit).',
   'tut.app-biblioteca--aprender.titulo': 'Belajar dan berlatih',
   'tut.app-biblioteca--aprender.1.titulo': 'Belajar di Perpustakaan',
-  'tut.app-biblioteca--aprender.resumen2': 'Jalur berisi teori dan latihan untuk bidang yang tidak punya ruangan sendiri, seperti Kesehatan dan Psikologi: unit dengan panduannya dan putaran yang dinilai otomatis.',
-  'tut.app-biblioteca--aprender.1.texto2': 'Di atas kamu memilih bidang, seperti Kesehatan atau Psikologi; masing-masing punya jalur per unit dengan panduannya. Semuanya terbuka: urutannya hanya saran.',
   'tut.app-biblioteca--aprender.4.texto2': 'Pertama teori dengan contoh yang diselesaikan; lalu satu putaran 8 soal dan hitungan (seperti denyut nadi atau pengulangan berjarak), lulus dengan 6 jawaban benar. “Lihat langkah” menampilkan penyelesaian secara gratis, dan “Minta petunjuk” meminta petunjuk dari tutor tanpa memberi jawabannya (memakai kredit).',
   'tut.app-idiomas--aprender.titulo': 'Belajar bahasa dan sastra',
   'tut.app-idiomas--aprender.resumen': 'Jalur bahasa dan sastra dengan tiga unit —Kata dan kalimat, Sastra, serta Komunikasi dan argumentasi— berisi teori singkat dan soal yang dinilai otomatis.',
@@ -1508,4 +1506,6 @@ export const ID_TUT: Dict = {
   'tut.app-ideas--aprender.1.titulo': 'Filsafat',
   'tut.app-ideas--aprender.1.texto': 'Tab Filsafat adalah jalur untuk belajar berpikir: pertanyaan-pertanyaan besar, logika dan pengetahuan, serta etika. Semuanya terbuka: urutannya hanya saran.',
   'tut.app-ideas--aprender.4.texto': 'Pertama teori dengan contoh yang sudah dikerjakan; lalu satu ronde berisi 8 soal, dan kamu lulus dengan 6 jawaban benar. «Minta petunjuk» meminta tutor memberi petunjuk tanpa memberitahukan jawabannya (memakai kredit).',
+  'tut.app-biblioteca--aprender.resumen3': '12 bidang ilmu di satu tempat: masing-masing dengan jalur teori dan latihannya, unit dengan panduannya, dan putaran yang dinilai otomatis.',
+  'tut.app-biblioteca--aprender.1.texto3': 'Saat masuk, kamu melihat 12 bidang beserta kemajuanmu; ketuk salah satunya untuk membuka jalurnya per unit, dengan panduannya. Semuanya terbuka: urutannya hanya saran, dan latihanmu di ruangan lain juga dihitung di sini.',
 }

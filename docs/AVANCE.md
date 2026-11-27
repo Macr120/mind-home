@@ -70,10 +70,11 @@ por unidades, rondas de 8 con banco, fechas y generadores numéricos, Leitner, g
 con créditos), en los 16 idiomas. Rutas: Cómputo (matemáticas), Laboratorio (ciencias
 naturales), Museo (historia), Taller (oficios), Arte (dibujo, color, fotografía, historia
 del arte), Idiomas (pestaña Lengua: gramática, literatura y argumentación) e Ideas (pestaña
-Filosofía). La Biblioteca muestra la práctica por pilar; Idiomas suma su vocabulario. Los
-pilares sin cuarto propio se aprenden en la pestaña **Aprender de la Biblioteca** (selector de
-campo, ámbito `biblioteca`): ya están **Salud** y **Psicología**
-(`rooms/biblioteca/aprender/<campo>/`); faltan Ciencias de la Tierra y sociales.
+Filosofía). La Biblioteca muestra la práctica por pilar; Idiomas suma su vocabulario. Los **12
+pilares viven en la pestaña Aprender de la Biblioteca** (cuadrícula de pilares; las rutas de los
+cuartos se montan ahí con su mismo progreso). Propias de la Biblioteca: **Salud**, **Psicología**,
+**Ciencias de la Tierra** y **Ciencias sociales**
+(`rooms/biblioteca/aprender/<campo>/`); con eso los 12 pilares tienen ruta práctica.
 
 De infraestructura (se construyen en el mapa, `tipo: 'infraestructura'`): Caminos, Canchas,
 Huerto, Granja y Paintball.

@@ -1003,8 +1003,6 @@ export const ZH_TUT: Dict = {
   'tut.app-taller--esencial.4.texto': '先看带公式和例子的理论；然后做一轮 8 道题目和家庭计算（几升油漆、一块木板能切几块、光伏板……），答对 6 道就通过。“查看步骤”可免费显示解法，“请求提示”会让导师给你提示（消耗积分）。',
   'tut.app-biblioteca--aprender.titulo': '学习与练习',
   'tut.app-biblioteca--aprender.1.titulo': '在图书馆学习',
-  'tut.app-biblioteca--aprender.resumen2': '为没有专属房间的领域（如健康和心理学）准备的理论和练习课程：每个单元都有指南，练习会自动批改。',
-  'tut.app-biblioteca--aprender.1.texto2': '在上方选择领域，比如健康或心理学；每个领域都有按单元组织、带指南的课程。全部开放：顺序只是建议。',
   'tut.app-biblioteca--aprender.4.texto2': '先看带讲解例题的理论；然后做一轮 8 道题目和计算（如脉搏或间隔重复），答对 6 道就通过。“查看步骤”可免费显示解法，“请求提示”会让导师给你提示而不直接给出答案（消耗积分）。',
   'tut.app-idiomas--aprender.titulo': '学习语言与文学',
   'tut.app-idiomas--aprender.resumen': '一条语言与文学学习路线，共三个单元——词语与句子、文学、表达与论证——配有简短的理论和自动批改的题目。',
@@ -1016,4 +1014,6 @@ export const ZH_TUT: Dict = {
   'tut.app-ideas--aprender.1.titulo': '哲学',
   'tut.app-ideas--aprender.1.texto': '“哲学”标签页是一条学习思考的路线：重大问题、逻辑与知识，以及伦理。所有内容都已开放：顺序只是建议。',
   'tut.app-ideas--aprender.4.texto': '先看理论和一道例题；然后做一轮 8 道题，答对 6 道就算通过。“求提示”会请导师给你一个提示，但不会直接告诉你答案（消耗积分）。',
+  'tut.app-biblioteca--aprender.resumen3': '12 个知识领域汇集一处：每个领域都有理论和练习课程，每个单元都有指南，练习会自动批改。',
+  'tut.app-biblioteca--aprender.1.texto3': '进入后可以看到 12 个领域和你的进度；点一个即可打开按单元组织、带指南的课程。全部开放：顺序只是建议，你在其他房间的练习也会计入这里。',
 }

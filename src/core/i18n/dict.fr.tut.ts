@@ -1494,8 +1494,6 @@ export const FR_TUT: Dict = {
   'tut.app-taller--esencial.4.texto': 'D’abord la théorie avec sa formule et un exemple ; puis une série de 8 questions et calculs de la maison (litres de peinture, pièces par planche, panneaux solaires…), réussie avec 6 bonnes réponses. « Voir les étapes » montre la solution gratuitement, et « Demander un indice » demande un indice au tuteur (utilise des crédits).',
   'tut.app-biblioteca--aprender.titulo': 'Apprendre et s’entraîner',
   'tut.app-biblioteca--aprender.1.titulo': 'Apprendre à la Bibliothèque',
-  'tut.app-biblioteca--aprender.resumen2': 'Des parcours avec théorie et exercices pour les domaines qui n’ont pas de pièce à eux, comme la Santé et la Psychologie : des unités avec leur guide et des séries corrigées automatiquement.',
-  'tut.app-biblioteca--aprender.1.texto2': 'En haut, tu choisis le domaine, comme la Santé ou la Psychologie ; chacun a son parcours en unités, avec son guide. Tout est ouvert : l’ordre n’est qu’une suggestion.',
   'tut.app-biblioteca--aprender.4.texto2': 'D’abord la théorie avec un exemple résolu ; puis une série de 8 questions et calculs (comme le pouls ou la répétition espacée), réussie avec 6 bonnes réponses. « Voir les étapes » montre la solution gratuitement, et « Demander un indice » demande un indice au tuteur sans te donner la réponse (utilise des crédits).',
   'tut.app-idiomas--aprender.titulo': 'Apprendre la langue et la littérature',
   'tut.app-idiomas--aprender.resumen': 'Un parcours de langue et de littérature en trois unités (Les mots et la phrase, Littérature, et Communication et argumentation), avec une théorie courte et des questions corrigées automatiquement.',
@@ -1507,4 +1505,6 @@ export const FR_TUT: Dict = {
   'tut.app-ideas--aprender.1.titulo': 'Philosophie',
   'tut.app-ideas--aprender.1.texto': 'L\'onglet Philosophie est un parcours pour apprendre à penser : les grandes questions, la logique et la connaissance, et l\'éthique. Tout est ouvert : l\'ordre n\'est qu\'une suggestion.',
   'tut.app-ideas--aprender.4.texto': 'D\'abord la théorie avec un exemple résolu ; puis une série de 8 questions, et avec 6 bonnes réponses, c\'est réussi. « Demander un indice » demande au tuteur un indice sans te donner la réponse (utilise des crédits).',
+  'tut.app-biblioteca--aprender.resumen3': 'Les 12 domaines du savoir réunis en un seul endroit : chacun avec son parcours de théorie et d’exercices, des unités avec leur guide et des séries corrigées automatiquement.',
+  'tut.app-biblioteca--aprender.1.texto3': 'En entrant, tu vois les 12 domaines avec ta progression ; touche-en un pour ouvrir son parcours en unités, avec son guide. Tout est ouvert : l’ordre n’est qu’une suggestion, et ce que tu pratiques dans les autres pièces compte aussi ici.',
 }

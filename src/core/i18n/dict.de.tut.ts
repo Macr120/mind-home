@@ -1495,8 +1495,6 @@ export const DE_TUT: Dict = {
   'tut.app-taller--esencial.4.texto': 'Zuerst die Theorie mit Formel und Beispiel; dann eine Runde mit 8 Fragen und Rechnungen fürs Haus (Liter Farbe, Teile pro Brett, Solarmodule…), und 6 richtige Antworten reichen zum Bestehen. „Schritte zeigen“ zeigt die Lösung kostenlos, und „Um einen Tipp bitten“ holt dir einen Tipp vom Tutor (kostet Credits).',
   'tut.app-biblioteca--aprender.titulo': 'Lernen und üben',
   'tut.app-biblioteca--aprender.1.titulo': 'Lernen in der Bibliothek',
-  'tut.app-biblioteca--aprender.resumen2': 'Lernpfade mit Theorie und Übungen für die Fachgebiete ohne eigenen Raum, etwa Gesundheit und Psychologie: Einheiten mit Leitfaden und Runden, die sich selbst korrigieren.',
-  'tut.app-biblioteca--aprender.1.texto2': 'Oben wählst du das Fachgebiet, etwa Gesundheit oder Psychologie; jedes hat seinen Lernpfad in Einheiten, mit Leitfaden. Alles ist offen: Die Reihenfolge ist nur ein Vorschlag.',
   'tut.app-biblioteca--aprender.4.texto2': 'Zuerst die Theorie mit einem gelösten Beispiel; dann eine Runde mit 8 Fragen und Rechnungen (etwa Puls oder verteiltes Wiederholen), und 6 richtige Antworten reichen zum Bestehen. „Schritte zeigen“ zeigt die Lösung kostenlos, und „Um einen Tipp bitten“ holt dir einen Tipp vom Tutor, ohne die Antwort zu verraten (kostet Credits).',
   'tut.app-idiomas--aprender.titulo': 'Sprache und Literatur lernen',
   'tut.app-idiomas--aprender.resumen': 'Ein Lernpfad zu Sprache und Literatur in drei Einheiten – Wörter und Sätze, Literatur sowie Kommunikation und Argumentation – mit kurzer Theorie und Fragen, die sich selbst korrigieren.',
@@ -1508,4 +1506,6 @@ export const DE_TUT: Dict = {
   'tut.app-ideas--aprender.1.titulo': 'Philosophie',
   'tut.app-ideas--aprender.1.texto': 'Der Tab Philosophie ist ein Pfad, um denken zu lernen: die großen Fragen, Logik und Erkenntnis sowie Ethik. Alles ist freigeschaltet: Die Reihenfolge ist nur ein Vorschlag.',
   'tut.app-ideas--aprender.4.texto': 'Zuerst die Theorie mit einem gelösten Beispiel; dann eine Runde mit 8 Fragen – mit 6 richtigen Antworten hast du bestanden. „Tipp anfordern“ bittet den Tutor um einen Hinweis, ohne dir die Lösung zu verraten (kostet Credits).',
+  'tut.app-biblioteca--aprender.resumen3': 'Die 12 Wissensgebiete an einem Ort: jedes mit seinem Lernpfad aus Theorie und Übungen, Einheiten mit Leitfaden und Runden, die sich selbst korrigieren.',
+  'tut.app-biblioteca--aprender.1.texto3': 'Beim Öffnen siehst du die 12 Fachgebiete mit deinem Fortschritt; tippe auf eines, um seinen Lernpfad in Einheiten mit Leitfaden zu öffnen. Alles ist offen: Die Reihenfolge ist nur ein Vorschlag, und was du in anderen Räumen übst, zählt auch hier.',
 }

@@ -1493,8 +1493,6 @@ export const PL_TUT: Dict = {
   'tut.app-taller--esencial.4.texto': 'Najpierw teoria ze wzorem i przykładem; potem runda 8 pytań i domowych obliczeń (litry farby, kawałki z deski, panele słoneczne…), którą zaliczasz 6 dobrymi odpowiedziami. „Pokaż kroki” pokazuje rozwiązanie za darmo, a „Poproś o wskazówkę” prosi tutora o wskazówkę (zużywa kredyty).',
   'tut.app-biblioteca--aprender.titulo': 'Ucz się i ćwicz',
   'tut.app-biblioteca--aprender.1.titulo': 'Nauka w Bibliotece',
-  'tut.app-biblioteca--aprender.resumen2': 'Ścieżki z teorią i ćwiczeniami dla dziedzin, które nie mają własnego pokoju, takich jak Zdrowie i Psychologia: jednostki z przewodnikiem i rundy, które same się sprawdzają.',
-  'tut.app-biblioteca--aprender.1.texto2': 'Na górze wybierasz dziedzinę, np. Zdrowie lub Psychologię; każda ma własną ścieżkę w jednostkach, z przewodnikiem. Wszystko jest otwarte: kolejność to tylko sugestia.',
   'tut.app-biblioteca--aprender.4.texto2': 'Najpierw teoria z rozwiązanym przykładem; potem runda 8 pytań i obliczeń (np. tętno lub powtórki rozłożone w czasie), którą zaliczasz 6 dobrymi odpowiedziami. „Pokaż kroki” pokazuje rozwiązanie za darmo, a „Poproś o wskazówkę” prosi tutora o wskazówkę bez podawania odpowiedzi (zużywa kredyty).',
   'tut.app-idiomas--aprender.titulo': 'Nauka języka i literatury',
   'tut.app-idiomas--aprender.resumen': 'Ścieżka języka i literatury w trzech działach — Wyrazy i zdanie, Literatura oraz Komunikacja i argumentacja — z krótką teorią i pytaniami, które sprawdzają się same.',
@@ -1506,4 +1504,6 @@ export const PL_TUT: Dict = {
   'tut.app-ideas--aprender.1.titulo': 'Filozofia',
   'tut.app-ideas--aprender.1.texto': 'Karta Filozofia to ścieżka, która uczy myśleć: wielkie pytania, logika i poznanie oraz etyka. Wszystko jest otwarte: kolejność to tylko sugestia.',
   'tut.app-ideas--aprender.4.texto': 'Najpierw teoria z rozwiązanym przykładem, potem runda 8 pytań — 6 poprawnych odpowiedzi wystarczy, by zaliczyć. „Poproś o wskazówkę” prosi tutora o podpowiedź, która nie zdradza odpowiedzi (zużywa kredyty).',
+  'tut.app-biblioteca--aprender.resumen3': '12 dziedzin wiedzy w jednym miejscu: każda z własną ścieżką teorii i ćwiczeń, jednostkami z przewodnikiem i rundami, które same się sprawdzają.',
+  'tut.app-biblioteca--aprender.1.texto3': 'Po wejściu widzisz 12 dziedzin ze swoimi postępami; dotknij jednej, aby otworzyć jej ścieżkę w jednostkach, z przewodnikiem. Wszystko jest otwarte: kolejność to tylko sugestia, a to, co ćwiczysz w innych pokojach, liczy się także tutaj.',
 }

@@ -1,89 +1,137 @@
-import { useState, type ComponentType } from 'react'
+import { lazy, Suspense, useState, type ComponentType, type LazyExoticComponent } from 'react'
+import { abrirAppOPlantilla } from '../../core/abrirApp'
+import { useProgresoPorPilar } from '../../core/aprendizaje/progreso'
 import { useT } from '../../core/i18n/useT'
 import { Icono } from '../../core/ui/iconos/Icono'
-import { PestanaAprender } from '../_shared/aprendizaje/PestanaAprender'
-import { GEN_PSICOLOGIA } from './aprender/psicologia/generadores'
-import { useContenidoPsicologia } from './aprender/psicologia/contenidoI18n'
-import { RUTA_PSICOLOGIA } from './aprender/psicologia/ruta'
-import { GEN_SALUD } from './aprender/salud/generadores'
-import { useContenidoSalud } from './aprender/salud/contenidoI18n'
-import { RUTA_SALUD } from './aprender/salud/ruta'
-import { COLOR, getPilar } from './constantes'
-import { OP_TUTOR } from './costosIA'
+import { Spinner } from '../_shared/ui'
+import { getPilar } from './constantes'
+import { PILARES } from './pilares'
 
-/** La ruta de un campo; `leccion` es la que pidió un enlace. */
-type RutaCampo = ComponentType<{ leccion?: string }>
+/** La ruta de un pilar; `leccion` es la que pidió un enlace. */
+type RutaPilar = LazyExoticComponent<ComponentType<{ leccion?: string }>>
 
-function AprenderSalud({ leccion }: { leccion?: string }) {
-  const t = useT()
-  return (
-    <PestanaAprender
-      ruta={RUTA_SALUD}
-      generadores={GEN_SALUD}
-      contenido={useContenidoSalud()}
-      tituloPilar={t('biblioteca.nodo.salud', 'Salud y medicina')}
-      color={COLOR}
-      opTutor={OP_TUTOR}
-      leccionInicial={leccion}
-    />
-  )
-}
+/**
+ * Una ruta por pilar en `aprender/campos/<pilar>.tsx`, cada una en su chunk.
+ * Las de Cómputo, Laboratorio, Museo, Taller, Arte, Idiomas (lengua) e Ideas
+ * (filosofía) son las de esos cuartos tal cual y con SU ámbito: el progreso es
+ * el mismo se practique donde se practique.
+ */
+const RUTAS: Record<string, RutaPilar> = Object.fromEntries(
+  Object.entries(import.meta.glob<{ default: ComponentType<{ leccion?: string }> }>('./aprender/campos/*.tsx')).map(([ruta, cargar]) => [
+    ruta.slice(ruta.lastIndexOf('/') + 1, -'.tsx'.length),
+    lazy(cargar),
+  ]),
+)
 
-function AprenderPsicologia({ leccion }: { leccion?: string }) {
-  const t = useT()
-  return (
-    <PestanaAprender
-      ruta={RUTA_PSICOLOGIA}
-      generadores={GEN_PSICOLOGIA}
-      contenido={useContenidoPsicologia()}
-      tituloPilar={t('biblioteca.nodo.psicologia', 'Psicología y mente humana')}
-      color={COLOR}
-      opTutor={OP_TUTOR}
-      leccionInicial={leccion}
-    />
-  )
+/** Idiomas no es una ruta: su práctica (vocabulario por idioma) vive en su cuarto. */
+const FUERA: Record<string, { plantillaId: string; seccion: string }> = {
+  idiomas: { plantillaId: 'idiomas', seccion: 'repaso' },
 }
 
 /**
- * Los campos que aprende la propia Biblioteca (los que no tienen un cuarto
- * que los enseñe). Todos comparten el ámbito `biblioteca`: sus lecciones
- * tienen ids propios y cada ruta lleva su pilar.
+ * De qué pilar es un dato de `abrirApp('biblioteca', 'aprender', …)`: el id del
+ * pilar, un tema del árbol (`mat-algebra`) o una lección (`lab-fuerza`).
  */
-export const CAMPOS_APRENDER: { pilarId: string; prefijo: string; Ruta: RutaCampo }[] = [
-  { pilarId: 'salud', prefijo: 'sal-', Ruta: AprenderSalud },
-  { pilarId: 'psicologia', prefijo: 'psi-', Ruta: AprenderPsicologia },
-]
+const PREFIJOS: Record<string, string[]> = {
+  filosofia: ['fil-'],
+  matematicas: ['mat-', 'ari-', 'fra-', 'alg-', 'fun-', 'geo-', 'pro-', 'cal-', 'lin-', 'log-', 'men-'],
+  naturales: ['nat-', 'lab-'],
+  tierra: ['tie-'],
+  sociales: ['soc-'],
+  psicologia: ['psi-'],
+  humanidades: ['hum-', 'mus-'],
+  lengua: ['len-'],
+  idiomas: ['idi-'],
+  artes: ['art-', 'dib-', 'col-', 'fot-', 'his-'],
+  tecnologia: ['tec-', 'tal-'],
+  salud: ['sal-'],
+}
 
-/** `inicial`: el id de un campo o de una lección (`abrirApp('biblioteca', 'aprender', …)`). */
+function pilarDe(dato?: string): string | undefined {
+  if (!dato) return undefined
+  if (RUTAS[dato] || FUERA[dato]) return dato
+  return Object.keys(PREFIJOS).find((p) => PREFIJOS[p].some((x) => dato.startsWith(x)))
+}
+
+/**
+ * Aprender en la Biblioteca: los 12 pilares en una cuadrícula con su avance;
+ * al tocar uno se abre su ruta. `inicial`: un pilar, un tema o una lección.
+ */
 export function AprenderTab({ inicial }: { inicial?: string }) {
   const t = useT()
-  const porDato = inicial ? CAMPOS_APRENDER.find((c) => c.pilarId === inicial || inicial.startsWith(c.prefijo)) : undefined
-  const [pilarId, setPilarId] = useState(porDato?.pilarId ?? CAMPOS_APRENDER[0].pilarId)
-  const campo = CAMPOS_APRENDER.find((c) => c.pilarId === pilarId) ?? CAMPOS_APRENDER[0]
-  const leccion = porDato && inicial !== porDato.pilarId && porDato.pilarId === pilarId ? inicial : undefined
+  const progreso = useProgresoPorPilar()
+  const [pilarId, setPilarId] = useState(() => {
+    const p = pilarDe(inicial)
+    return p && RUTAS[p] ? p : undefined
+  })
+  // La lección solo vale la primera vez (las rutas ignoran un id que no es suyo, como un tema).
+  const [leccion, setLeccion] = useState(inicial && inicial !== pilarId ? inicial : undefined)
+
+  const abrir = (id: string) => {
+    const fuera = FUERA[id]
+    if (fuera) return abrirAppOPlantilla(fuera.plantillaId, fuera.seccion)
+    setLeccion(undefined)
+    setPilarId(id)
+  }
+
+  const Ruta = pilarId ? RUTAS[pilarId] : undefined
+  if (pilarId && Ruta) {
+    const p = getPilar(pilarId)
+    return (
+      <div className="space-y-3">
+        <button
+          type="button"
+          onClick={() => setPilarId(undefined)}
+          className="flex items-center gap-2 rounded-lg px-2 py-1 text-sm text-white/70 transition hover:bg-white/10 hover:text-white"
+        >
+          <span aria-hidden>‹</span>
+          <Icono emoji={p.icon} />
+          <span className="font-semibold">{p.titulo}</span>
+          <span className="text-xs text-white/45">· {t('biblioteca.ap.todos', 'Todos los campos')}</span>
+        </button>
+        <Suspense
+          fallback={
+            <div className="grid place-items-center py-10">
+              <Spinner />
+            </div>
+          }
+        >
+          <Ruta key={pilarId} leccion={leccion} />
+        </Suspense>
+      </div>
+    )
+  }
 
   return (
     <div className="space-y-3">
-      <div className="flex flex-wrap items-center gap-2">
-        <span className="text-xs text-white/50">{t('biblioteca.ap.campo', 'Campo')}</span>
-        {CAMPOS_APRENDER.map((c) => {
-          const p = getPilar(c.pilarId)
-          const activo = c.pilarId === pilarId
+      <p className="text-sm text-white/60">{t('biblioteca.ap.elige', 'Elige qué quieres aprender: cada campo tiene su ruta con teoría y práctica.')}</p>
+      <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+        {PILARES.filter((x) => RUTAS[x.id] || FUERA[x.id]).map((x) => {
+          const p = getPilar(x.id)
+          const avance = progreso?.[x.id]
           return (
             <button
-              key={c.pilarId}
+              key={x.id}
               type="button"
-              onClick={() => setPilarId(c.pilarId)}
-              aria-pressed={activo}
-              className={`rounded-full border px-3 py-1 text-xs transition ${activo ? 'border-transparent font-semibold text-white' : 'border-white/15 text-white/70 hover:bg-white/10'}`}
-              style={activo ? { background: `color-mix(in srgb, ${COLOR} 45%, transparent)` } : undefined}
+              data-tut={`aprender.campo.${x.id}`}
+              onClick={() => abrir(x.id)}
+              className="flex min-h-[5.5rem] flex-col items-start gap-1 rounded-xl border border-white/10 bg-white/5 p-3 text-start transition hover:border-white/25 hover:bg-white/10"
             >
-              <Icono emoji={p.icon} /> {p.titulo}
+              <span className="text-xl leading-none">
+                <Icono emoji={p.icon} />
+              </span>
+              <span className="text-sm font-semibold leading-tight text-white/90">{p.titulo}</span>
+              <span className="mt-auto text-[11px] text-white/45">
+                {FUERA[x.id]
+                  ? t('biblioteca.ap.enIdiomas', 'Se practica en Idiomas')
+                  : avance?.aprobadas
+                    ? t('biblioteca.ap.aprobadas', '{n} aprobadas', { n: String(avance.aprobadas) })
+                    : t('biblioteca.ap.sinEmpezar', 'Sin empezar')}
+              </span>
             </button>
           )
         })}
       </div>
-      <campo.Ruta key={campo.pilarId} leccion={leccion} />
     </div>
   )
 }

@@ -1488,8 +1488,6 @@ export const TR_TUT: Dict = {
   'tut.app-taller--esencial.4.texto': 'Önce formülü ve örneğiyle teori; sonra 8 soru ve ev hesabından (litre boya, tahta başına parça, güneş panelleri…) oluşan bir tur, 6 doğru cevapla geçilir. “Adımları göster” çözümü ücretsiz gösterir, “İpucu iste” ise öğretmenden ipucu ister (kredi harcar).',
   'tut.app-biblioteca--aprender.titulo': 'Öğren ve alıştırma yap',
   'tut.app-biblioteca--aprender.1.titulo': 'Kütüphanede öğrenmek',
-  'tut.app-biblioteca--aprender.resumen2': 'Kendine ait bir odası olmayan alanlar için, Sağlık ve Psikoloji gibi, teori ve alıştırmalı yollar: rehberli üniteler ve kendi kendini düzelten turlar.',
-  'tut.app-biblioteca--aprender.1.texto2': 'Yukarıdan Sağlık ya da Psikoloji gibi bir alan seçersin; her birinin rehberli, ünitelerden oluşan kendi yolu var. Her şey açık: sıralama yalnızca bir öneri.',
   'tut.app-biblioteca--aprender.4.texto2': 'Önce çözümlü bir örnekle teori; sonra 8 soru ve hesaptan (nabız ya da aralıklı tekrar gibi) oluşan bir tur, 6 doğru cevapla geçilir. “Adımları göster” çözümü ücretsiz gösterir, “İpucu iste” ise cevabı vermeden öğretmenden ipucu ister (kredi harcar).',
   'tut.app-idiomas--aprender.titulo': 'Dil ve edebiyat öğren',
   'tut.app-idiomas--aprender.resumen': 'Üç üniteli bir dil ve edebiyat yolu —Sözcükler ve cümle, Edebiyat, İletişim ve tartışma— kısa konu anlatımları ve kendi kendine düzeltilen sorularla.',
@@ -1501,4 +1499,6 @@ export const TR_TUT: Dict = {
   'tut.app-ideas--aprender.1.titulo': 'Felsefe',
   'tut.app-ideas--aprender.1.texto': 'Felsefe sekmesi düşünmeyi öğreten bir yoldur: büyük sorular, mantık ve bilgi, ve etik. Her şey açıktır: sıralama yalnızca bir öneridir.',
   'tut.app-ideas--aprender.4.texto': 'Önce çözümlü bir örnekle konu anlatımı, ardından 8 soruluk bir tur gelir; 6 doğru cevapla geçersin. “İpucu iste” öğretmenden cevabı vermeden bir ipucu ister (kredi kullanır).',
+  'tut.app-biblioteca--aprender.resumen3': '12 bilgi alanı tek bir yerde: her birinin teori ve alıştırmalardan oluşan kendi yolu, rehberli üniteleri ve kendi kendini düzelten turları var.',
+  'tut.app-biblioteca--aprender.1.texto3': 'Girince 12 alanı ilerlemenle birlikte görürsün; birine dokunarak rehberli, ünitelerden oluşan yolunu açarsın. Her şey açık: sıralama yalnızca bir öneri ve diğer odalarda yaptığın alıştırmalar burada da sayılır.',
 }

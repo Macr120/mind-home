@@ -16,10 +16,12 @@ export function cuerpoAprender(
   leccion: [TextoTut, TextoTut],
   /** La pestaña, en los cuartos donde Aprender no es la única (Biblioteca). */
   seccion?: string,
+  /** El campo que se abre, donde Aprender empieza por elegirlo (la cuadrícula de la Biblioteca). */
+  campo?: string,
 ): CuerpoTutorial {
   return {
     preparar: () => {
-      abrirApp(plantillaId, seccion)
+      abrirApp(plantillaId, seccion, campo)
     },
     pasos: [
       { titulo: intro[0], texto: intro[1] },
@@ -33,6 +35,7 @@ export function cuerpoAprender(
         alEntrar: async () => {
           // Con el cuarto ya abierto en otra pestaña, `abrirApp` no lo remonta: se pulsa la pestaña.
           if (seccion) clickTut(`${plantillaId}.tab.${seccion}`)
+          if (campo) clickTut(`aprender.campo.${campo}`)
           await esperarTut('aprender.ruta.avance', 4000)
         },
       },

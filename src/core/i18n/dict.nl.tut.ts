@@ -1493,8 +1493,6 @@ export const NL_TUT: Dict = {
   'tut.app-taller--esencial.4.texto': 'Eerst de theorie met de formule en een voorbeeld; daarna een ronde van 8 vragen en berekeningen voor in huis (liters verf, stukken per plank, zonnepanelen…), waarvoor je met 6 goede antwoorden slaagt. ‘Stappen tonen’ toont de oplossing gratis, en ‘Om een hint vragen’ vraagt de tutor om een hint (kost credits).',
   'tut.app-biblioteca--aprender.titulo': 'Leren en oefenen',
   'tut.app-biblioteca--aprender.1.titulo': 'Leren in de Bibliotheek',
-  'tut.app-biblioteca--aprender.resumen2': 'Leerroutes met theorie en oefeningen voor de vakgebieden zonder eigen kamer, zoals Gezondheid en Psychologie: eenheden met een gids en rondes die zichzelf nakijken.',
-  'tut.app-biblioteca--aprender.1.texto2': 'Bovenaan kies je het vakgebied, zoals Gezondheid of Psychologie; elk heeft een eigen route in eenheden, met een gids. Alles is open: de volgorde is maar een suggestie.',
   'tut.app-biblioteca--aprender.4.texto2': 'Eerst de theorie met een uitgewerkt voorbeeld; daarna een ronde van 8 vragen en berekeningen (zoals hartslag of gespreid herhalen), waarvoor je met 6 goede antwoorden slaagt. ‘Stappen tonen’ toont de oplossing gratis, en ‘Om een hint vragen’ vraagt de tutor om een hint zonder het antwoord te geven (kost credits).',
   'tut.app-idiomas--aprender.titulo': 'Taal en literatuur leren',
   'tut.app-idiomas--aprender.resumen': 'Een leerroute over taal en literatuur in drie eenheden – Woorden en zinnen, Literatuur, en Communicatie en argumentatie – met korte theorie en vragen die zichzelf nakijken.',
@@ -1506,4 +1504,6 @@ export const NL_TUT: Dict = {
   'tut.app-ideas--aprender.1.titulo': 'Filosofie',
   'tut.app-ideas--aprender.1.texto': 'Het tabblad Filosofie is een route om te leren denken: de grote vragen, logica en kennis, en ethiek. Alles staat open: de volgorde is alleen een suggestie.',
   'tut.app-ideas--aprender.4.texto': 'Eerst de theorie met een uitgewerkt voorbeeld; daarna een ronde van 8 vragen, en met 6 goede antwoorden ben je geslaagd. “Vraag een hint” vraagt de tutor om een hint zonder het antwoord te verklappen (kost credits).',
+  'tut.app-biblioteca--aprender.resumen3': 'De 12 kennisgebieden op één plek: elk met een eigen route van theorie en oefeningen, eenheden met een gids en rondes die zichzelf nakijken.',
+  'tut.app-biblioteca--aprender.1.texto3': 'Bij binnenkomst zie je de 12 vakgebieden met je voortgang; tik op een ervan om de route in eenheden te openen, met een gids. Alles is open: de volgorde is maar een suggestie, en wat je in andere kamers oefent, telt hier ook mee.',
 }

@@ -1494,8 +1494,6 @@ export const IT_TUT: Dict = {
   'tut.app-taller--esencial.4.texto': 'Prima la teoria con la sua formula e un esempio; poi un giro di 8 domande e calcoli di casa (litri di pittura, pezzi per tavola, pannelli solari…), che superi con 6 risposte giuste. «Vedi i passaggi» mostra la soluzione gratis, e «Chiedi un indizio» chiede un indizio al tutor (usa crediti).',
   'tut.app-biblioteca--aprender.titulo': 'Imparare ed esercitarsi',
   'tut.app-biblioteca--aprender.1.titulo': 'Imparare in Biblioteca',
-  'tut.app-biblioteca--aprender.resumen2': 'Percorsi con teoria ed esercizi per i campi che non hanno una stanza propria, come Salute e Psicologia: unità con la loro guida e giri che si correggono da soli.',
-  'tut.app-biblioteca--aprender.1.texto2': 'In alto scegli il campo, come Salute o Psicologia; ognuno ha il suo percorso a unità, con la sua guida. È tutto aperto: l’ordine è solo un suggerimento.',
   'tut.app-biblioteca--aprender.4.texto2': 'Prima la teoria con un esempio risolto; poi un giro di 8 domande e calcoli (come il polso o il ripasso dilazionato), che superi con 6 risposte giuste. «Vedi i passaggi» mostra la soluzione gratis, e «Chiedi un indizio» chiede un indizio al tutor senza darti la risposta (usa crediti).',
   'tut.app-idiomas--aprender.titulo': 'Imparare lingua e letteratura',
   'tut.app-idiomas--aprender.resumen': 'Un percorso di lingua e letteratura in tre unità — Le parole e la frase, Letteratura, e Comunicazione e argomentazione — con teoria breve e domande che si correggono da sole.',
@@ -1507,4 +1505,6 @@ export const IT_TUT: Dict = {
   'tut.app-ideas--aprender.1.titulo': 'Filosofia',
   'tut.app-ideas--aprender.1.texto': 'La scheda Filosofia è un percorso per imparare a pensare: le grandi domande, la logica e la conoscenza, e l\'etica. È tutto sbloccato: l\'ordine è solo un suggerimento.',
   'tut.app-ideas--aprender.4.texto': 'Prima la teoria con un esempio svolto; poi un giro di 8 domande, e con 6 risposte giuste lo superi. «Chiedi un indizio» chiede al tutor un aiuto senza darti la risposta (usa crediti).',
+  'tut.app-biblioteca--aprender.resumen3': 'I 12 campi del sapere in un solo posto: ognuno con il suo percorso di teoria ed esercizi, unità con la loro guida e giri che si correggono da soli.',
+  'tut.app-biblioteca--aprender.1.texto3': 'Entrando vedi i 12 campi con i tuoi progressi; toccane uno per aprire il suo percorso a unità, con la sua guida. È tutto aperto: l’ordine è solo un suggerimento, e ciò che pratichi nelle altre stanze conta anche qui.',
 }
