@@ -1,31 +1,36 @@
 import { lazy } from 'react'
 import type { Plantilla } from '../../core/appContrato'
-import { COLOR_FABRICA, OPERACIONES_IA } from './costosIA'
+import { COLOR_FABRICA } from './costosIA'
 import { esencialTaller } from './tutorial.meta'
 
-// La app 2D (con su ruta y su contenido) se descarga al entrar al cuarto.
+// La app 2D (con sus escenas 3D, que bajan aparte) se descarga al entrar al cuarto.
 const TallerApp = lazy(() => import('./TallerApp').then((m) => ({ default: m.TallerApp })))
 
 /**
- * El Taller: la ruta de oficios y tecnología (electricidad, medir y herramientas)
- * con teoría corta, cálculos de verdad y rondas que se corrigen solas.
- * El progreso vive en las tablas genéricas del kit (`progresoLeccion`,
- * `practicasAprender`) con `ambito: 'taller'`; el cuarto no tiene tablas propias.
+ * El Taller: máquinas en 3D para entender cómo funcionan (máquinas simples,
+ * mecanismos y vehículos) y un constructor para armar las tuyas. Lo que armas
+ * vive en localStorage (`maquinas/misDisenos.ts`). La ruta de oficios que vivía
+ * aquí ahora se estudia solo desde Biblioteca · Aprender; sus datos siguen en
+ * `rooms/taller/aprender/` con el ámbito `taller`.
  */
 const taller: Plantilla = {
   id: 'taller',
-  nombre: 'Taller · Oficios',
+  nombre: 'Taller · Máquinas',
   icon: '🛠️',
   categoria: 'mente',
   color: COLOR_FABRICA,
   App: TallerApp,
   esencial: esencialTaller,
-  operacionesIA: OPERACIONES_IA,
   comandos: [
     {
-      seccion: 'aprender',
-      etiqueta: 'Aprender oficios',
-      nombres: ['aprender electricidad', 'practicar oficios', 'lecciones de oficios', 'aprender carpinteria', 'ley de ohm', 'aprender oficios'],
+      seccion: 'maquinas',
+      etiqueta: 'Ver cómo funcionan las máquinas',
+      nombres: ['ver maquinas', 'maquinas simples', 'como funciona una bicicleta', 'como funciona una moto', 'engranajes', 'palanca', 'poleas'],
+    },
+    {
+      seccion: 'crear',
+      etiqueta: 'Crear una máquina',
+      nombres: ['crear maquina', 'armar una maquina', 'construir maquina', 'disenar maquina', 'armar engranajes'],
     },
   ],
 }

@@ -108,9 +108,9 @@ src/
 
 | K | Laboratorio | Aprender ciencias naturales en 5 unidades y 14 lecciones (materia, movimiento y energía, la vida, reacciones químicas, calor-ondas-luz): teoría, bancos de preguntas y cálculos | ✅ |
 | L | Museo | Colección universal de uso libre (dominio público o licencia abierta): 9 salas curadas con 96 obras —pintura por épocas, Asia, México y las Américas, escultura, clásicos de la literatura y música con audio—, fichas en 16 idiomas (`rooms/museo/coleccion/`, imágenes y audios verificados en Wikimedia Commons), buscador en vivo (Cleveland Museum of Art y The Met para arte, Wikisource para libros, Commons para música) y «Mi colección» en localStorage | ✅ |
-| M | Taller | Aprender oficios en 4 unidades y 12 lecciones (electricidad de casa; medir, cortar y pintar; agua, madera y concreto; energía y redes): teoría, preguntas y cálculos | ✅ |
+| M | Taller | Máquinas en 3D para entender cómo funcionan (`rooms/taller/maquinas/`). **Máquinas**: las seis máquinas simples con su escena y controles (palanca de 3 clases, plano inclinado, poleas, rueda y eje, tornillo, cuña; cuentas ideales en `simples.ts`) y mecanismos y vehículos (engranajes, banda, biela-pistón, leva, bicicleta, moto), animados y explicados. **Crear**: constructor sobre un tablero de frente con motores, manivelas, engranajes, catarinas, poleas, ruedas, pistones, levas, hélices y barras; piezas en el mismo punto comparten eje (por capas), los engranajes de una capa engranan solos y las catarinas/poleas/ruedas se unen con cadena, banda o suelo. El simulador cinemático puro (`modelo.ts`) da rpm, sentido, fuerza y km/h, y detecta trenes trabados. Textos largos en `textos.<xx>.ts` (16 idiomas); «Mis máquinas» en localStorage | ✅ |
 
-Laboratorio y Taller son solo la pestaña Aprender sobre el kit común (`core/aprendizaje` +
+Laboratorio es solo la pestaña Aprender sobre el kit común (`core/aprendizaje` +
 `rooms/_shared/aprendizaje/PestanaAprender.tsx`, con banco de preguntas y fechas en
 `banco.ts`); su progreso va en las tablas genéricas del kit por `ambito`, sin tablas propias.
 Cada unidad lleva guía (intro, errores típicos, consejo) y cada cuarto su tutorial «Lo
@@ -126,8 +126,9 @@ una cuadrícula de pilares y, al tocar uno, su ruta, cargada de `rooms/bibliotec
 Salud, Psicología, Tierra y Sociales son de la Biblioteca (`aprender/<campo>/`, ámbito `biblioteca`);
 las demás son las de Cómputo, Laboratorio, Museo, Taller, Arte, Idiomas (lengua) e Ideas
 (filosofía) tal cual y con SU ámbito, así que el progreso es uno solo. Idiomas abre su cuarto.
-Laboratorio y Taller se van a reinventar. La ruta de historia del Museo ya solo se estudia desde
-Biblioteca · Aprender (sus datos siguen en `rooms/museo/aprender/`, ámbito `museo`).
+Laboratorio se va a reinventar. Las rutas de historia del Museo y de oficios del Taller ya solo se
+estudian desde Biblioteca · Aprender (sus datos siguen en `rooms/museo/aprender/` y
+`rooms/taller/aprender/`, ámbitos `museo` y `taller`).
 
 **Infraestructura** (plantillas `tipo: 'infraestructura'`: se construyen directo en el
 mapa 3D, no ocupan un cuarto): Caminos (pistas, rieles, montañas rusas), Canchas (fútbol,

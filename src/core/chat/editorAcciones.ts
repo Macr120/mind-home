@@ -340,7 +340,7 @@ const ALIAS_APPS: Record<string, string[]> = {
   entretenimiento: ['sala de juegos'],
   sala: ['viajes'],
   jardin: ['calma'],
-  // «taller» a secas ya es el cuarto de oficios.
+  // «taller» a secas ya es el cuarto de máquinas.
   garage: ['garaje', 'taller mecanico'],
   diario: ['periodico', 'noticias'],
   hobbies: ['pasatiempos'],
@@ -354,7 +354,7 @@ const ALIAS_APPS: Record<string, string[]> = {
   archivos: ['mi archivo', 'mis archivos', 'mi nube'],
   laboratorio: ['laboratorio', 'lab de ciencias'],
   museo: ['museo', 'pinacoteca'],
-  taller: ['taller', 'taller de oficios'],
+  taller: ['taller', 'taller de maquinas'],
 }
 
 /** ¿El nombre pedible aparece en el texto? (multi-palabra por inclusión, simple por token). */

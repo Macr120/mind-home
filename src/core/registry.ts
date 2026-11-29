@@ -116,7 +116,7 @@ export const DESCRIPCIONES: Record<string, string> = {
     'Tu nube: carpetas y archivos de cualquier tipo con vista previa de fotos, video, audio y PDF, en todos tus dispositivos. Con Pro guardas 10, 30 o 100 GB según tu nivel.',
   laboratorio: 'Aprende ciencias: materia, movimiento y energía, y la vida, con teoría corta, ejemplos resueltos, cálculos y preguntas que se corrigen solas, repaso espaciado y un tutor IA.',
   museo: 'Una colección universal de arte, literatura y música de uso libre: salas curadas, un buscador en catálogos abiertos y tu propia colección.',
-  taller: 'Aprende oficios: electricidad de casa, medir, herramientas y cálculo de material, con teoría corta, cálculos de verdad, repaso espaciado y un tutor IA.',
+  taller: 'Máquinas en 3D para entender cómo funcionan: palanca, poleas, engranajes, pistón, bicicleta, moto y más, animadas y explicadas, y un constructor para armar las tuyas.',
 }
 
 /**
@@ -149,7 +149,7 @@ export const CORTAS: Record<string, string> = {
   archivos: 'Carpetas, nube y vista previa',
   laboratorio: 'Materia, energía y vida',
   museo: 'Arte, libros y música libres',
-  taller: 'Electricidad, medidas y herramientas',
+  taller: 'Engranajes, poleas y motores',
 }
 
 /** Ids personalizados publicados la última vez: sus descripciones se retiran al reemplazarlos. */

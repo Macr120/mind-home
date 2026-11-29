@@ -61,8 +61,8 @@ persistencia real; el grado de pulido «premium» varía por app.
 
 De cuarto: Cocina, Ejercicio, Recámara (descanso), Anecdotario, Despacho, Biblioteca,
 Entretenimiento, Sala, Jardín, Garage, Diario (noticias), Hobbies, Idiomas, Ideas, Agenda,
-Sala de cómputo, Metas, Archivo, los tres cuartos para aprender (**Laboratorio**, **Museo** y
-**Taller**) y las cuatro del **Studio** (Escritura, Arte, Audio y Video). El calendario no es
+Sala de cómputo, Metas, Archivo, **Laboratorio**, **Museo** (colección de uso libre), **Taller**
+(máquinas en 3D: catálogo animado y constructor con simulador de engranajes, cadenas y bandas) y las cuatro del **Studio** (Escritura, Arte, Audio y Video). El calendario no es
 un cuarto: vive en el reloj del HUD.
 
 **Aprender (nov 2026)**: kit común `core/aprendizaje` + `rooms/_shared/aprendizaje/` (rutas
