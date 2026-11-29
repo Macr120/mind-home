@@ -1,32 +1,352 @@
-import { useState } from 'react'
+import { useMemo, useState } from 'react'
+import { abrirEnlace } from '../../core/enlaces'
 import { useT } from '../../core/i18n/useT'
+import { useAjustes } from '../../core/state/ajustesStore'
 import { intencionApp } from '../../core/state/intencionApp'
-import { PestanaAprender } from '../_shared/aprendizaje/PestanaAprender'
-import { useContenidoRuta } from './aprender/contenidoI18n'
-import { RUTA_HISTORIA } from './aprender/ruta'
-import { COLOR, OP_TUTOR } from './costosIA'
+import { Icono } from '../../core/ui/iconos/Icono'
+import type { NombreIcono } from '../../core/ui/iconos/catalogo'
+import { VisorImagen } from '../../core/ui/VisorImagen'
+import { PestanasCarpeta, type ItemPestana } from '../_shared/PestanasCarpeta'
+import { BotonPrimario, BotonSecundario, INPUT, Modal, Spinner, TARJETA, Vacio } from '../_shared/ui'
+import { buscar, type ModoBusqueda } from './coleccion/buscar'
+import { useMiColeccion, type Guardada, type PiezaExterna } from './coleccion/miColeccion'
+import { OBRAS } from './coleccion/obras'
+import { autorDe, formatoAnio, useTextosColeccion } from './coleccion/textosI18n'
+import type { Obra, SalaId, TextosColeccion } from './coleccion/tipos'
+import { COLOR } from './costosIA'
+
+type Tab = 'salas' | 'buscar' | 'mia'
+
+const TABS: ItemPestana<Tab>[] = [
+  { id: 'salas', icono: 'imagen', labelEs: 'Salas' },
+  { id: 'buscar', icono: 'lupa', labelEs: 'Buscar' },
+  { id: 'mia', icono: 'corazon', labelEs: 'Mi colección' },
+]
+
+const SALAS: SalaId[] = ['renacimiento', 'barroco', 'romanticismo', 'impresionismo', 'asia', 'americas', 'escultura', 'letras', 'musica']
+
+/** Lo que pinta una tarjeta y su ficha, venga de la colección curada o del buscador. */
+interface Ficha {
+  clave: string
+  tipo: Obra['tipo']
+  titulo: string
+  autor: string
+  anio?: string
+  nota?: string
+  img?: string
+  audio?: string
+  enlace: string
+  licencia?: string
+  origen: string
+  /** Lo que se guarda en «Mi colección». */
+  guardable: Guardada
+  /** Solo libros curados: consulta para Project Gutenberg. */
+  gutenberg?: string
+}
+
+function fichaDeObra(o: Obra, tx: TextosColeccion): Ficha {
+  const [titulo, nota] = tx.obras[o.id] ?? [o.id, '']
+  return {
+    clave: `c:${o.id}`,
+    tipo: o.tipo,
+    titulo,
+    nota,
+    autor: autorDe(o, tx),
+    anio: formatoAnio(o.anio, tx),
+    img: o.img,
+    audio: o.audio,
+    enlace: o.fuenteAudio ?? o.fuente,
+    licencia: o.licenciaAudio ?? o.licencia,
+    origen: 'Wikimedia Commons',
+    guardable: { clave: `c:${o.id}` },
+    gutenberg: o.gutenberg,
+  }
+}
+
+const fichaExterna = (p: PiezaExterna): Ficha => ({ ...p, guardable: p })
+
+const ICONO_TIPO: Record<Obra['tipo'], NombreIcono> = { pintura: 'paleta', escultura: 'imagen', libro: 'libro', musica: 'musica' }
 
 /**
- * El Museo: la ruta de historia y humanidades (mundo antiguo, edad moderna, patrimonio)
- * con teoría corta, preguntas y líneas del tiempo que se corrigen solas.
- * Todo es local y gratis salvo la pista del tutor IA.
+ * El Museo: una colección universal de arte, literatura y música de uso libre
+ * (dominio público o licencias abiertas). Salas curadas con fichas traducidas,
+ * un buscador en vivo sobre catálogos abiertos y «Mi colección» con lo guardado.
+ * Nada cuesta créditos: las imágenes y los audios vienen de sus catálogos.
  */
 export function MuseoApp() {
-  const t = useT()
-  // La intención se lee UNA vez (caduca a los 15 s): `abrirApp('museo', 'aprender', '<lección>')`.
-  const [leccion] = useState(() => {
-    const i = intencionApp('museo')
-    return i?.seccion === 'aprender' ? i.dato : undefined
+  // La intención se lee UNA vez (caduca a los 15 s): `abrirApp('museo', 'buscar')`.
+  const [tab, setTab] = useState<Tab>(() => {
+    const s = intencionApp('museo')?.seccion
+    return TABS.some((x) => x.id === s) ? (s as Tab) : 'salas'
   })
+  const [plegado, setPlegado] = useState(false)
+  const [abierta, setAbierta] = useState<Ficha | null>(null)
+
   return (
-    <PestanaAprender
-      ruta={RUTA_HISTORIA}
-      generadores={{}}
-      contenido={useContenidoRuta()}
-      tituloPilar={t('biblioteca.nodo.humanidades', 'Humanidades e historia')}
-      color={COLOR}
-      opTutor={OP_TUTOR}
-      leccionInicial={leccion}
-    />
+    <div className="space-y-3">
+      <div className="mx-auto w-full max-w-3xl">
+        <PestanasCarpeta
+          items={TABS}
+          activo={tab}
+          onCambio={setTab}
+          prefijoClave="museo.tab"
+          color={COLOR}
+          variante="raiz"
+          plegado={plegado}
+          onAlternarPliegue={() => setPlegado((v) => !v)}
+        />
+      </div>
+      {!plegado && tab === 'salas' && <Salas onAbrir={setAbierta} />}
+      {!plegado && tab === 'buscar' && <Buscador onAbrir={setAbierta} />}
+      {!plegado && tab === 'mia' && <MiColeccion onAbrir={setAbierta} />}
+      {abierta && <FichaObra ficha={abierta} onCerrar={() => setAbierta(null)} />}
+    </div>
+  )
+}
+
+function Salas({ onAbrir }: { onAbrir: (f: Ficha) => void }) {
+  const t = useT()
+  const tx = useTextosColeccion()
+  const [sala, setSala] = useState<SalaId>('renacimiento')
+  const obras = useMemo(() => OBRAS.filter((o) => o.sala === sala).map((o) => fichaDeObra(o, tx)), [sala, tx])
+  const [nombre, descripcion] = tx.salas[sala]
+  return (
+    <div className="mx-auto w-full max-w-5xl space-y-3">
+      <p className="text-center text-xs text-white/50">
+        {t('museo.intro', 'Arte, literatura y música de dominio público o con licencia libre, para mirar, leer y escuchar gratis.')}
+      </p>
+      <div className="flex flex-wrap justify-center gap-1.5" data-tut="museo.salas">
+        {SALAS.map((s) => (
+          <button
+            key={s}
+            type="button"
+            onClick={() => setSala(s)}
+            className={`ui-boton rounded-full px-3 py-1 text-xs font-semibold transition ${
+              s === sala ? 'ui-accent-bg' : 'bg-white/10 text-white/70 hover:bg-white/15'
+            }`}
+          >
+            {tx.salas[s][0]}
+          </button>
+        ))}
+      </div>
+      <div className="text-center">
+        <p className="text-base font-bold">{nombre}</p>
+        <p className="text-xs text-white/55">{descripcion}</p>
+      </div>
+      <Cuadricula fichas={obras} onAbrir={onAbrir} />
+    </div>
+  )
+}
+
+function Cuadricula({ fichas, onAbrir }: { fichas: Ficha[]; onAbrir: (f: Ficha) => void }) {
+  return (
+    <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
+      {fichas.map((f) => (
+        <button
+          key={f.clave}
+          type="button"
+          onClick={() => onAbrir(f)}
+          className="group overflow-hidden rounded-xl border border-white/10 bg-white/5 text-start transition hover:bg-white/10"
+        >
+          <div className="grid aspect-[4/5] place-items-center overflow-hidden bg-black/30">
+            {f.img ? (
+              <img src={f.img} alt={f.titulo} loading="lazy" className="h-full w-full object-cover transition group-hover:scale-105" />
+            ) : (
+              <span className="text-4xl text-white/40">
+                <Icono nombre={ICONO_TIPO[f.tipo]} />
+              </span>
+            )}
+          </div>
+          <div className="space-y-0.5 p-2">
+            <p className="line-clamp-2 text-sm font-semibold leading-snug">{f.titulo}</p>
+            <p className="truncate text-xs text-white/55">{[f.autor, f.anio].filter(Boolean).join(' · ')}</p>
+          </div>
+        </button>
+      ))}
+    </div>
+  )
+}
+
+const MODOS: { id: ModoBusqueda; icono: NombreIcono; clave: string; es: string; ayuda: string; ayudaEs: string }[] = [
+  { id: 'arte', icono: 'paleta', clave: 'museo.buscar.arte', es: 'Arte', ayuda: 'museo.buscar.ayuda.arte', ayudaEs: 'Obras CC0 y de dominio público del Cleveland Museum of Art y The Met.' },
+  { id: 'libros', icono: 'libro', clave: 'museo.buscar.libros', es: 'Literatura', ayuda: 'museo.buscar.ayuda.libros', ayudaEs: 'Textos libres de Wikisource en tu idioma.' },
+  { id: 'musica', icono: 'musica', clave: 'museo.buscar.musica', es: 'Música', ayuda: 'museo.buscar.ayuda.musica', ayudaEs: 'Grabaciones con licencia libre de Wikimedia Commons.' },
+]
+
+function Buscador({ onAbrir }: { onAbrir: (f: Ficha) => void }) {
+  const t = useT()
+  const idioma = useAjustes((s) => s.idioma)
+  const [modo, setModo] = useState<ModoBusqueda>('arte')
+  const [q, setQ] = useState('')
+  const [estado, setEstado] = useState<'listo' | 'cargando' | 'error'>('listo')
+  const [resultados, setResultados] = useState<Ficha[] | null>(null)
+
+  const lanzar = async (m: ModoBusqueda = modo) => {
+    const consulta = q.trim()
+    if (!consulta) return
+    setEstado('cargando')
+    try {
+      const r = await buscar(consulta, m, idioma)
+      setResultados(r.map(fichaExterna))
+      setEstado('listo')
+    } catch {
+      setEstado('error')
+    }
+  }
+
+  const modoActual = MODOS.find((m) => m.id === modo)!
+  return (
+    <div className="mx-auto w-full max-w-5xl space-y-3">
+      <div className="flex flex-wrap justify-center gap-1.5">
+        {MODOS.map((m) => (
+          <button
+            key={m.id}
+            type="button"
+            onClick={() => {
+              setModo(m.id)
+              setResultados(null)
+              void lanzar(m.id)
+            }}
+            className={`ui-boton rounded-full px-3 py-1 text-xs font-semibold transition ${
+              m.id === modo ? 'ui-accent-bg' : 'bg-white/10 text-white/70 hover:bg-white/15'
+            }`}
+          >
+            <Icono nombre={m.icono} /> {t(m.clave, m.es)}
+          </button>
+        ))}
+      </div>
+      <form
+        className="mx-auto flex max-w-xl gap-2"
+        onSubmit={(e) => {
+          e.preventDefault()
+          void lanzar()
+        }}
+      >
+        <input
+          value={q}
+          onChange={(e) => setQ(e.target.value)}
+          placeholder={t('museo.buscar.placeholder', 'Una obra, un artista o un tema…')}
+          aria-label={t('museo.buscar.placeholder', 'Una obra, un artista o un tema…')}
+          className={INPUT}
+        />
+        <BotonPrimario type="submit" app={COLOR} disabled={estado === 'cargando' || !q.trim()}>
+          {t('museo.buscar.boton', 'Buscar')}
+        </BotonPrimario>
+      </form>
+      <p className="text-center text-xs text-white/45">{t(modoActual.ayuda, modoActual.ayudaEs)}</p>
+      {estado === 'cargando' && (
+        <div className="grid place-items-center py-8">
+          <Spinner />
+        </div>
+      )}
+      {estado === 'error' && (
+        <p className={`${TARJETA} text-center text-sm text-white/70`}>
+          {t('museo.buscar.error', 'No se pudo consultar el catálogo. Revisa tu conexión e inténtalo de nuevo.')}
+        </p>
+      )}
+      {estado === 'listo' && resultados?.length === 0 && (
+        <p className={`${TARJETA} text-center text-sm text-white/70`}>
+          {t('museo.buscar.nada', 'Sin resultados. Prueba con otras palabras; en inglés suele haber más.')}
+        </p>
+      )}
+      {estado === 'listo' && !!resultados?.length && <Cuadricula fichas={resultados} onAbrir={onAbrir} />}
+    </div>
+  )
+}
+
+function MiColeccion({ onAbrir }: { onAbrir: (f: Ficha) => void }) {
+  const t = useT()
+  const tx = useTextosColeccion()
+  const piezas = useMiColeccion((s) => s.piezas)
+  const fichas = useMemo(
+    () =>
+      piezas.flatMap((p): Ficha[] => {
+        if ('origen' in p) return [fichaExterna(p)]
+        const o = OBRAS.find((x) => `c:${x.id}` === p.clave)
+        return o ? [fichaDeObra(o, tx)] : []
+      }),
+    [piezas, tx],
+  )
+  if (!fichas.length) {
+    return (
+      <Vacio
+        icono="corazon"
+        titulo={t('museo.mia.vacia', 'Tu colección está vacía')}
+        sub={t('museo.mia.vaciaSub', 'Toca el corazón en cualquier obra para guardarla aquí.')}
+        className="mx-auto max-w-md"
+      />
+    )
+  }
+  return (
+    <div className="mx-auto w-full max-w-5xl">
+      <Cuadricula fichas={fichas} onAbrir={onAbrir} />
+    </div>
+  )
+}
+
+function FichaObra({ ficha: f, onCerrar }: { ficha: Ficha; onCerrar: () => void }) {
+  const t = useT()
+  const idioma = useAjustes((s) => s.idioma)
+  const guardada = useMiColeccion((s) => s.piezas.some((p) => p.clave === f.clave))
+  const alternar = useMiColeccion((s) => s.alternar)
+  const [grande, setGrande] = useState(false)
+  // Libros curados: el texto en Wikisource del idioma activo, buscado por el título traducido.
+  const wikisource =
+    f.tipo === 'libro' && f.clave.startsWith('c:')
+      ? `https://${idioma}.wikisource.org/w/index.php?search=${encodeURIComponent(f.titulo)}`
+      : null
+  return (
+    <Modal titulo={f.titulo} onCerrar={onCerrar} ancho="max-w-2xl" tut="museo.ficha">
+      {f.img && (
+        <button
+          type="button"
+          onClick={() => setGrande(true)}
+          aria-label={t('museo.ampliar', 'Ver en grande')}
+          title={t('museo.ampliar', 'Ver en grande')}
+          className="block w-full overflow-hidden rounded-xl bg-black/30"
+        >
+          <img src={f.img} alt={f.titulo} className="mx-auto max-h-[50vh] object-contain" />
+        </button>
+      )}
+      <div className="space-y-1">
+        {(f.autor || f.anio) && <p className="text-sm font-semibold text-white/80">{[f.autor, f.anio].filter(Boolean).join(' · ')}</p>}
+        {f.nota && <p className="text-sm leading-relaxed text-white/70">{f.nota}</p>}
+      </div>
+      {f.audio && <audio controls preload="none" src={f.audio} className="w-full" />}
+      <div className="flex flex-wrap gap-2">
+        <BotonPrimario type="button" app={COLOR} pequeno onClick={() => alternar(f.guardable)}>
+          <Icono nombre="corazon" />{' '}
+          {guardada ? t('museo.quitar', 'Quitar de mi colección') : t('museo.guardar', 'Guardar en mi colección')}
+        </BotonPrimario>
+        {wikisource && (
+          <BotonSecundario pequeno onClick={() => void abrirEnlace(wikisource, f.titulo)}>
+            <Icono nombre="libro" /> {t('museo.leerWikisource', 'Leer en Wikisource')}
+          </BotonSecundario>
+        )}
+        {f.tipo === 'libro' && !f.clave.startsWith('c:') && (
+          <BotonSecundario pequeno onClick={() => void abrirEnlace(f.enlace, f.titulo)}>
+            <Icono nombre="libro" /> {t('museo.leerWikisource', 'Leer en Wikisource')}
+          </BotonSecundario>
+        )}
+        {f.gutenberg && (
+          <BotonSecundario
+            pequeno
+            onClick={() => void abrirEnlace(`https://www.gutenberg.org/ebooks/search/?query=${encodeURIComponent(f.gutenberg!)}`, f.titulo)}
+          >
+            <Icono nombre="libro" /> {t('museo.gutenberg', 'Buscar en Project Gutenberg')}
+          </BotonSecundario>
+        )}
+        {!(f.tipo === 'libro' && !f.clave.startsWith('c:')) && (
+          <BotonSecundario pequeno onClick={() => void abrirEnlace(f.enlace, f.titulo)}>
+            <Icono nombre="mundo" /> {t('museo.fuente', 'Ver la fuente')}
+          </BotonSecundario>
+        )}
+      </div>
+      <p className="text-[11px] text-white/40">
+        {t('museo.origen', 'Fuente')}: {f.origen}
+        {f.licencia && ` · ${t('museo.licencia', 'Licencia')}: ${f.licencia}`}
+      </p>
+      {grande && f.img && <VisorImagen url={f.img} tipo="image/jpeg" onCerrar={() => setGrande(false)} />}
+    </Modal>
   )
 }

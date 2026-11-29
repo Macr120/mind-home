@@ -353,7 +353,7 @@ const ALIAS_APPS: Record<string, string[]> = {
   video: ['editor de video', 'estudio de video'],
   archivos: ['mi archivo', 'mis archivos', 'mi nube'],
   laboratorio: ['laboratorio', 'lab de ciencias'],
-  museo: ['museo', 'sala de historia'],
+  museo: ['museo', 'pinacoteca'],
   taller: ['taller', 'taller de oficios'],
 }
 
