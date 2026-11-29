@@ -1,0 +1,891 @@
+import { createContext, useContext, useEffect, useMemo, useRef, type MutableRefObject } from 'react'
+import { Canvas, useFrame } from '@react-three/fiber'
+import { Line, OrbitControls } from '@react-three/drei'
+import * as THREE from 'three'
+import {
+  alturaSuperficie,
+  cadenaAdn,
+  elemento,
+  FUNCIONES,
+  GRAVEDAD,
+  MOL_IDS,
+  MOLECULAS,
+  ORGANELOS,
+  PAREJA,
+  POB,
+  simularPoblacion,
+  SOLIDOS,
+  TIPOS_CELULA,
+  type ExpId,
+  type OrgId,
+} from './experimentos'
+
+/**
+ * Las escenas 3D de los experimentos. Cada una lee los mismos valores que la
+ * ficha (`calcular()`): el péndulo y el resorte se mueven con su periodo real,
+ * el gas choca más rápido con más temperatura y los conejos y zorros siguen la
+ * simulación. El reloj solo avanza con «Mover».
+ */
+
+const RelojCtx = createContext<MutableRefObject<number>>({ current: 0 })
+const useReloj = (fn: (t: number) => void) => {
+  const t = useContext(RelojCtx)
+  useFrame(() => fn(t.current))
+}
+
+const CAMARA: Record<ExpId, { pos: [number, number, number]; mira: [number, number, number] }> = {
+  pendulo: { pos: [0, 2, 6], mira: [0, 1.7, 0] },
+  tiro: { pos: [0, 2, 11.5], mira: [0, 1.6, 0] },
+  resorte: { pos: [0, 1.6, 7.5], mira: [0, 1.4, 0] },
+  atomo: { pos: [0, 2.2, 6], mira: [0, 0, 0] },
+  moleculas: { pos: [0, 1, 5], mira: [0, 0, 0] },
+  gases: { pos: [0, 2, 8.5], mira: [0, 1.25, 0] },
+  celula: { pos: [0, 3.5, 6.5], mira: [0, 0, 0] },
+  adn: { pos: [5, 0.5, 7], mira: [0, 0, 0] },
+  poblacion: { pos: [0, 6, 8.5], mira: [0, 0, 0] },
+  superficies: { pos: [5.5, 4.5, 6], mira: [0, 0, 0] },
+  solidos: { pos: [4.5, 3.5, 6], mira: [0, 1, 0] },
+  trigonometria: { pos: [0.5, 0, 10.5], mira: [0.5, 0, 0] },
+}
+
+/** Los que no se mueven solos solo pintan cuando cambia algo. */
+const ESTATICOS: ExpId[] = ['superficies', 'trigonometria']
+
+const COL = { suelo: '#2a3240', metal: '#94a3b8', oscuro: '#475569', acento: '#22d3ee', carga: '#f59e0b', rojo: '#ef4444', azul: '#3b82f6' }
+
+export interface Props3D {
+  id: ExpId
+  v: Record<string, number>
+  animando: boolean
+  alto: string
+  /** Organelo elegido (solo la célula). */
+  sel?: OrgId | null
+  onSel?: (o: OrgId) => void
+  /** Rótulo vivo sobre la escena (solo la población: mes y cuántos hay). */
+  rotulo?: (mes: number, conejos: number, zorros: number) => string
+}
+
+export default function Escenas3D(props: Props3D) {
+  const rotulo = useRef<HTMLSpanElement>(null)
+  const cam = CAMARA[props.id]
+  const quieto = ESTATICOS.includes(props.id) || !props.animando
+  return (
+    <div style={{ height: props.alto }} className="relative overflow-hidden rounded-xl border border-white/10 bg-black/30">
+      <Canvas frameloop={quieto ? 'demand' : 'always'} dpr={[1, 1.75]} camera={{ position: cam.pos, fov: 40 }}>
+        <Escena {...props} rotuloRef={rotulo} />
+      </Canvas>
+      {props.rotulo && (
+        <span ref={rotulo} className="ui-noche pointer-events-none absolute top-1.5 start-1.5 rounded-lg bg-black/60 px-2 py-0.5 font-mono text-[11px] text-white/80" />
+      )}
+    </div>
+  )
+}
+
+function Escena({ id, v, animando, sel, onSel, rotulo, rotuloRef }: Props3D & { rotuloRef: MutableRefObject<HTMLSpanElement | null> }) {
+  const t = useRef(0)
+  useFrame((_, d) => {
+    if (animando) t.current += Math.min(d, 0.1)
+  })
+  return (
+    <RelojCtx.Provider value={t}>
+      {/* Fondo fijo: el 3D se lee igual con la interfaz clara u oscura. */}
+      <color attach="background" args={['#161b24']} />
+      <ambientLight intensity={0.75} />
+      <directionalLight position={[5, 8, 6]} intensity={1.3} />
+      <directionalLight position={[-6, 2, -4]} intensity={0.35} />
+      <OrbitControls makeDefault enableDamping={false} target={CAMARA[id].mira} maxDistance={25} minDistance={2} />
+      {id === 'pendulo' && <Pendulo v={v} />}
+      {id === 'tiro' && <Tiro v={v} />}
+      {id === 'resorte' && <Resorte v={v} />}
+      {id === 'atomo' && <Atomo v={v} />}
+      {id === 'moleculas' && <Molecula3D v={v} />}
+      {id === 'gases' && <Gases v={v} />}
+      {id === 'celula' && <Celula v={v} sel={sel ?? null} onSel={onSel} />}
+      {id === 'adn' && <Adn v={v} />}
+      {id === 'poblacion' && <Poblacion v={v} rotulo={rotulo} rotuloRef={rotuloRef} />}
+      {id === 'superficies' && <Superficie v={v} />}
+      {id === 'solidos' && <Solido v={v} />}
+      {id === 'trigonometria' && <Circulo v={v} />}
+    </RelojCtx.Provider>
+  )
+}
+
+function Suelo({ y = -0.6, ancho = 14 }: { y?: number; ancho?: number }) {
+  return (
+    <mesh position={[0, y, 0]}>
+      <boxGeometry args={[ancho, 0.1, 4]} />
+      <meshStandardMaterial color={COL.suelo} roughness={0.95} />
+    </mesh>
+  )
+}
+
+/** Barra entre dos puntos (enlaces, hilos). */
+function Barra({ a, b, r, color }: { a: THREE.Vector3; b: THREE.Vector3; r: number; color: string }) {
+  const { pos, quat, largo } = useMemo(() => {
+    const dir = b.clone().sub(a)
+    return {
+      pos: a.clone().add(b).multiplyScalar(0.5),
+      quat: new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir.clone().normalize()),
+      largo: dir.length(),
+    }
+  }, [a, b])
+  return (
+    <mesh position={pos} quaternion={quat}>
+      <cylinderGeometry args={[r, r, largo, 10]} />
+      <meshStandardMaterial color={color} roughness={0.5} />
+    </mesh>
+  )
+}
+
+/* ─────────────── Física ─────────────── */
+
+function Pendulo({ v }: { v: Record<string, number> }) {
+  const g = GRAVEDAD[v.gravedad]
+  const th0 = (v.amplitud * Math.PI) / 180
+  const T = 2 * Math.PI * Math.sqrt(v.largo / g) * (1 + (th0 * th0) / 16)
+  const L = 0.4 + v.largo * 0.8
+  const arriba = 3
+  const brazo = useRef<THREE.Group>(null)
+  useReloj((t) => {
+    if (brazo.current) brazo.current.rotation.z = th0 * Math.cos((2 * Math.PI * t) / T)
+  })
+  const arco = useMemo(
+    () => Array.from({ length: 31 }, (_, i) => {
+      const a = -th0 + (2 * th0 * i) / 30
+      return new THREE.Vector3(Math.sin(a) * L, arriba - Math.cos(a) * L, 0)
+    }),
+    [th0, L],
+  )
+  return (
+    <>
+      <Suelo />
+      <mesh position={[0, arriba + 0.05, 0]}>
+        <boxGeometry args={[2.4, 0.1, 0.4]} />
+        <meshStandardMaterial color={COL.oscuro} />
+      </mesh>
+      <Line points={arco} color={COL.acento} lineWidth={1.5} dashed dashSize={0.08} gapSize={0.06} transparent opacity={0.6} />
+      <group ref={brazo} position={[0, arriba, 0]}>
+        <mesh position={[0, -L / 2, 0]}>
+          <cylinderGeometry args={[0.012, 0.012, L, 6]} />
+          <meshStandardMaterial color="#e7d7b5" />
+        </mesh>
+        <mesh position={[0, -L, 0]}>
+          <sphereGeometry args={[0.2, 28, 20]} />
+          <meshStandardMaterial color={COL.carga} metalness={0.4} roughness={0.35} />
+        </mesh>
+      </group>
+    </>
+  )
+}
+
+const X0_TIRO = -4.5
+const Y0_TIRO = -0.5
+
+function Tiro({ v }: { v: Record<string, number> }) {
+  const g = GRAVEDAD[v.gravedad]
+  const a = (v.angulo * Math.PI) / 180
+  const vx = v.velocidad * Math.cos(a)
+  const vy = v.velocidad * Math.sin(a)
+  const tf = (2 * vy) / g
+  const R = vx * tf
+  const H = (vy * vy) / (2 * g)
+  // Escala que hace caber la parábola entera: 9 de ancho y 4.5 de alto.
+  const s = Math.min(9 / R, 4.5 / H)
+  const curva = useMemo(
+    () => Array.from({ length: 61 }, (_, i) => {
+      const tt = (tf * i) / 60
+      return new THREE.Vector3(X0_TIRO + vx * tt * s, Y0_TIRO + (vy * tt - (g * tt * tt) / 2) * s, 0)
+    }),
+    [tf, vx, vy, g, s],
+  )
+  const bola = useRef<THREE.Mesh>(null)
+  useReloj((t) => {
+    if (!bola.current) return
+    // Cada vuelo dura 2.5 s en pantalla (la Luna tardaría casi un minuto) y espera 0.8 s.
+    const f = Math.min(1, (t % 3.3) / 2.5)
+    const tt = f * tf
+    bola.current.position.set(X0_TIRO + vx * tt * s, Y0_TIRO + (vy * tt - (g * tt * tt) / 2) * s + 0.12, 0)
+  })
+  return (
+    <>
+      <Suelo y={-0.6} />
+      <group position={[X0_TIRO, Y0_TIRO + 0.05, 0]} rotation={[0, 0, a - Math.PI / 2]}>
+        <mesh position={[0, 0.3, 0]}>
+          <cylinderGeometry args={[0.12, 0.16, 0.7, 16]} />
+          <meshStandardMaterial color={COL.oscuro} metalness={0.5} />
+        </mesh>
+      </group>
+      <Line points={curva} color={COL.acento} lineWidth={2} dashed dashSize={0.12} gapSize={0.08} />
+      <mesh position={[X0_TIRO + (R / 2) * s, Y0_TIRO + H * s, 0]}>
+        <sphereGeometry args={[0.06, 12, 8]} />
+        <meshBasicMaterial color="#fde047" />
+      </mesh>
+      <mesh position={[X0_TIRO + R * s, Y0_TIRO + 0.2, 0]}>
+        <cylinderGeometry args={[0.02, 0.02, 0.5, 6]} />
+        <meshStandardMaterial color="#fde047" />
+      </mesh>
+      <mesh ref={bola} position={[X0_TIRO, Y0_TIRO, 0]}>
+        <sphereGeometry args={[0.14, 20, 14]} />
+        <meshStandardMaterial color={COL.carga} />
+      </mesh>
+    </>
+  )
+}
+
+function Resorte({ v }: { v: Record<string, number> }) {
+  const estira = (v.masa * 9.81) / v.k
+  const A = v.amplitudCm / 100
+  const w = Math.sqrt(v.k / v.masa)
+  const techo = 3.2
+  const L0 = 0.6
+  // Escala: lo más que llega a estirarse cabe en 2.6 unidades.
+  const s = Math.min(4, 2.6 / (estira + A))
+  const resorte = useRef<THREE.Group>(null)
+  const bloque = useRef<THREE.Mesh>(null)
+  const helice = useMemo(
+    () => Array.from({ length: 241 }, (_, i) => {
+      const f = i / 240
+      const ang = f * 14 * 2 * Math.PI
+      return new THREE.Vector3(Math.cos(ang) * 0.22, -f, Math.sin(ang) * 0.22)
+    }),
+    [],
+  )
+  const lado = 0.3 + Math.cbrt(v.masa) * 0.15
+  useReloj((t) => {
+    const L = L0 + s * (estira + A * Math.cos(w * t))
+    if (resorte.current) resorte.current.scale.y = L
+    if (bloque.current) bloque.current.position.y = techo - L - lado / 2
+  })
+  return (
+    <>
+      <Suelo y={-0.6} ancho={6} />
+      <mesh position={[0, techo + 0.05, 0]}>
+        <boxGeometry args={[1.6, 0.1, 0.8]} />
+        <meshStandardMaterial color={COL.oscuro} />
+      </mesh>
+      {/* Marca del punto de reposo. */}
+      <mesh position={[0, techo - L0 - s * estira - lado / 2, 0]}>
+        <boxGeometry args={[1.6, 0.015, 0.015]} />
+        <meshBasicMaterial color={COL.acento} />
+      </mesh>
+      <group ref={resorte} position={[0, techo, 0]}>
+        <Line points={helice} color={COL.metal} lineWidth={2.5} />
+      </group>
+      <mesh ref={bloque}>
+        <boxGeometry args={[lado, lado, lado]} />
+        <meshStandardMaterial color={COL.carga} roughness={0.6} />
+      </mesh>
+    </>
+  )
+}
+
+/* ─────────────── Química ─────────────── */
+
+/** Puntos repartidos en una esfera (espiral de Fibonacci). */
+function enEsfera(n: number, r: number) {
+  return Array.from({ length: n }, (_, i) => {
+    if (n === 1) return new THREE.Vector3()
+    const y = 1 - (2 * (i + 0.5)) / n
+    const rr = Math.sqrt(1 - y * y)
+    const a = i * Math.PI * (3 - Math.sqrt(5))
+    return new THREE.Vector3(Math.cos(a) * rr * r, y * r, Math.sin(a) * rr * r)
+  })
+}
+
+function Atomo({ v }: { v: Record<string, number> }) {
+  const e = elemento(v.z)
+  const total = e.Z + e.neutrones
+  const nucleo = useMemo(() => {
+    const pts = enEsfera(total, total === 1 ? 0 : 0.09 * Math.cbrt(total) + 0.06)
+    // Protones y neutrones intercalados en proporción, para que se vean mezclados.
+    let pz = 0
+    let nn = 0
+    return pts.map((p) => {
+      const proton = nn >= e.neutrones || (pz < e.Z && pz / e.Z <= nn / Math.max(1, e.neutrones))
+      if (proton) pz++
+      else nn++
+      return { p, proton }
+    })
+  }, [total, e.Z, e.neutrones])
+  const capas = useRef<(THREE.Group | null)[]>([])
+  useReloj((t) => {
+    capas.current.forEach((c, i) => {
+      if (c) c.rotation.y = t * (1.2 / (i + 1))
+    })
+  })
+  return (
+    <group>
+      {nucleo.map((x, i) => (
+        <mesh key={i} position={x.p}>
+          <sphereGeometry args={[0.11, 16, 12]} />
+          <meshStandardMaterial color={x.proton ? COL.rojo : '#9ca3af'} roughness={0.4} />
+        </mesh>
+      ))}
+      {e.capas.map((n, ci) => {
+        const r = 1 + ci * 0.65
+        const inclina = [0.25, -0.35, 0.5, -0.15][ci]
+        return (
+          <group key={ci} rotation={[inclina, 0, inclina / 2]}>
+            <mesh rotation={[Math.PI / 2, 0, 0]}>
+              <torusGeometry args={[r, 0.008, 6, 96]} />
+              <meshBasicMaterial color="#64748b" />
+            </mesh>
+            <group ref={(g) => void (capas.current[ci] = g)}>
+              {Array.from({ length: n }, (_, k) => {
+                const a = (k / n) * 2 * Math.PI
+                return (
+                  <mesh key={k} position={[Math.cos(a) * r, 0, Math.sin(a) * r]}>
+                    <sphereGeometry args={[0.07, 12, 8]} />
+                    <meshStandardMaterial color={COL.acento} emissive={COL.acento} emissiveIntensity={0.6} />
+                  </mesh>
+                )
+              })}
+            </group>
+          </group>
+        )
+      })}
+    </group>
+  )
+}
+
+const CPK: Record<string, { color: string; r: number }> = {
+  H: { color: '#f1f5f9', r: 0.24 },
+  C: { color: '#3f3f46', r: 0.36 },
+  N: { color: '#3b82f6', r: 0.36 },
+  O: { color: '#ef4444', r: 0.36 },
+}
+
+function Molecula3D({ v }: { v: Record<string, number> }) {
+  const m = MOLECULAS[MOL_IDS[v.molecula]]
+  const g = useRef<THREE.Group>(null)
+  useReloj((t) => {
+    if (g.current) g.current.rotation.y = t * 0.5
+  })
+  const pos = m.atomos.map((a) => new THREE.Vector3(...a.p).multiplyScalar(1.3))
+  return (
+    <group ref={g}>
+      {m.atomos.map((a, i) => (
+        <mesh key={i} position={pos[i]}>
+          <sphereGeometry args={[CPK[a.s].r, 32, 24]} />
+          <meshStandardMaterial color={CPK[a.s].color} roughness={0.35} metalness={0.1} />
+        </mesh>
+      ))}
+      {m.enlaces.flatMap(([i, j, orden]) => {
+        const a = pos[i]
+        const b = pos[j]
+        const dir = b.clone().sub(a).normalize()
+        // Los enlaces dobles van en dos barras paralelas, separadas a lo ancho.
+        let lado = new THREE.Vector3().crossVectors(dir, new THREE.Vector3(0, 0, 1))
+        if (lado.lengthSq() < 1e-6) lado = new THREE.Vector3(0, 1, 0)
+        lado.normalize().multiplyScalar(0.09)
+        const desp = orden === 1 ? [0] : [-1, 1]
+        return desp.map((k) => (
+          <Barra key={`${i}-${j}-${k}`} a={a.clone().addScaledVector(lado, k)} b={b.clone().addScaledVector(lado, k)} r={0.06} color="#cbd5e1" />
+        ))
+      })}
+    </group>
+  )
+}
+
+const MAX_PARTICULAS = 200
+
+/** Reparto inicial de las partículas (azar con semilla fija: es puro). */
+function crearGas(alto: number, fondo: number) {
+  let a = 12345
+  const r = () => {
+    a = (a * 16807) % 2147483647
+    return a / 2147483647
+  }
+  const p = new Float32Array(MAX_PARTICULAS * 3)
+  const d = new Float32Array(MAX_PARTICULAS * 3)
+  for (let i = 0; i < MAX_PARTICULAS; i++) {
+    p[i * 3] = (r() - 0.5) * 1.2
+    p[i * 3 + 1] = r() * alto
+    p[i * 3 + 2] = (r() - 0.5) * fondo
+    const dir = new THREE.Vector3(r() - 0.5, r() - 0.5, r() - 0.5).normalize()
+    d[i * 3] = dir.x
+    d[i * 3 + 1] = dir.y
+    d[i * 3 + 2] = dir.z
+  }
+  return { p, d }
+}
+
+function Gases({ v }: { v: Record<string, number> }) {
+  const ancho = 1.2 + v.volumen * 0.35
+  const alto = 2.5
+  const fondo = 2
+  const malla = useRef<THREE.InstancedMesh>(null)
+  // Posiciones y direcciones viven en un ref: se mueven cada cuadro sin re-render.
+  const estado = useRef<{ p: Float32Array; d: Float32Array } | null>(null)
+  const rapidez = 1.6 * Math.sqrt(v.temperatura / 300)
+  const color = useMemo(() => new THREE.Color().lerpColors(new THREE.Color('#60a5fa'), new THREE.Color('#f87171'), (v.temperatura - 100) / 500), [v.temperatura])
+  const dummy = useMemo(() => new THREE.Object3D(), [])
+  const ultimo = useRef(0)
+  useReloj((t) => {
+    const m = malla.current
+    if (!m) return
+    const dt = Math.min(0.05, Math.max(0, t - ultimo.current))
+    ultimo.current = t
+    const lim = [ancho / 2 - 0.06, alto - 0.06, fondo / 2 - 0.06]
+    estado.current ??= crearGas(alto, fondo)
+    const { p, d } = estado.current
+    for (let i = 0; i < v.particulas; i++) {
+      for (let k = 0; k < 3; k++) {
+        const j = i * 3 + k
+        p[j] += d[j] * rapidez * dt
+        const min = k === 1 ? 0.06 : -lim[k]
+        const max = lim[k]
+        if (p[j] < min) {
+          p[j] = min
+          d[j] = Math.abs(d[j])
+        } else if (p[j] > max) {
+          p[j] = max
+          d[j] = -Math.abs(d[j])
+        }
+      }
+      dummy.position.set(p[i * 3], p[i * 3 + 1], p[i * 3 + 2])
+      dummy.updateMatrix()
+      m.setMatrixAt(i, dummy.matrix)
+    }
+    m.count = v.particulas
+    m.instanceMatrix.needsUpdate = true
+  })
+  const caja = useMemo(() => new THREE.EdgesGeometry(new THREE.BoxGeometry(ancho, alto, fondo)), [ancho])
+  useEffect(() => () => caja.dispose(), [caja])
+  return (
+    <>
+      <Suelo y={-0.05} ancho={8} />
+      <lineSegments geometry={caja} position={[0, alto / 2, 0]}>
+        <lineBasicMaterial color="#94a3b8" />
+      </lineSegments>
+      <mesh position={[0, alto / 2, 0]}>
+        <boxGeometry args={[ancho, alto, fondo]} />
+        <meshStandardMaterial color="#93c5fd" transparent opacity={0.06} depthWrite={false} />
+      </mesh>
+      {/* El émbolo: la pared derecha que se mueve con el volumen. */}
+      <mesh position={[ancho / 2 + 0.05, alto / 2, 0]}>
+        <boxGeometry args={[0.1, alto, fondo]} />
+        <meshStandardMaterial color={COL.oscuro} transparent opacity={0.85} />
+      </mesh>
+      <mesh position={[ancho / 2 + 0.6, alto / 2, 0]} rotation={[0, 0, Math.PI / 2]}>
+        <cylinderGeometry args={[0.06, 0.06, 1, 10]} />
+        <meshStandardMaterial color={COL.metal} metalness={0.6} />
+      </mesh>
+      <instancedMesh ref={malla} args={[undefined, undefined, MAX_PARTICULAS]}>
+        <sphereGeometry args={[0.06, 10, 8]} />
+        <meshStandardMaterial color={color} emissive={color} emissiveIntensity={0.3} />
+      </instancedMesh>
+    </>
+  )
+}
+
+/* ─────────────── Biología ─────────────── */
+
+const COL_ORG: Record<OrgId, string> = {
+  membrana: '#f9a8d4',
+  pared: '#4ade80',
+  citoplasma: '#fde68a',
+  nucleo: '#a78bfa',
+  mitocondria: '#fb923c',
+  ribosomas: '#e5e7eb',
+  reticulo: '#60a5fa',
+  golgi: '#facc15',
+  lisosoma: '#34d399',
+  vacuola: '#7dd3fc',
+  cloroplasto: '#22c55e',
+}
+
+function Celula({ v, sel, onSel }: { v: Record<string, number>; sel: OrgId | null; onSel?: (o: OrgId) => void }) {
+  const tipo = TIPOS_CELULA[v.tipo] as 'animal' | 'vegetal'
+  const vegetal = tipo === 'vegetal'
+  const lista = ORGANELOS[tipo]
+  const g = useRef<THREE.Group>(null)
+  useReloj((t) => {
+    if (g.current) g.current.rotation.y = Math.sin(t * 0.25) * 0.4
+  })
+  const mat = (o: OrgId, extra: Partial<THREE.MeshStandardMaterialParameters> = {}) => (
+    <meshStandardMaterial
+      color={COL_ORG[o]}
+      emissive={COL_ORG[o]}
+      emissiveIntensity={sel === o ? 0.75 : 0.08}
+      roughness={0.5}
+      {...extra}
+    />
+  )
+  const tocar = (o: OrgId) => (e: { stopPropagation: () => void }) => {
+    e.stopPropagation()
+    onSel?.(o)
+  }
+  const nulo = () => null
+  const ribos = useMemo(() => enEsfera(36, 1).map((p, i) => p.multiplyScalar(1.1 + (i % 5) * 0.12)), [])
+  return (
+    <group ref={g}>
+      {/* Envolturas: se eligen desde la lista para no tapar lo de dentro. */}
+      {vegetal ? (
+        <>
+          <mesh raycast={nulo}>
+            <boxGeometry args={[4.6, 2.6, 3.2]} />
+            {mat('pared', { transparent: true, opacity: sel === 'pared' ? 0.35 : 0.12, depthWrite: false })}
+          </mesh>
+          <mesh raycast={nulo}>
+            <boxGeometry args={[4.4, 2.4, 3]} />
+            {mat('membrana', { transparent: true, opacity: sel === 'membrana' ? 0.4 : 0.1, depthWrite: false })}
+          </mesh>
+          <mesh raycast={nulo}>
+            <boxGeometry args={[4.3, 2.3, 2.9]} />
+            {mat('citoplasma', { transparent: true, opacity: sel === 'citoplasma' ? 0.25 : 0.05, depthWrite: false })}
+          </mesh>
+        </>
+      ) : (
+        <>
+          <mesh raycast={nulo} scale={[1.25, 0.8, 1]}>
+            <sphereGeometry args={[2.2, 48, 32]} />
+            {mat('membrana', { transparent: true, opacity: sel === 'membrana' ? 0.4 : 0.12, depthWrite: false })}
+          </mesh>
+          <mesh raycast={nulo} scale={[1.25, 0.8, 1]}>
+            <sphereGeometry args={[2.13, 48, 32]} />
+            {mat('citoplasma', { transparent: true, opacity: sel === 'citoplasma' ? 0.25 : 0.05, depthWrite: false })}
+          </mesh>
+        </>
+      )}
+      {lista.includes('vacuola') && (
+        <mesh position={[0.9, 0, 0]} scale={[1.2, 0.8, 1]} onClick={tocar('vacuola')}>
+          <sphereGeometry args={[0.9, 32, 24]} />
+          {mat('vacuola', { transparent: true, opacity: 0.55 })}
+        </mesh>
+      )}
+      <group position={vegetal ? [-1.2, 0.2, 0] : [0, 0.1, 0]} onClick={tocar('nucleo')}>
+        <mesh>
+          <sphereGeometry args={[0.6, 32, 24]} />
+          {mat('nucleo', { transparent: true, opacity: 0.85 })}
+        </mesh>
+        <mesh position={[0.15, 0.1, 0.2]}>
+          <sphereGeometry args={[0.2, 16, 12]} />
+          <meshStandardMaterial color="#6d28d9" />
+        </mesh>
+      </group>
+      <group onClick={tocar('reticulo')} position={vegetal ? [-1.2, 0.2, 0] : [0, 0.1, 0]}>
+        {[0.85, 1.0, 1.15].map((r, i) => (
+          <mesh key={r} rotation={[Math.PI / 2 + i * 0.2, 0.3 * i, 0]}>
+            <torusGeometry args={[r, 0.05, 8, 40, Math.PI * 1.1]} />
+            {mat('reticulo')}
+          </mesh>
+        ))}
+      </group>
+      <group onClick={tocar('golgi')} position={vegetal ? [-0.2, -0.6, 0.9] : [1.4, -0.3, 0.6]} rotation={[0.4, 0.5, 0]}>
+        {[0, 1, 2, 3].map((k) => (
+          <mesh key={k} position={[0, k * 0.1, 0]} scale={[1 - k * 0.12, 1, 1 - k * 0.12]}>
+            <cylinderGeometry args={[0.35, 0.35, 0.05, 20]} />
+            {mat('golgi')}
+          </mesh>
+        ))}
+      </group>
+      <group onClick={tocar('mitocondria')}>
+        {(vegetal ? [[-0.4, 0.7, 0.8], [1.6, -0.7, -0.8], [-1.8, -0.7, 0.6]] : [[-1.4, 0.4, 0.5], [1.2, 0.6, -0.5], [-0.6, -0.8, -0.8]]).map((p, i) => (
+          <mesh key={i} position={p as [number, number, number]} rotation={[0.3 * i, i, Math.PI / 2]}>
+            <capsuleGeometry args={[0.14, 0.4, 6, 12]} />
+            {mat('mitocondria')}
+          </mesh>
+        ))}
+      </group>
+      <group onClick={tocar('ribosomas')} position={vegetal ? [-1.2, 0.2, 0] : [0, 0.1, 0]}>
+        {ribos.map((p, i) => (
+          <mesh key={i} position={p}>
+            <sphereGeometry args={[0.04, 8, 6]} />
+            {mat('ribosomas')}
+          </mesh>
+        ))}
+      </group>
+      {lista.includes('lisosoma') && (
+        <group onClick={tocar('lisosoma')}>
+          {[[1.5, -0.6, -0.3], [-1.6, -0.3, -0.4], [0.6, 0.9, 0.5]].map((p, i) => (
+            <mesh key={i} position={p as [number, number, number]}>
+              <sphereGeometry args={[0.15, 16, 12]} />
+              {mat('lisosoma')}
+            </mesh>
+          ))}
+        </group>
+      )}
+      {lista.includes('cloroplasto') && (
+        <group onClick={tocar('cloroplasto')}>
+          {[[1.8, 0.8, 0.9], [0.2, 0.85, -1.0], [1.9, -0.6, 1.0], [-1.9, 0.8, -0.9], [0.5, -0.9, -1.1]].map((p, i) => (
+            <mesh key={i} position={p as [number, number, number]} scale={[1.6, 0.7, 1]} rotation={[0, i, 0]}>
+              <sphereGeometry args={[0.2, 16, 12]} />
+              {mat('cloroplasto')}
+            </mesh>
+          ))}
+        </group>
+      )}
+    </group>
+  )
+}
+
+const COL_BASE: Record<string, string> = { A: '#22c55e', T: '#ef4444', G: '#f59e0b', C: '#3b82f6' }
+
+function Adn({ v }: { v: Record<string, number> }) {
+  const hebra = useMemo(() => cadenaAdn(v), [v])
+  const n = hebra.length
+  const paso = Math.min(0.32, 6.5 / n)
+  const g = useRef<THREE.Group>(null)
+  useReloj((t) => {
+    if (g.current) g.current.rotation.y = t * 0.4
+  })
+  const R = 1
+  // La otra hebra va desfasada (surco mayor y menor), no justo enfrente.
+  const desfase = Math.PI * 0.8
+  const pares = hebra.map((b, i) => {
+    const a = (i * 2 * Math.PI) / 10.5
+    const y = (i - (n - 1) / 2) * paso
+    return {
+      b,
+      p1: new THREE.Vector3(Math.cos(a) * R, y, Math.sin(a) * R),
+      p2: new THREE.Vector3(Math.cos(a + desfase) * R, y, Math.sin(a + desfase) * R),
+    }
+  })
+  const lado1 = pares.map((x) => x.p1)
+  const lado2 = pares.map((x) => x.p2)
+  return (
+    <group ref={g} rotation={[0, 0, 0.15]}>
+      <Line points={lado1} color="#e2e8f0" lineWidth={3} />
+      <Line points={lado2} color="#e2e8f0" lineWidth={3} />
+      {pares.map((x, i) => {
+        const medio = x.p1.clone().add(x.p2).multiplyScalar(0.5)
+        return (
+          <group key={i}>
+            <mesh position={x.p1}>
+              <sphereGeometry args={[0.07, 10, 8]} />
+              <meshStandardMaterial color="#e2e8f0" />
+            </mesh>
+            <mesh position={x.p2}>
+              <sphereGeometry args={[0.07, 10, 8]} />
+              <meshStandardMaterial color="#e2e8f0" />
+            </mesh>
+            <Barra a={x.p1} b={medio} r={0.05} color={COL_BASE[x.b]} />
+            <Barra a={medio} b={x.p2} r={0.05} color={COL_BASE[PAREJA[x.b]]} />
+          </group>
+        )
+      })}
+    </group>
+  )
+}
+
+const MAX_CONEJOS = 160
+const MAX_ZORROS = 70
+
+function Poblacion({
+  v,
+  rotulo,
+  rotuloRef,
+}: {
+  v: Record<string, number>
+  rotulo?: Props3D['rotulo']
+  rotuloRef: MutableRefObject<HTMLSpanElement | null>
+}) {
+  const serie = useMemo(() => simularPoblacion(v), [v])
+  const conejos = useRef<THREE.InstancedMesh>(null)
+  const zorros = useRef<THREE.InstancedMesh>(null)
+  // Sitios fijos en el prado: así cada animal no salta de lugar al cambiar la cuenta.
+  const sitios = useMemo(
+    () => Array.from({ length: MAX_CONEJOS }, (_, i) => {
+      const a = i * 2.399963
+      const r = 4.3 * Math.sqrt((i + 0.5) / MAX_CONEJOS)
+      return [Math.cos(a) * r, Math.sin(a) * r, (i * 0.618) % 1] as const
+    }),
+    [],
+  )
+  const dummy = useMemo(() => new THREE.Object3D(), [])
+  useReloj((t) => {
+    // 4 meses por segundo; la simulación da la vuelta al terminar.
+    const mes = (t * 4) % POB.meses
+    const q = serie[Math.min(serie.length - 1, Math.round(mes / POB.paso))]
+    const nc = Math.min(MAX_CONEJOS, Math.round(q.x))
+    const nz = Math.min(MAX_ZORROS, Math.round(q.y))
+    if (conejos.current) {
+      for (let i = 0; i < nc; i++) {
+        const [x, z, f] = sitios[i]
+        dummy.position.set(x, 0.12 + Math.abs(Math.sin(t * 6 + f * 10)) * 0.15, z)
+        dummy.rotation.set(0, f * 6, 0)
+        dummy.updateMatrix()
+        conejos.current.setMatrixAt(i, dummy.matrix)
+      }
+      conejos.current.count = nc
+      conejos.current.instanceMatrix.needsUpdate = true
+    }
+    if (zorros.current) {
+      for (let i = 0; i < nz; i++) {
+        const [x, z, f] = sitios[MAX_CONEJOS - 1 - i * 2]
+        const a = t * 0.3 + f * 6
+        dummy.position.set(x * 0.95 + Math.cos(a) * 0.2, 0.25, z * 0.95 + Math.sin(a) * 0.2)
+        dummy.rotation.set(Math.PI / 2, 0, -a)
+        dummy.updateMatrix()
+        zorros.current.setMatrixAt(i, dummy.matrix)
+      }
+      zorros.current.count = nz
+      zorros.current.instanceMatrix.needsUpdate = true
+    }
+    if (rotulo && rotuloRef.current) rotuloRef.current.textContent = rotulo(Math.floor(mes), q.x, q.y)
+  })
+  return (
+    <>
+      <mesh rotation={[-Math.PI / 2, 0, 0]}>
+        <circleGeometry args={[4.8, 48]} />
+        <meshStandardMaterial color="#3f6b35" roughness={1} />
+      </mesh>
+      <instancedMesh ref={conejos} args={[undefined, undefined, MAX_CONEJOS]}>
+        <sphereGeometry args={[0.12, 10, 8]} />
+        <meshStandardMaterial color="#f5f5f4" />
+      </instancedMesh>
+      <instancedMesh ref={zorros} args={[undefined, undefined, MAX_ZORROS]}>
+        <coneGeometry args={[0.13, 0.5, 10]} />
+        <meshStandardMaterial color="#ea580c" />
+      </instancedMesh>
+    </>
+  )
+}
+
+/* ─────────────── Matemáticas ─────────────── */
+
+function Superficie({ v }: { v: Record<string, number> }) {
+  const fn = FUNCIONES[v.funcion]
+  const geo = useMemo(() => {
+    const N = 60
+    const pos: number[] = []
+    const z: number[] = []
+    for (let i = 0; i <= N; i++)
+      for (let j = 0; j <= N; j++) {
+        const x = -2 + (4 * i) / N
+        const y = -2 + (4 * j) / N
+        z.push(alturaSuperficie(fn, v.a, v.b, x, y))
+        pos.push(x, 0, y)
+      }
+    const maxAbs = Math.max(...z.map(Math.abs), 1e-6)
+    // Si se sale de ±2.2 se aplana para que quepa (los números no cambian).
+    const k = Math.min(1, 2.2 / maxAbs)
+    const min = Math.min(...z)
+    const max = Math.max(...z)
+    const colores: number[] = []
+    const c = new THREE.Color()
+    z.forEach((h, i) => {
+      pos[i * 3 + 1] = h * k
+      c.setHSL(0.66 - 0.66 * ((h - min) / (max - min || 1)), 0.75, 0.55)
+      colores.push(c.r, c.g, c.b)
+    })
+    const idx: number[] = []
+    for (let i = 0; i < N; i++)
+      for (let j = 0; j < N; j++) {
+        const a = i * (N + 1) + j
+        const b = a + N + 1
+        idx.push(a, b, a + 1, b, b + 1, a + 1)
+      }
+    const g = new THREE.BufferGeometry()
+    g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3))
+    g.setAttribute('color', new THREE.Float32BufferAttribute(colores, 3))
+    g.setIndex(idx)
+    g.computeVertexNormals()
+    return g
+  }, [fn, v.a, v.b])
+  useEffect(() => () => geo.dispose(), [geo])
+  return (
+    <>
+      <mesh geometry={geo}>
+        <meshStandardMaterial vertexColors side={THREE.DoubleSide} roughness={0.6} />
+      </mesh>
+      <mesh geometry={geo}>
+        <meshBasicMaterial color="#0f172a" wireframe transparent opacity={0.18} />
+      </mesh>
+      <Line points={[[-2.6, 0, 0], [2.6, 0, 0]]} color={COL.rojo} lineWidth={1.5} />
+      <Line points={[[0, 0, -2.6], [0, 0, 2.6]]} color="#22c55e" lineWidth={1.5} />
+      <Line points={[[0, -2.4, 0], [0, 2.4, 0]]} color={COL.azul} lineWidth={1.5} />
+    </>
+  )
+}
+
+function Solido({ v }: { v: Record<string, number> }) {
+  const tipo = SOLIDOS[v.solido]
+  const r = v.medida
+  const h = tipo === 'cubo' ? r : tipo === 'esfera' ? 2 * r : v.altura
+  const ancho = tipo === 'cubo' || tipo === 'piramide' ? r : 2 * r
+  // 1 cm de la figura = s unidades; lo más grande mide 2.4.
+  const s = 2.4 / Math.max(ancho, h)
+  const geo = useMemo(() => {
+    switch (tipo) {
+      case 'cilindro':
+        return new THREE.CylinderGeometry(r, r, h, 48)
+      case 'cono':
+        return new THREE.ConeGeometry(r, h, 48)
+      case 'esfera':
+        return new THREE.SphereGeometry(r, 40, 28)
+      case 'piramide':
+        // Base cuadrada de lado r: radio de la circunscrita = r/√2, girada 45°.
+        return new THREE.ConeGeometry(r / Math.SQRT2, h, 4).rotateY(Math.PI / 4)
+      default:
+        return new THREE.BoxGeometry(r, r, r)
+    }
+  }, [tipo, r, h])
+  const bordes = useMemo(() => new THREE.EdgesGeometry(geo, 25), [geo])
+  useEffect(
+    () => () => {
+      geo.dispose()
+      bordes.dispose()
+    },
+    [geo, bordes],
+  )
+  const g = useRef<THREE.Group>(null)
+  useReloj((t) => {
+    if (g.current) g.current.rotation.y = t * 0.35
+  })
+  const divs = Math.ceil(Math.max(ancho, h)) + 2
+  return (
+    <>
+      <gridHelper args={[divs * s, divs, '#475569', '#334155']} />
+      <group ref={g} scale={s} position={[0, (h * s) / 2, 0]}>
+        <mesh geometry={geo}>
+          <meshStandardMaterial color={COL.acento} transparent opacity={0.45} roughness={0.3} side={THREE.DoubleSide} depthWrite={false} />
+        </mesh>
+        <lineSegments geometry={bordes}>
+          <lineBasicMaterial color="#e0f2fe" />
+        </lineSegments>
+      </group>
+    </>
+  )
+}
+
+const CX = -2.6
+
+function Circulo({ v }: { v: Record<string, number> }) {
+  const R = 1.8
+  const a = (v.grados * Math.PI) / 180
+  const px = CX + Math.cos(a) * R
+  const py = Math.sin(a) * R
+  const largo = 6
+  const x0 = 0
+  const circulo = useMemo(() => Array.from({ length: 97 }, (_, i) => [CX + Math.cos((i / 96) * 2 * Math.PI) * R, Math.sin((i / 96) * 2 * Math.PI) * R, 0] as [number, number, number]), [])
+  const onda = useMemo(() => Array.from({ length: 121 }, (_, i) => [x0 + (i / 120) * largo, Math.sin((i / 120) * 2 * Math.PI) * R, 0] as [number, number, number]), [])
+  const hecha = onda.slice(0, Math.max(2, Math.round((v.grados / 360) * 120) + 1))
+  const arco = Array.from({ length: 25 }, (_, i) => [CX + Math.cos((a * i) / 24) * 0.45, Math.sin((a * i) / 24) * 0.45, 0] as [number, number, number])
+  const wx = x0 + (v.grados / 360) * largo
+  return (
+    <>
+      <Line points={[[CX - R - 0.4, 0, 0], [x0 + largo + 0.3, 0, 0]]} color="#475569" lineWidth={1} />
+      <Line points={[[CX, -R - 0.4, 0], [CX, R + 0.4, 0]]} color="#475569" lineWidth={1} />
+      <Line points={[[x0, -R - 0.2, 0], [x0, R + 0.2, 0]]} color="#475569" lineWidth={1} />
+      <Line points={circulo} color="#94a3b8" lineWidth={1.5} />
+      <Line points={onda} color="#334155" lineWidth={1.5} />
+      {hecha.length > 1 && <Line points={hecha} color={COL.rojo} lineWidth={3} />}
+      {v.grados > 0 && <Line points={arco} color="#fde047" lineWidth={2} />}
+      <Line points={[[CX, 0, 0], [px, py, 0]]} color="#e2e8f0" lineWidth={2.5} />
+      {/* Coseno: el ancho (azul). Seno: la altura (rojo). */}
+      <Line points={[[CX, 0, 0], [px, 0, 0]]} color={COL.azul} lineWidth={4} />
+      <Line points={[[px, 0, 0], [px, py, 0]]} color={COL.rojo} lineWidth={4} />
+      <Line points={[[px, py, 0], [wx, py, 0]]} color="#94a3b8" lineWidth={1} dashed dashSize={0.1} gapSize={0.08} />
+      <mesh position={[px, py, 0]}>
+        <sphereGeometry args={[0.1, 16, 12]} />
+        <meshStandardMaterial color="#fde047" emissive="#fde047" emissiveIntensity={0.5} />
+      </mesh>
+      <mesh position={[wx, py, 0]}>
+        <sphereGeometry args={[0.08, 16, 12]} />
+        <meshStandardMaterial color={COL.rojo} emissive={COL.rojo} emissiveIntensity={0.5} />
+      </mesh>
+    </>
+  )
+}

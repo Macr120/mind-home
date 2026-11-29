@@ -106,11 +106,11 @@ src/
 | I | Metas | El planificador de TODA la casa en tres menús: **Metas** (la lista, agrupada por la app que las lleva), **Planes** (los cronogramas que propone la IA) y **Cronograma** (el eje del tiempo). Desde una meta se abre su hoja, y desde ella su eje acotado. No registra datos propios: lee las metas (`rutinas` con `esMeta`) y los planes (`planesMeta`) de las demás apps | ✅ |
 | J | Archivo (id `archivos`) | La nube Pro tipo Drive: carpetas y archivos de cualquier tipo con vista previa (imagen, video, audio, PDF, texto), 10/30/100 GB según el nivel. Los bytes viven en Cloudflare R2 (Edge Function `almacen`, `core/cuenta/almacen.ts`); las filas `archivosNube`/`carpetasArchivo` solo llevan metadatos y viajan por el sync. Con la forma de Google Drive: menú lateral (Mi Archivo, **Cuartos**, Recientes, Destacados, Papelera), cuadrícula o lista, selección múltiple, clic derecho, buscador y orden; arrastrar y soltar con el gesto de la casa (`core/ui/comun/arrastre.tsx`, vale en táctil) y carpetas enteras desde el sistema. Cada cuarto de la casa tiene su carpeta: arriba lo que su app ya guarda (`rooms/archivos/fuentes.ts`, solo lectura) y debajo tus archivos. Los medios del Studio suben SOLOS a la nube (`core/studio/nubeStudio.ts`) y se bajan al usarlos en otro dispositivo. Papelera de 30 días (`core/cuenta/papelera.ts`) y enlaces públicos `mindhaos.com/d/<token>` (función `archivo-publico`). Sin plan: 90 días de solo lectura y luego `almacen-purga`. Ver `docs/BACKEND.md` §4 | ✅ |
 
-| K | Laboratorio | Aprender ciencias naturales en 5 unidades y 14 lecciones (materia, movimiento y energía, la vida, reacciones químicas, calor-ondas-luz): teoría, bancos de preguntas y cálculos | ✅ |
+| K | Laboratorio | Experimentos científicos en 3D (`rooms/laboratorio/experimentos/`), en cuatro pestañas: **Física** (péndulo, tiro parabólico, resorte y masa), **Química** (el átomo del H al Ca, moléculas en 3D, gases en una caja), **Biología** (célula animal y vegetal con sus organelos, ADN, depredador y presa con Lotka-Volterra) y **Matemáticas** (funciones z = f(x, y), sólidos y volumen, círculo trigonométrico). Cada uno con controles, números en vivo (`calcular()` puro en `experimentos.ts`) y ficha «Qué pasa · Prueba esto · Dónde lo ves». Textos largos en `textos.<xx>.ts` (16 idiomas). No guarda datos | ✅ |
 | L | Museo | Colección universal de uso libre (dominio público o licencia abierta): 9 salas curadas con 96 obras —pintura por épocas, Asia, México y las Américas, escultura, clásicos de la literatura y música con audio—, fichas en 16 idiomas (`rooms/museo/coleccion/`, imágenes y audios verificados en Wikimedia Commons), buscador en vivo (Cleveland Museum of Art y The Met para arte, Wikisource para libros, Commons para música) y «Mi colección» en localStorage | ✅ |
 | M | Taller | Máquinas en 3D para entender cómo funcionan (`rooms/taller/maquinas/`). **Máquinas**: las seis máquinas simples con su escena y controles (palanca de 3 clases, plano inclinado, poleas, rueda y eje, tornillo, cuña; cuentas ideales en `simples.ts`) y mecanismos y vehículos (engranajes, banda, biela-pistón, leva, bicicleta, moto), animados y explicados. **Crear**: constructor sobre un tablero de frente con motores, manivelas, engranajes, catarinas, poleas, ruedas, pistones, levas, hélices y barras; piezas en el mismo punto comparten eje (por capas), los engranajes de una capa engranan solos y las catarinas/poleas/ruedas se unen con cadena, banda o suelo. El simulador cinemático puro (`modelo.ts`) da rpm, sentido, fuerza y km/h, y detecta trenes trabados. Textos largos en `textos.<xx>.ts` (16 idiomas); «Mis máquinas» en localStorage | ✅ |
 
-Laboratorio es solo la pestaña Aprender sobre el kit común (`core/aprendizaje` +
+El kit común de Aprender (`core/aprendizaje` +
 `rooms/_shared/aprendizaje/PestanaAprender.tsx`, con banco de preguntas y fechas en
 `banco.ts`); su progreso va en las tablas genéricas del kit por `ambito`, sin tablas propias.
 Cada unidad lleva guía (intro, errores típicos, consejo) y cada cuarto su tutorial «Lo
@@ -126,9 +126,9 @@ una cuadrícula de pilares y, al tocar uno, su ruta, cargada de `rooms/bibliotec
 Salud, Psicología, Tierra y Sociales son de la Biblioteca (`aprender/<campo>/`, ámbito `biblioteca`);
 las demás son las de Cómputo, Laboratorio, Museo, Taller, Arte, Idiomas (lengua) e Ideas
 (filosofía) tal cual y con SU ámbito, así que el progreso es uno solo. Idiomas abre su cuarto.
-Laboratorio se va a reinventar. Las rutas de historia del Museo y de oficios del Taller ya solo se
-estudian desde Biblioteca · Aprender (sus datos siguen en `rooms/museo/aprender/` y
-`rooms/taller/aprender/`, ámbitos `museo` y `taller`).
+Las rutas de ciencias naturales del Laboratorio, de historia del Museo y de oficios del Taller ya solo se
+estudian desde Biblioteca · Aprender (sus datos siguen en `rooms/laboratorio/aprender/`, `rooms/museo/aprender/` y
+`rooms/taller/aprender/`, ámbitos `laboratorio`, `museo` y `taller`).
 
 **Infraestructura** (plantillas `tipo: 'infraestructura'`: se construyen directo en el
 mapa 3D, no ocupan un cuarto): Caminos (pistas, rieles, montañas rusas), Canchas (fútbol,

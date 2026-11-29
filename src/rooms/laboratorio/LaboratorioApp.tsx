@@ -1,33 +1,46 @@
 import { useState } from 'react'
-import { useT } from '../../core/i18n/useT'
 import { intencionApp } from '../../core/state/intencionApp'
-import { PestanaAprender } from '../_shared/aprendizaje/PestanaAprender'
-import { GEN_LABORATORIO } from './aprender/generadores'
-import { useContenidoRuta } from './aprender/contenidoI18n'
-import { RUTA_CIENCIAS } from './aprender/ruta'
-import { COLOR, OP_TUTOR } from './costosIA'
+import { PestanasCarpeta, type ItemPestana } from '../_shared/PestanasCarpeta'
+import { COLOR } from './costosIA'
+import type { Ciencia } from './experimentos/experimentos'
+import { Mesa } from './experimentos/Mesa'
+
+const TABS: ItemPestana<Ciencia>[] = [
+  { id: 'fisica', icono: 'energia', labelEs: 'Física' },
+  { id: 'quimica', icono: 'atomo', labelEs: 'Química' },
+  { id: 'biologia', icono: 'rama', labelEs: 'Biología' },
+  { id: 'matematicas', icono: 'sigma', labelEs: 'Matemáticas' },
+]
 
 /**
- * El Laboratorio: la ruta de ciencias naturales (materia, movimiento y energía, la vida)
- * con teoría corta, ejemplos resueltos y rondas que se corrigen solas.
- * Todo es local y gratis salvo la pista del tutor IA.
+ * El Laboratorio: experimentos científicos en 3D de física, química, biología y
+ * matemáticas, con controles, números en vivo y explicación. Todo local y gratis.
+ * La ruta de ciencias naturales que vivía aquí se estudia desde Biblioteca · Aprender
+ * (`rooms/laboratorio/aprender/`, ámbito `laboratorio`).
  */
 export function LaboratorioApp() {
-  const t = useT()
-  // La intención se lee UNA vez (caduca a los 15 s): `abrirApp('laboratorio', 'aprender', '<lección>')`.
-  const [leccion] = useState(() => {
-    const i = intencionApp('laboratorio')
-    return i?.seccion === 'aprender' ? i.dato : undefined
+  // La intención se lee UNA vez (caduca a los 15 s): `abrirApp('laboratorio', 'quimica')`.
+  const [tab, setTab] = useState<Ciencia>(() => {
+    const s = intencionApp('laboratorio')?.seccion
+    return TABS.some((x) => x.id === s) ? (s as Ciencia) : 'fisica'
   })
+  const [plegado, setPlegado] = useState(false)
+
   return (
-    <PestanaAprender
-      ruta={RUTA_CIENCIAS}
-      generadores={GEN_LABORATORIO}
-      contenido={useContenidoRuta()}
-      tituloPilar={t('biblioteca.nodo.naturales', 'Ciencias naturales')}
-      color={COLOR}
-      opTutor={OP_TUTOR}
-      leccionInicial={leccion}
-    />
+    <div className="space-y-3">
+      <div className="mx-auto w-full max-w-3xl">
+        <PestanasCarpeta
+          items={TABS}
+          activo={tab}
+          onCambio={setTab}
+          prefijoClave="laboratorio.tab"
+          color={COLOR}
+          variante="raiz"
+          plegado={plegado}
+          onAlternarPliegue={() => setPlegado((v) => !v)}
+        />
+      </div>
+      {!plegado && <Mesa key={tab} ciencia={tab} />}
+    </div>
   )
 }

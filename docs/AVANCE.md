@@ -61,7 +61,7 @@ persistencia real; el grado de pulido «premium» varía por app.
 
 De cuarto: Cocina, Ejercicio, Recámara (descanso), Anecdotario, Despacho, Biblioteca,
 Entretenimiento, Sala, Jardín, Garage, Diario (noticias), Hobbies, Idiomas, Ideas, Agenda,
-Sala de cómputo, Metas, Archivo, **Laboratorio**, **Museo** (colección de uso libre), **Taller**
+Sala de cómputo, Metas, Archivo, **Laboratorio** (experimentos científicos en 3D de física, química, biología y matemáticas), **Museo** (colección de uso libre), **Taller**
 (máquinas en 3D: catálogo animado y constructor con simulador de engranajes, cadenas y bandas) y las cuatro del **Studio** (Escritura, Arte, Audio y Video). El calendario no es
 un cuarto: vive en el reloj del HUD.
 

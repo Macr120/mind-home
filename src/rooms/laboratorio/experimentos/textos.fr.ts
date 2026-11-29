@@ -1,0 +1,272 @@
+import type { TextosLab } from './textos'
+
+export const TEXTOS: Partial<TextosLab> = {
+  "exps": {
+    "pendulo": {
+      "nombre": "Pendule",
+      "resumen": "Une masse suspendue à un fil qui va et vient. Son rythme dépend de la longueur du fil et de la gravité, presque pas du poids ni de l'endroit d'où tu le lâches.",
+      "puntos": [
+        "Quand tu le lâches, la gravité le tire vers le bas et échange hauteur contre vitesse : en bas il va le plus vite.",
+        "La période (aller-retour) vaut 2π·√(longueur ÷ gravité) : un fil quatre fois plus long met deux fois plus de temps.",
+        "Avec de petits angles, la période change à peine : c'est pourquoi on a utilisé les pendules pour mesurer le temps."
+      ],
+      "prueba": [
+        "Emmène-le sur la Lune : combien plus lentement oscille-t-il ?",
+        "Trouve la longueur qui donne une période de 2 secondes sur Terre."
+      ],
+      "vida": "Horloges à balancier, balançoires, le métronome, une grue avec sa charge."
+    },
+    "tiro": {
+      "nombre": "Tir parabolique",
+      "resumen": "Une balle lancée avec un angle dessine une parabole : elle avance à vitesse constante pendant que la gravité la freine en montant et l'accélère en descendant.",
+      "puntos": [
+        "La vitesse se divise en deux : l'horizontale ne change pas et la gravité agit sur la verticale.",
+        "Elle monte jusqu'à ce que sa vitesse verticale soit nulle, puis retombe aussi vite qu'elle est montée.",
+        "Sans air, la plus grande portée est à 45° ; des angles qui font 90° ensemble (30° et 60°) arrivent au même endroit."
+      ],
+      "prueba": [
+        "Compare 30° et 60° : même portée, hauteur différente.",
+        "Lance-la sur Jupiter et sur la Lune avec la même force."
+      ],
+      "vida": "Un coup franc, le jet d'un tuyau d'arrosage, un saut en longueur, les feux d'artifice."
+    },
+    "resorte": {
+      "nombre": "Ressort et masse",
+      "resumen": "Une masse suspendue à un ressort monte et descend. La loi de Hooke dit que le ressort pousse d'autant plus fort qu'on l'étire.",
+      "puntos": [
+        "Force = k × allongement : k mesure la dureté du ressort.",
+        "Avec le poids, il reste étiré de mg ÷ k ; si tu le tires plus et le lâches, il oscille autour de ce point.",
+        "La période vaut 2π·√(masse ÷ k) : elle ne dépend ni de combien tu le tires ni de la gravité."
+      ],
+      "prueba": [
+        "Multiplie la masse par quatre : la période double-t-elle ?",
+        "Trouve un ressort qui met exactement 1 seconde."
+      ],
+      "vida": "La suspension d'une voiture, un matelas, un peson à ressort, le trampoline."
+    },
+    "atomo": {
+      "nombre": "L'atome",
+      "resumen": "Un noyau de protons et de neutrons, avec des électrons autour rangés en couches. De l'hydrogène au calcium, le nombre de protons dit de quel élément il s'agit.",
+      "puntos": [
+        "Le numéro atomique (Z) est le nombre de protons ; un atome neutre a autant d'électrons.",
+        "Les électrons remplissent des couches : 2 dans la première et 8 dans les suivantes (pour ces premiers éléments).",
+        "Ceux de la dernière couche décident comment il réagit : avec la couche pleine (gaz nobles), il réagit à peine."
+      ],
+      "prueba": [
+        "Passe du néon au sodium : que devient la dernière couche ?",
+        "Trouve les éléments avec un seul électron sur la dernière couche."
+      ],
+      "vida": "Le carbone du vivant, l'oxygène que tu respires, le sodium et le chlore du sel, le calcium de tes os."
+    },
+    "moleculas": {
+      "nombre": "Molécules en 3D",
+      "resumen": "Des atomes reliés par des liaisons forment des molécules à la forme précise. Cette forme explique beaucoup de leurs propriétés.",
+      "puntos": [
+        "Chaque liaison est une paire d'électrons partagée ; une liaison double en partage deux.",
+        "Les paires d'électrons se repoussent et s'écartent le plus possible : c'est de là que viennent les angles.",
+        "L'eau est coudée parce que l'oxygène a deux paires libres qui poussent les hydrogènes."
+      ],
+      "prueba": [
+        "Compare l'eau et le CO₂ : tous deux ont trois atomes, pourquoi l'un est-il droit ?",
+        "Fais tourner le méthane et trouve sa forme de pyramide à quatre faces."
+      ],
+      "vida": "L'eau, le gaz des sodas (CO₂), le gaz naturel (méthane), les nettoyants à l'ammoniac, l'éthylène qui fait mûrir les fruits."
+    },
+    "gases": {
+      "nombre": "Un gaz dans une boîte",
+      "resumen": "Un gaz, ce sont des particules qui se cognent sans arrêt. La pression est la force de ces chocs contre les parois.",
+      "puntos": [
+        "Plus de chaleur = particules plus rapides = chocs plus forts et plus de pression.",
+        "Moins de place = plus de chocs par seconde contre chaque paroi : la pression monte.",
+        "La loi des gaz parfaits le résume : P·V = n·R·T."
+      ],
+      "prueba": [
+        "Double la température : la pression double-t-elle aussi ?",
+        "Réduis le volume de moitié et regarde ce qui arrive à la pression."
+      ],
+      "vida": "Un pneu gonflé, un autocuiseur, un ballon au soleil, un aérosol qui refroidit quand on l'utilise."
+    },
+    "celula": {
+      "nombre": "La cellule",
+      "resumen": "L'unité du vivant, vue de l'intérieur. Touche chaque partie pour voir ce qu'elle fait ; passe de la cellule animale à la végétale pour comparer.",
+      "puntos": [
+        "Le noyau garde l'ADN : les instructions pour fabriquer tout ce dont la cellule a besoin.",
+        "Ribosomes, réticulum et appareil de Golgi forment une usine : ils fabriquent les protéines, les plient, les emballent et les expédient.",
+        "Les mitochondries tirent l'énergie des aliments ; les plantes ont en plus des chloroplastes pour capter la lumière du soleil."
+      ],
+      "prueba": [
+        "Trouve les trois choses que seule la cellule végétale possède.",
+        "Suis le trajet d'une protéine : du noyau jusqu'à la membrane."
+      ],
+      "vida": "Ton corps compte environ 30 000 milliards de cellules ; une feuille d'épinard, des millions de chloroplastes."
+    },
+    "adn": {
+      "nombre": "ADN",
+      "resumen": "La double hélice qui garde l'information génétique : deux brins enroulés reliés par des paires de bases.",
+      "puntos": [
+        "Il y a quatre bases : A, T, G et C. A s'unit toujours à T et G à C.",
+        "A–T s'unit par 2 liaisons hydrogène et G–C par 3 : plus de G et de C rendent l'ADN plus résistant à la chaleur.",
+        "Chaque brin sert de modèle à l'autre : c'est ainsi que l'ADN se copie quand une cellule se divise."
+      ],
+      "prueba": [
+        "Monte G et C à 100 % et compte les liaisons hydrogène.",
+        "Lis le brin et écris toi-même le complémentaire avant de le regarder."
+      ],
+      "vida": "Tests de paternité, vaccins à ARN, police scientifique, le pain et la bière (levures)."
+    },
+    "poblacion": {
+      "nombre": "Proie et prédateur",
+      "resumen": "Des lapins et des renards dans un pré. Leurs populations montent et descendent en cycles : quand il y a beaucoup de lapins, les renards prospèrent, puis leur nourriture se fait rare.",
+      "puntos": [
+        "Les lapins se reproduisent seuls ; les renards ne grandissent que s'ils chassent des lapins.",
+        "Beaucoup de lapins → plus de renards → moins de lapins → les renards ont faim et diminuent → les lapins se rétablissent.",
+        "Le cycle des renards a un peu de retard sur celui des lapins (modèle de Lotka-Volterra)."
+      ],
+      "prueba": [
+        "Commence pile à l'équilibre : y a-t-il des cycles ?",
+        "Augmente la natalité : qui en profite le plus, lapins ou renards ?"
+      ],
+      "vida": "Lynx et lièvres au Canada, ravageurs et leurs prédateurs dans les champs, les poissons d'un lac."
+    },
+    "superficies": {
+      "nombre": "Fonctions en 3D",
+      "resumen": "Une fonction de deux variables, z = f(x, y), est un paysage : à chaque point du sol correspond une hauteur.",
+      "puntos": [
+        "Le paraboloïde est un bol avec un minimum ; la selle monte dans un sens et descend dans l'autre.",
+        "Changer « a » étire le paysage vers le haut ; changer « b » le resserre ou l'élargit sur les côtés.",
+        "Les couleurs indiquent la hauteur : c'est ainsi qu'on lit les cartes de relief et de température."
+      ],
+      "prueba": [
+        "Trouve la fonction qui a un point minimum dans un sens et maximum dans l'autre.",
+        "Augmente « b » sur l'onde et compte les sommets."
+      ],
+      "vida": "Cartes topographiques, antennes paraboliques, le toit de certains stades (paraboloïde hyperbolique), la courbe de Gauss."
+    },
+    "solidos": {
+      "nombre": "Solides et volume",
+      "resumen": "Cube, cylindre, cône, sphère et pyramide : ce qu'ils contiennent (volume) et combien de peau ils ont (aire).",
+      "puntos": [
+        "Le volume d'un prisme ou d'un cylindre, c'est sa base fois sa hauteur.",
+        "Un cône ou une pyramide tient exactement trois fois dans le cylindre ou le prisme de même base et même hauteur.",
+        "En doublant les mesures, l'aire est multipliée par 4 et le volume par 8."
+      ],
+      "prueba": [
+        "Avec le même rayon et la même hauteur, compare le cylindre et le cône.",
+        "Double le côté du cube et regarde de combien grandit le volume."
+      ],
+      "vida": "Une canette, un cornet de glace, un ballon, les pyramides, combien de litres tient une citerne."
+    },
+    "trigonometria": {
+      "nombre": "Cercle trigonométrique",
+      "resumen": "Un point qui tourne sur un cercle de rayon 1 : sa hauteur est le sinus et sa largeur le cosinus. En tournant, il dessine une onde.",
+      "puntos": [
+        "L'angle se mesure depuis la droite, dans le sens inverse des aiguilles d'une montre ; 360° = 2π radians.",
+        "Sinus = hauteur du point, cosinus = distance vers le côté ; toujours sin² + cos² = 1.",
+        "Si tu déroules la hauteur pendant qu'il tourne, tu obtiens la sinusoïde : la forme du son et de la lumière."
+      ],
+      "prueba": [
+        "Trouve les angles où le sinus vaut 0,5.",
+        "Dans quels quadrants le cosinus est-il négatif ?"
+      ],
+      "vida": "Les ondes sonores, le courant alternatif, les marées, la position d'une nacelle de grande roue."
+    }
+  },
+  "opciones": {
+    "tierra": "Terre",
+    "luna": "Lune",
+    "marte": "Mars",
+    "jupiter": "Jupiter",
+    "animal": "Animale",
+    "vegetal": "Végétale",
+    "paraboloide": "Paraboloïde",
+    "silla": "Selle de cheval",
+    "onda": "Onde",
+    "campana": "Cloche",
+    "cubo": "Cube",
+    "cilindro": "Cylindre",
+    "cono": "Cône",
+    "esfera": "Sphère",
+    "piramide": "Pyramide",
+    "lineal": "Linéaire",
+    "angular": "Coudée",
+    "tetraedrica": "Tétraédrique",
+    "piramidal": "Pyramide trigonale",
+    "plana": "Plane"
+  },
+  "elementos": [
+    "Hydrogène",
+    "Hélium",
+    "Lithium",
+    "Béryllium",
+    "Bore",
+    "Carbone",
+    "Azote",
+    "Oxygène",
+    "Fluor",
+    "Néon",
+    "Sodium",
+    "Magnésium",
+    "Aluminium",
+    "Silicium",
+    "Phosphore",
+    "Soufre",
+    "Chlore",
+    "Argon",
+    "Potassium",
+    "Calcium"
+  ],
+  "moleculas": {
+    "agua": "Eau",
+    "co2": "Dioxyde de carbone",
+    "metano": "Méthane",
+    "amoniaco": "Ammoniac",
+    "oxigeno": "Dioxygène",
+    "etileno": "Éthylène"
+  },
+  "organelos": {
+    "membrana": [
+      "Membrane cellulaire",
+      "La peau de la cellule : elle décide ce qui entre et ce qui sort."
+    ],
+    "pared": [
+      "Paroi cellulaire",
+      "Une boîte rigide de cellulose à l'extérieur de la membrane : elle donne forme et soutien à la plante."
+    ],
+    "citoplasma": [
+      "Cytoplasme",
+      "Le liquide gélatineux où flottent les organites et où ont lieu de nombreuses réactions."
+    ],
+    "nucleo": [
+      "Noyau",
+      "Garde l'ADN et dirige la cellule : c'est de là que partent les ordres pour fabriquer les protéines."
+    ],
+    "mitocondria": [
+      "Mitochondrie",
+      "La centrale électrique : elle brûle le sucre avec l'oxygène et produit l'ATP, la « pile » de la cellule."
+    ],
+    "ribosomas": [
+      "Ribosomes",
+      "Ils lisent les instructions de l'ADN (copiées en ARN) et assemblent les protéines."
+    ],
+    "reticulo": [
+      "Réticulum endoplasmique",
+      "Un réseau de couloirs où les protéines sont pliées et où se fabriquent les graisses."
+    ],
+    "golgi": [
+      "Appareil de Golgi",
+      "La poste : il emballe les protéines dans des vésicules et les envoie à destination."
+    ],
+    "lisosoma": [
+      "Lysosome",
+      "Le recyclage : des sacs d'enzymes qui digèrent ce qui est usé ou ce qui vient de l'extérieur."
+    ],
+    "vacuola": [
+      "Vacuole",
+      "Un grand réservoir d'eau : il garde la plante ferme. S'il se vide, la plante se fane."
+    ],
+    "cloroplasto": [
+      "Chloroplaste",
+      "Capte la lumière du soleil avec la chlorophylle et fabrique du sucre à partir d'eau et de CO₂ : la photosynthèse."
+    ]
+  }
+}

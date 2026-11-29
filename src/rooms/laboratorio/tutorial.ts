@@ -1,0 +1,54 @@
+/**
+ * ESENCIAL del Laboratorio: corre en la casa real y no crea datos. Recorre las
+ * mesas de experimentos pulsando sus pestañas.
+ */
+import { abrirApp } from '../../core/abrirApp'
+import { clickTut, esperarTut } from '../../core/tutorial/dom'
+import type { CuerpoTutorial, TextoTut } from '../../core/tutorial/tipos'
+
+const T = (clave: string, es: string): TextoTut => ({ clave, es })
+
+const aPestana = (tab: string) => async () => {
+  if (clickTut(`laboratorio.tab.${tab}`)) await esperarTut('laboratorio.mesa', 3000)
+}
+
+export const cuerpoEsencial: CuerpoTutorial = {
+  preparar: () => {
+    abrirApp('laboratorio')
+  },
+  pasos: [
+    {
+      titulo: T('tut.app-laboratorio--esencial.1.titulo', 'Tu laboratorio'),
+      texto: T(
+        'tut.app-laboratorio--esencial.1.texto',
+        'Aquí haces experimentos científicos en 3D: cambias los controles y ves qué pasa, con los números en vivo. Es local y gratis.',
+      ),
+    },
+    {
+      sel: 'laboratorio.mesa',
+      titulo: T('tut.app-laboratorio--esencial.2.titulo', 'Física y química'),
+      texto: T(
+        'tut.app-laboratorio--esencial.2.texto',
+        'Péndulo, tiro parabólico y resorte; el átomo del hidrógeno al calcio, moléculas en 3D y un gas que choca dentro de una caja.',
+      ),
+      alEntrar: aPestana('quimica'),
+    },
+    {
+      sel: 'laboratorio.mesa',
+      titulo: T('tut.app-laboratorio--esencial.3.titulo', 'Biología y matemáticas'),
+      texto: T(
+        'tut.app-laboratorio--esencial.3.texto',
+        'La célula animal y vegetal por dentro, la doble hélice del ADN, conejos y zorros que suben y bajan en ciclos; funciones en 3D, sólidos con su volumen y el círculo trigonométrico.',
+      ),
+      alEntrar: aPestana('biologia'),
+    },
+    {
+      sel: 'laboratorio.mesa',
+      titulo: T('tut.app-laboratorio--esencial.4.titulo', 'Dentro de un experimento'),
+      texto: T(
+        'tut.app-laboratorio--esencial.4.texto',
+        'Arrastra para girar la escena, mueve los controles y compara los números. Cada experimento explica qué pasa, trae dos retos para probar y dónde lo ves en la vida diaria. La teoría con ejercicios está en Biblioteca · Aprender.',
+      ),
+    },
+  ],
+}

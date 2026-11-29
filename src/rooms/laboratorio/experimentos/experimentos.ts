@@ -1,0 +1,526 @@
+import type { NombreIcono } from '../../../core/ui/iconos/catalogo'
+import type { TextosLab } from './textos'
+
+/**
+ * Los experimentos del Laboratorio: sus controles y sus cuentas. Es puro (sin
+ * React ni three): las escenas 3D (`Escenas3D.tsx`) usan los mismos valores y
+ * las funciones de aquí (`elemento`, `MOLECULAS`, `simularPoblacion`, `cadenaAdn`…).
+ */
+
+export type Ciencia = 'fisica' | 'quimica' | 'biologia' | 'matematicas'
+export type ExpId =
+  | 'pendulo'
+  | 'tiro'
+  | 'resorte'
+  | 'atomo'
+  | 'moleculas'
+  | 'gases'
+  | 'celula'
+  | 'adn'
+  | 'poblacion'
+  | 'superficies'
+  | 'solidos'
+  | 'trigonometria'
+
+export interface EntradaExp {
+  id: ExpId
+  ciencia: Ciencia
+  icono: NombreIcono
+}
+
+export const EXPERIMENTOS: EntradaExp[] = [
+  { id: 'pendulo', ciencia: 'fisica', icono: 'reloj-arena' },
+  { id: 'tiro', ciencia: 'fisica', icono: 'basquet' },
+  { id: 'resorte', ciencia: 'fisica', icono: 'saltar' },
+  { id: 'atomo', ciencia: 'quimica', icono: 'atomo' },
+  { id: 'moleculas', ciencia: 'quimica', icono: 'nodos' },
+  { id: 'gases', ciencia: 'quimica', icono: 'burbujas' },
+  { id: 'celula', ciencia: 'biologia', icono: 'lupa' },
+  { id: 'adn', ciencia: 'biologia', icono: 'hilo' },
+  { id: 'poblacion', ciencia: 'biologia', icono: 'animal' },
+  { id: 'superficies', ciencia: 'matematicas', icono: 'grafica' },
+  { id: 'solidos', ciencia: 'matematicas', icono: 'cubo-vistas' },
+  { id: 'trigonometria', ciencia: 'matematicas', icono: 'compas' },
+]
+
+/** Opciones de los controles de elección; sus nombres viven en `textos.opciones`. */
+export type OpcionId =
+  | 'tierra'
+  | 'luna'
+  | 'marte'
+  | 'jupiter'
+  | 'animal'
+  | 'vegetal'
+  | 'paraboloide'
+  | 'silla'
+  | 'onda'
+  | 'campana'
+  | 'cubo'
+  | 'cilindro'
+  | 'cono'
+  | 'esfera'
+  | 'piramide'
+  | 'lineal'
+  | 'angular'
+  | 'tetraedrica'
+  | 'piramidal'
+  | 'plana'
+
+export type MolId = 'agua' | 'co2' | 'metano' | 'amoniaco' | 'oxigeno' | 'etileno'
+export type OrgId =
+  | 'membrana'
+  | 'pared'
+  | 'citoplasma'
+  | 'nucleo'
+  | 'mitocondria'
+  | 'ribosomas'
+  | 'reticulo'
+  | 'golgi'
+  | 'lisosoma'
+  | 'vacuola'
+  | 'cloroplasto'
+
+export interface ParamDef {
+  id: string
+  clave: string
+  es: string
+  min: number
+  max: number
+  paso: number
+  def: number
+  unidad: string
+  /** Control de elección: el valor es el índice en esta lista (opciones o moléculas). */
+  opciones?: string[]
+  /** Se esconde cuando no aplica (p. ej. la altura de un cubo). */
+  visible?: (v: Record<string, number>) => boolean
+}
+
+const p = (id: string, es: string, min: number, max: number, paso: number, def: number, unidad = ''): ParamDef => ({
+  id,
+  clave: `laboratorio.param.${id}`,
+  es,
+  min,
+  max,
+  paso,
+  def,
+  unidad,
+})
+const elegir = (id: string, es: string, opciones: string[], def = 0): ParamDef => ({
+  ...p(id, es, 0, opciones.length - 1, 1, def),
+  opciones,
+})
+
+export const PLANETAS: OpcionId[] = ['tierra', 'luna', 'marte', 'jupiter']
+export const GRAVEDAD = [9.81, 1.62, 3.71, 24.79]
+export const TIPOS_CELULA: OpcionId[] = ['animal', 'vegetal']
+export const FUNCIONES: OpcionId[] = ['paraboloide', 'silla', 'onda', 'campana']
+export const SOLIDOS: OpcionId[] = ['cubo', 'cilindro', 'cono', 'esfera', 'piramide']
+export const MOL_IDS: MolId[] = ['agua', 'co2', 'metano', 'amoniaco', 'oxigeno', 'etileno']
+
+const conAltura = (v: Record<string, number>) => SOLIDOS[v.solido] !== 'cubo' && SOLIDOS[v.solido] !== 'esfera'
+
+export const PARAMS: Record<ExpId, ParamDef[]> = {
+  pendulo: [p('largo', 'Largo del hilo', 0.2, 3, 0.1, 1, 'm'), elegir('gravedad', 'Dónde', PLANETAS), p('amplitud', 'Ángulo inicial', 5, 60, 1, 20, '°')],
+  tiro: [p('velocidad', 'Velocidad de salida', 5, 40, 1, 20, 'm/s'), p('angulo', 'Ángulo', 5, 85, 1, 45, '°'), elegir('gravedad', 'Dónde', PLANETAS)],
+  resorte: [p('masa', 'Masa', 0.1, 5, 0.1, 1, 'kg'), p('k', 'Rigidez del resorte (k)', 5, 200, 5, 50, 'N/m'), p('amplitudCm', 'Lo que lo jalas', 1, 20, 1, 8, 'cm')],
+  atomo: [p('z', 'Número atómico (Z)', 1, 20, 1, 6)],
+  moleculas: [elegir('molecula', 'Molécula', MOL_IDS)],
+  gases: [p('particulas', 'Partículas', 10, 200, 10, 60), p('temperatura', 'Temperatura', 100, 600, 10, 300, 'K'), p('volumen', 'Volumen', 1, 10, 0.5, 5, 'L')],
+  celula: [elegir('tipo', 'Tipo de célula', TIPOS_CELULA)],
+  adn: [p('pares', 'Pares de bases', 6, 30, 1, 12), p('gc', 'Proporción de G y C', 0, 100, 10, 50, '%'), p('secuencia', 'Secuencia n.º', 1, 20, 1, 1)],
+  poblacion: [p('conejos', 'Conejos al inicio', 10, 120, 5, 60), p('zorros', 'Zorros al inicio', 2, 40, 1, 10), p('natalidad', 'Natalidad de los conejos', 0.3, 1.2, 0.05, 0.6)],
+  superficies: [elegir('funcion', 'Función', FUNCIONES), p('a', 'a', 0.2, 2, 0.1, 1), p('b', 'b', 0.5, 3, 0.1, 1)],
+  solidos: [
+    elegir('solido', 'Sólido', SOLIDOS),
+    p('medida', 'Lado o radio', 1, 10, 0.5, 3, 'cm'),
+    { ...p('altura', 'Altura', 1, 20, 0.5, 6, 'cm'), visible: conAltura },
+  ],
+  trigonometria: [p('grados', 'Ángulo', 0, 360, 1, 30, '°')],
+}
+
+export const valoresPorDefecto = (id: ExpId): Record<string, number> =>
+  Object.fromEntries(PARAMS[id].map((x) => [x.id, x.def]))
+
+/* ─────────────── Datos de química ─────────────── */
+
+const SIMBOLOS = ['H', 'He', 'Li', 'Be', 'B', 'C', 'N', 'O', 'F', 'Ne', 'Na', 'Mg', 'Al', 'Si', 'P', 'S', 'Cl', 'Ar', 'K', 'Ca']
+const MASAS = [1.008, 4.0026, 6.94, 9.0122, 10.81, 12.011, 14.007, 15.999, 18.998, 20.18, 22.99, 24.305, 26.982, 28.085, 30.974, 32.06, 35.45, 39.948, 39.098, 40.078]
+/** Neutrones del isótopo más común. */
+const NEUTRONES = [0, 2, 4, 5, 6, 6, 7, 8, 10, 10, 12, 12, 14, 14, 16, 16, 18, 22, 20, 20]
+
+export function elemento(z: number) {
+  const i = Math.min(20, Math.max(1, Math.round(z))) - 1
+  const Z = i + 1
+  // Modelo de Bohr simplificado (vale hasta el calcio): capas de 2, 8, 8 y 2.
+  const capas: number[] = []
+  let resto = Z
+  for (const cupo of [2, 8, 8, 2]) {
+    if (resto <= 0) break
+    capas.push(Math.min(cupo, resto))
+    resto -= cupo
+  }
+  const valencia = capas[capas.length - 1]
+  const periodo = capas.length
+  const grupo = periodo === 1 ? (Z === 1 ? 1 : 18) : valencia <= 2 ? valencia : valencia + 10
+  return { Z, simbolo: SIMBOLOS[i], masa: MASAS[i], neutrones: NEUTRONES[i], capas, periodo, grupo }
+}
+
+const masaDe = (s: string) => MASAS[SIMBOLOS.indexOf(s)]
+
+export interface Molecula {
+  formula: string
+  geometria: OpcionId
+  /** Ángulo entre enlaces, o null si solo hay un enlace. */
+  angulo: number | null
+  atomos: { s: string; p: [number, number, number] }[]
+  /** [átomo, átomo, orden del enlace]. */
+  enlaces: [number, number, number][]
+}
+
+const rad = (g: number) => (g * Math.PI) / 180
+const T = 1 / Math.sqrt(3)
+// Amoníaco: cada N–H se abre φ desde el eje para que dos de ellos formen 107°.
+const PHI_NH3 = Math.acos(Math.sqrt((1 + 2 * Math.cos(rad(107))) / 3))
+
+export const MOLECULAS: Record<MolId, Molecula> = {
+  agua: {
+    formula: 'H₂O',
+    geometria: 'angular',
+    angulo: 104.5,
+    atomos: [
+      { s: 'O', p: [0, 0.25, 0] },
+      { s: 'H', p: [-Math.sin(rad(52.25)), 0.25 - Math.cos(rad(52.25)), 0] },
+      { s: 'H', p: [Math.sin(rad(52.25)), 0.25 - Math.cos(rad(52.25)), 0] },
+    ],
+    enlaces: [
+      [0, 1, 1],
+      [0, 2, 1],
+    ],
+  },
+  co2: {
+    formula: 'CO₂',
+    geometria: 'lineal',
+    angulo: 180,
+    atomos: [
+      { s: 'C', p: [0, 0, 0] },
+      { s: 'O', p: [-1.2, 0, 0] },
+      { s: 'O', p: [1.2, 0, 0] },
+    ],
+    enlaces: [
+      [0, 1, 2],
+      [0, 2, 2],
+    ],
+  },
+  metano: {
+    formula: 'CH₄',
+    geometria: 'tetraedrica',
+    angulo: 109.5,
+    atomos: [
+      { s: 'C', p: [0, 0, 0] },
+      { s: 'H', p: [T, T, T] },
+      { s: 'H', p: [T, -T, -T] },
+      { s: 'H', p: [-T, T, -T] },
+      { s: 'H', p: [-T, -T, T] },
+    ],
+    enlaces: [
+      [0, 1, 1],
+      [0, 2, 1],
+      [0, 3, 1],
+      [0, 4, 1],
+    ],
+  },
+  amoniaco: {
+    formula: 'NH₃',
+    geometria: 'piramidal',
+    angulo: 107,
+    atomos: [
+      { s: 'N', p: [0, 0.3, 0] },
+      ...[0, 1, 2].map((k) => ({
+        s: 'H',
+        p: [Math.sin(PHI_NH3) * Math.cos((k * 2 * Math.PI) / 3), 0.3 - Math.cos(PHI_NH3), Math.sin(PHI_NH3) * Math.sin((k * 2 * Math.PI) / 3)] as [number, number, number],
+      })),
+    ],
+    enlaces: [
+      [0, 1, 1],
+      [0, 2, 1],
+      [0, 3, 1],
+    ],
+  },
+  oxigeno: {
+    formula: 'O₂',
+    geometria: 'lineal',
+    angulo: null,
+    atomos: [
+      { s: 'O', p: [-0.6, 0, 0] },
+      { s: 'O', p: [0.6, 0, 0] },
+    ],
+    enlaces: [[0, 1, 2]],
+  },
+  etileno: {
+    formula: 'C₂H₄',
+    geometria: 'plana',
+    angulo: 120,
+    atomos: [
+      { s: 'C', p: [-0.67, 0, 0] },
+      { s: 'C', p: [0.67, 0, 0] },
+      { s: 'H', p: [-1.17, 0.87, 0] },
+      { s: 'H', p: [-1.17, -0.87, 0] },
+      { s: 'H', p: [1.17, 0.87, 0] },
+      { s: 'H', p: [1.17, -0.87, 0] },
+    ],
+    enlaces: [
+      [0, 1, 2],
+      [0, 2, 1],
+      [0, 3, 1],
+      [1, 4, 1],
+      [1, 5, 1],
+    ],
+  },
+}
+
+export const masaMolar = (m: Molecula) => m.atomos.reduce((s, a) => s + masaDe(a.s), 0)
+
+/** Cada partícula del recipiente cuenta como 0.01 mol. */
+export const MOL_POR_PARTICULA = 0.01
+
+/* ─────────────── Datos de biología ─────────────── */
+
+export const ORGANELOS: Record<'animal' | 'vegetal', OrgId[]> = {
+  animal: ['membrana', 'citoplasma', 'nucleo', 'mitocondria', 'ribosomas', 'reticulo', 'golgi', 'lisosoma'],
+  vegetal: ['pared', 'membrana', 'citoplasma', 'nucleo', 'mitocondria', 'ribosomas', 'reticulo', 'golgi', 'vacuola', 'cloroplasto'],
+}
+
+/** Generador pseudoaleatorio con semilla: la misma secuencia n.º da las mismas bases. */
+function azar(semilla: number) {
+  let a = semilla >>> 0
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0
+    let t = a
+    t = Math.imul(t ^ (t >>> 15), t | 1)
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61)
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296
+  }
+}
+
+export const PAREJA: Record<string, string> = { A: 'T', T: 'A', G: 'C', C: 'G' }
+
+/** La hebra 5'→3' del ADN; la otra es su complementaria. */
+export function cadenaAdn(v: Record<string, number>): string[] {
+  const r = azar(v.secuencia * 7919 + 13)
+  return Array.from({ length: v.pares }, () => {
+    const gc = r() < v.gc / 100
+    const primero = r() < 0.5
+    return gc ? (primero ? 'G' : 'C') : primero ? 'A' : 'T'
+  })
+}
+
+/** Depredador y presa (Lotka-Volterra): conejos x, zorros y, por mes. */
+export const POB = { meses: 80, paso: 0.5, caza: 0.015, aprovecha: 0.01, muerte: 0.4 }
+
+export function simularPoblacion(v: Record<string, number>) {
+  let x = v.conejos
+  let y = v.zorros
+  const dx = (x: number, y: number) => v.natalidad * x - POB.caza * x * y
+  const dy = (x: number, y: number) => POB.aprovecha * x * y - POB.muerte * y
+  const h = 0.02
+  const puntos: { t: number; x: number; y: number }[] = [{ t: 0, x, y }]
+  const cada = Math.round(POB.paso / h)
+  for (let i = 1; i <= POB.meses / h; i++) {
+    // Runge-Kutta de orden 4: aguanta los ciclos sin que se inflen.
+    const k1x = dx(x, y), k1y = dy(x, y)
+    const k2x = dx(x + (h / 2) * k1x, y + (h / 2) * k1y), k2y = dy(x + (h / 2) * k1x, y + (h / 2) * k1y)
+    const k3x = dx(x + (h / 2) * k2x, y + (h / 2) * k2y), k3y = dy(x + (h / 2) * k2x, y + (h / 2) * k2y)
+    const k4x = dx(x + h * k3x, y + h * k3y), k4y = dy(x + h * k3x, y + h * k3y)
+    x = Math.max(0, x + (h / 6) * (k1x + 2 * k2x + 2 * k3x + k4x))
+    y = Math.max(0, y + (h / 6) * (k1y + 2 * k2y + 2 * k3y + k4y))
+    if (i % cada === 0) puntos.push({ t: i * h, x, y })
+  }
+  return puntos
+}
+
+/* ─────────────── Datos de matemáticas ─────────────── */
+
+export function alturaSuperficie(f: OpcionId, a: number, b: number, x: number, y: number) {
+  switch (f) {
+    case 'silla':
+      return a * (x * x - y * y) * 0.5
+    case 'onda':
+      return a * Math.sin(b * x) * Math.cos(b * y)
+    case 'campana':
+      return a * 2 * Math.exp(-b * (x * x + y * y))
+    default:
+      return a * (x * x + y * y) * 0.5
+  }
+}
+
+const n = (v: number, d = 2) => v.toLocaleString(undefined, { maximumFractionDigits: d })
+
+export function formulaSuperficie(f: OpcionId, a: number, b: number) {
+  const A = n(a), B = n(b)
+  switch (f) {
+    case 'silla':
+      return `z = ${n(a / 2)}·(x² − y²)`
+    case 'onda':
+      return `z = ${A}·sen(${B}x)·cos(${B}y)`
+    case 'campana':
+      return `z = ${n(a * 2)}·e^(−${B}(x² + y²))`
+    default:
+      return `z = ${n(a / 2)}·(x² + y²)`
+  }
+}
+
+/* ─────────────── Las cuentas ─────────────── */
+
+export interface Fila {
+  clave: string
+  es: string
+  valor: string
+}
+
+const f = (clave: string, es: string, valor: string): Fila => ({ clave: `laboratorio.res.${clave}`, es, valor })
+
+export function calcular(id: ExpId, v: Record<string, number>, tx: TextosLab): Fila[] {
+  switch (id) {
+    case 'pendulo': {
+      const g = GRAVEDAD[v.gravedad]
+      const th = rad(v.amplitud)
+      // Periodo con la corrección de amplitud (la fórmula simple vale para ángulos chicos).
+      const T = 2 * Math.PI * Math.sqrt(v.largo / g) * (1 + (th * th) / 16 + (11 * th ** 4) / 3072)
+      return [
+        f('periodo', 'Periodo (ida y vuelta)', `${n(T)} s`),
+        f('frecuencia', 'Oscilaciones por minuto', n(60 / T, 1)),
+        f('vMax', 'Velocidad máxima', `${n(Math.sqrt(2 * g * v.largo * (1 - Math.cos(th))))} m/s`),
+        f('gravedad', 'Gravedad', `${n(g)} m/s²`),
+      ]
+    }
+    case 'tiro': {
+      const g = GRAVEDAD[v.gravedad]
+      const s = Math.sin(rad(v.angulo))
+      return [
+        f('alcance', 'Alcance', `${n((v.velocidad ** 2 * Math.sin(rad(2 * v.angulo))) / g, 1)} m`),
+        f('alturaMax', 'Altura máxima', `${n((v.velocidad * s) ** 2 / (2 * g), 1)} m`),
+        f('tiempo', 'Tiempo de vuelo', `${n((2 * v.velocidad * s) / g)} s`),
+        f('gravedad', 'Gravedad', `${n(g)} m/s²`),
+      ]
+    }
+    case 'resorte': {
+      const A = v.amplitudCm / 100
+      const T = 2 * Math.PI * Math.sqrt(v.masa / v.k)
+      return [
+        f('reposo', 'Cuánto se estira con el peso', `${n(((v.masa * 9.81) / v.k) * 100, 1)} cm`),
+        f('periodo', 'Periodo (ida y vuelta)', `${n(T)} s`),
+        f('vMax', 'Velocidad máxima', `${n(A * Math.sqrt(v.k / v.masa))} m/s`),
+        f('energia', 'Energía guardada al jalarlo', `${n(0.5 * v.k * A * A, 3)} J`),
+      ]
+    }
+    case 'atomo': {
+      const e = elemento(v.z)
+      return [
+        f('elemento', 'Elemento', `${tx.elementos[e.Z - 1]} (${e.simbolo})`),
+        f('particulas', 'Protones · neutrones · electrones', `${e.Z} · ${e.neutrones} · ${e.Z}`),
+        f('capas', 'Electrones por capa', e.capas.join(' · ')),
+        f('masaAtomica', 'Masa atómica', `${n(e.masa, 3)} u`),
+        f('grupoPeriodo', 'Grupo · periodo', `${e.grupo} · ${e.periodo}`),
+      ]
+    }
+    case 'moleculas': {
+      const m = MOLECULAS[MOL_IDS[v.molecula]]
+      return [
+        f('formula', 'Fórmula', m.formula),
+        f('masaMolar', 'Masa molar', `${n(masaMolar(m))} g/mol`),
+        f('geometria', 'Forma', tx.opciones[m.geometria]),
+        f('anguloEnlace', 'Ángulo entre enlaces', m.angulo === null ? '—' : `${n(m.angulo, 1)}°`),
+      ]
+    }
+    case 'gases': {
+      const mol = v.particulas * MOL_POR_PARTICULA
+      const P = (mol * 0.082057 * v.temperatura) / v.volumen
+      return [
+        f('presion', 'Presión', `${n(P)} atm · ${n(P * 101.325, 0)} kPa`),
+        f('moles', 'Cantidad de gas', `${n(mol)} mol`),
+        f('vMedia', 'Rapidez media de las moléculas (aire)', `${n(Math.sqrt((3 * 8.314 * v.temperatura) / 0.029), 0)} m/s`),
+        f('celsius', 'Temperatura en °C', `${n(v.temperatura - 273.15, 0)} °C`),
+      ]
+    }
+    case 'celula':
+      return []
+    case 'adn': {
+      const hebra = cadenaAdn(v)
+      const gc = hebra.filter((b) => b === 'G' || b === 'C').length
+      return [
+        f('hebra', 'Hebra 5′→3′', hebra.join('')),
+        f('complementaria', 'Complementaria 3′→5′', hebra.map((b) => PAREJA[b]).join('')),
+        f('puentes', 'Puentes de hidrógeno', n(gc * 3 + (hebra.length - gc) * 2, 0)),
+        f('vueltas', 'Vueltas de la hélice', n(hebra.length / 10.5, 1)),
+        f('longitud', 'Largo', `${n(hebra.length * 0.34)} nm`),
+      ]
+    }
+    case 'poblacion': {
+      const s = simularPoblacion(v)
+      // Duración del ciclo: distancia media entre los picos de conejos.
+      const picos = s.filter((q, i) => i > 0 && i < s.length - 1 && q.x > s[i - 1].x && q.x >= s[i + 1].x).map((q) => q.t)
+      const ciclo = picos.length > 1 ? (picos[picos.length - 1] - picos[0]) / (picos.length - 1) : null
+      return [
+        f('maxConejos', 'Máximo de conejos', n(Math.max(...s.map((q) => q.x)), 0)),
+        f('maxZorros', 'Máximo de zorros', n(Math.max(...s.map((q) => q.y)), 0)),
+        f('equilibrio', 'Equilibrio (conejos · zorros)', `${n(POB.muerte / POB.aprovecha, 0)} · ${n(v.natalidad / POB.caza, 0)}`),
+        f('ciclo', 'Duración de un ciclo', ciclo === null ? '—' : `${n(ciclo, 1)} m`),
+      ]
+    }
+    case 'superficies': {
+      const fn = FUNCIONES[v.funcion]
+      let max = -Infinity
+      let min = Infinity
+      for (let i = 0; i <= 40; i++)
+        for (let j = 0; j <= 40; j++) {
+          const z = alturaSuperficie(fn, v.a, v.b, -2 + i / 10, -2 + j / 10)
+          max = Math.max(max, z)
+          min = Math.min(min, z)
+        }
+      return [
+        f('formula', 'Fórmula', formulaSuperficie(fn, v.a, v.b)),
+        f('centro', 'z en el centro (0, 0)', n(alturaSuperficie(fn, v.a, v.b, 0, 0))),
+        f('maximo', 'Máximo entre −2 y 2', n(max)),
+        f('minimo', 'Mínimo entre −2 y 2', n(min)),
+      ]
+    }
+    case 'solidos': {
+      const r = v.medida
+      const h = v.altura
+      const pi = Math.PI
+      const [V, A, formula] = ((): [number, number, string] => {
+        switch (SOLIDOS[v.solido]) {
+          case 'cilindro':
+            return [pi * r * r * h, 2 * pi * r * (r + h), 'V = π·r²·h']
+          case 'cono':
+            return [(pi * r * r * h) / 3, pi * r * (r + Math.hypot(r, h)), 'V = π·r²·h ÷ 3']
+          case 'esfera':
+            return [(4 / 3) * pi * r ** 3, 4 * pi * r * r, 'V = 4/3·π·r³']
+          case 'piramide':
+            return [(r * r * h) / 3, r * r + 2 * r * Math.hypot(r / 2, h), 'V = a²·h ÷ 3']
+          default:
+            return [r ** 3, 6 * r * r, 'V = a³']
+        }
+      })()
+      return [
+        f('formula', 'Fórmula', formula),
+        f('volumen', 'Volumen', `${n(V, 1)} cm³ = ${n(V, 1)} mL`),
+        f('area', 'Área de la superficie', `${n(A, 1)} cm²`),
+      ]
+    }
+    case 'trigonometria': {
+      const a = rad(v.grados)
+      const c = Math.cos(a)
+      const s = Math.sin(a)
+      const cero = (x: number) => (Math.abs(x) < 1e-9 ? 0 : x)
+      const cuadrante = v.grados % 90 === 0 ? '—' : ['I', 'II', 'III', 'IV'][Math.floor(v.grados / 90) % 4]
+      return [
+        f('radianes', 'Radianes', `${n(a, 3)} = ${n(v.grados / 180, 3)}π`),
+        f('sen', 'Seno (altura)', n(cero(s), 3)),
+        f('cos', 'Coseno (ancho)', n(cero(c), 3)),
+        f('tan', 'Tangente', Math.abs(c) < 1e-9 ? '∞' : n(cero(s / c), 3)),
+        f('cuadrante', 'Cuadrante', cuadrante),
+      ]
+    }
+  }
+}
