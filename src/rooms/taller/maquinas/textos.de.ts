@@ -127,6 +127,68 @@ export const TEXTOS: Partial<TextosTaller> = {
       ejemplos: 'Motorräder, Roller, Quads und Rasenmäher nutzen dieselbe Idee.',
     },
   },
+  retos: {
+    girar: {
+      titulo: "Erste Drehung",
+      objetivo: "Bring das große Zahnrad zum Drehen.",
+      pista: "Wähle „Motor“ und tippe auf das Zahnrad: Er sitzt dann auf derselben Achse und dreht es.",
+      aprendiste: "Alles auf derselben Achse dreht sich zusammen, gleich schnell. Deshalb muss der Motor das Zahnrad nicht von außen berühren.",
+    },
+    loco: {
+      titulo: "Das Zwischenrad",
+      objetivo: "Lass das rechte Zahnrad in DERSELBEN Richtung wie der Motor drehen, nur mit Zahnrädern.",
+      pista: "Zwei Zahnräder, die ineinandergreifen, drehen gegenläufig. Und wenn du noch eins dazwischensetzt? Eins mit 24 Zähnen passt genau.",
+      aprendiste: "Jedes Zahnrad kehrt die Drehrichtung um: Mit einem dazwischen (dem „Zwischenrad“) dreht das letzte wie das erste, und seine Größe ändert die Endgeschwindigkeit nicht.",
+    },
+    lento: {
+      titulo: "Langsamer",
+      objetivo: "Der Motor macht 60 Umdrehungen pro Minute. Bring ein Teil auf 20, ohne den Motor zu ändern.",
+      pista: "Die Geschwindigkeit teilt sich durch das Zähneverhältnis: von 12 auf 36 Zähne ist 3-mal langsamer.",
+      aprendiste: "Übersetzung = Zähne des getriebenen ÷ Zähne des treibenden Rads. Ein großes Zahnrad, das von einem kleinen angetrieben wird, dreht langsamer.",
+    },
+    fuerza: {
+      titulo: "Kraft ×5",
+      objetivo: "Schaff ein Teil mit mindestens 5-facher Kraft des Motors.",
+      pista: "Was du an Geschwindigkeit verlierst, gewinnst du an Kraft: Such ein Verhältnis von 5 (10 Zähne gegen 50).",
+      aprendiste: "Geschwindigkeit und Kraft tauschen sich: 5-mal langsamer ist 5-mal stärker. So hebt ein kleiner Motor viel Gewicht.",
+    },
+    rapido: {
+      titulo: "Volle Fahrt",
+      objetivo: "Nur mit der Kurbel bei 30 Umdrehungen pro Minute: Lass etwas mit 240 oder mehr drehen.",
+      pista: "Jetzt umgekehrt: Das große Zahnrad treibt ein kleines. 48 durch 6 ist 8-mal schneller.",
+      aprendiste: "Ein großes Zahnrad, das ein kleines treibt, vervielfacht die Geschwindigkeit und teilt die Kraft: So funktionieren ein Handrührgerät und das Kettenblatt eines Fahrrads.",
+    },
+    banda: {
+      titulo: "Antrieb auf Abstand",
+      objetivo: "Bring die Drehung des Motors zur großen Rolle, 60 cm entfernt, und lass sie mit 30 pro Minute drehen.",
+      pista: "Tippe auf die kleine Rolle, „Verbinden mit: Riemen“, dann auf die große.",
+      aprendiste: "Ein Riemen bringt die Drehung weit weg, ohne sie umzukehren. Die Radien bestimmen das Verhältnis: von 5 auf 15 cm ist 3-mal langsamer.",
+    },
+    reloj: {
+      titulo: "Wie eine Uhr",
+      objetivo: "Mit dem Motor bei 60 Umdrehungen pro Minute: Bring ein Teil auf 5, also zwölfmal langsamer.",
+      pista: "Ein einzelnes Paar schafft das nicht (höchstens 60 ÷ 6 = 10). Setz ein kleines Zahnrad auf die Achse eines großen und bau eine zweite Stufe: 3 × 4 = 12.",
+      aprendiste: "Stufen multiplizieren sich. Die Zeiger einer Uhr drehen dank Zahnradzügen auf gemeinsamen Achsen 12-mal langsamer als der andere.",
+    },
+    montana: {
+      titulo: "Mountainbike",
+      objetivo: "Mach das Rad bergtauglich: Das Rad soll EINE Umdrehung (oder weniger) pro Pedaltritt machen.",
+      pista: "Tippe auf das Kettenrad am Hinterrad und gib ihm Zähne, bis es dem Kettenblatt gleicht, oder nimm dem Kettenblatt Zähne weg.",
+      aprendiste: "Mit einem großen Ritzel hinten tritt man leicht, kommt aber wenig voran: Deshalb nutzen Berggänge die größten Ritzel.",
+    },
+    carreras: {
+      titulo: "Rennrad",
+      objetivo: "Erreiche 35 km/h, ohne schneller als 60 Umdrehungen pro Minute zu treten.",
+      pista: "Mehr Zähne vorn oder weniger hinten. Auch die Radgröße zählt.",
+      aprendiste: "Geschwindigkeit = Pedalumdrehungen × Übersetzung × Radgröße. Rennräder haben große Kettenblätter und kleine Ritzel.",
+    },
+    helice: {
+      titulo: "Propeller per Hand",
+      objetivo: "Mit der Kurbel bei 30 Umdrehungen pro Minute: Lass den Propeller mit 600 oder mehr drehen.",
+      pista: "Du brauchst ×20, mehr als ein Paar schafft. Zwei Stufen ×5 (40 auf 8 Zähne) ergeben ×25; dann setz den Propeller auf die letzte Achse.",
+      aprendiste: "Stufenweise Übersetzung macht aus einer langsamen, kräftigen Drehung eine schnelle, schwache, wie bei den Messern eines Mixers oder einem Kurbelgenerator.",
+    },
+  },
   piezas: {
     motor: ['Motor', 'Liefert die Drehung: Du wählst Umdrehungen pro Minute und Richtung.'],
     manivela: ['Kurbel oder Pedal', 'Ein Arm, den man mit Hand oder Fuß dreht. Er setzt den Antrieb ebenfalls in Gang.'],

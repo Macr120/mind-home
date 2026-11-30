@@ -127,6 +127,68 @@ export const TEXTOS: Partial<TextosTaller> = {
       ejemplos: 'Motoren, scooters, quads en grasmaaiers gebruiken hetzelfde idee.',
     },
   },
+  retos: {
+    girar: {
+      titulo: "Eerste draai",
+      objetivo: "Laat het grote tandwiel draaien.",
+      pista: "Kies „Motor” en tik op het tandwiel: hij komt op dezelfde as en laat het draaien.",
+      aprendiste: "Alles op dezelfde as draait samen, even snel. Daarom hoeft de motor het tandwiel niet van buitenaf te raken.",
+    },
+    loco: {
+      titulo: "Het tussenwiel",
+      objetivo: "Laat het rechter tandwiel in DEZELFDE richting draaien als de motor, alleen met tandwielen.",
+      pista: "Twee tandwielen die in elkaar grijpen draaien tegengesteld. En als je er nog een tussen zet? Een van 24 tanden past precies.",
+      aprendiste: "Elk tandwiel keert de richting om: met een ertussen (het „tussenwiel”) draait het laatste zoals het eerste, en zijn grootte verandert de eindsnelheid niet.",
+    },
+    lento: {
+      titulo: "Langzamer",
+      objetivo: "De motor maakt 60 toeren per minuut. Zorg dat een onderdeel 20 draait, zonder de motor aan te raken.",
+      pista: "De snelheid deelt door de tandverhouding: van 12 naar 36 tanden is 3 keer langzamer.",
+      aprendiste: "Verhouding = tanden van het aangedreven wiel ÷ tanden van het drijvende wiel. Een groot tandwiel dat door een klein wordt aangedreven, draait langzamer.",
+    },
+    fuerza: {
+      titulo: "Kracht ×5",
+      objetivo: "Maak een onderdeel met minstens 5 keer de kracht van de motor.",
+      pista: "Wat je aan snelheid verliest, win je aan kracht: zoek een verhouding van 5 (10 tanden tegen 50).",
+      aprendiste: "Snelheid en kracht ruilen: 5 keer langzamer is 5 keer sterker. Zo tilt een kleine motor veel gewicht.",
+    },
+    rapido: {
+      titulo: "Volle snelheid",
+      objetivo: "Alleen met de slinger op 30 toeren per minuut: laat iets 240 of meer draaien.",
+      pista: "Nu andersom: het grote tandwiel drijft een klein aan. 48 gedeeld door 6 is 8 keer sneller.",
+      aprendiste: "Een groot tandwiel dat een klein aandrijft, vermenigvuldigt de snelheid en deelt de kracht: zo werken een handmixer en het kettingblad van een fiets.",
+    },
+    banda: {
+      titulo: "Aandrijving op afstand",
+      objetivo: "Breng de draai van de motor naar de grote riemschijf, 60 cm verderop, en laat die 30 per minuut draaien.",
+      pista: "Tik op de kleine riemschijf, „Verbinden met: Riem” en dan op de grote.",
+      aprendiste: "Een riem brengt de draai ver weg zonder hem om te keren. De stralen bepalen de verhouding: van 5 naar 15 cm is 3 keer langzamer.",
+    },
+    reloj: {
+      titulo: "Als een klok",
+      objetivo: "Met de motor op 60 toeren per minuut: zorg dat een onderdeel 5 draait, twaalf keer langzamer.",
+      pista: "Eén paar lukt niet (hooguit 60 ÷ 6 = 10). Zet een klein tandwiel op de as van een groot en maak een tweede trap: 3 × 4 = 12.",
+      aprendiste: "Trappen vermenigvuldigen. De wijzers van een klok draaien 12 keer langzamer dan elkaar dankzij tandwieltreinen op gedeelde assen.",
+    },
+    montana: {
+      titulo: "Mountainbike",
+      objetivo: "Maak de fiets klaar voor een helling: het wiel moet ÉÉN omwenteling (of minder) per trap maken.",
+      pista: "Tik op het kettingwiel van het achterwiel en geef het tanden tot het gelijk is aan het voorblad, of haal tanden van het voorblad af.",
+      aprendiste: "Met een groot achtertandwiel trap je licht maar kom je weinig vooruit: daarom gebruiken klimversnellingen de grootste tandwielen.",
+    },
+    carreras: {
+      titulo: "Racefiets",
+      objetivo: "Haal 35 km/u zonder sneller te trappen dan 60 toeren per minuut.",
+      pista: "Meer tanden voor of minder achter. De wielgrootte telt ook mee.",
+      aprendiste: "Snelheid = trapomwentelingen × verhouding × wielgrootte. Racefietsen hebben grote kettingbladen en kleine tandwielen achter.",
+    },
+    helice: {
+      titulo: "Propeller met de hand",
+      objetivo: "Met de slinger op 30 toeren per minuut: laat de propeller 600 of meer draaien.",
+      pista: "Je hebt ×20 nodig, meer dan één paar geeft. Twee trappen van ×5 (40 naar 8 tanden) geven ×25; zet daarna de propeller op de laatste as.",
+      aprendiste: "In trappen vermenigvuldigen maakt van een langzame, sterke draai een snelle, zwakke, zoals bij de messen van een blender of een slingerdynamo.",
+    },
+  },
   piezas: {
     motor: ['Motor', 'Levert de draaiing: jij kiest de omwentelingen per minuut en de richting.'],
     manivela: ['Slinger of pedaal', 'Een arm die je met hand of voet draait. Hij zet de aandrijving ook in gang.'],

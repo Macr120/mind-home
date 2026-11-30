@@ -181,6 +181,9 @@ export const TABLAS_SYNC: string[] = [
   'musicaImportada',
   'pistasMusica',
   'carpetasPista',
+  // Taller: las máquinas del constructor y los retos superados.
+  'maquinasTaller',
+  'retosTaller',
   // Al final del array a propósito: `materialEntrada` apunta a entradasBiblio,
   // hojasCalculo, mapasIdeas e ideas, así que se aplica cuando todas ya están.
   'materialEntrada',
@@ -539,6 +542,8 @@ export const CLAVES_UNICAS: Record<string, string[]> = {
   ajustesTemario: ['idiomaId', 'temaId'],
   repasosIdioma: ['idiomaId', 'fecha'],
   progresoLeccion: ['ambito', 'leccionId'],
+  maquinasTaller: ['maquinaId'],
+  retosTaller: ['retoId'],
   grafitis: ['superficie'],
   // Por app Y objetivo: con solo `plantillaId`, dos objetivos distintos de la
   // misma app se tomarían por la misma fila y uno borraría al otro al fusionar.

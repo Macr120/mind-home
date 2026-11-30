@@ -3289,6 +3289,33 @@ export interface PracticaAprender {
   creadoEn: string
 }
 
+// ----- Taller · máquinas en 3D -----
+
+/**
+ * Una máquina armada en el constructor del Taller. Las piezas y enlaces tienen
+ * la forma de `Pieza`/`Enlace` de `rooms/taller/maquinas/modelo.ts` (aquí van
+ * opacos para que la base no dependa de un cuarto). `maquinaId` es el id del
+ * diseño, estable entre dispositivos.
+ */
+export interface MaquinaTaller {
+  id?: number
+  maquinaId: string
+  nombre: string
+  piezas: unknown[]
+  enlaces: unknown[]
+  /** Última vez que se guardó (ms). */
+  editado: number
+}
+
+/** Un reto del Taller superado (uno por reto: repetirlo no suma otra fila). */
+export interface RetoTaller {
+  id?: number
+  retoId: string
+  /** yyyy-mm-dd local del día en que se superó. */
+  fecha: string
+  creadoEn: string
+}
+
 // ----- Ideas · diario, mapas conceptuales y diagramas de decisión -----
 
 /**
@@ -4932,6 +4959,8 @@ class MindHomeDB extends Dexie {
   partidasEjercicio!: Table<PartidaEjercicio, number>
   progresoLeccion!: Table<ProgresoLeccion, number>
   practicasAprender!: Table<PracticaAprender, number>
+  maquinasTaller!: Table<MaquinaTaller, number>
+  retosTaller!: Table<RetoTaller, number>
   coleccionMuseo!: Table<ObraColeccion, number>
   caminos!: Table<CaminoCelda, number>
   cultivos!: Table<CultivoCelda, number>
@@ -6740,6 +6769,13 @@ class MindHomeDB extends Dexie {
       if (estudio?.id == null) return
       const nuevas = ['laboratorio', 'museo', 'taller'].filter((id) => !filas.some((g) => g.miembros.includes(id)))
       if (nuevas.length) await tabla.update(estudio.id, { miembros: [...estudio.miembros, ...nuevas] })
+    })
+    // v154: «Mis máquinas» del Taller dejan localStorage y viajan con la cuenta;
+    // los retos superados también. Lo que había en localStorage se pasa en
+    // `rooms/taller/maquinas/misDisenos.ts` (una vez, al abrir el Taller).
+    this.version(154).stores({
+      maquinasTaller: '++id, &maquinaId, editado, &uid',
+      retosTaller: '++id, &retoId, fecha, &uid',
     })
     // v155: «Mi colección» del Museo deja localStorage y viaja con la cuenta; lo
     // guardado allí se pasa en `rooms/museo/coleccion/miColeccion.ts`.

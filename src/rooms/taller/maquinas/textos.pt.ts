@@ -127,6 +127,68 @@ export const TEXTOS: Partial<TextosTaller> = {
       ejemplos: 'Motos, scooters, quadriciclos e cortadores de grama usam a mesma ideia.',
     },
   },
+  retos: {
+    girar: {
+      titulo: "Primeiro giro",
+      objetivo: "Faça a engrenagem grande girar.",
+      pista: "Escolha «Motor» e toque na engrenagem: ele fica montado no mesmo eixo e a faz girar.",
+      aprendiste: "Tudo o que está no mesmo eixo gira junto, na mesma velocidade. Por isso o motor não precisa tocar a engrenagem por fora.",
+    },
+    loco: {
+      titulo: "A engrenagem intermediária",
+      objetivo: "Faça a engrenagem da direita girar no MESMO sentido do motor, só com engrenagens.",
+      pista: "Duas engrenagens que se engrenam giram ao contrário. E se você colocar mais uma no meio? Uma de 24 dentes cabe certinho.",
+      aprendiste: "Cada engrenagem inverte o sentido: com uma no meio (a «intermediária»), a última gira como a primeira, e o tamanho dela não muda a velocidade final.",
+    },
+    lento: {
+      titulo: "Mais devagar",
+      objetivo: "O motor dá 60 voltas por minuto. Consiga uma peça que gire a 20, sem mexer no motor.",
+      pista: "A velocidade se divide pela relação de dentes: de 12 para 36 dentes é 3 vezes mais devagar.",
+      aprendiste: "Relação = dentes da movida ÷ dentes da motora. Uma engrenagem grande movida por uma pequena gira mais devagar.",
+    },
+    fuerza: {
+      titulo: "Força ×5",
+      objetivo: "Consiga uma peça com pelo menos 5 vezes a força do motor.",
+      pista: "O que você perde em velocidade ganha em força: procure uma relação de 5 (10 dentes contra 50).",
+      aprendiste: "Velocidade e força se trocam: 5 vezes mais devagar é 5 vezes mais forte. É assim que um motor pequeno levanta muito peso.",
+    },
+    rapido: {
+      titulo: "A toda velocidade",
+      objetivo: "Só com a manivela a 30 voltas por minuto, faça algo girar a 240 ou mais.",
+      pista: "Agora ao contrário: a engrenagem grande move uma pequena. 48 dividido por 6 é 8 vezes mais rápido.",
+      aprendiste: "Uma engrenagem grande que move uma pequena multiplica a velocidade e divide a força: assim funcionam um batedor manual e a coroa de uma bicicleta.",
+    },
+    banda: {
+      titulo: "Transmissão a distância",
+      objetivo: "Leve o giro do motor até a polia grande, a 60 cm, e faça-a girar a 30 voltas por minuto.",
+      pista: "Toque na polia pequena, «Ligar com: Correia» e depois na grande.",
+      aprendiste: "Uma correia leva o giro para longe sem invertê-lo. Os raios definem a relação: de 5 para 15 cm é 3 vezes mais devagar.",
+    },
+    reloj: {
+      titulo: "Como um relógio",
+      objetivo: "Com o motor a 60 voltas por minuto, consiga uma peça que gire a 5: doze vezes mais devagar.",
+      pista: "Um só par não chega (60 ÷ 6 = 10 no máximo). Monte uma engrenagem pequena no eixo de uma grande e faça um segundo estágio: 3 × 4 = 12.",
+      aprendiste: "Os estágios se multiplicam. Os ponteiros de um relógio andam 12 vezes mais devagar um que o outro graças a trens de engrenagens em eixos compartilhados.",
+    },
+    montana: {
+      titulo: "Mountain bike",
+      objetivo: "Prepare a bicicleta para subir uma ladeira: a roda deve dar UMA volta (ou menos) por pedalada.",
+      pista: "Toque na coroa da roda traseira e aumente os dentes até igualar a da frente, ou diminua os da frente.",
+      aprendiste: "Com uma coroa traseira grande você pedala leve, mas avança pouco: por isso as marchas de subida usam as coroas maiores.",
+    },
+    carreras: {
+      titulo: "Bicicleta de corrida",
+      objetivo: "Chegue a 35 km/h sem pedalar mais rápido que 60 voltas por minuto.",
+      pista: "Mais dentes na coroa da frente ou menos na de trás. O tamanho da roda também conta.",
+      aprendiste: "Velocidade = voltas do pedal × relação × tamanho da roda. As bicicletas de estrada usam coroas grandes na frente e pequenas atrás.",
+    },
+    helice: {
+      titulo: "Hélice na mão",
+      objetivo: "Com a manivela a 30 voltas por minuto, faça a hélice girar a 600 ou mais.",
+      pista: "É preciso ×20, mais do que um par dá. Dois estágios de ×5 (de 40 para 8 dentes) dão ×25; depois leve a hélice para o último eixo.",
+      aprendiste: "Multiplicar em estágios transforma um giro lento e forte num rápido e fraco, como as lâminas de um liquidificador ou um gerador de manivela.",
+    },
+  },
   piezas: {
     motor: ['Motor', 'Dá o giro: você escolhe as voltas por minuto e o sentido.'],
     manivela: ['Manivela ou pedal', 'Um braço que se gira com a mão ou o pé. Também põe o trem em movimento.'],

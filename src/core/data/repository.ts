@@ -10,6 +10,7 @@ import {
   type MuroLibre,
   type ClipAudio,
   type EnNube,
+  type MaquinaTaller,
 } from './db'
 import { marcarEscrituraSilenciosa } from './sync/middleware'
 import type { Table, UpdateSpec } from 'dexie'
@@ -279,6 +280,27 @@ export const partidasEjercicioRepo = createRepository(db.partidasEjercicio, 'cre
 // Kit de aprendizaje (core/aprendizaje/progreso.ts).
 export const progresoLeccionRepo = createRepository(db.progresoLeccion, 'proximaISO', false)
 export const practicasAprenderRepo = createRepository(db.practicasAprender, 'creadoEn')
+export const maquinasTallerRepo = createRepository(db.maquinasTaller, 'editado')
+export const retosTallerRepo = createRepository(db.retosTaller, 'fecha')
+
+/** Taller: guarda una máquina; si ya existe su `maquinaId`, la reemplaza. */
+export async function guardarMaquinaTaller(m: Omit<MaquinaTaller, 'id'>): Promise<void> {
+  const fila = await db.maquinasTaller.where('maquinaId').equals(m.maquinaId).first()
+  if (fila?.id != null) await maquinasTallerRepo.update(fila.id, { ...m })
+  else await maquinasTallerRepo.add(m)
+}
+
+export async function borrarMaquinaTaller(maquinaId: string): Promise<void> {
+  const fila = await db.maquinasTaller.where('maquinaId').equals(maquinaId).first()
+  if (fila?.id != null) await maquinasTallerRepo.remove(fila.id)
+}
+
+/** Apunta un reto del Taller como superado. Devuelve false si ya lo estaba. */
+export async function superarRetoTaller(retoId: string, fecha: string): Promise<boolean> {
+  if (await db.retosTaller.where('retoId').equals(retoId).first()) return false
+  await retosTallerRepo.add({ retoId, fecha, creadoEn: new Date().toISOString() })
+  return true
+}
 
 // Museo: «Mi colección», la más reciente primero.
 export const coleccionMuseoRepo = createRepository(db.coleccionMuseo, 'creadoEn')

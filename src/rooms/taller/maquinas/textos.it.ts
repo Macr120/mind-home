@@ -127,6 +127,68 @@ export const TEXTOS: Partial<TextosTaller> = {
       ejemplos: 'Moto, scooter, quad e tosaerba usano la stessa idea.',
     },
   },
+  retos: {
+    girar: {
+      titulo: "Primo giro",
+      objetivo: "Fai girare l’ingranaggio grande.",
+      pista: "Scegli «Motore» e tocca l’ingranaggio: si monta sullo stesso asse e lo fa girare.",
+      aprendiste: "Tutto ciò che sta sullo stesso asse gira insieme, alla stessa velocità. Per questo il motore non deve toccare l’ingranaggio dall’esterno.",
+    },
+    loco: {
+      titulo: "La ruota oziosa",
+      objetivo: "Fai girare l’ingranaggio di destra nello STESSO verso del motore, solo con ingranaggi.",
+      pista: "Due ingranaggi che ingranano girano al contrario. E se ne metti un altro in mezzo? Uno da 24 denti ci sta giusto.",
+      aprendiste: "Ogni ingranaggio inverte il verso: con uno in mezzo (la «ruota oziosa») l’ultimo gira come il primo, e la sua misura non cambia la velocità finale.",
+    },
+    lento: {
+      titulo: "Più piano",
+      objetivo: "Il motore fa 60 giri al minuto. Ottieni un pezzo che giri a 20, senza toccare il motore.",
+      pista: "La velocità si divide per il rapporto dei denti: da 12 a 36 denti è 3 volte più lento.",
+      aprendiste: "Rapporto = denti della condotta ÷ denti della motrice. Un ingranaggio grande mosso da uno piccolo gira più piano.",
+    },
+    fuerza: {
+      titulo: "Forza ×5",
+      objetivo: "Ottieni un pezzo con almeno 5 volte la forza del motore.",
+      pista: "Quello che perdi in velocità lo guadagni in forza: cerca un rapporto di 5 (10 denti contro 50).",
+      aprendiste: "Velocità e forza si scambiano: 5 volte più lento è 5 volte più forte. Così un piccolo motore solleva un grande peso.",
+    },
+    rapido: {
+      titulo: "A tutta velocità",
+      objetivo: "Solo con la manovella a 30 giri al minuto, fai girare qualcosa a 240 o più.",
+      pista: "Ora al contrario: l’ingranaggio grande muove uno piccolo. 48 diviso 6 è 8 volte più veloce.",
+      aprendiste: "Un ingranaggio grande che muove uno piccolo moltiplica la velocità e divide la forza: così funzionano una frusta a manovella e la corona di una bici.",
+    },
+    banda: {
+      titulo: "Trasmissione a distanza",
+      objetivo: "Porta il giro del motore alla puleggia grande, a 60 cm, e falla girare a 30 al minuto.",
+      pista: "Tocca la puleggia piccola, «Collega con: Cinghia» e poi la grande.",
+      aprendiste: "Una cinghia porta il giro lontano senza invertirlo. I raggi decidono il rapporto: da 5 a 15 cm è 3 volte più lento.",
+    },
+    reloj: {
+      titulo: "Come un orologio",
+      objetivo: "Con il motore a 60 giri al minuto, ottieni un pezzo che giri a 5: dodici volte più lento.",
+      pista: "Una sola coppia non basta (60 ÷ 6 = 10 al massimo). Monta un ingranaggio piccolo sull’asse di uno grande e fai un secondo stadio: 3 × 4 = 12.",
+      aprendiste: "Gli stadi si moltiplicano. Le lancette di un orologio vanno 12 volte più piano l’una dell’altra grazie a treni di ingranaggi su assi condivisi.",
+    },
+    montana: {
+      titulo: "Mountain bike",
+      objetivo: "Prepara la bici per una salita: la ruota deve fare UN giro (o meno) per pedalata.",
+      pista: "Tocca il pignone della ruota posteriore e aggiungigli denti fino a pareggiare la corona, oppure togline alla corona.",
+      aprendiste: "Con un pignone grande dietro si pedala leggeri ma si avanza poco: per questo i rapporti da salita usano i pignoni più grandi.",
+    },
+    carreras: {
+      titulo: "Bici da corsa",
+      objetivo: "Arriva a 35 km/h senza pedalare più veloce di 60 giri al minuto.",
+      pista: "Più denti sulla corona o meno sul pignone. Conta anche la misura della ruota.",
+      aprendiste: "Velocità = giri del pedale × rapporto × misura della ruota. Le bici da strada usano corone grandi e pignoni piccoli.",
+    },
+    helice: {
+      titulo: "Elica a mano",
+      objetivo: "Con la manovella a 30 giri al minuto, fai girare l’elica a 600 o più.",
+      pista: "Serve ×20, più di quanto dia una sola coppia. Due stadi ×5 (da 40 a 8 denti) danno ×25; poi porta l’elica sull’ultimo asse.",
+      aprendiste: "Moltiplicare a stadi trasforma un giro lento e forte in uno veloce e debole, come le lame di un frullatore o una dinamo a manovella.",
+    },
+  },
   piezas: {
     motor: ['Motore', 'Dà la rotazione: scegli i giri al minuto e il verso.'],
     manivela: ['Manovella o pedale', 'Un braccio che si gira con la mano o il piede. Mette anche in moto il treno.'],

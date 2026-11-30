@@ -127,6 +127,68 @@ export const TEXTOS: Partial<TextosTaller> = {
       ejemplos: 'Motorbikes, scooters, quad bikes and lawnmowers use the same idea.',
     },
   },
+  retos: {
+    girar: {
+      titulo: "First turn",
+      objetivo: "Make the big gear turn.",
+      pista: "Pick “Motor” and tap the gear: it mounts on the same axle and turns it.",
+      aprendiste: "Everything on the same axle turns together, at the same speed. That's why the motor doesn't need to touch the gear from outside.",
+    },
+    loco: {
+      titulo: "The idler gear",
+      objetivo: "Make the gear on the right turn in the SAME direction as the motor, using only gears.",
+      pista: "Two meshing gears turn opposite ways. What if you put one more in between? A 24-tooth gear fits just right.",
+      aprendiste: "Each gear reverses the direction: with one in between (the “idler”) the last turns like the first, and its size doesn't change the final speed.",
+    },
+    lento: {
+      titulo: "Slower",
+      objetivo: "The motor makes 60 turns per minute. Get a part turning at 20, without touching the motor.",
+      pista: "Speed is divided by the tooth ratio: from 12 to 36 teeth is 3 times slower.",
+      aprendiste: "Ratio = teeth of the driven ÷ teeth of the driver. A big gear driven by a small one turns slower.",
+    },
+    fuerza: {
+      titulo: "Force ×5",
+      objetivo: "Get a part with at least 5 times the motor's force.",
+      pista: "What you lose in speed you gain in force: look for a ratio of 5 (10 teeth against 50).",
+      aprendiste: "Speed and force trade places: 5 times slower is 5 times stronger. That's how a small motor lifts a lot of weight.",
+    },
+    rapido: {
+      titulo: "Full speed",
+      objetivo: "Using only the crank at 30 turns per minute, make something turn at 240 or more.",
+      pista: "Now the other way round: the big gear drives a small one. 48 over 6 is 8 times faster.",
+      aprendiste: "A big gear driving a small one multiplies speed and divides force: that's how a hand whisk and a bike's chainring work.",
+    },
+    banda: {
+      titulo: "Drive at a distance",
+      objetivo: "Carry the motor's turn to the big pulley, 60 cm away, and make it turn at 30 per minute.",
+      pista: "Tap the small pulley, “Link with: Belt”, then the big one.",
+      aprendiste: "A belt carries the turn far away without reversing it. The radii set the ratio: from 5 to 15 cm is 3 times slower.",
+    },
+    reloj: {
+      titulo: "Like a clock",
+      objetivo: "With the motor at 60 turns per minute, get a part turning at 5: twelve times slower.",
+      pista: "A single pair can't do it (60 ÷ 6 = 10 at most). Mount a small gear on the axle of a big one and make a second stage: 3 × 4 = 12.",
+      aprendiste: "Stages multiply. A clock's hands move 12 times slower than each other thanks to gear trains on shared axles.",
+    },
+    montana: {
+      titulo: "Mountain bike",
+      objetivo: "Get the bike ready to climb a hill: the wheel should make ONE turn (or less) per pedal stroke.",
+      pista: "Tap the rear wheel's sprocket and add teeth until it matches the chainring, or take teeth off the chainring.",
+      aprendiste: "With a big rear sprocket pedalling is easy but you move little: that's why uphill gears use the biggest sprockets.",
+    },
+    carreras: {
+      titulo: "Racing bike",
+      objetivo: "Reach 35 km/h without pedalling faster than 60 turns per minute.",
+      pista: "More teeth on the chainring or fewer on the sprocket. Wheel size counts too.",
+      aprendiste: "Speed = pedal turns × ratio × wheel size. Road bikes use big chainrings and small sprockets.",
+    },
+    helice: {
+      titulo: "Hand-cranked propeller",
+      objetivo: "With the crank at 30 turns per minute, spin the propeller at 600 or more.",
+      pista: "You need ×20, more than one pair gives. Two ×5 stages (40 to 8 teeth) give ×25; then move the propeller to the last axle.",
+      aprendiste: "Multiplying in stages turns a slow, strong turn into a fast, weak one, like the blades of a blender or a hand-crank generator.",
+    },
+  },
   piezas: {
     motor: ['Motor', 'Provides the rotation: you choose the revolutions per minute and the direction.'],
     manivela: ['Crank or pedal', 'An arm turned by hand or foot. It also sets the train in motion.'],

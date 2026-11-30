@@ -127,6 +127,68 @@ export const TEXTOS: Partial<TextosTaller> = {
       ejemplos: 'Sepeda motor, skuter, ATV, dan mesin pemotong rumput memakai gagasan yang sama.',
     },
   },
+  retos: {
+    girar: {
+      titulo: "Putaran pertama",
+      objetivo: "Buat roda gigi besar berputar.",
+      pista: "Pilih «Motor» lalu ketuk roda giginya: motor terpasang di poros yang sama dan memutarnya.",
+      aprendiste: "Semua yang ada di poros yang sama berputar bersama dengan kecepatan sama. Karena itu motor tidak perlu menyentuh roda gigi dari luar.",
+    },
+    loco: {
+      titulo: "Roda gigi perantara",
+      objetivo: "Buat roda gigi kanan berputar ke arah yang SAMA dengan motor, hanya dengan roda gigi.",
+      pista: "Dua roda gigi yang bertautan berputar berlawanan. Bagaimana kalau kamu taruh satu lagi di tengah? Yang 24 gigi pas sekali.",
+      aprendiste: "Setiap roda gigi membalik arah: dengan satu di tengah (\"perantara\"), yang terakhir berputar seperti yang pertama, dan ukurannya tidak mengubah kecepatan akhir.",
+    },
+    lento: {
+      titulo: "Lebih lambat",
+      objetivo: "Motor berputar 60 kali per menit. Buat satu bagian berputar 20, tanpa mengubah motornya.",
+      pista: "Kecepatan dibagi rasio gigi: dari 12 ke 36 gigi berarti 3 kali lebih lambat.",
+      aprendiste: "Rasio = gigi yang digerakkan ÷ gigi penggerak. Roda gigi besar yang digerakkan roda gigi kecil berputar lebih lambat.",
+    },
+    fuerza: {
+      titulo: "Gaya ×5",
+      objetivo: "Buat satu bagian dengan gaya setidaknya 5 kali gaya motor.",
+      pista: "Yang hilang dari kecepatan menjadi gaya: cari rasio 5 (10 gigi lawan 50).",
+      aprendiste: "Kecepatan dan gaya saling bertukar: 5 kali lebih lambat berarti 5 kali lebih kuat. Begitulah motor kecil mengangkat beban berat.",
+    },
+    rapido: {
+      titulo: "Kecepatan penuh",
+      objetivo: "Hanya dengan engkol 30 putaran per menit, buat sesuatu berputar 240 atau lebih.",
+      pista: "Sekarang kebalikannya: roda gigi besar memutar yang kecil. 48 dibagi 6 berarti 8 kali lebih cepat.",
+      aprendiste: "Roda gigi besar yang memutar yang kecil melipatgandakan kecepatan dan membagi gaya: begitulah pengocok tangan dan gir depan sepeda bekerja.",
+    },
+    banda: {
+      titulo: "Transmisi jarak jauh",
+      objetivo: "Bawa putaran motor ke puli besar yang berjarak 60 cm, dan buat berputar 30 kali per menit.",
+      pista: "Ketuk puli kecil, «Sambung dengan: Sabuk», lalu puli besar.",
+      aprendiste: "Sabuk membawa putaran jauh tanpa membaliknya. Jari-jarinya menentukan rasio: dari 5 ke 15 cm berarti 3 kali lebih lambat.",
+    },
+    reloj: {
+      titulo: "Seperti jam",
+      objetivo: "Dengan motor 60 putaran per menit, buat satu bagian berputar 5: dua belas kali lebih lambat.",
+      pista: "Satu pasang saja tidak cukup (paling banyak 60 ÷ 6 = 10). Pasang roda gigi kecil di poros roda gigi besar dan buat tingkat kedua: 3 × 4 = 12.",
+      aprendiste: "Tingkat-tingkat itu saling dikalikan. Jarum jam bergerak 12 kali lebih lambat satu sama lain berkat rangkaian roda gigi pada poros bersama.",
+    },
+    montana: {
+      titulo: "Sepeda gunung",
+      objetivo: "Siapkan sepeda untuk menanjak: roda harus berputar SATU kali (atau kurang) per kayuhan.",
+      pista: "Ketuk gir roda belakang dan tambah giginya sampai sama dengan gir depan, atau kurangi gigi gir depan.",
+      aprendiste: "Dengan gir belakang besar, mengayuh terasa ringan tetapi majunya sedikit: karena itu gigi tanjakan memakai gir terbesar.",
+    },
+    carreras: {
+      titulo: "Sepeda balap",
+      objetivo: "Capai 35 km/jam tanpa mengayuh lebih cepat dari 60 putaran per menit.",
+      pista: "Lebih banyak gigi di depan atau lebih sedikit di belakang. Ukuran roda juga berpengaruh.",
+      aprendiste: "Kecepatan = putaran pedal × rasio × ukuran roda. Sepeda jalan raya memakai gir depan besar dan gir belakang kecil.",
+    },
+    helice: {
+      titulo: "Baling-baling engkol",
+      objetivo: "Dengan engkol 30 putaran per menit, putar baling-baling 600 atau lebih.",
+      pista: "Butuh ×20, lebih dari yang bisa diberi satu pasang. Dua tingkat ×5 (40 ke 8 gigi) memberi ×25; lalu pindahkan baling-baling ke poros terakhir.",
+      aprendiste: "Melipatgandakan bertingkat mengubah putaran lambat dan kuat menjadi cepat dan lemah, seperti pisau blender atau generator engkol.",
+    },
+  },
   piezas: {
     motor: ['Motor', 'Memberi putaran: kamu memilih putaran per menit dan arahnya.'],
     manivela: ['Engkol atau pedal', 'Lengan yang diputar dengan tangan atau kaki. Juga menggerakkan rangkaian.'],

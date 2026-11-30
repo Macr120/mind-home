@@ -12,7 +12,7 @@ export const esencialTaller: TutorialDef = fichaEsencial(
   'taller',
   T(
     'tut.app-taller--esencial.resumen',
-    'El Taller es para entender cómo funcionan las máquinas en 3D. En «Máquinas» están las seis máquinas simples, mecanismos como engranajes, bandas, pistones y levas, y una bicicleta y una moto, todas animadas y explicadas. En «Crear» armas las tuyas con motores, manivelas, engranajes, cadenas, poleas y ruedas, y ves sus vueltas, su fuerza y su velocidad.',
+    'El Taller es para entender cómo funcionan las máquinas en 3D. En «Máquinas» están las seis máquinas simples, mecanismos como engranajes, bandas, pistones y levas, y una bicicleta y una moto, todas animadas y explicadas. En «Retos» hay diez metas que se comprueban solas. En «Crear» armas las tuyas con motores, manivelas, engranajes, cadenas, poleas y ruedas, y ves sus vueltas, su fuerza y su velocidad.',
   ),
   () => import('./tutorial').then((m) => m.cuerpoEsencial as CuerpoTutorial),
 )

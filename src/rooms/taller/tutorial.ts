@@ -34,6 +34,15 @@ export const cuerpoEsencial: CuerpoTutorial = {
       alEntrar: aPestana('maquinas', 'taller.catalogo'),
     },
     {
+      sel: 'taller.retos',
+      titulo: T('tut.app-taller--esencial.retos.titulo', 'Retos'),
+      texto: T(
+        'tut.app-taller--esencial.retos.texto',
+        'Diez retos de menos a más: cada uno trae una máquina a medio armar y una meta, como hacer que algo gire 12 veces más lento. Se comprueba solo mientras armas y, al lograrlo, te explica la idea.',
+      ),
+      alEntrar: aPestana('retos', 'taller.retos'),
+    },
+    {
       sel: 'taller.paleta',
       titulo: T('tut.app-taller--esencial.3.titulo', 'Crear'),
       texto: T(

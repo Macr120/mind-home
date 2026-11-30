@@ -121,7 +121,11 @@ export const FUENTES: Record<string, () => Promise<string[]>> = {
   // Los cuartos de aprender sin datos propios: cada ronda es una actividad.
   laboratorio: async () => (await filas(db.practicasAprender)).filter((p) => p.ambito === 'laboratorio').map((p) => p.fecha),
   museo: async () => (await filas(db.practicasAprender)).filter((p) => p.ambito === 'museo').map((p) => p.fecha),
-  taller: async () => (await filas(db.practicasAprender)).filter((p) => p.ambito === 'taller').map((p) => p.fecha),
+  // Las lecciones de oficios (se estudian desde la Biblioteca) y los retos de máquinas.
+  taller: async () => [
+    ...(await filas(db.practicasAprender)).filter((p) => p.ambito === 'taller').map((p) => p.fecha),
+    ...(await filas(db.retosTaller)).map((r) => r.fecha),
+  ],
   // El día que apuntas o palomeas algo, no el día para el que lo agendaste:
   // reservar el dentista para el mes que viene no es actividad de hoy.
   agenda: async () => [

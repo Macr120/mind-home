@@ -127,6 +127,68 @@ export const TEXTOS: Partial<TextosTaller> = {
       ejemplos: 'Motos, scooters, quads et tondeuses utilisent la même idée.',
     },
   },
+  retos: {
+    girar: {
+      titulo: "Premier tour",
+      objetivo: "Faites tourner le grand engrenage.",
+      pista: "Choisissez « Moteur » et touchez l’engrenage : il se monte sur le même axe et le fait tourner.",
+      aprendiste: "Tout ce qui est sur le même axe tourne ensemble, à la même vitesse. C’est pourquoi le moteur n’a pas besoin de toucher l’engrenage par l’extérieur.",
+    },
+    loco: {
+      titulo: "La roue folle",
+      objetivo: "Faites tourner l’engrenage de droite dans le MÊME sens que le moteur, uniquement avec des engrenages.",
+      pista: "Deux engrenages qui s’engrènent tournent en sens inverse. Et si vous en mettiez un de plus au milieu ? Un de 24 dents tient pile.",
+      aprendiste: "Chaque engrenage inverse le sens : avec un au milieu (la « roue folle »), le dernier tourne comme le premier, et sa taille ne change pas la vitesse finale.",
+    },
+    lento: {
+      titulo: "Plus lentement",
+      objetivo: "Le moteur fait 60 tours par minute. Obtenez une pièce qui tourne à 20, sans toucher au moteur.",
+      pista: "La vitesse se divise par le rapport des dents : de 12 à 36 dents, c’est 3 fois plus lent.",
+      aprendiste: "Rapport = dents de la menée ÷ dents de la menante. Un grand engrenage entraîné par un petit tourne plus lentement.",
+    },
+    fuerza: {
+      titulo: "Force ×5",
+      objetivo: "Obtenez une pièce avec au moins 5 fois la force du moteur.",
+      pista: "Ce que vous perdez en vitesse, vous le gagnez en force : cherchez un rapport de 5 (10 dents contre 50).",
+      aprendiste: "Vitesse et force s’échangent : 5 fois plus lent, c’est 5 fois plus fort. C’est ainsi qu’un petit moteur soulève un gros poids.",
+    },
+    rapido: {
+      titulo: "À toute vitesse",
+      objetivo: "Avec seulement la manivelle à 30 tours par minute, faites tourner quelque chose à 240 ou plus.",
+      pista: "Maintenant à l’inverse : le grand engrenage entraîne un petit. 48 sur 6, c’est 8 fois plus vite.",
+      aprendiste: "Un grand engrenage qui entraîne un petit multiplie la vitesse et divise la force : c’est le principe du batteur à main et du plateau d’un vélo.",
+    },
+    banda: {
+      titulo: "Transmission à distance",
+      objetivo: "Amenez la rotation du moteur à la grande poulie, à 60 cm, et faites-la tourner à 30 tours par minute.",
+      pista: "Touchez la petite poulie, « Relier par : Courroie », puis la grande.",
+      aprendiste: "Une courroie transmet la rotation au loin sans l’inverser. Les rayons fixent le rapport : de 5 à 15 cm, c’est 3 fois plus lent.",
+    },
+    reloj: {
+      titulo: "Comme une horloge",
+      objetivo: "Avec le moteur à 60 tours par minute, obtenez une pièce qui tourne à 5 : douze fois plus lentement.",
+      pista: "Une seule paire n’y arrive pas (60 ÷ 6 = 10 au maximum). Montez un petit engrenage sur l’axe d’un grand et faites un second étage : 3 × 4 = 12.",
+      aprendiste: "Les étages se multiplient. Les aiguilles d’une horloge tournent 12 fois plus lentement l’une que l’autre grâce à des trains d’engrenages sur des axes partagés.",
+    },
+    montana: {
+      titulo: "VTT",
+      objetivo: "Préparez le vélo pour monter une côte : la roue doit faire UN tour (ou moins) par coup de pédale.",
+      pista: "Touchez le pignon de la roue arrière et ajoutez-lui des dents jusqu’à égaler le plateau, ou enlevez-en au plateau.",
+      aprendiste: "Avec un grand pignon arrière, on pédale facilement mais on avance peu : c’est pourquoi les vitesses de montée utilisent les plus grands pignons.",
+    },
+    carreras: {
+      titulo: "Vélo de course",
+      objetivo: "Atteignez 35 km/h sans pédaler plus vite que 60 tours par minute.",
+      pista: "Plus de dents au plateau ou moins au pignon. La taille de la roue compte aussi.",
+      aprendiste: "Vitesse = tours de pédale × rapport × taille de la roue. Les vélos de route ont de grands plateaux et de petits pignons.",
+    },
+    helice: {
+      titulo: "Hélice à la main",
+      objetivo: "Avec la manivelle à 30 tours par minute, faites tourner l’hélice à 600 ou plus.",
+      pista: "Il faut ×20, plus que ce que donne une seule paire. Deux étages ×5 (de 40 à 8 dents) donnent ×25 ; puis placez l’hélice sur le dernier axe.",
+      aprendiste: "Multiplier par étages transforme une rotation lente et forte en une rapide et faible, comme les lames d’un mixeur ou une génératrice à manivelle.",
+    },
+  },
   piezas: {
     motor: ['Moteur', 'Donne la rotation : vous choisissez les tours par minute et le sens.'],
     manivela: ['Manivelle ou pédale', 'Un bras qu’on tourne à la main ou au pied. Il met aussi le train en marche.'],

@@ -127,6 +127,68 @@ export const TEXTOS: Partial<TextosTaller> = {
       ejemplos: 'Motocykle, skutery, quady i kosiarki korzystają z tej samej idei.',
     },
   },
+  retos: {
+    girar: {
+      titulo: "Pierwszy obrót",
+      objetivo: "Spraw, by duże koło zębate się kręciło.",
+      pista: "Wybierz „Silnik” i dotknij koła zębatego: zamocuje się na tej samej osi i je obróci.",
+      aprendiste: "Wszystko na tej samej osi kręci się razem, z tą samą prędkością. Dlatego silnik nie musi dotykać koła z zewnątrz.",
+    },
+    loco: {
+      titulo: "Koło pośrednie",
+      objetivo: "Spraw, by prawe koło kręciło się w TĘ SAMĄ stronę co silnik, używając tylko kół zębatych.",
+      pista: "Dwa zazębione koła kręcą się w przeciwne strony. A gdyby dodać jeszcze jedno pośrodku? Koło z 24 zębami pasuje idealnie.",
+      aprendiste: "Każde koło odwraca kierunek: z jednym pośrodku („kołem pośrednim”) ostatnie kręci się jak pierwsze, a jego rozmiar nie zmienia prędkości końcowej.",
+    },
+    lento: {
+      titulo: "Wolniej",
+      objetivo: "Silnik robi 60 obrotów na minutę. Uzyskaj część, która kręci się z prędkością 20, nie zmieniając silnika.",
+      pista: "Prędkość dzieli się przez przełożenie zębów: z 12 na 36 zębów to 3 razy wolniej.",
+      aprendiste: "Przełożenie = zęby koła napędzanego ÷ zęby koła napędzającego. Duże koło napędzane przez małe kręci się wolniej.",
+    },
+    fuerza: {
+      titulo: "Siła ×5",
+      objetivo: "Uzyskaj część o co najmniej 5 razy większej sile niż silnik.",
+      pista: "Co tracisz na prędkości, zyskujesz na sile: szukaj przełożenia 5 (10 zębów na 50).",
+      aprendiste: "Prędkość i siła się wymieniają: 5 razy wolniej to 5 razy mocniej. Tak mały silnik podnosi duży ciężar.",
+    },
+    rapido: {
+      titulo: "Pełną parą",
+      objetivo: "Tylko korbą przy 30 obrotach na minutę spraw, by coś kręciło się z prędkością 240 lub więcej.",
+      pista: "Teraz na odwrót: duże koło napędza małe. 48 przez 6 to 8 razy szybciej.",
+      aprendiste: "Duże koło napędzające małe mnoży prędkość i dzieli siłę: tak działają ręczna trzepaczka i zębatka korby roweru.",
+    },
+    banda: {
+      titulo: "Napęd na odległość",
+      objetivo: "Przenieś obrót silnika na duże koło pasowe oddalone o 60 cm i spraw, by kręciło się z prędkością 30 na minutę.",
+      pista: "Dotknij małego koła pasowego, „Połącz: Pas”, a potem dużego.",
+      aprendiste: "Pas przenosi obrót daleko, nie odwracając go. Promienie wyznaczają przełożenie: z 5 na 15 cm to 3 razy wolniej.",
+    },
+    reloj: {
+      titulo: "Jak zegar",
+      objetivo: "Przy silniku na 60 obrotów na minutę uzyskaj część, która kręci się z prędkością 5: dwanaście razy wolniej.",
+      pista: "Jedna para nie wystarczy (najwyżej 60 ÷ 6 = 10). Zamocuj małe koło na osi dużego i zrób drugi stopień: 3 × 4 = 12.",
+      aprendiste: "Stopnie się mnożą. Wskazówki zegara kręcą się 12 razy wolniej jedna od drugiej dzięki przekładniom na wspólnych osiach.",
+    },
+    montana: {
+      titulo: "Rower górski",
+      objetivo: "Przygotuj rower na podjazd: koło ma zrobić JEDEN obrót (lub mniej) na jeden obrót pedałów.",
+      pista: "Dotknij zębatki tylnego koła i dodawaj jej zębów, aż zrówna się z przednią, albo odejmij zęby przedniej.",
+      aprendiste: "Z dużą zębatką z tyłu pedałuje się lekko, ale jedzie się wolno: dlatego biegi do podjazdów używają największych zębatek.",
+    },
+    carreras: {
+      titulo: "Rower szosowy",
+      objetivo: "Osiągnij 35 km/h, nie pedałując szybciej niż 60 obrotów na minutę.",
+      pista: "Więcej zębów z przodu albo mniej z tyłu. Liczy się też rozmiar koła.",
+      aprendiste: "Prędkość = obroty pedałów × przełożenie × rozmiar koła. Rowery szosowe mają duże zębatki z przodu i małe z tyłu.",
+    },
+    helice: {
+      titulo: "Śmigło na korbę",
+      objetivo: "Przy korbie na 30 obrotów na minutę spraw, by śmigło kręciło się z prędkością 600 lub więcej.",
+      pista: "Potrzeba ×20, więcej niż daje jedna para. Dwa stopnie po ×5 (z 40 na 8 zębów) dają ×25; potem przenieś śmigło na ostatnią oś.",
+      aprendiste: "Mnożenie stopniami zamienia wolny, mocny obrót w szybki i słaby, jak w nożach blendera albo prądnicy na korbę.",
+    },
+  },
   piezas: {
     motor: ['Silnik', 'Daje obrót: wybierasz obroty na minutę i kierunek.'],
     manivela: ['Korba lub pedał', 'Ramię kręcone ręką lub stopą. Też wprawia napęd w ruch.'],

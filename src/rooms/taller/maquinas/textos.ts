@@ -1,5 +1,6 @@
 import type { MaquinaId } from './fabrica'
 import type { TipoEnlace, TipoPieza } from './modelo'
+import type { RetoId } from './retos'
 
 /**
  * Los textos largos del Taller (fichas de las máquinas y de las piezas) en
@@ -16,8 +17,19 @@ export interface TextoMaquina {
   ejemplos: string
 }
 
+export interface TextoReto {
+  titulo: string
+  /** La meta, en una frase. */
+  objetivo: string
+  /** Una ayuda para quien se atora (se muestra al pedirla). */
+  pista: string
+  /** La idea que deja el reto, al superarlo. */
+  aprendiste: string
+}
+
 export interface TextosTaller {
   maquinas: Record<MaquinaId, TextoMaquina>
+  retos: Record<RetoId, TextoReto>
   /** [nombre, qué hace]. */
   piezas: Record<TipoPieza, [string, string]>
   enlaces: Record<TipoEnlace, [string, string]>
@@ -148,6 +160,68 @@ export const TEXTOS_ES: TextosTaller = {
         'La animación va en cámara lenta: a velocidad real no se vería el pistón.',
       ],
       ejemplos: 'Motos, motonetas, cuatrimotos y podadoras usan la misma idea.',
+    },
+  },
+  retos: {
+    girar: {
+      titulo: 'Primer giro',
+      objetivo: 'Haz girar el engranaje grande.',
+      pista: 'Elige «Motor» y toca el engranaje: queda montado en su mismo eje y lo hace girar.',
+      aprendiste: 'Todo lo que va en el mismo eje gira junto, a la misma velocidad. Por eso el motor no necesita tocar el engranaje por fuera.',
+    },
+    loco: {
+      titulo: 'El piñón loco',
+      objetivo: 'Haz que el engranaje de la derecha gire en el MISMO sentido que el motor, solo con engranajes.',
+      pista: 'Dos engranajes que engranan giran al revés. ¿Y si pones uno más en medio? Uno de 24 dientes cabe justo.',
+      aprendiste: 'Cada engranaje invierte el sentido: con uno en medio (el «piñón loco») el último gira como el primero, y su tamaño no cambia la velocidad final.',
+    },
+    lento: {
+      titulo: 'Más despacio',
+      objetivo: 'El motor da 60 vueltas por minuto. Consigue una pieza que gire a 20, sin tocar el motor.',
+      pista: 'La velocidad se divide entre la relación de dientes: de 12 a 36 dientes es 3 veces más lento.',
+      aprendiste: 'Relación = dientes del que recibe ÷ dientes del que empuja. Un engranaje grande movido por uno chico gira más lento.',
+    },
+    fuerza: {
+      titulo: 'Fuerza ×5',
+      objetivo: 'Consigue una pieza con al menos 5 veces la fuerza del motor.',
+      pista: 'Lo que pierdes en velocidad lo ganas en fuerza: busca una relación de 5 (10 dientes contra 50).',
+      aprendiste: 'Velocidad y fuerza se intercambian: 5 veces más lento es 5 veces más fuerte. Así un motor pequeño levanta mucho peso.',
+    },
+    rapido: {
+      titulo: 'A toda velocidad',
+      objetivo: 'Solo con la manivela a 30 vueltas por minuto, haz que algo gire a 240 o más.',
+      pista: 'Ahora al revés: el engranaje grande empuja a uno pequeño. 48 entre 6 da 8 veces más rápido.',
+      aprendiste: 'Un engranaje grande que mueve a uno chico multiplica la velocidad y divide la fuerza: así funcionan una batidora de mano y el plato de una bici.',
+    },
+    banda: {
+      titulo: 'Transmisión a distancia',
+      objetivo: 'Lleva el giro del motor a la polea grande, a 60 cm, y haz que gire a 30 vueltas por minuto.',
+      pista: 'Toca la polea chica, «Unir con: Banda» y luego la grande.',
+      aprendiste: 'Una banda lleva el giro lejos y sin invertir el sentido. La relación la ponen los radios: de 5 a 15 cm es 3 veces más lento.',
+    },
+    reloj: {
+      titulo: 'Como un reloj',
+      objetivo: 'Con el motor a 60 vueltas por minuto, consigue una pieza que gire a 5: doce veces más lento.',
+      pista: 'Un solo par no llega (60 ÷ 6 = 10 como mucho). Monta un engranaje chico en el eje de uno grande y haz una segunda etapa: 3 × 4 = 12.',
+      aprendiste: 'Las etapas se multiplican. Las manecillas de un reloj van 12 veces más lento una que otra gracias a trenes de engranajes en ejes compartidos.',
+    },
+    montana: {
+      titulo: 'Bici de montaña',
+      objetivo: 'Prepara la bici para subir una cuesta: que la rueda dé UNA vuelta (o menos) por pedalada.',
+      pista: 'Toca el piñón de la rueda trasera y súbele dientes hasta igualar al plato, o baja los del plato.',
+      aprendiste: 'Con un piñón grande atrás pedaleas suave pero avanzas poco: por eso los cambios para cuesta arriba usan los piñones más grandes.',
+    },
+    carreras: {
+      titulo: 'Bici de carreras',
+      objetivo: 'Llega a 35 km/h sin pedalear más rápido de 60 vueltas por minuto.',
+      pista: 'Más dientes en el plato o menos en el piñón. También cuenta el tamaño de la rueda.',
+      aprendiste: 'Velocidad = vueltas del pedal × relación × tamaño de la rueda. Las bicis de ruta usan platos grandes y piñones chicos.',
+    },
+    helice: {
+      titulo: 'Hélice a mano',
+      objetivo: 'Con la manivela a 30 vueltas por minuto, haz girar la hélice a 600 o más.',
+      pista: 'Hace falta ×20, más de lo que da un solo par. Dos etapas de ×5 (40 a 8 dientes) dan ×25; luego lleva la hélice al último eje.',
+      aprendiste: 'Multiplicar en etapas lleva un giro lento y fuerte a uno rápido y débil, como en las aspas de una licuadora o un generador de manivela.',
     },
   },
   piezas: {

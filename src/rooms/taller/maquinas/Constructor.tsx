@@ -1,4 +1,7 @@
-import { lazy, Suspense, useMemo, useState } from 'react'
+import { lazy, Suspense, useEffect, useMemo, useState } from 'react'
+import { superarRetoTaller } from '../../../core/data/repository'
+import { fechaLocalISO } from '../../../core/fechaLocal'
+import { festejarAleatorio } from '../../../core/gamificacion/festejo'
 import { useT } from '../../../core/i18n/useT'
 import { confirmar } from '../../../core/state/confirmarStore'
 import { Icono } from '../../../core/ui/iconos/Icono'
@@ -25,7 +28,8 @@ import {
   type TipoEnlace,
   type TipoPieza,
 } from './modelo'
-import { useMisDisenos } from './misDisenos'
+import { useMisDisenos, useRetosSuperados } from './misDisenos'
+import { retoPorId, type RetoId } from './retos'
 import { datosPieza, TablaGiros } from './TablaGiros'
 import { useTextosTaller } from './textosI18n'
 
@@ -46,7 +50,18 @@ const vacio = (nombre: string): Diseno => ({ id: nuevoId(), nombre, piezas: [], 
  * ninguna = seleccionar; una pieza = ponerla (sobre otra pieza, en su mismo eje);
  * barra = dos toques (inicio y fin).
  */
-export function Constructor({ inicial, visible }: { inicial: Diseno | null; visible: boolean }) {
+export function Constructor({
+  inicial,
+  reto,
+  onSiguienteReto,
+  visible,
+}: {
+  inicial: Diseno | null
+  /** El reto con el que se abrió; se deja al cargar otra máquina. */
+  reto: RetoId | null
+  onSiguienteReto: (id: RetoId) => void
+  visible: boolean
+}) {
   const t = useT()
   const tx = useTextosTaller()
   const { disenos, guardar, borrar } = useMisDisenos()
@@ -63,6 +78,16 @@ export function Constructor({ inicial, visible }: { inicial: Diseno | null; visi
   const [encuadre, setEncuadre] = useState(0)
 
   const resultado = useMemo(() => resolver(d), [d])
+  const [retoActivo, setRetoActivo] = useState(reto)
+  const superados = useRetosSuperados()
+  const comprobacion = useMemo(() => (retoActivo ? retoPorId(retoActivo).comprobar(d, resultado) : null), [retoActivo, d, resultado])
+  const logrado = !!comprobacion?.ok
+
+  // Al cumplirse la meta por primera vez se apunta (cuenta como actividad del cuarto) y se festeja.
+  useEffect(() => {
+    if (!retoActivo || !logrado) return
+    void superarRetoTaller(retoActivo, fechaLocalISO()).then((nuevo) => nuevo && festejarAleatorio())
+  }, [retoActivo, logrado])
   const maxRpm = Math.max(0, ...Object.values(resultado.estados).map((e) => Math.abs(e.rpm)))
   const factor = factorAuto(maxRpm) * velocidad
   const pieza = d.piezas.find((p) => p.id === sel) ?? null
@@ -196,6 +221,7 @@ export function Constructor({ inicial, visible }: { inicial: Diseno | null; visi
     }
     setD(nuevo)
     setSucio(false)
+    setRetoActivo(null)
     setSel(null)
     setHerramienta(null)
     setUniendo(null)
@@ -213,7 +239,7 @@ export function Constructor({ inicial, visible }: { inicial: Diseno | null; visi
   const borrarlo = async (x: Diseno) => {
     const ok = await confirmar({
       titulo: t('taller.borrarTitulo', '¿Borrar «{nombre}»?', { nombre: x.nombre }),
-      mensaje: t('taller.borrarMsg', 'Se borra de este dispositivo y no se puede deshacer.'),
+      mensaje: t('taller.borrarMsg', 'Se borra en todos tus dispositivos y no se puede deshacer.'),
       textoOk: t('taller.borrar', 'Borrar'),
       peligro: true,
     })
@@ -232,6 +258,22 @@ export function Constructor({ inicial, visible }: { inicial: Diseno | null; visi
 
   return (
     <div className="mx-auto w-full max-w-6xl space-y-3">
+      {retoActivo && comprobacion && (
+        <PanelReto
+          id={retoActivo}
+          textos={tx}
+          medida={comprobacion.medida}
+          logrado={logrado}
+          yaSuperado={superados.has(retoActivo)}
+          onReiniciar={() => {
+            setD({ ...structuredClone(retoPorId(retoActivo).inicial), id: d.id, nombre: d.nombre })
+            setSel(null)
+            setEncuadre((n) => n + 1)
+          }}
+          onSiguiente={() => onSiguienteReto(retoActivo)}
+          onSalir={() => setRetoActivo(null)}
+        />
+      )}
       <div className="flex flex-wrap items-center gap-2">
         <input
           value={d.nombre}
@@ -363,7 +405,7 @@ export function Constructor({ inicial, visible }: { inicial: Diseno | null; visi
           <TablaGiros diseno={d} resultado={resultado} textos={tx} seleccion={sel} onElegir={(id) => setSel(id)} />
           <div className={`${TARJETA} space-y-2`}>
             <p className="text-xs font-bold uppercase tracking-wide text-white/50">{t('taller.mias', 'Mis máquinas')}</p>
-            {!disenos.length && <p className="text-xs text-white/45">{t('taller.miasVacio', 'Aún no guardas ninguna. Lo que guardes se queda en este dispositivo.')}</p>}
+            {!disenos.length && <p className="text-xs text-white/45">{t('taller.miasVacio', 'Aún no guardas ninguna. Lo que guardes viaja con tu cuenta a tus otros dispositivos.')}</p>}
             {disenos.map((x) => (
               <div key={x.id} className={`flex items-center gap-2 rounded-lg px-2 py-1 ${x.id === d.id ? 'bg-white/10' : ''}`}>
                 <button type="button" onClick={() => void cargar(structuredClone(x))} className="min-w-0 flex-1 truncate text-start text-sm hover:underline">
@@ -377,6 +419,75 @@ export function Constructor({ inicial, visible }: { inicial: Diseno | null; visi
             ))}
           </div>
         </div>
+      </div>
+    </div>
+  )
+}
+
+/** La meta del reto encima del tablero: qué hay que lograr, cómo vas y, al lograrlo, qué enseña. */
+function PanelReto({
+  id,
+  textos,
+  medida,
+  logrado,
+  yaSuperado,
+  onReiniciar,
+  onSiguiente,
+  onSalir,
+}: {
+  id: RetoId
+  textos: ReturnType<typeof useTextosTaller>
+  medida?: string
+  logrado: boolean
+  yaSuperado: boolean
+  onReiniciar: () => void
+  onSiguiente: () => void
+  onSalir: () => void
+}) {
+  const t = useT()
+  const [pista, setPista] = useState(false)
+  const tx = textos.retos[id]
+  return (
+    <div className={`${TARJETA} space-y-2 ${logrado ? 'ring-2 ring-emerald-400/70' : ''}`}>
+      <div className="flex flex-wrap items-start gap-2">
+        <Icono nombre={logrado ? 'trofeo' : 'objetivo'} />
+        <div className="min-w-0 flex-1">
+          <p className="text-sm font-bold">
+            {t('taller.retos.reto', 'Reto')}: {tx.titulo}
+            {yaSuperado && !logrado && <span className="ms-2 text-xs font-normal text-emerald-300">{t('taller.retos.superado', 'Superado')}</span>}
+          </p>
+          <p className="text-xs text-white/75">{tx.objetivo}</p>
+        </div>
+        {medida && (
+          <span className={`rounded-full px-2 py-0.5 font-mono text-xs ${logrado ? 'bg-emerald-500/20 text-emerald-200' : 'bg-white/10 text-white/80'}`}>
+            {t('taller.retos.ahora', 'Ahora: {medida}', { medida })}
+          </span>
+        )}
+      </div>
+      {logrado ? (
+        <div className="space-y-2">
+          <p className="text-sm font-semibold text-emerald-300">{t('taller.retos.logrado', '¡Reto superado! 🎉')}</p>
+          <p className="text-xs text-white/75">{tx.aprendiste}</p>
+        </div>
+      ) : (
+        pista && <p className="text-xs text-amber-200/90">{tx.pista}</p>
+      )}
+      <div className="flex flex-wrap gap-1.5">
+        {logrado ? (
+          <BotonPrimario pequeno app={COLOR} onClick={onSiguiente}>
+            <Icono nombre="siguiente" /> {t('taller.retos.siguiente', 'Siguiente reto')}
+          </BotonPrimario>
+        ) : (
+          <BotonSecundario pequeno onClick={() => setPista((v) => !v)}>
+            <Icono nombre="foco" /> {pista ? t('taller.retos.ocultarPista', 'Ocultar pista') : t('taller.retos.pista', 'Ver una pista')}
+          </BotonSecundario>
+        )}
+        <BotonSecundario pequeno onClick={onReiniciar}>
+          <Icono nombre="volver" /> {t('taller.retos.reiniciar', 'Empezar de nuevo')}
+        </BotonSecundario>
+        <BotonSecundario pequeno onClick={onSalir}>
+          <Icono nombre="cerrar" /> {t('taller.retos.salir', 'Dejar el reto')}
+        </BotonSecundario>
       </div>
     </div>
   )

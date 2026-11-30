@@ -127,6 +127,68 @@ export const TEXTOS: Partial<TextosTaller> = {
       ejemplos: 'Motosikletler, skuterler, ATV’ler ve çim biçme makineleri aynı fikri kullanır.',
     },
   },
+  retos: {
+    girar: {
+      titulo: "İlk dönüş",
+      objetivo: "Büyük dişliyi döndür.",
+      pista: "«Motor»u seç ve dişliye dokun: aynı mile takılır ve onu döndürür.",
+      aprendiste: "Aynı mildeki her şey birlikte, aynı hızda döner. Bu yüzden motorun dişliye dışarıdan dokunması gerekmez.",
+    },
+    loco: {
+      titulo: "Avare dişli",
+      objetivo: "Sağdaki dişliyi, sadece dişlilerle, motorla AYNI yönde döndür.",
+      pista: "Birbirine geçen iki dişli ters yönde döner. Ya araya bir tane daha koyarsan? 24 dişli bir tane tam oturur.",
+      aprendiste: "Her dişli yönü tersine çevirir: arada bir tane (\"avare dişli\") olunca sonuncu ilki gibi döner ve boyutu son hızı değiştirmez.",
+    },
+    lento: {
+      titulo: "Daha yavaş",
+      objetivo: "Motor dakikada 60 tur atıyor. Motora dokunmadan 20 devirde dönen bir parça elde et.",
+      pista: "Hız diş oranına bölünür: 12 dişten 36 dişe 3 kat yavaştır.",
+      aprendiste: "Oran = sürülen dişlinin dişleri ÷ süren dişlinin dişleri. Küçük bir dişlinin çevirdiği büyük dişli daha yavaş döner.",
+    },
+    fuerza: {
+      titulo: "Kuvvet ×5",
+      objetivo: "Motorun en az 5 katı kuvvete sahip bir parça elde et.",
+      pista: "Hızda kaybettiğini kuvvette kazanırsın: 5'lik bir oran ara (10 dişe karşı 50).",
+      aprendiste: "Hız ve kuvvet yer değiştirir: 5 kat yavaş, 5 kat güçlü demektir. Küçük bir motor ağır yükü böyle kaldırır.",
+    },
+    rapido: {
+      titulo: "Tam hız",
+      objetivo: "Sadece dakikada 30 tur dönen kolla bir şeyi 240 veya daha hızlı döndür.",
+      pista: "Şimdi tersi: büyük dişli küçüğü çevirir. 48 bölü 6, 8 kat hızlıdır.",
+      aprendiste: "Küçüğü çeviren büyük dişli hızı çarpar, kuvveti böler: el mikseri ve bisikletin ön dişlisi böyle çalışır.",
+    },
+    banda: {
+      titulo: "Uzaktan aktarma",
+      objetivo: "Motorun dönüşünü 60 cm ötedeki büyük kasnağa taşı ve dakikada 30 devirde döndür.",
+      pista: "Küçük kasnağa dokun, «Bağla: Kayış», sonra büyüğüne.",
+      aprendiste: "Kayış dönüşü yönünü çevirmeden uzağa taşır. Oranı yarıçaplar belirler: 5 cm'den 15 cm'ye 3 kat yavaştır.",
+    },
+    reloj: {
+      titulo: "Saat gibi",
+      objetivo: "Motor dakikada 60 turdayken 5 devirde, yani on iki kat yavaş dönen bir parça elde et.",
+      pista: "Tek bir çift yetmez (en fazla 60 ÷ 6 = 10). Büyük bir dişlinin miline küçük bir dişli tak ve ikinci kademe yap: 3 × 4 = 12.",
+      aprendiste: "Kademeler çarpılır. Bir saatin akrep ve yelkovanı, ortak millerdeki dişli dizileri sayesinde birbirinden 12 kat yavaş döner.",
+    },
+    montana: {
+      titulo: "Dağ bisikleti",
+      objetivo: "Bisikleti yokuşa hazırla: tekerlek her pedal turunda BİR tur (ya da daha az) atmalı.",
+      pista: "Arka tekerleğin zincir dişlisine dokun ve öndekine eşitlenene kadar diş ekle ya da öndekinden diş azalt.",
+      aprendiste: "Arkada büyük dişliyle pedal hafif ama az ilerlersin: bu yüzden yokuş vitesleri en büyük dişlileri kullanır.",
+    },
+    carreras: {
+      titulo: "Yol bisikleti",
+      objetivo: "Dakikada 60 turdan hızlı pedal çevirmeden 35 km/s'e ulaş.",
+      pista: "Önde daha çok ya da arkada daha az diş. Tekerlek boyutu da önemlidir.",
+      aprendiste: "Hız = pedal turu × oran × tekerlek boyutu. Yol bisikletleri önde büyük, arkada küçük dişliler kullanır.",
+    },
+    helice: {
+      titulo: "Elle pervane",
+      objetivo: "Kol dakikada 30 turdayken pervaneyi 600 veya daha hızlı döndür.",
+      pista: "×20 gerekir, tek bir çiftin verdiğinden fazla. İki ×5 kademe (40'tan 8 dişe) ×25 verir; sonra pervaneyi son mile taşı.",
+      aprendiste: "Kademeli çarpma yavaş ve güçlü bir dönüşü hızlı ve zayıf bir dönüşe çevirir; blender bıçakları ya da kollu jeneratör gibi.",
+    },
+  },
   piezas: {
     motor: ['Motor', 'Dönüşü verir: dakikadaki devri ve yönü sen seçersin.'],
     manivela: ['Kol veya pedal', 'Elle ya da ayakla çevrilen bir kol. O da aktarmayı harekete geçirir.'],

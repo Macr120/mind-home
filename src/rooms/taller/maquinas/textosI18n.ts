@@ -15,6 +15,7 @@ async function cargar(idioma: string): Promise<TextosTaller> {
   const t = cargador ? (await cargador()).TEXTOS : {}
   const c: TextosTaller = {
     maquinas: { ...TEXTOS_ES.maquinas, ...t.maquinas },
+    retos: { ...TEXTOS_ES.retos, ...t.retos },
     piezas: { ...TEXTOS_ES.piezas, ...t.piezas },
     enlaces: { ...TEXTOS_ES.enlaces, ...t.enlaces },
   }
