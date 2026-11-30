@@ -5,14 +5,15 @@ import { useAjustes } from '../../core/state/ajustesStore'
 import { intencionApp } from '../../core/state/intencionApp'
 import { Icono } from '../../core/ui/iconos/Icono'
 import type { NombreIcono } from '../../core/ui/iconos/catalogo'
-import { VisorImagen } from '../../core/ui/VisorImagen'
 import { PestanasCarpeta, type ItemPestana } from '../_shared/PestanasCarpeta'
 import { BotonPrimario, BotonSecundario, INPUT, Modal, Spinner, TARJETA, Vacio } from '../_shared/ui'
 import { buscar, type ModoBusqueda } from './coleccion/buscar'
+import { Lector } from './coleccion/Lector'
 import { useMiColeccion, type Guardada, type PiezaExterna } from './coleccion/miColeccion'
 import { OBRAS } from './coleccion/obras'
 import { autorDe, formatoAnio, useTextosColeccion } from './coleccion/textosI18n'
 import type { Obra, SalaId, TextosColeccion } from './coleccion/tipos'
+import { VisorZoom } from './coleccion/VisorZoom'
 import { COLOR } from './costosIA'
 
 type Tab = 'salas' | 'buscar' | 'mia'
@@ -257,7 +258,7 @@ function Buscador({ onAbrir }: { onAbrir: (f: Ficha) => void }) {
 function MiColeccion({ onAbrir }: { onAbrir: (f: Ficha) => void }) {
   const t = useT()
   const tx = useTextosColeccion()
-  const piezas = useMiColeccion((s) => s.piezas)
+  const { piezas } = useMiColeccion()
   const fichas = useMemo(
     () =>
       piezas.flatMap((p): Ficha[] => {
@@ -287,14 +288,20 @@ function MiColeccion({ onAbrir }: { onAbrir: (f: Ficha) => void }) {
 function FichaObra({ ficha: f, onCerrar }: { ficha: Ficha; onCerrar: () => void }) {
   const t = useT()
   const idioma = useAjustes((s) => s.idioma)
-  const guardada = useMiColeccion((s) => s.piezas.some((p) => p.clave === f.clave))
-  const alternar = useMiColeccion((s) => s.alternar)
+  const coleccion = useMiColeccion()
+  const guardada = coleccion.tiene(f.clave)
+  const alternar = coleccion.alternar
   const [grande, setGrande] = useState(false)
-  // Libros curados: el texto en Wikisource del idioma activo, buscado por el título traducido.
-  const wikisource =
-    f.tipo === 'libro' && f.clave.startsWith('c:')
-      ? `https://${idioma}.wikisource.org/w/index.php?search=${encodeURIComponent(f.titulo)}`
-      : null
+  const [leyendo, setLeyendo] = useState(false)
+  // Libro del buscador: `ws:<idioma>:<página>` abre esa página; libro curado: se busca
+  // por su título traducido en la Wikisource del idioma activo y eliges la edición.
+  const libroWs = f.tipo === 'libro' && f.clave.startsWith('ws:') ? f.clave.split(':') : null
+  const lector =
+    f.tipo !== 'libro'
+      ? null
+      : libroWs
+        ? { idioma: libroWs[1], inicio: { tipo: 'pagina' as const, titulo: libroWs.slice(2).join(':') } }
+        : { idioma, inicio: { tipo: 'busqueda' as const, q: f.titulo } }
   return (
     <Modal titulo={f.titulo} onCerrar={onCerrar} ancho="max-w-2xl" tut="museo.ficha">
       {f.img && (
@@ -318,14 +325,9 @@ function FichaObra({ ficha: f, onCerrar }: { ficha: Ficha; onCerrar: () => void 
           <Icono nombre="corazon" />{' '}
           {guardada ? t('museo.quitar', 'Quitar de mi colección') : t('museo.guardar', 'Guardar en mi colección')}
         </BotonPrimario>
-        {wikisource && (
-          <BotonSecundario pequeno onClick={() => void abrirEnlace(wikisource, f.titulo)}>
-            <Icono nombre="libro" /> {t('museo.leerWikisource', 'Leer en Wikisource')}
-          </BotonSecundario>
-        )}
-        {f.tipo === 'libro' && !f.clave.startsWith('c:') && (
-          <BotonSecundario pequeno onClick={() => void abrirEnlace(f.enlace, f.titulo)}>
-            <Icono nombre="libro" /> {t('museo.leerWikisource', 'Leer en Wikisource')}
+        {lector && (
+          <BotonSecundario pequeno onClick={() => setLeyendo(true)}>
+            <Icono nombre="libro" /> {t('museo.leer', 'Leer aquí')}
           </BotonSecundario>
         )}
         {f.gutenberg && (
@@ -336,7 +338,7 @@ function FichaObra({ ficha: f, onCerrar }: { ficha: Ficha; onCerrar: () => void 
             <Icono nombre="libro" /> {t('museo.gutenberg', 'Buscar en Project Gutenberg')}
           </BotonSecundario>
         )}
-        {!(f.tipo === 'libro' && !f.clave.startsWith('c:')) && (
+        {!libroWs && (
           <BotonSecundario pequeno onClick={() => void abrirEnlace(f.enlace, f.titulo)}>
             <Icono nombre="mundo" /> {t('museo.fuente', 'Ver la fuente')}
           </BotonSecundario>
@@ -346,7 +348,10 @@ function FichaObra({ ficha: f, onCerrar }: { ficha: Ficha; onCerrar: () => void 
         {t('museo.origen', 'Fuente')}: {f.origen}
         {f.licencia && ` · ${t('museo.licencia', 'Licencia')}: ${f.licencia}`}
       </p>
-      {grande && f.img && <VisorImagen url={f.img} tipo="image/jpeg" onCerrar={() => setGrande(false)} />}
+      {grande && f.img && <VisorZoom url={f.img} alt={f.titulo} onCerrar={() => setGrande(false)} />}
+      {leyendo && lector && (
+        <Lector idioma={lector.idioma} inicio={lector.inicio} libro={f.clave} titulo={f.titulo} onCerrar={() => setLeyendo(false)} />
+      )}
     </Modal>
   )
 }

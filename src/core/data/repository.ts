@@ -280,6 +280,16 @@ export const partidasEjercicioRepo = createRepository(db.partidasEjercicio, 'cre
 export const progresoLeccionRepo = createRepository(db.progresoLeccion, 'proximaISO', false)
 export const practicasAprenderRepo = createRepository(db.practicasAprender, 'creadoEn')
 
+// Museo: «Mi colección», la más reciente primero.
+export const coleccionMuseoRepo = createRepository(db.coleccionMuseo, 'creadoEn')
+
+/** Guarda o quita una obra de «Mi colección» del Museo. */
+export async function alternarObraColeccion(clave: string, pieza: unknown): Promise<void> {
+  const fila = await db.coleccionMuseo.where('clave').equals(clave).first()
+  if (fila?.id != null) await coleccionMuseoRepo.remove(fila.id)
+  else await coleccionMuseoRepo.add({ clave, pieza, creadoEn: new Date().toISOString() })
+}
+
 /** Mensajes de una charla de idiomas, del más antiguo al más nuevo. */
 export function useMensajesConversacionIdioma(conversacionId: number | null) {
   return useLiveQuery(async () => {

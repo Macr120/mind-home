@@ -171,6 +171,8 @@ export const TABLAS_SYNC: string[] = [
   // Cuarto Archivo: solo metadatos; los bytes viven en el almacén (R2).
   'carpetasArchivo',
   'archivosNube',
+  // Museo: «Mi colección».
+  'coleccionMuseo',
   // Binarios del Studio: viaja SOLO la fila con copia en la nube (`nube`) y
   // nunca el blob (ver `CAMPOS_LOCALES` y `esFilaLocal`). Las carpetas de
   // pistas viajan siempre: son pocas filas de texto.
@@ -517,6 +519,8 @@ export const CLAVES_UNICAS: Record<string, string[]> = {
   // Navegador: la ficha de un sitio es única por dominio y una categoría por su clave.
   sitiosWeb: ['host'],
   categoriasWeb: ['clave'],
+  // Una obra guardada por clave: guardarla en dos dispositivos no la duplica.
+  coleccionMuseo: ['clave'],
   portadasViaje: ['pais'],
   portadasLugar: ['lugarId'],
   temasArbol: ['temaId'],

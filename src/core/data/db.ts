@@ -3462,6 +3462,22 @@ export interface NodoMapa {
   ejemploDe?: string
 }
 
+// ----- Museo · mi colección -----
+
+/**
+ * Una obra guardada en «Mi colección» del Museo. `clave` la identifica entre
+ * dispositivos (`c:<id>` para las curadas, `cma:`/`met:`/`ws:`/`cm:` para las
+ * del buscador); `pieza` es la ficha tal cual (`Guardada` de
+ * `rooms/museo/coleccion/miColeccion.ts`), opaca para que la base no dependa
+ * de un cuarto.
+ */
+export interface ObraColeccion {
+  id?: number
+  clave: string
+  pieza: unknown
+  creadoEn: string
+}
+
 // ----- Agenda · trabajo, salud y personas -----
 
 /** Sección de la agenda: decide pestaña, color del bloque y a dónde salta el aviso. */
@@ -4916,6 +4932,7 @@ class MindHomeDB extends Dexie {
   partidasEjercicio!: Table<PartidaEjercicio, number>
   progresoLeccion!: Table<ProgresoLeccion, number>
   practicasAprender!: Table<PracticaAprender, number>
+  coleccionMuseo!: Table<ObraColeccion, number>
   caminos!: Table<CaminoCelda, number>
   cultivos!: Table<CultivoCelda, number>
   animales!: Table<AnimalGranja, number>
@@ -6723,6 +6740,11 @@ class MindHomeDB extends Dexie {
       if (estudio?.id == null) return
       const nuevas = ['laboratorio', 'museo', 'taller'].filter((id) => !filas.some((g) => g.miembros.includes(id)))
       if (nuevas.length) await tabla.update(estudio.id, { miembros: [...estudio.miembros, ...nuevas] })
+    })
+    // v155: «Mi colección» del Museo deja localStorage y viaja con la cuenta; lo
+    // guardado allí se pasa en `rooms/museo/coleccion/miColeccion.ts`.
+    this.version(155).stores({
+      coleccionMuseo: '++id, &clave, creadoEn, &uid',
     })
   }
 }
