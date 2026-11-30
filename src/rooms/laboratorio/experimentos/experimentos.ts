@@ -239,8 +239,8 @@ const ESTACIONES: OpcionId[] = ['primavera', 'verano', 'otono', 'invierno']
 
 /* ─────────────── Luz, circuitos, pH, estados, Mendel, polillas, dados, eclipses y agua ─────────────── */
 
-export const MATERIALES: OpcionId[] = ['agua', 'vidrio', 'diamante']
 export const INDICE = [1.333, 1.5, 2.417]
+export const MATERIALES: OpcionId[] = ['agua', 'vidrio', 'diamante']
 export const CONEXIONES: OpcionId[] = ['serie', 'paralelo']
 
 /** Dos focos iguales con la misma pila: corriente total, de cada foco y su potencia. */
