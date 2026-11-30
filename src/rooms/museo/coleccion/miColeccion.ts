@@ -25,7 +25,23 @@ export interface PiezaExterna {
   origen: string
 }
 
-export type Guardada = { clave: string } | PiezaExterna
+/**
+ * Obra que el usuario sube a su museo (una foto suya). Clave `u:<id>`; los Blobs
+ * viajan solos con el sync (se suben a R2 y vuelven como Blob).
+ */
+export interface PiezaPropia {
+  clave: string
+  propia: true
+  tipo: TipoObra
+  titulo: string
+  autor: string
+  anio?: string
+  nota?: string
+  foto: Blob
+  miniatura: Blob
+}
+
+export type Guardada = { clave: string } | PiezaExterna | PiezaPropia
 
 // Hasta nov 2026 vivía en localStorage: se pasa a la base una sola vez.
 const LS_VIEJO = claveLS('mh.museo.coleccion')

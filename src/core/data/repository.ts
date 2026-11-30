@@ -312,6 +312,13 @@ export async function alternarObraColeccion(clave: string, pieza: unknown): Prom
   else await coleccionMuseoRepo.add({ clave, pieza, creadoEn: new Date().toISOString() })
 }
 
+/** Alta o edición de una obra que el usuario sube a su museo (misma `clave` = misma fila). */
+export async function guardarObraPropia(clave: string, pieza: unknown): Promise<void> {
+  const fila = await db.coleccionMuseo.where('clave').equals(clave).first()
+  if (fila?.id != null) await coleccionMuseoRepo.update(fila.id, { pieza })
+  else await coleccionMuseoRepo.add({ clave, pieza, creadoEn: new Date().toISOString() })
+}
+
 /** Mensajes de una charla de idiomas, del más antiguo al más nuevo. */
 export function useMensajesConversacionIdioma(conversacionId: number | null) {
   return useLiveQuery(async () => {
