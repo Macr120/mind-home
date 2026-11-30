@@ -225,6 +225,146 @@ export const TEXTOS: Partial<TextosLab> = {
         "Vergleiche die Geschwindigkeit der Platten mit der deiner Nägel."
       ],
       "vida": "Erdbeben in Mexiko und Japan, der Himalaya, die Vulkane des Pazifischen Feuerrings, das zweigeteilte Island."
+    },
+    "refraccion": {
+      "nombre": "Lichtbrechung",
+      "resumen": "Ein Lichtstrahl geht von Luft in ein durchsichtiges Material über und ändert die Richtung. Wähle Wasser, Glas oder Diamant und den Einfallswinkel.",
+      "puntos": [
+        "Licht ist in Wasser oder Glas langsamer; wenn es schräg abbremst, knickt der Strahl zur Senkrechten (dem Lot) hin.",
+        "Snelliussches Gesetz: n₁·sin(Einfall) = n₂·sin(innen). Je größer n, desto stärker die Brechung.",
+        "Beim Austritt ist es umgekehrt; jenseits des Grenzwinkels kommt das Licht nicht mehr heraus und wird ganz zurückgeworfen: Totalreflexion."
+      ],
+      "prueba": [
+        "Lass den Strahl mit 0° eintreten: knickt er ab?",
+        "Vergleiche den Grenzwinkel von Wasser und Diamant: Warum funkelt ein Diamant so stark?"
+      ],
+      "vida": "Der Löffel, der im Glas geknickt aussieht, Brillen, die Glasfaser des Internets, der Regenbogen."
+    },
+    "circuito": {
+      "nombre": "Stromkreis",
+      "resumen": "Eine Batterie und zwei gleiche Glühbirnen, hintereinander (in Reihe) oder jede auf eigenem Weg (parallel) geschaltet. Sieh dir den Strom an und wie hell sie leuchten.",
+      "puntos": [
+        "Die Batterie schiebt die Elektronen an; der Widerstand jeder Glühbirne bremst sie. Ohmsches Gesetz: Strom = Spannung ÷ Widerstand.",
+        "In Reihe fließt der Strom durch beide Birnen: Die Widerstände addieren sich und die Birnen leuchten schwächer.",
+        "Parallel bekommt jede Birne die volle Spannung: Sie leuchten heller, aber die Batterie liefert doppelt so viel Strom und ist schneller leer."
+      ],
+      "prueba": [
+        "Schalte von Reihe auf parallel: Wie viel Mal mehr Leistung hat jede Birne?",
+        "Verdopple die Spannung: Was passiert mit Strom und Leistung?"
+      ],
+      "vida": "Häuser sind parallel verkabelt (eine Lampe auszuschalten schaltet die anderen nicht aus); alte Lichterketten waren in Reihe geschaltet."
+    },
+    "ph": {
+      "nombre": "Säuren und Basen (pH)",
+      "resumen": "Der pH-Wert sagt, wie sauer oder basisch eine Flüssigkeit ist, von 0 bis 14. Der Universalindikator ändert die Farbe, und jede Stufe ist zehnmal so stark wie die nächste.",
+      "puntos": [
+        "Säuren geben H₃O⁺-Ionen ans Wasser ab; Basen OH⁻-Ionen, die sie ihnen wegnehmen.",
+        "7 ist neutral (reines Wasser). Darunter sauer, darüber basisch.",
+        "Die Skala ist logarithmisch: pH 3 hat zehnmal mehr H₃O⁺ als pH 4 und hundertmal mehr als pH 5."
+      ],
+      "prueba": [
+        "Wie viel Mal saurer ist Zitrone (pH 2) als Kaffee (pH 5)?",
+        "Finde heraus, welche Farbe der Indikator bei Seife annimmt."
+      ],
+      "vida": "Magensäure, Zitronensaft, Natron gegen Sodbrennen, Chlorreiniger, der pH-Wert im Schwimmbad."
+    },
+    "estados": {
+      "nombre": "Zustände des Wassers",
+      "resumen": "Erwärme oder kühle Wasser und sieh, was seine Moleküle tun: Im Eis schwingen sie auf der Stelle, in der Flüssigkeit gleiten sie aneinander vorbei und im Dampf fliegen sie davon.",
+      "puntos": [
+        "Mehr Temperatur heißt mehr Bewegung: Die Moleküle zappeln stärker und rücken auseinander.",
+        "Auf Meereshöhe schmilzt Eis bei 0 °C und Wasser siedet bei 100 °C.",
+        "Während des Zustandswechsels steigt die Temperatur nicht: Die Wärme wird gebraucht, um die Moleküle zu lösen."
+      ],
+      "prueba": [
+        "Finde die genaue Temperatur, bei der Eis flüssig wird.",
+        "Vergleiche die Geschwindigkeit der Moleküle bei −50 °C und bei 150 °C."
+      ],
+      "vida": "Eiswürfel im Getränk, der Schnellkochtopf, Dampf unter der Dusche; im Hochgebirge siedet Wasser unter 100 °C, weil der Druck geringer ist."
+    },
+    "mendel": {
+      "nombre": "Vererbung (Mendel)",
+      "resumen": "Kreuze zwei Erbsenpflanzen und sieh mit dem Punnett-Quadrat, welche Blütenfarbe ihre Nachkommen haben.",
+      "puntos": [
+        "Jede Pflanze hat zwei Kopien des Farbgens und gibt jedem Nachkommen zufällig eine davon weiter.",
+        "Die violette Kopie (A) ist dominant: Eine genügt, damit die Blüte violett ist. Nur „aa“ ergibt weiße Blüten.",
+        "Deshalb können zwei violette Aa-Pflanzen weiße Nachkommen haben: im Schnitt einen von vier."
+      ],
+      "prueba": [
+        "Kreuze Aa × Aa: Welches Verhältnis von violetten und weißen Blüten kommt heraus?",
+        "Finde eine Kreuzung, bei der kein Nachkomme weiß sein kann."
+      ],
+      "vida": "Augenfarbe, Blutgruppen, Erbkrankheiten, Pflanzen- und Tierzucht."
+    },
+    "seleccion": {
+      "nombre": "Natürliche Selektion",
+      "resumen": "Helle und dunkle Falter leben auf Baumstämmen einer Farbe. Vögel fangen vor allem die auffälligen; Generation für Generation ändert sich, welche Farbe überwiegt.",
+      "puntos": [
+        "Falter, die mit dem Stamm verschmelzen, überleben öfter und haben mehr Nachwuchs mit ihrer Farbe.",
+        "Niemand entscheidet den Wandel: Ein kleiner Vorteil über viele Generationen reicht.",
+        "Ändert sich die Umwelt (Ruß schwärzt die Stämme oder die Luft wird sauberer), ändert sich auch die Siegerfarbe."
+      ],
+      "prueba": [
+        "Wie viele Generationen brauchen die dunklen Falter bei rußigen Stämmen, um über 90 % zu kommen?",
+        "Senke die Jagd auf 5 %: Ändert sich das Endergebnis oder nur das Tempo?"
+      ],
+      "vida": "Der Birkenspanner in England während der industriellen Revolution, Bakterien mit Antibiotikaresistenz, Insekten, die gegen Pestizide resistent sind."
+    },
+    "probabilidad": {
+      "nombre": "Wahrscheinlichkeit mit Würfeln",
+      "resumen": "Würfle hunderte Male und vergleiche, wie oft jede Summe fällt, mit dem, was die Theorie sagt.",
+      "puntos": [
+        "Mit einem Würfel fällt jede Seite einmal von sechs Mal; mit zweien ist die 7 die häufigste Summe, weil sie sich auf mehr Arten ergibt.",
+        "Bei wenigen Würfen schwanken die Ergebnisse; bei vielen nähern sie sich immer mehr der Theorie (Gesetz der großen Zahlen).",
+        "Mit mehr Würfeln nehmen die Balken die Form einer Glocke an."
+      ],
+      "prueba": [
+        "Auf wie viele Arten kann man mit zwei Würfeln eine 7 werfen? Und eine 12?",
+        "Geh von 20 auf 2.000 Würfe: Was passiert mit dem Abstand zwischen Balken und Markierungen?"
+      ],
+      "vida": "Brettspiele, Umfragen, Versicherungen, die Wettervorhersage."
+    },
+    "fractal": {
+      "nombre": "Fraktale",
+      "resumen": "Ein Baum, der durch eine einzige wiederholte Regel entsteht: Jeder Ast teilt sich in zwei kleinere. Jedes Stück sieht aus wie der ganze Baum.",
+      "puntos": [
+        "Ein Fraktal wiederholt sich selbst in immer kleineren Maßstäben.",
+        "Jede Stufe verdoppelt die Äste: Bei 9 Stufen sind es schon 511.",
+        "Ist jeder neue Ast halb so lang oder länger, wächst die Gesamtlänge mit jeder Stufe immer weiter, obwohl der Baum kaum höher wird."
+      ],
+      "prueba": [
+        "Ändere Winkel und Länge, bis er wie ein echter Baum aussieht.",
+        "Bei 50 % Länge: Wie viel fügt jede neue Stufe der Gesamtlänge hinzu?"
+      ],
+      "vida": "Bäume, Lungen, Flüsse von oben, Romanesco, Blitze, Küstenlinien."
+    },
+    "eclipses": {
+      "nombre": "Finsternisse",
+      "resumen": "Sonne, Erde und Mond in einer Reihe. Bei einer Sonnenfinsternis verdeckt der Mond die Sonne; bei einer Mondfinsternis wirft die Erde ihren Schatten auf den Mond.",
+      "puntos": [
+        "Die Mondbahn ist um etwa 5° geneigt: Meist zieht der Mond über oder unter dem Schatten vorbei.",
+        "Eine Finsternis gibt es nur, wenn Neumond (Sonne) oder Vollmond (Mond) nahe an einem Knoten liegt, wo die Bahn die Erdbahnebene kreuzt.",
+        "Der Mondschatten ist klein und trifft nur einen Streifen der Erde; der Erdschatten bedeckt den ganzen Mond und ist von der halben Erde aus zu sehen."
+      ],
+      "prueba": [
+        "Schieb den Mond vom Knoten weg, bis die Sonnenfinsternis nicht mehr total ist.",
+        "Warum dauert eine Mondfinsternis viel länger als eine Sonnenfinsternis?"
+      ],
+      "vida": "Die totale Sonnenfinsternis vom 11. August 1999 über Süddeutschland, der rote Mond bei einer Mondfinsternis. Schau nie ohne Spezialfilter in die Sonne."
+    },
+    "cicloAgua": {
+      "nombre": "Wasserkreislauf",
+      "resumen": "Die Sonne verdunstet Wasser aus dem Meer, der Dampf steigt auf, kühlt ab und bildet Wolken; es regnet am Berg und der Fluss bringt das Wasser zurück ins Meer.",
+      "puntos": [
+        "Warme Luft hält mehr Dampf: etwa 7 % mehr pro Grad.",
+        "Beim Aufsteigen kühlt die Luft ab; erreicht sie den Taupunkt, kondensiert der Dampf zu Tröpfchen: Eine Wolke entsteht.",
+        "Bei mehr Feuchtigkeit rückt der Taupunkt näher an die Temperatur und die Wolken entstehen tiefer."
+      ],
+      "prueba": [
+        "Stell die Luftfeuchtigkeit auf 100 %: In welcher Höhe entstehen die Wolken?",
+        "Vergleiche bei gleicher Feuchtigkeit das Wasser in der Luft bei 10 °C und bei 35 °C."
+      ],
+      "vida": "Tau auf dem Gras, das kalte Glas, das beschlägt, Morgennebel, Sommergewitter."
     }
   },
   "opciones": {
@@ -273,7 +413,40 @@ export const TEXTOS: Partial<TextosLab> = {
     "formaTransformante": "Verwerfungen und Erdbeben",
     "ejDivergente": "Mittelatlantischer Rücken",
     "ejConvergente": "Die Anden · der Himalaya",
-    "ejTransformante": "San-Andreas-Verwerfung"
+    "ejTransformante": "San-Andreas-Verwerfung",
+    "agua": "Wasser",
+    "vidrio": "Glas",
+    "diamante": "Diamant",
+    "serie": "In Reihe",
+    "paralelo": "Parallel",
+    "acido": "Sauer",
+    "neutro": "Neutral",
+    "basico": "Basisch",
+    "phBateria": "Batteriesäure",
+    "phLimon": "Zitronensaft",
+    "phVinagre": "Essig",
+    "phCafe": "Kaffee",
+    "phLeche": "Milch",
+    "phAgua": "Reines Wasser",
+    "phBicarbonato": "Natron in Wasser",
+    "phJabon": "Seifenwasser",
+    "phAmoniaco": "Salmiakgeist",
+    "phCloro": "Chlorbleiche",
+    "solido": "Fest (Eis)",
+    "liquido": "Flüssig",
+    "gas": "Gasförmig (Dampf)",
+    "troncoClaro": "Hell",
+    "troncoHollin": "Rußig",
+    "solar": "Sonne",
+    "lunar": "Mond",
+    "total": "Totale Finsternis",
+    "parcial": "Partielle Finsternis",
+    "ninguno": "Keine Finsternis",
+    "franja": "Ein schmaler Streifen der Erde",
+    "mitadNoche": "Die ganze Hälfte der Erde, auf der Nacht ist",
+    "AA": "AA",
+    "Aa": "Aa",
+    "aa": "aa"
   },
   "elementos": [
     "Wasserstoff",

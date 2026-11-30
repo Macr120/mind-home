@@ -5,20 +5,35 @@ import * as THREE from 'three'
 import {
   alturaSuperficie,
   cadenaAdn,
+  circuito,
+  colorPh,
+  CONEXIONES,
   DATOS_PLANETAS,
+  eclipse,
   elemento,
+  estadoAgua,
   FUNCIONES,
   GRAVEDAD,
+  INCL_LUNA,
+  INDICE,
   MES_LUNAR,
   MOL_IDS,
   MOLECULAS,
   ORGANELOS,
   PAREJA,
   POB,
+  polillas,
+  presionSaturada,
+  punnett,
+  puntoRocio,
   simularPoblacion,
   SOLIDOS,
+  teoriaDados,
   TIPOS_CELULA,
+  TIPOS_ECLIPSE,
   TIPOS_PLACA,
+  tirarDados,
+  TRONCOS,
   type ExpId,
   type OrgId,
 } from './experimentos'
@@ -53,12 +68,22 @@ const CAMARA: Record<ExpId, { pos: [number, number, number]; mira: [number, numb
   estaciones: { pos: [0, 5, 11], mira: [0, 0, 0] },
   fasesLuna: { pos: [2, 7.5, 7.5], mira: [2, 0, 0] },
   placas: { pos: [0, 3.5, 7.5], mira: [0, 0, 0] },
+  refraccion: { pos: [0, 0.5, 9.5], mira: [0, 0, 0] },
+  circuito: { pos: [0, 0.6, 7.5], mira: [0, 0.3, 0] },
+  ph: { pos: [0, 2.6, 5.5], mira: [0, 1, 0] },
+  estados: { pos: [3.5, 3.2, 6], mira: [0, 1.4, 0] },
+  mendel: { pos: [0, 4, 5.5], mira: [0, 0.6, -0.3] },
+  seleccion: { pos: [0, 2.4, 8], mira: [0, 1.9, 0] },
+  probabilidad: { pos: [0, 3.2, 9.5], mira: [0, 1.8, 0] },
+  fractal: { pos: [0, 2.8, 7.5], mira: [0, 2.2, 0] },
+  eclipses: { pos: [-1, 4.5, 9.5], mira: [-1.5, 0, 0] },
+  cicloAgua: { pos: [0, 3, 8.5], mira: [0, 1.5, 0] },
 }
 
 /** Los que no se mueven solos solo pintan cuando cambia algo. */
 const ESTATICOS: ExpId[] = ['superficies', 'trigonometria']
 
-const ESPACIO: ExpId[] = ['sistemaSolar', 'estaciones', 'fasesLuna']
+const ESPACIO: ExpId[] = ['sistemaSolar', 'estaciones', 'fasesLuna', 'eclipses']
 
 const COL = { suelo: '#2a3240', metal: '#94a3b8', oscuro: '#475569', acento: '#22d3ee', carga: '#f59e0b', rojo: '#ef4444', azul: '#3b82f6' }
 
@@ -129,6 +154,16 @@ function Escena({ id, v, animando, sel, onSel, rotulo, rotuloRef }: Props3D & { 
       {id === 'estaciones' && <Estaciones v={v} />}
       {id === 'fasesLuna' && <FasesLuna v={v} />}
       {id === 'placas' && <Placas v={v} />}
+      {id === 'refraccion' && <Refraccion v={v} />}
+      {id === 'circuito' && <Circuito v={v} />}
+      {id === 'ph' && <Ph v={v} />}
+      {id === 'estados' && <Estados v={v} />}
+      {id === 'mendel' && <Mendel v={v} />}
+      {id === 'seleccion' && <Seleccion v={v} />}
+      {id === 'probabilidad' && <Probabilidad v={v} />}
+      {id === 'fractal' && <Fractal v={v} />}
+      {id === 'eclipses' && <Eclipses v={v} />}
+      {id === 'cicloAgua' && <CicloAgua v={v} />}
     </RelojCtx.Provider>
   )
 }
@@ -1122,6 +1157,568 @@ function Placas({ v }: { v: Record<string, number> }) {
         <meshStandardMaterial color="#7f1d1d" emissive="#7f1d1d" emissiveIntensity={0.35} />
       </mesh>
       {transf && <Line points={[[-4, 0.24, 0], [4, 0.24, 0]]} color="#fde047" lineWidth={2} dashed dashSize={0.2} gapSize={0.12} />}
+    </>
+  )
+}
+
+/* ─────────────── Luz, circuitos, química, herencia, dados, fractales, eclipses y agua ─────────────── */
+
+/** Fase fija de la partícula i (sin azar en el render). */
+const fase = (i: number, k = 1) => (i * 0.6180339 * k) % 1
+/** Onda triangular de −1 a 1: rebota entre dos paredes. */
+const triangulo = (u: number) => 4 * Math.abs((((u % 1) + 1) % 1) - 0.5) - 1
+
+const COLOR_MATERIAL = ['#38bdf8', '#a5f3fc', '#e0e7ff']
+
+function Refraccion({ v }: { v: Record<string, number> }) {
+  const ni = INDICE[v.material]
+  const e = (v.anguloLuz * Math.PI) / 180
+  const d = Math.asin(Math.sin(e) / ni)
+  const L = 3
+  const desde = new THREE.Vector3(-Math.sin(e) * L, Math.cos(e) * L, 0)
+  const hasta = new THREE.Vector3(Math.sin(d) * L, -Math.cos(d) * L, 0)
+  const reflejo: [number, number, number] = [Math.sin(e) * L, Math.cos(e) * L, 0]
+  const foton = useRef<THREE.Mesh>(null)
+  useReloj((t) => {
+    if (!foton.current) return
+    // Dentro del material la luz va n veces más lenta.
+    const total = L + L * ni
+    const s = ((t * 2.2) % total + total) % total
+    const p = s < L ? desde.clone().lerp(new THREE.Vector3(), s / L) : new THREE.Vector3().lerp(hasta, (s - L) / (L * ni))
+    foton.current.position.copy(p)
+  })
+  return (
+    <>
+      <mesh position={[0, -1.6, 0]}>
+        <boxGeometry args={[8, 3.2, 3]} />
+        <meshStandardMaterial color={COLOR_MATERIAL[v.material]} transparent opacity={0.22 + v.material * 0.06} roughness={0.1} depthWrite={false} />
+      </mesh>
+      <Line points={[[0, -3.2, 0], [0, 3.2, 0]]} color="#94a3b8" lineWidth={1} dashed dashSize={0.15} gapSize={0.1} />
+      <Line points={[desde, new THREE.Vector3()]} color="#fde047" lineWidth={3} />
+      <Line points={[new THREE.Vector3(), hasta]} color="#fde047" lineWidth={3} />
+      {/* Una parte de la luz siempre rebota en la superficie. */}
+      <Line points={[[0, 0, 0], reflejo]} color="#fde047" lineWidth={1.5} transparent opacity={0.3} />
+      <mesh ref={foton}>
+        <sphereGeometry args={[0.1, 16, 12]} />
+        <meshBasicMaterial color="#fef9c3" />
+      </mesh>
+    </>
+  )
+}
+
+type Tramo = { puntos: THREE.Vector3[]; rapidez: number }
+
+/** Electrones que recorren un cable con la rapidez de su corriente. */
+function Electrones({ tramo }: { tramo: Tramo }) {
+  const { puntos, rapidez } = tramo
+  const largos = useMemo(() => puntos.slice(1).map((p, i) => p.distanceTo(puntos[i])), [puntos])
+  const total = largos.reduce((a, b) => a + b, 0)
+  const cuantos = Math.max(2, Math.round(total * 2.2))
+  const refs = useRef<(THREE.Mesh | null)[]>([])
+  useReloj((t) => {
+    refs.current.forEach((m, k) => {
+      if (!m) return
+      let s = (((t * rapidez + (k / cuantos) * total) % total) + total) % total
+      let i = 0
+      while (i < largos.length - 1 && s > largos[i]) s -= largos[i++]
+      m.position.copy(puntos[i]).lerp(puntos[i + 1], Math.min(1, s / largos[i]))
+    })
+  })
+  return (
+    <>
+      <Line points={puntos} color="#cbd5e1" lineWidth={2.5} />
+      {Array.from({ length: cuantos }, (_, k) => (
+        <mesh key={k} ref={(m) => void (refs.current[k] = m)}>
+          <sphereGeometry args={[0.045, 8, 6]} />
+          <meshBasicMaterial color={COL.acento} />
+        </mesh>
+      ))}
+    </>
+  )
+}
+
+function Foco({ pos, brillo }: { pos: [number, number, number]; brillo: number }) {
+  return (
+    <group position={pos}>
+      <mesh position={[0, 0.22, 0]}>
+        <sphereGeometry args={[0.28, 24, 18]} />
+        <meshStandardMaterial color="#fef3c7" emissive="#fde047" emissiveIntensity={brillo} transparent opacity={0.9} />
+      </mesh>
+      <mesh position={[0, -0.12, 0]}>
+        <cylinderGeometry args={[0.13, 0.13, 0.2, 16]} />
+        <meshStandardMaterial color={COL.metal} metalness={0.6} />
+      </mesh>
+      <pointLight position={[0, 0.25, 0.3]} intensity={brillo * 0.8} distance={3} color="#fde047" />
+    </group>
+  )
+}
+
+const V3 = (x: number, y: number) => new THREE.Vector3(x, y, 0)
+
+function Circuito({ v }: { v: Record<string, number> }) {
+  const c = circuito(v)
+  const serie = CONEXIONES[v.conexion] === 'serie'
+  const brillo = Math.min(3, c.potencia / 6)
+  // Los electrones van de − a + (al revés que la corriente convencional); su rapidez sigue a la corriente.
+  const tramos = useMemo<Tramo[]>(() => {
+    const ri = 0.25 + c.i * 0.35
+    const rf = 0.25 + c.iFoco * 0.35
+    return serie
+      ? [{ puntos: [V3(-2.5, -0.2), V3(-2.5, 1.5), V3(2.5, 1.5), V3(2.5, -1), V3(-2.5, -1), V3(-2.5, -0.5)], rapidez: ri }]
+      : [
+          { puntos: [V3(-2.5, -0.2), V3(-2.5, 1.5), V3(2.5, 1.5), V3(2.5, -1), V3(-2.5, -1), V3(-2.5, -0.5)], rapidez: ri },
+          { puntos: [V3(-1.6, 1.5), V3(-1.6, 0.35), V3(1.6, 0.35), V3(1.6, 1.5)], rapidez: rf },
+        ]
+  }, [serie, c.i, c.iFoco])
+  return (
+    <>
+      {tramos.map((tr, i) => (
+        <Electrones key={`${v.conexion}-${i}`} tramo={tr} />
+      ))}
+      {/* La pila: el lado + es el cobrizo. */}
+      <group position={[-2.5, -0.35, 0]}>
+        <mesh position={[0, 0, 0]}>
+          <cylinderGeometry args={[0.3, 0.3, 0.7, 24]} />
+          <meshStandardMaterial color="#1f2937" metalness={0.3} />
+        </mesh>
+        <mesh position={[0, 0.25, 0]}>
+          <cylinderGeometry args={[0.305, 0.305, 0.22, 24]} />
+          <meshStandardMaterial color="#b45309" metalness={0.5} />
+        </mesh>
+      </group>
+      {serie ? (
+        <>
+          <Foco pos={[-0.9, 1.5, 0]} brillo={brillo} />
+          <Foco pos={[0.9, 1.5, 0]} brillo={brillo} />
+        </>
+      ) : (
+        <>
+          <Foco pos={[0, 1.5, 0]} brillo={brillo} />
+          <Foco pos={[0, 0.35, 0]} brillo={brillo} />
+        </>
+      )}
+    </>
+  )
+}
+
+const N_IONES = 24
+
+function Ph({ v }: { v: Record<string, number> }) {
+  // Cuántos de los iones dibujados son H₃O⁺ (rojos) y cuántos OH⁻ (azules), suavizado para que se note.
+  const rojos = Math.round(N_IONES / (1 + 10 ** ((v.ph - 7) / 2.5)))
+  const refs = useRef<(THREE.Mesh | null)[]>([])
+  useReloj((t) => {
+    refs.current.forEach((m, i) => {
+      if (!m) return
+      const a = fase(i) * 2 * Math.PI + t * (0.4 + fase(i, 3) * 0.6)
+      const r = 0.3 + fase(i, 7) * 0.75
+      m.position.set(Math.cos(a) * r, 0.25 + fase(i, 5) * 1.6 + Math.sin(t * 1.3 + i) * 0.08, Math.sin(a) * r)
+    })
+  })
+  return (
+    <>
+      <Suelo y={-0.05} ancho={6} />
+      <mesh position={[0, 1.05, 0]}>
+        <cylinderGeometry args={[1.25, 1.25, 2.3, 40, 1, true]} />
+        <meshStandardMaterial color="#e2e8f0" transparent opacity={0.18} side={THREE.DoubleSide} depthWrite={false} />
+      </mesh>
+      <mesh position={[0, 0.95, 0]}>
+        <cylinderGeometry args={[1.2, 1.2, 1.9, 40]} />
+        <meshStandardMaterial color={colorPh(v.ph)} transparent opacity={0.55} depthWrite={false} />
+      </mesh>
+      {Array.from({ length: N_IONES }, (_, i) => (
+        <mesh key={i} ref={(m) => void (refs.current[i] = m)}>
+          <sphereGeometry args={[0.08, 12, 8]} />
+          <meshStandardMaterial color={i < rojos ? COL.rojo : COL.azul} emissive={i < rojos ? COL.rojo : COL.azul} emissiveIntensity={0.4} />
+        </mesh>
+      ))}
+    </>
+  )
+}
+
+const LADO = [-1, 0, 1]
+const RED = LADO.flatMap((x) => LADO.flatMap((y) => LADO.map((z) => [x, y, z] as const)))
+
+function Estados({ v }: { v: Record<string, number> }) {
+  const c = v.temperaturaC
+  const estado = estadoAgua(c)
+  const kelvin = c + 273.15
+  const refs = useRef<(THREE.Group | null)[]>([])
+  useReloj((t) => {
+    refs.current.forEach((m, i) => {
+      if (!m) return
+      const [x, y, z] = RED[i]
+      const ph = fase(i) * 10
+      if (estado === 0) {
+        // Hielo: cada molécula vibra en su lugar de la red.
+        const a = 0.01 + (kelvin / 273) * 0.04
+        m.position.set(x * 0.42 + Math.sin(t * 18 + ph) * a, 0.55 + y * 0.42 + Math.cos(t * 21 + ph) * a, z * 0.42 + Math.sin(t * 15 + ph * 2) * a)
+      } else if (estado === 1) {
+        // Líquido: juntas en el fondo, pero se resbalan unas sobre otras.
+        const w = 0.6 + kelvin / 400
+        m.position.set(x * 0.5 + Math.sin(t * w + ph) * 0.28, 0.5 + (y + 1) * 0.28 + Math.sin(t * w * 1.3 + ph * 2) * 0.12, z * 0.5 + Math.cos(t * w * 0.9 + ph) * 0.28)
+      } else {
+        // Vapor: vuelan por todo el recipiente y rebotan en las paredes.
+        const w = Math.sqrt(kelvin) * 0.025
+        m.position.set(triangulo(t * w * (0.7 + fase(i, 3)) + fase(i)) * 1.3, 1.5 + triangulo(t * w * (0.6 + fase(i, 5)) + fase(i, 2)) * 1.3, triangulo(t * w * (0.8 + fase(i, 7)) + fase(i, 4)) * 1.3)
+      }
+      m.rotation.set(t * (1 + estado) + ph, t * 0.7 + ph, 0)
+    })
+  })
+  return (
+    <>
+      <Suelo y={-0.05} ancho={6} />
+      <mesh position={[0, 1.5, 0]}>
+        <boxGeometry args={[3, 3, 3]} />
+        <meshStandardMaterial color="#e2e8f0" transparent opacity={0.07} depthWrite={false} />
+      </mesh>
+      {RED.map((_, i) => (
+        <group key={i} ref={(m) => void (refs.current[i] = m)}>
+          <mesh>
+            <sphereGeometry args={[0.13, 14, 10]} />
+            <meshStandardMaterial color={COL.rojo} />
+          </mesh>
+          <mesh position={[0.1, 0.08, 0]}>
+            <sphereGeometry args={[0.07, 10, 8]} />
+            <meshStandardMaterial color="#f8fafc" />
+          </mesh>
+          <mesh position={[-0.1, 0.08, 0]}>
+            <sphereGeometry args={[0.07, 10, 8]} />
+            <meshStandardMaterial color="#f8fafc" />
+          </mesh>
+        </group>
+      ))}
+    </>
+  )
+}
+
+const MORADA = '#9333ea'
+const BLANCA = '#f8fafc'
+
+function Flor({ pos, morada, i, escala = 1 }: { pos: [number, number, number]; morada: boolean; i: number; escala?: number }) {
+  const tallo = useRef<THREE.Group>(null)
+  useReloj((t) => {
+    if (tallo.current) tallo.current.rotation.z = Math.sin(t * 1.4 + i) * 0.08
+  })
+  return (
+    <group position={pos} scale={escala} ref={tallo}>
+      <mesh position={[0, 0.4, 0]}>
+        <cylinderGeometry args={[0.03, 0.04, 0.8, 8]} />
+        <meshStandardMaterial color="#16a34a" />
+      </mesh>
+      <group position={[0, 0.85, 0]}>
+        {[0, 1, 2, 3, 4].map((k) => (
+          <mesh key={k} position={[Math.cos((k * 2 * Math.PI) / 5) * 0.14, 0, Math.sin((k * 2 * Math.PI) / 5) * 0.14]} scale={[1, 0.45, 1]}>
+            <sphereGeometry args={[0.12, 14, 10]} />
+            <meshStandardMaterial color={morada ? MORADA : BLANCA} />
+          </mesh>
+        ))}
+        <mesh>
+          <sphereGeometry args={[0.07, 12, 8]} />
+          <meshStandardMaterial color="#facc15" />
+        </mesh>
+      </group>
+    </group>
+  )
+}
+
+function Mendel({ v }: { v: Record<string, number> }) {
+  const hijos = punnett(v)
+  const gametos = (g: number) => (g === 0 ? [1, 1] : g === 1 ? [1, 0] : [0, 0])
+  const g1 = gametos(v.padre1)
+  const g2 = gametos(v.padre2)
+  return (
+    <>
+      <Suelo y={-0.05} ancho={8} />
+      {/* Los papás atrás; sus copias (A morada, a blanca) en las orillas del cuadro. */}
+      <Flor pos={[-2.4, 0, -1.2]} morada={v.padre1 < 2} i={10} escala={1.3} />
+      <Flor pos={[2.4, 0, -1.2]} morada={v.padre2 < 2} i={11} escala={1.3} />
+      {g1.map((a, f) => (
+        <mesh key={`f${f}`} position={[-1.6, 0.15, -0.5 + f * 1.1]}>
+          <sphereGeometry args={[0.15, 16, 12]} />
+          <meshStandardMaterial color={a ? MORADA : BLANCA} />
+        </mesh>
+      ))}
+      {g2.map((a, c) => (
+        <mesh key={`c${c}`} position={[-0.55 + c * 1.1, 0.15, -1.4]}>
+          <sphereGeometry args={[0.15, 16, 12]} />
+          <meshStandardMaterial color={a ? MORADA : BLANCA} />
+        </mesh>
+      ))}
+      {hijos.map((h, k) => {
+        const x = -0.55 + (k % 2) * 1.1
+        const z = -0.5 + Math.floor(k / 2) * 1.1
+        return (
+          <group key={k}>
+            <mesh position={[x, 0.02, z]}>
+              <boxGeometry args={[1, 0.04, 1]} />
+              <meshStandardMaterial color="#334155" />
+            </mesh>
+            <Flor pos={[x, 0.04, z]} morada={h > 0} i={k} />
+          </group>
+        )
+      })}
+    </>
+  )
+}
+
+const N_POLILLAS = 24
+const TRONCOS_X = [-2.4, -0.8, 0.8, 2.4]
+
+function Seleccion({ v }: { v: Record<string, number> }) {
+  const serie = polillas(v)
+  const oscuras = Math.round(serie[serie.length - 1] * N_POLILLAS)
+  const claro = TRONCOS[v.tronco] === 'troncoClaro'
+  const alas = useRef<(THREE.Group | null)[]>([])
+  const pajaro = useRef<THREE.Group>(null)
+  useReloj((t) => {
+    alas.current.forEach((m, i) => {
+      if (m) m.scale.x = 0.75 + Math.abs(Math.sin(t * 2 + i)) * 0.25
+    })
+    if (pajaro.current) {
+      pajaro.current.position.set(Math.cos(t * 0.6) * 3.6, 3.4 + Math.sin(t * 1.2) * 0.2, Math.sin(t * 0.6) * 1.6)
+      pajaro.current.rotation.y = -t * 0.6
+    }
+  })
+  return (
+    <>
+      <Suelo y={-0.05} ancho={9} />
+      {TRONCOS_X.map((x) => (
+        <mesh key={x} position={[x, 1.8, 0]}>
+          <cylinderGeometry args={[0.32, 0.4, 3.6, 20]} />
+          <meshStandardMaterial color={claro ? '#d6d3c4' : '#3a3532'} roughness={1} />
+        </mesh>
+      ))}
+      {Array.from({ length: N_POLILLAS }, (_, i) => {
+        const tr = TRONCOS_X[i % 4]
+        const a = (fase(i, 3) - 0.5) * 1.6
+        const oscura = i < oscuras
+        return (
+          <group key={i} position={[tr + Math.sin(a) * 0.37, 0.4 + fase(i) * 3, Math.cos(a) * 0.37]} rotation={[0, a, 0]} ref={(m) => void (alas.current[i] = m)}>
+            <mesh>
+              <boxGeometry args={[0.26, 0.14, 0.02]} />
+              <meshStandardMaterial color={oscura ? '#292524' : '#e7e5e4'} />
+            </mesh>
+          </group>
+        )
+      })}
+      <group ref={pajaro}>
+        <mesh rotation={[0, 0, Math.PI / 2]}>
+          <coneGeometry args={[0.1, 0.4, 8]} />
+          <meshStandardMaterial color="#78350f" />
+        </mesh>
+        <mesh>
+          <boxGeometry args={[0.12, 0.02, 0.7]} />
+          <meshStandardMaterial color="#92400e" />
+        </mesh>
+      </group>
+    </>
+  )
+}
+
+function Probabilidad({ v }: { v: Record<string, number> }) {
+  const { cuenta } = tirarDados(v)
+  const teoria = teoriaDados(v.dados)
+  const sumas = Array.from({ length: v.dados * 5 + 1 }, (_, k) => v.dados + k)
+  const max = Math.max(...teoria, ...cuenta.map((c) => c / v.tiradas))
+  const ancho = Math.min(0.6, 8 / sumas.length)
+  const paso = Math.min(0.8, 9 / sumas.length)
+  const dados = useRef<(THREE.Mesh | null)[]>([])
+  useReloj((t) =>
+    dados.current.forEach((d, i) => {
+      if (d) d.rotation.set(t * (1.3 + i * 0.4), t * (0.9 + i * 0.3), 0)
+    }),
+  )
+  return (
+    <>
+      <Suelo y={-0.05} ancho={11} />
+      {sumas.map((s, k) => {
+        const x = (k - (sumas.length - 1) / 2) * paso
+        const h = Math.max(0.01, (cuenta[s] / v.tiradas / max) * 3.2)
+        return (
+          <group key={s} position={[x, 0, 0]}>
+            <mesh position={[0, h / 2, 0]}>
+              <boxGeometry args={[ancho, h, ancho]} />
+              <meshStandardMaterial color={COL.acento} />
+            </mesh>
+            {/* La marca amarilla es lo que dice la teoría. */}
+            <mesh position={[0, (teoria[s] / max) * 3.2, 0]}>
+              <boxGeometry args={[ancho * 1.25, 0.04, ancho * 1.25]} />
+              <meshBasicMaterial color="#fde047" />
+            </mesh>
+          </group>
+        )
+      })}
+      {Array.from({ length: v.dados }, (_, i) => (
+        <mesh key={i} position={[(i - (v.dados - 1) / 2) * 0.8, 4, 0]} ref={(m) => void (dados.current[i] = m)}>
+          <boxGeometry args={[0.45, 0.45, 0.45]} />
+          <meshStandardMaterial color="#f8fafc" roughness={0.4} />
+        </mesh>
+      ))}
+    </>
+  )
+}
+
+const COLOR_NIVEL = ['#78350f', '#854d0e', '#a16207', '#4d7c0f', '#3f9142', '#16a34a', '#22c55e', '#4ade80', '#86efac']
+
+function Fractal({ v }: { v: Record<string, number> }) {
+  const r = v.reduccion / 100
+  const ab = (v.abertura * Math.PI) / 180
+  const niveles = useMemo(() => {
+    const out: THREE.Vector3[][] = []
+    const crecer = (desde: THREE.Vector3, dir: THREE.Vector3, largo: number, nivel: number) => {
+      const hasta = desde.clone().addScaledVector(dir, largo)
+      ;(out[nivel] ??= []).push(desde, hasta)
+      if (nivel + 1 >= v.niveles) return
+      // Cada nivel abre sus dos ramas en un plano girado 90°: así el árbol es 3D.
+      const eje = new THREE.Vector3(nivel % 2 ? 1 : 0, 0, nivel % 2 ? 0 : 1)
+      for (const s of [1, -1]) crecer(hasta, dir.clone().applyAxisAngle(eje, s * ab).normalize(), largo * r, nivel + 1)
+    }
+    crecer(new THREE.Vector3(0, 0, 0), new THREE.Vector3(0, 1, 0), 1.3, 0)
+    return out
+  }, [v.niveles, r, ab])
+  const arbol = useRef<THREE.Group>(null)
+  useReloj((t) => {
+    if (arbol.current) arbol.current.rotation.y = t * 0.25
+  })
+  return (
+    <>
+      <Suelo y={-0.05} ancho={8} />
+      <group ref={arbol}>
+        {niveles.map((seg, k) => (
+          <Line key={`${k}-${seg.length}`} points={seg} segments color={COLOR_NIVEL[k]} lineWidth={Math.max(1, 6 - k * 0.7)} />
+        ))}
+      </group>
+    </>
+  )
+}
+
+const R_TIERRA = 0.9
+
+function Eclipses({ v }: { v: Record<string, number> }) {
+  const solar = TIPOS_ECLIPSE[v.tipoEclipse] === 'solar'
+  const e = eclipse(v)
+  const km = Math.asin(Math.sin((INCL_LUNA * Math.PI) / 180) * Math.sin((v.nodo * Math.PI) / 180)) * 384400
+  // La altura de la Luna, a la escala del radio de la Tierra (6,371 km).
+  const y = (km / 6371) * R_TIERRA
+  const xLuna = solar ? -2.6 : 2.6
+  const tierra = useRef<THREE.Mesh>(null)
+  useReloj((t) => {
+    if (tierra.current) tierra.current.rotation.y = t * 0.5
+  })
+  const colorLuna = solar || e === 'ninguno' ? '#e5e7eb' : e === 'total' ? '#b45309' : '#9ca3af'
+  return (
+    <>
+      <group position={[-7.5, 0, 0]}>
+        <Sol r={1.3} />
+      </group>
+      <Line points={[[-7.5, 0, 0], [6, 0, 0]]} color="#334155" lineWidth={1} dashed dashSize={0.2} gapSize={0.15} />
+      <mesh ref={tierra}>
+        <sphereGeometry args={[R_TIERRA, 48, 32]} />
+        <meshStandardMaterial color="#2563eb" roughness={0.8} />
+      </mesh>
+      {/* Sombra de la Tierra hacia atrás: ahí entra la Luna en el eclipse lunar. */}
+      {!solar && (
+        <mesh position={[2.4, 0, 0]} rotation={[0, 0, -Math.PI / 2]}>
+          <coneGeometry args={[R_TIERRA, 4.8, 32, 1, true]} />
+          <meshBasicMaterial color="#000000" transparent opacity={0.35} side={THREE.DoubleSide} depthWrite={false} />
+        </mesh>
+      )}
+      {solar && (
+        <mesh position={[(xLuna - R_TIERRA) / 2, y, 0]} rotation={[0, 0, -Math.PI / 2]}>
+          <coneGeometry args={[0.27 * R_TIERRA, Math.abs(xLuna) - R_TIERRA, 24, 1, true]} />
+          <meshBasicMaterial color="#000000" transparent opacity={0.45} side={THREE.DoubleSide} depthWrite={false} />
+        </mesh>
+      )}
+      {solar && e !== 'ninguno' && (
+        <mesh position={[-Math.sqrt(Math.max(0, R_TIERRA ** 2 - y * y)) - 0.01, y, 0]} rotation={[0, -Math.PI / 2, 0]}>
+          <circleGeometry args={[e === 'total' ? 0.12 : 0.22, 24]} />
+          <meshBasicMaterial color="#020617" transparent opacity={e === 'total' ? 0.9 : 0.5} side={THREE.DoubleSide} />
+        </mesh>
+      )}
+      <mesh position={[xLuna, y, 0]}>
+        <sphereGeometry args={[0.27 * R_TIERRA, 32, 24]} />
+        <meshStandardMaterial color={colorLuna} emissive={!solar && e === 'total' ? '#7c2d12' : '#000000'} emissiveIntensity={0.6} roughness={0.95} />
+      </mesh>
+    </>
+  )
+}
+
+const N_VAPOR = 18
+const N_GOTAS = 24
+
+function CicloAgua({ v }: { v: Record<string, number> }) {
+  const c = v.temperaturaAire
+  const rocio = puntoRocio(c, v.humedad)
+  const base = Math.max(0, 125 * (c - rocio))
+  const yNube = 0.9 + Math.min(3, base / 1500)
+  // Más vapor en el aire = más nube y más lluvia.
+  const gramos = (216.7 * ((presionSaturada(c) * v.humedad) / 100)) / (c + 273.15)
+  const tamNube = 0.5 + Math.min(1, gramos / 30)
+  const gotas = Math.round(Math.min(1, (gramos / 25) * (v.humedad / 100)) * N_GOTAS)
+  const vapor = useRef<(THREE.Mesh | null)[]>([])
+  const lluvia = useRef<(THREE.Mesh | null)[]>([])
+  useReloj((t) => {
+    const ritmo = 0.15 + gramos / 80
+    vapor.current.forEach((m, i) => {
+      if (!m) return
+      const s = (t * ritmo + fase(i)) % 1
+      m.position.set(-3.6 + fase(i, 3) * 3 + s * 1.6, 0.15 + s * (yNube - 0.15), (fase(i, 5) - 0.5) * 2)
+      m.scale.setScalar(1 - s * 0.5)
+    })
+    lluvia.current.forEach((m, i) => {
+      if (!m) return
+      const s = (t * 1.2 + fase(i)) % 1
+      m.position.set(1.4 + fase(i, 3) * 1.8, yNube - 0.2 - s * (yNube - 0.5), (fase(i, 7) - 0.5) * 1.4)
+    })
+  })
+  return (
+    <>
+      <group position={[-4, 4.2, -1]}>
+        <mesh>
+          <sphereGeometry args={[0.45, 24, 16]} />
+          <meshBasicMaterial color="#fde047" />
+        </mesh>
+      </group>
+      {/* El mar a la izquierda, la tierra con su montaña a la derecha. */}
+      <mesh position={[-2.25, -0.1, 0]}>
+        <boxGeometry args={[4.5, 0.2, 3]} />
+        <meshStandardMaterial color="#1d4ed8" roughness={0.3} />
+      </mesh>
+      <mesh position={[2.25, 0, 0]}>
+        <boxGeometry args={[4.5, 0.4, 3]} />
+        <meshStandardMaterial color="#3f6212" roughness={0.95} />
+      </mesh>
+      <mesh position={[2.6, 1, -0.3]}>
+        <coneGeometry args={[1.4, 1.8, 6]} />
+        <meshStandardMaterial color="#57534e" roughness={1} />
+      </mesh>
+      <mesh position={[2.6, 1.7, -0.3]}>
+        <coneGeometry args={[0.55, 0.45, 6]} />
+        <meshStandardMaterial color="#f1f5f9" />
+      </mesh>
+      {/* El río regresa el agua al mar. */}
+      <Line points={[[2.2, 0.22, 0.6], [1.2, 0.22, 0.9], [0.3, 0.22, 0.5], [-0.3, 0.05, 0.6]]} color="#38bdf8" lineWidth={4} />
+      {Array.from({ length: N_VAPOR }, (_, i) => (
+        <mesh key={i} ref={(m) => void (vapor.current[i] = m)}>
+          <sphereGeometry args={[0.06, 8, 6]} />
+          <meshBasicMaterial color="#e0f2fe" transparent opacity={0.55} />
+        </mesh>
+      ))}
+      <group position={[2, yNube, 0]} scale={tamNube}>
+        {[[-0.6, 0, 0], [0, 0.2, 0], [0.6, 0, 0], [0.2, -0.05, 0.4], [-0.3, 0, -0.35]].map((p, i) => (
+          <mesh key={i} position={p as [number, number, number]}>
+            <sphereGeometry args={[0.5, 20, 14]} />
+            <meshStandardMaterial color={v.humedad > 85 ? '#94a3b8' : '#f1f5f9'} roughness={1} />
+          </mesh>
+        ))}
+      </group>
+      {Array.from({ length: gotas }, (_, i) => (
+        <mesh key={i} ref={(m) => void (lluvia.current[i] = m)}>
+          <cylinderGeometry args={[0.015, 0.015, 0.18, 4]} />
+          <meshBasicMaterial color="#7dd3fc" />
+        </mesh>
+      ))}
     </>
   )
 }

@@ -25,6 +25,16 @@ export type ExpId =
   | 'superficies'
   | 'solidos'
   | 'trigonometria'
+  | 'refraccion'
+  | 'circuito'
+  | 'ph'
+  | 'estados'
+  | 'mendel'
+  | 'seleccion'
+  | 'probabilidad'
+  | 'fractal'
+  | 'eclipses'
+  | 'cicloAgua'
 
 export interface EntradaExp {
   id: ExpId
@@ -36,19 +46,29 @@ export const EXPERIMENTOS: EntradaExp[] = [
   { id: 'pendulo', ciencia: 'fisica', icono: 'reloj-arena' },
   { id: 'tiro', ciencia: 'fisica', icono: 'basquet' },
   { id: 'resorte', ciencia: 'fisica', icono: 'saltar' },
+  { id: 'refraccion', ciencia: 'fisica', icono: 'gema' },
+  { id: 'circuito', ciencia: 'fisica', icono: 'foco' },
   { id: 'atomo', ciencia: 'quimica', icono: 'atomo' },
   { id: 'moleculas', ciencia: 'quimica', icono: 'nodos' },
   { id: 'gases', ciencia: 'quimica', icono: 'burbujas' },
+  { id: 'ph', ciencia: 'quimica', icono: 'ciencia' },
+  { id: 'estados', ciencia: 'quimica', icono: 'olas' },
   { id: 'celula', ciencia: 'biologia', icono: 'lupa' },
   { id: 'adn', ciencia: 'biologia', icono: 'hilo' },
   { id: 'poblacion', ciencia: 'biologia', icono: 'animal' },
+  { id: 'mendel', ciencia: 'biologia', icono: 'flor' },
+  { id: 'seleccion', ciencia: 'biologia', icono: 'ave' },
   { id: 'superficies', ciencia: 'matematicas', icono: 'grafica' },
   { id: 'solidos', ciencia: 'matematicas', icono: 'cubo-vistas' },
   { id: 'trigonometria', ciencia: 'matematicas', icono: 'compas' },
+  { id: 'probabilidad', ciencia: 'matematicas', icono: 'dados' },
+  { id: 'fractal', ciencia: 'matematicas', icono: 'arbol' },
   { id: 'sistemaSolar', ciencia: 'tierra', icono: 'planeta' },
   { id: 'estaciones', ciencia: 'tierra', icono: 'amanecer' },
   { id: 'fasesLuna', ciencia: 'tierra', icono: 'luna-nueva' },
   { id: 'placas', ciencia: 'tierra', icono: 'mundo' },
+  { id: 'eclipses', ciencia: 'tierra', icono: 'brillo' },
+  { id: 'cicloAgua', ciencia: 'tierra', icono: 'lluvia' },
 ]
 
 /** Opciones de los controles de elección; sus nombres viven en `textos.opciones`. */
@@ -99,6 +119,39 @@ export type OpcionId =
   | 'ejDivergente'
   | 'ejConvergente'
   | 'ejTransformante'
+  | 'agua'
+  | 'vidrio'
+  | 'diamante'
+  | 'serie'
+  | 'paralelo'
+  | 'acido'
+  | 'neutro'
+  | 'basico'
+  | 'phBateria'
+  | 'phLimon'
+  | 'phVinagre'
+  | 'phCafe'
+  | 'phLeche'
+  | 'phAgua'
+  | 'phBicarbonato'
+  | 'phJabon'
+  | 'phAmoniaco'
+  | 'phCloro'
+  | 'solido'
+  | 'liquido'
+  | 'gas'
+  | 'troncoClaro'
+  | 'troncoHollin'
+  | 'solar'
+  | 'lunar'
+  | 'total'
+  | 'parcial'
+  | 'ninguno'
+  | 'franja'
+  | 'mitadNoche'
+  | 'AA'
+  | 'Aa'
+  | 'aa'
 
 export type MolId = 'agua' | 'co2' | 'metano' | 'amoniaco' | 'oxigeno' | 'etileno'
 export type OrgId =
@@ -184,6 +237,114 @@ export function horasDeLuz(lat: number, decl: number) {
 const estacionNorte = (dia: number) => (dia >= 79 && dia < 172 ? 0 : dia >= 172 && dia < 266 ? 1 : dia >= 266 && dia < 355 ? 2 : 3)
 const ESTACIONES: OpcionId[] = ['primavera', 'verano', 'otono', 'invierno']
 
+/* ─────────────── Luz, circuitos, pH, estados, Mendel, polillas, dados, eclipses y agua ─────────────── */
+
+export const MATERIALES: OpcionId[] = ['agua', 'vidrio', 'diamante']
+export const INDICE = [1.333, 1.5, 2.417]
+export const CONEXIONES: OpcionId[] = ['serie', 'paralelo']
+
+/** Dos focos iguales con la misma pila: corriente total, de cada foco y su potencia. */
+export function circuito(v: Record<string, number>) {
+  const serie = CONEXIONES[v.conexion] === 'serie'
+  const rTotal = serie ? v.resistencia * 2 : v.resistencia / 2
+  const i = v.voltaje / rTotal
+  const iFoco = serie ? i : i / 2
+  return { rTotal, i, iFoco, potencia: iFoco * iFoco * v.resistencia }
+}
+
+/** Cosas de la casa con su pH aproximado, de más ácido a más básico. */
+const EJEMPLOS_PH: [number, OpcionId][] = [
+  [0.8, 'phBateria'],
+  [2, 'phLimon'],
+  [3, 'phVinagre'],
+  [5, 'phCafe'],
+  [6.5, 'phLeche'],
+  [7, 'phAgua'],
+  [8.3, 'phBicarbonato'],
+  [10, 'phJabon'],
+  [11.6, 'phAmoniaco'],
+  [12.6, 'phCloro'],
+]
+const ejemploPh = (ph: number) => EJEMPLOS_PH.reduce((a, b) => (Math.abs(b[0] - ph) < Math.abs(a[0] - ph) ? b : a))[1]
+
+/** Color del indicador universal: rojo (ácido), verde (neutro), morado (básico). */
+export function colorPh(ph: number) {
+  const tono = ph <= 7 ? (ph / 7) * 120 : 120 + ((ph - 7) / 7) * 160
+  return `hsl(${tono.toFixed(0)}, 75%, 50%)`
+}
+
+/** El agua a 1 atm: 0 sólido, 1 líquido, 2 gas. */
+export const estadoAgua = (c: number) => (c < 0 ? 0 : c < 100 ? 1 : 2)
+const ESTADOS: OpcionId[] = ['solido', 'liquido', 'gas']
+
+export const GENOTIPOS: OpcionId[] = ['AA', 'Aa', 'aa']
+/** Los cuatro hijos del cuadro de Punnett: cuántas «A» (morada, dominante) tiene cada uno. */
+export function punnett(v: Record<string, number>) {
+  const gametos = (g: number) => (g === 0 ? [1, 1] : g === 1 ? [1, 0] : [0, 0])
+  const b = gametos(v.padre2)
+  return gametos(v.padre1).flatMap((x) => b.map((y) => x + y))
+}
+
+export const TRONCOS: OpcionId[] = ['troncoClaro', 'troncoHollin']
+/** Fracción de polillas oscuras en cada generación: los pájaros cazan más a las que se notan. */
+export function polillas(v: Record<string, number>) {
+  const caza = v.caza / 100
+  const claro = TRONCOS[v.tronco] === 'troncoClaro'
+  const vOscura = claro ? 1 - caza : 1
+  const vClara = claro ? 1 : 1 - caza
+  let p = 0.5
+  const serie = [p]
+  for (let g = 0; g < v.generaciones; g++) {
+    p = (p * vOscura) / (p * vOscura + (1 - p) * vClara)
+    serie.push(p)
+  }
+  return serie
+}
+
+/** Tiradas de dados con semilla: la misma ronda da los mismos resultados. */
+export function tirarDados(v: Record<string, number>) {
+  const r = azar(v.ronda * 104729 + v.dados * 31)
+  const cuenta = Array<number>(v.dados * 6 + 1).fill(0)
+  let suma = 0
+  for (let i = 0; i < v.tiradas; i++) {
+    let s = 0
+    for (let d = 0; d < v.dados; d++) s += 1 + Math.floor(r() * 6)
+    cuenta[s]++
+    suma += s
+  }
+  return { cuenta, promedio: suma / v.tiradas }
+}
+
+/** Probabilidad exacta de cada suma con `dados` dados de seis caras. */
+export function teoriaDados(dados: number) {
+  let dist = [1]
+  for (let d = 0; d < dados; d++) {
+    const nueva = Array<number>(dist.length + 6).fill(0)
+    dist.forEach((q, s) => {
+      for (let c = 1; c <= 6; c++) nueva[s + c] += q / 6
+    })
+    dist = nueva
+  }
+  return dist
+}
+
+export const TIPOS_ECLIPSE: OpcionId[] = ['solar', 'lunar']
+/** Inclinación de la órbita de la Luna respecto a la de la Tierra (°). */
+export const INCL_LUNA = 5.145
+/** Qué se ve según lo lejos que esté la Luna de un nodo (límites aproximados). */
+export function eclipse(v: Record<string, number>): OpcionId {
+  const [total, parcial] = TIPOS_ECLIPSE[v.tipoEclipse] === 'solar' ? [10.5, 17] : [5, 11.5]
+  return v.nodo < total ? 'total' : v.nodo < parcial ? 'parcial' : 'ninguno'
+}
+
+/** Presión del vapor saturado (hPa) y punto de rocío (°C): fórmula de Magnus. */
+const MAGNUS = { a: 17.62, b: 243.12 }
+export const presionSaturada = (c: number) => 6.112 * Math.exp((MAGNUS.a * c) / (MAGNUS.b + c))
+export function puntoRocio(c: number, humedad: number) {
+  const g = Math.log(humedad / 100) + (MAGNUS.a * c) / (MAGNUS.b + c)
+  return (MAGNUS.b * g) / (MAGNUS.a - g)
+}
+
 const conAltura = (v: Record<string, number>) => SOLIDOS[v.solido] !== 'cubo' && SOLIDOS[v.solido] !== 'esfera'
 
 export const PARAMS: Record<ExpId, ParamDef[]> = {
@@ -206,6 +367,16 @@ export const PARAMS: Record<ExpId, ParamDef[]> = {
   sistemaSolar: [elegir('planeta', 'Planeta', PLANETAS_SOL, 2), p('diasPorSegundo', 'Días por segundo', 1, 200, 1, 30)],
   estaciones: [p('dia', 'Día del año', 1, 365, 1, 172), p('latitud', 'Latitud', -90, 90, 1, 19, '°'), p('inclinacion', 'Inclinación del eje', 0, 45, 0.5, 23.5, '°')],
   fasesLuna: [p('diaLunar', 'Día del ciclo lunar', 0, 29.5, 0.5, 7)],
+  refraccion: [elegir('material', 'Material', MATERIALES, 1), p('anguloLuz', 'Ángulo de entrada', 0, 85, 1, 40, '°')],
+  circuito: [p('voltaje', 'Voltaje de la pila', 1.5, 12, 0.5, 6, 'V'), p('resistencia', 'Resistencia de cada foco', 2, 50, 1, 12, 'Ω'), elegir('conexion', 'Conexión', CONEXIONES)],
+  ph: [p('ph', 'pH', 0, 14, 0.5, 3)],
+  estados: [p('temperaturaC', 'Temperatura', -60, 160, 1, 20, '°C')],
+  mendel: [elegir('padre1', 'Planta 1', GENOTIPOS, 1), elegir('padre2', 'Planta 2', GENOTIPOS, 1)],
+  seleccion: [elegir('tronco', 'Color de los troncos', TRONCOS, 1), p('generaciones', 'Generaciones', 0, 60, 1, 20), p('caza', 'Cuánto más cazan a las que se notan', 5, 50, 1, 20, '%')],
+  probabilidad: [p('dados', 'Dados', 1, 3, 1, 2), p('tiradas', 'Tiradas', 10, 2000, 10, 200), p('ronda', 'Ronda n.º', 1, 20, 1, 1)],
+  fractal: [p('niveles', 'Niveles', 1, 9, 1, 6), p('abertura', 'Ángulo de las ramas', 10, 60, 1, 30, '°'), p('reduccion', 'Largo de cada rama nueva', 50, 85, 1, 70, '%')],
+  eclipses: [elegir('tipoEclipse', 'Eclipse', TIPOS_ECLIPSE), p('nodo', 'Distancia de la Luna al nodo', 0, 30, 0.5, 4, '°')],
+  cicloAgua: [p('temperaturaAire', 'Temperatura del aire', -10, 40, 1, 25, '°C'), p('humedad', 'Humedad relativa', 10, 100, 1, 60, '%')],
   placas: [elegir('tipoPlaca', 'Tipo de límite', TIPOS_PLACA), p('cmAnio', 'Velocidad de la placa (por año)', 1, 15, 0.5, 5, 'cm'), p('millones', 'Tiempo (millones de años)', 1, 100, 1, 10)],
 }
 
@@ -632,6 +803,105 @@ export function calcular(id: ExpId, v: Record<string, number>, tx: TextosLab): F
         f('seForma', 'Qué se forma', tx.opciones[FORMA_PLACA[v.tipoPlaca]]),
         f('ejemplo', 'Ejemplo', tx.opciones[EJEMPLO_PLACA[v.tipoPlaca]]),
         f('unas', 'Comparado con tus uñas (≈ 4 cm/año)', `×${n(v.cmAnio / 4, 2)}`),
+      ]
+    }
+    case 'refraccion': {
+      const ni = INDICE[v.material]
+      const dentro = Math.asin(Math.sin(rad(v.anguloLuz)) / ni)
+      return [
+        f('indice', 'Índice de refracción (n)', n(ni, 3)),
+        f('anguloDentro', 'Ángulo dentro del material', `${n((dentro * 180) / Math.PI, 1)}°`),
+        f('vLuz', 'Velocidad de la luz ahí', `${n(299792 / ni, 0)} km/s`),
+        f('critico', 'Ángulo límite al salir (reflexión total)', `${n((Math.asin(1 / ni) * 180) / Math.PI, 1)}°`),
+      ]
+    }
+    case 'circuito': {
+      const c = circuito(v)
+      return [
+        f('resistenciaTotal', 'Resistencia total', `${n(c.rTotal, 1)} Ω`),
+        f('corriente', 'Corriente de la pila', `${n(c.i)} A`),
+        f('corrienteFoco', 'Corriente de cada foco', `${n(c.iFoco)} A`),
+        f('potencia', 'Potencia de cada foco', `${n(c.potencia)} W`),
+      ]
+    }
+    case 'ph': {
+      const tipo: OpcionId = v.ph < 7 ? 'acido' : v.ph > 7 ? 'basico' : 'neutro'
+      return [
+        f('tipoPh', 'Es', tx.opciones[tipo]),
+        f('hidronio', 'Iones H₃O⁺ (mol/L)', `10^−${n(v.ph, 1)}`),
+        f('frenteAgua', 'Iones H₃O⁺ frente al agua pura', `×${n(10 ** (7 - v.ph), v.ph > 7 ? 7 : 0)}`),
+        f('ejemploPh', 'Algo con ese pH', tx.opciones[ejemploPh(v.ph)]),
+      ]
+    }
+    case 'estados': {
+      const c = v.temperaturaC
+      const e = estadoAgua(c)
+      return [
+        f('estado', 'Estado del agua', tx.opciones[ESTADOS[e]]),
+        f('kelvin', 'En kelvin', `${n(c + 273.15, 0)} K`),
+        f('vMoleculas', 'Rapidez media de las moléculas', `${n(Math.sqrt((3 * 8.314 * (c + 273.15)) / 0.018), 0)} m/s`),
+        f('siguiente', 'Para el siguiente cambio de estado', e === 2 ? '—' : `+${n((e === 0 ? 0 : 100) - c, 0)} °C`),
+      ]
+    }
+    case 'mendel': {
+      const hijos = punnett(v)
+      const pct = (k: number) => `${(hijos.filter((h) => h === k).length / 4) * 100} %`
+      const moradas = (hijos.filter((h) => h > 0).length / 4) * 100
+      return [
+        f('cruza', 'Cruza', `${GENOTIPOS[v.padre1]} × ${GENOTIPOS[v.padre2]}`),
+        f('genotipos', 'Hijos AA · Aa · aa', `${pct(2)} · ${pct(1)} · ${pct(0)}`),
+        f('fenotipo', 'Flores moradas · blancas', `${moradas} % · ${100 - moradas} %`),
+      ]
+    }
+    case 'seleccion': {
+      const serie = polillas(v)
+      const fin = serie[serie.length - 1]
+      const claro = TRONCOS[v.tronco] === 'troncoClaro'
+      return [
+        f('oscuras', 'Polillas oscuras', `${n(fin * 100, 1)} %`),
+        f('claras', 'Polillas claras', `${n((1 - fin) * 100, 1)} %`),
+        f('sobreviven', 'Sobreviven por generación (claras · oscuras)', claro ? `100 % · ${100 - v.caza} %` : `${100 - v.caza} % · 100 %`),
+      ]
+    }
+    case 'probabilidad': {
+      const { cuenta, promedio } = tirarDados(v)
+      const teoria = teoriaDados(v.dados)
+      const moda = teoria.indexOf(Math.max(...teoria))
+      return [
+        f('masProbable', 'Suma más probable', n(moda, 0)),
+        f('probTeorica', 'Su probabilidad (teoría · obtenida)', `${n(teoria[moda] * 100, 1)} % · ${n((cuenta[moda] / v.tiradas) * 100, 1)} %`),
+        f('promedio', 'Promedio (obtenido · esperado)', `${n(promedio)} · ${n(v.dados * 3.5, 1)}`),
+      ]
+    }
+    case 'fractal': {
+      const r = v.reduccion / 100
+      const largo = Array.from({ length: v.niveles }, (_, k) => (2 * r) ** k).reduce((a, b) => a + b, 0)
+      return [
+        f('ramas', 'Ramas', n(2 ** v.niveles - 1, 0)),
+        f('puntas', 'Puntas', n(2 ** (v.niveles - 1), 0)),
+        f('largoTotal', 'Largo total (tronco = 1)', n(largo, 1)),
+      ]
+    }
+    case 'eclipses': {
+      const solar = TIPOS_ECLIPSE[v.tipoEclipse] === 'solar'
+      const e = eclipse(v)
+      const km = Math.asin(Math.sin(rad(INCL_LUNA)) * Math.sin(rad(v.nodo))) * 384400
+      return [
+        f('queSeVe', 'Qué se ve', tx.opciones[e]),
+        f('alturaLuna', 'La Luna sobre el plano de la Tierra', `${n(km, 0)} km`),
+        f('quienLoVe', 'Quién lo ve', e === 'ninguno' ? '—' : tx.opciones[solar ? 'franja' : 'mitadNoche']),
+        f('duracionMax', 'Lo más que dura la fase total', solar ? '7 min 32 s' : '1 h 46 min'),
+      ]
+    }
+    case 'cicloAgua': {
+      const c = v.temperaturaAire
+      const e = (presionSaturada(c) * v.humedad) / 100
+      const rocio = puntoRocio(c, v.humedad)
+      return [
+        f('vapor', 'Agua en el aire', `${n((216.7 * e) / (c + 273.15), 1)} g/m³`),
+        f('presionVapor', 'Presión del vapor', `${n(e, 1)} hPa`),
+        f('rocio', 'Punto de rocío', `${n(rocio, 1)} °C`),
+        f('baseNube', 'Altura a la que nacen las nubes', `${n(Math.max(0, 125 * (c - rocio)), 0)} m`),
       ]
     }
   }

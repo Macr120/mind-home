@@ -225,6 +225,146 @@ export const TEXTOS: Partial<TextosLab> = {
         "Levhaların hızını tırnaklarınınkiyle karşılaştır."
       ],
       "vida": "Meksika ve Japonya'daki depremler, Himalayalar, Ateş Çemberi'nin volkanları, ikiye ayrılan İzlanda."
+    },
+    "refraccion": {
+      "nombre": "Kırılan ışık",
+      "resumen": "Bir ışık ışını havadan saydam bir malzemeye geçer ve yön değiştirir. Su, cam ya da elmas seç ve giriş açısını belirle.",
+      "puntos": [
+        "Işık suda ve camda daha yavaş gider; eğik yavaşlarken ışın dik çizgiye (normale) doğru kırılır.",
+        "Snell yasası: n₁·sin(giriş) = n₂·sin(içeride). n ne kadar büyükse o kadar çok kırılır.",
+        "Çıkarken tersi olur; sınır açısı aşılınca ışık artık dışarı çıkamaz ve tamamen geri yansır: tam iç yansıma."
+      ],
+      "prueba": [
+        "Işını 0° ile gönder: kırılıyor mu?",
+        "Suyun ve elmasın sınır açısını karşılaştır: elmas neden bu kadar parlar?"
+      ],
+      "vida": "Bardakta kırık görünen kaşık, gözlükler, internetin fiber optiği, gökkuşağı."
+    },
+    "circuito": {
+      "nombre": "Elektrik devresi",
+      "resumen": "Bir pil ve iki eş ampul, art arda (seri) ya da her biri kendi yolundan (paralel) bağlı. Akıma ve ne kadar parladıklarına bak.",
+      "puntos": [
+        "Pil elektronları iter; her ampulün direnci onları yavaşlatır. Ohm yasası: akım = gerilim ÷ direnç.",
+        "Seride akım iki ampulden de geçer: dirençler toplanır ve ampuller daha sönük yanar.",
+        "Paralelde her ampul tüm gerilimi alır: daha parlak yanarlar ama pil iki kat akım verir ve daha çabuk biter."
+      ],
+      "prueba": [
+        "Seriden paralele geç: her ampulün gücü kaç kat artıyor?",
+        "Gerilimi iki katına çıkar: akıma ve güce ne olur?"
+      ],
+      "vida": "Evler paralel bağlıdır (bir lambayı söndürmek diğerlerini söndürmez); eski yılbaşı ışıkları seri bağlıydı."
+    },
+    "ph": {
+      "nombre": "Asitler ve bazlar (pH)",
+      "resumen": "pH bir sıvının ne kadar asidik ya da bazik olduğunu 0'dan 14'e kadar söyler. Evrensel indikatör renk değiştirir ve her basamak bir sonrakinin on katıdır.",
+      "puntos": [
+        "Asitler suya H₃O⁺ iyonu bırakır; bazlar ise onları alan OH⁻ iyonları.",
+        "7 nötrdür (saf su). Altı asidik, üstü baziktir.",
+        "Ölçek logaritmiktir: pH 3'te pH 4'ün on katı, pH 5'in yüz katı H₃O⁺ vardır."
+      ],
+      "prueba": [
+        "Limon (pH 2) kahveden (pH 5) kaç kat daha asidik?",
+        "İndikatörün sabunla hangi renge döndüğünü bul."
+      ],
+      "vida": "Mide asidi, limon suyu, mide yanmasına karbonat, çamaşır suyu, havuz suyunun pH'ı."
+    },
+    "estados": {
+      "nombre": "Suyun hâlleri",
+      "resumen": "Suyu ısıt ya da soğut ve moleküllerin ne yaptığına bak: buzda yerinde titreşir, sıvıda birbirinin üstünden kayar, buharda uçup gider.",
+      "puntos": [
+        "Daha yüksek sıcaklık daha çok hareket demektir: moleküller daha çok titreşir ve birbirinden uzaklaşır.",
+        "Deniz seviyesinde buz 0 °C'de erir, su 100 °C'de kaynar.",
+        "Hâl değişirken sıcaklık yükselmez: ısı molekülleri serbest bırakmaya harcanır."
+      ],
+      "prueba": [
+        "Buzun sıvıya dönüştüğü tam sıcaklığı bul.",
+        "−50 °C ile 150 °C'de moleküllerin hızını karşılaştır."
+      ],
+      "vida": "İçecekteki buz, düdüklü tencere, duştaki buhar; yüksek dağlarda basınç düşük olduğundan su 100 °C'nin altında kaynar."
+    },
+    "mendel": {
+      "nombre": "Kalıtım (Mendel)",
+      "resumen": "İki bezelye bitkisini çaprazla ve Punnett karesiyle yavrularının çiçeklerinin hangi renkte olacağını gör.",
+      "puntos": [
+        "Her bitkide renk geninin iki kopyası vardır ve her yavruya rastgele birini aktarır.",
+        "Mor kopya (A) baskındır: çiçeğin mor olması için bir tanesi yeter. Yalnızca «aa» beyaz çiçek verir.",
+        "Bu yüzden iki mor Aa bitkinin beyaz yavrusu olabilir: ortalama dörtte bir."
+      ],
+      "prueba": [
+        "Aa × Aa çaprazla: mor ve beyaz çiçek oranı ne çıkıyor?",
+        "Hiçbir yavrunun beyaz olamayacağı bir çaprazlama bul."
+      ],
+      "vida": "Göz rengi, kan grupları, kalıtsal hastalıklar, bitki ve hayvan ıslahı."
+    },
+    "seleccion": {
+      "nombre": "Doğal seçilim",
+      "resumen": "Açık ve koyu güveler tek renkli ağaç gövdelerinde yaşar. Kuşlar daha çok göze batanları yakalar; nesilden nesile baskın renk değişir.",
+      "puntos": [
+        "Gövdeyle kaynaşan güveler daha çok hayatta kalır ve kendi renginde daha çok yavru yapar.",
+        "Değişimi kimse seçmez: birçok nesil tekrarlanan küçük bir avantaj yeter.",
+        "Çevre değişirse (is gövdeleri karartırsa ya da hava temizlenirse) kazanan renk de değişir."
+      ],
+      "prueba": [
+        "İsli gövdelerde koyu güvelerin %90'ı geçmesi kaç nesil sürer?",
+        "Avlanmayı %5'e indir: sonuç mu değişir, yoksa yalnızca hız mı?"
+      ],
+      "vida": "Sanayi Devrimi'nde İngiltere'deki huş güvesi, antibiyotiğe dirençli bakteriler, böcek ilacına dayanıklı böcekler."
+    },
+    "probabilidad": {
+      "nombre": "Zarlarla olasılık",
+      "resumen": "Zarları yüzlerce kez at ve her toplamın kaç kez geldiğini teorinin söylediğiyle karşılaştır.",
+      "puntos": [
+        "Tek zarda her yüz altı atışta bir gelir; iki zarda 7 en sık toplamdır çünkü en çok yolla elde edilir.",
+        "Az atışta sonuçlar oynar; çok atışta teoriye gittikçe yaklaşır (büyük sayılar yasası).",
+        "Zar sayısı arttıkça çubuklar çan biçimini alır."
+      ],
+      "prueba": [
+        "İki zarla 7 kaç farklı yolla atılır? Ya 12?",
+        "20 atıştan 2.000 atışa geç: çubuklarla işaretler arasındaki farka ne oluyor?"
+      ],
+      "vida": "Masa oyunları, anketler, sigortalar, hava tahmini."
+    },
+    "fractal": {
+      "nombre": "Fraktallar",
+      "resumen": "Tek bir kuralı tekrarlayarak oluşan bir ağaç: her dal iki küçük dala ayrılır. Her parça ağacın tamamına benzer.",
+      "puntos": [
+        "Fraktal kendini gittikçe küçülen ölçeklerde tekrarlar.",
+        "Her seviye dal sayısını ikiye katlar: 9 seviyede 511 dal olur.",
+        "Her yeni dal öncekinin yarısı ya da daha uzunsa, seviye ekledikçe toplam uzunluk durmadan büyür; ağaç ise neredeyse hiç uzamaz."
+      ],
+      "prueba": [
+        "Açıyı ve uzunluğu gerçek bir ağaca benzeyene kadar değiştir.",
+        "%50 uzunlukta her yeni seviye toplam uzunluğa ne kadar ekliyor?"
+      ],
+      "vida": "Ağaçlar, akciğerler, yukarıdan görülen nehirler, romanesko brokolisi, şimşekler, kıyı çizgileri."
+    },
+    "eclipses": {
+      "nombre": "Tutulmalar",
+      "resumen": "Güneş, Dünya ve Ay aynı hizada. Güneş tutulmasında Ay Güneş'i örter; Ay tutulmasında Dünya Ay'a gölge düşürür.",
+      "puntos": [
+        "Ay'ın yörüngesi yaklaşık 5° eğiktir: neredeyse her zaman gölgenin üstünden ya da altından geçer.",
+        "Tutulma ancak yeni ay (Güneş) ya da dolunay (Ay) bir düğüme, yani yörüngenin Dünya düzlemini kestiği yere yakın düşerse olur.",
+        "Ay'ın gölgesi küçüktür ve Dünya'nın yalnızca bir şeridine değer; Dünya'nın gölgesi Ay'ın tamamını örter ve gezegenin yarısından görülür."
+      ],
+      "prueba": [
+        "Güneş tutulması tam olmaktan çıkana kadar Ay'ı düğümden uzaklaştır.",
+        "Ay tutulması neden Güneş tutulmasından çok daha uzun sürer?"
+      ],
+      "vida": "29 Mart 2006'da Antalya'dan görülen tam Güneş tutulması, Ay tutulmasında kızaran Ay. Güneş'e asla özel filtre olmadan bakma."
+    },
+    "cicloAgua": {
+      "nombre": "Su döngüsü",
+      "resumen": "Güneş denizden suyu buharlaştırır, buhar yükselir, soğur ve bulut olur; dağa yağmur yağar ve nehir suyu denize geri götürür.",
+      "puntos": [
+        "Sıcak hava daha çok buhar tutar: her derece için yaklaşık %7 daha fazla.",
+        "Yükselen hava soğur; çiy noktasına gelince buhar damlacıklara yoğunlaşır: bulut doğar.",
+        "Nem arttıkça çiy noktası sıcaklığa yaklaşır ve bulutlar daha alçakta oluşur."
+      ],
+      "prueba": [
+        "Nemi %100'e getir: bulutlar hangi yükseklikte oluşuyor?",
+        "Aynı nemde 10 °C ve 35 °C'de havadaki suyu karşılaştır."
+      ],
+      "vida": "Çimlerdeki çiy, terleyen soğuk bardak, sabah sisi, yaz sağanakları."
     }
   },
   "opciones": {
@@ -273,7 +413,40 @@ export const TEXTOS: Partial<TextosLab> = {
     "formaTransformante": "Faylar ve depremler",
     "ejDivergente": "Orta Atlantik Sırtı",
     "ejConvergente": "And Dağları · Himalayalar",
-    "ejTransformante": "San Andreas Fayı"
+    "ejTransformante": "San Andreas Fayı",
+    "agua": "Su",
+    "vidrio": "Cam",
+    "diamante": "Elmas",
+    "serie": "Seri",
+    "paralelo": "Paralel",
+    "acido": "Asidik",
+    "neutro": "Nötr",
+    "basico": "Bazik",
+    "phBateria": "Akü asidi",
+    "phLimon": "Limon suyu",
+    "phVinagre": "Sirke",
+    "phCafe": "Kahve",
+    "phLeche": "Süt",
+    "phAgua": "Saf su",
+    "phBicarbonato": "Suda karbonat",
+    "phJabon": "Sabunlu su",
+    "phAmoniaco": "Temizlik amonyağı",
+    "phCloro": "Çamaşır suyu",
+    "solido": "Katı (buz)",
+    "liquido": "Sıvı",
+    "gas": "Gaz (buhar)",
+    "troncoClaro": "Açık renkli",
+    "troncoHollin": "İsli",
+    "solar": "Güneş",
+    "lunar": "Ay",
+    "total": "Tam tutulma",
+    "parcial": "Parçalı tutulma",
+    "ninguno": "Tutulma yok",
+    "franja": "Dünya'nın dar bir şeridi",
+    "mitadNoche": "Dünya'nın gece olan yarısının tamamı",
+    "AA": "AA",
+    "Aa": "Aa",
+    "aa": "aa"
   },
   "elementos": [
     "Hidrojen",

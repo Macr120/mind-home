@@ -225,6 +225,146 @@ export const TEXTOS: Partial<TextosLab> = {
         "Compare a velocidade das placas com a das suas unhas."
       ],
       "vida": "Os terremotos no México e no Japão, o Himalaia, os vulcões do Círculo de Fogo, a Islândia partida em duas."
+    },
+    "refraccion": {
+      "nombre": "Luz que se curva",
+      "resumen": "Um raio de luz passa do ar para um material transparente e muda de direção. Escolha água, vidro ou diamante e o ângulo de entrada.",
+      "puntos": [
+        "A luz fica mais lenta na água ou no vidro; ao frear de lado, o raio se curva em direção à linha perpendicular (a normal).",
+        "Lei de Snell: n₁·sen(entrada) = n₂·sen(dentro). Quanto maior o n, mais ele se curva.",
+        "Ao sair acontece o contrário; passando do ângulo limite, a luz não sai mais e reflete inteira: reflexão total."
+      ],
+      "prueba": [
+        "Entre com 0°: o raio se curva?",
+        "Compare o ângulo limite da água e do diamante: por que o diamante brilha tanto?"
+      ],
+      "vida": "A colher que parece quebrada no copo, os óculos, a fibra óptica da internet, o arco-íris."
+    },
+    "circuito": {
+      "nombre": "Circuito elétrico",
+      "resumen": "Uma pilha e duas lâmpadas iguais, ligadas uma depois da outra (em série) ou cada uma no seu caminho (em paralelo). Veja a corrente e quanto elas brilham.",
+      "puntos": [
+        "A pilha empurra os elétrons; a resistência de cada lâmpada os freia. Lei de Ohm: corrente = tensão ÷ resistência.",
+        "Em série a corrente passa pelas duas lâmpadas: as resistências se somam e elas brilham menos.",
+        "Em paralelo cada lâmpada recebe toda a tensão: brilham mais, mas a pilha entrega o dobro de corrente e acaba antes."
+      ],
+      "prueba": [
+        "Mude de série para paralelo: quantas vezes mais potência tem cada lâmpada?",
+        "Dobre a tensão: o que acontece com a corrente e a potência?"
+      ],
+      "vida": "As casas são ligadas em paralelo (apagar uma lâmpada não apaga as outras); os piscas-piscas antigos de Natal eram em série."
+    },
+    "ph": {
+      "nombre": "Ácidos e bases (pH)",
+      "resumen": "O pH diz quão ácido ou básico é um líquido, de 0 a 14. O indicador universal muda de cor e cada número vale dez vezes o seguinte.",
+      "puntos": [
+        "Os ácidos soltam íons H₃O⁺ na água; as bases, íons OH⁻ que os retiram.",
+        "O 7 é neutro (água pura). Abaixo é ácido; acima, básico.",
+        "A escala é logarítmica: pH 3 tem dez vezes mais H₃O⁺ que pH 4 e cem vezes mais que pH 5."
+      ],
+      "prueba": [
+        "Quantas vezes o limão (pH 2) é mais ácido que o café (pH 5)?",
+        "Descubra de que cor o indicador fica com sabão."
+      ],
+      "vida": "O suco gástrico, o suco de limão, o bicarbonato para azia, a água sanitária, o pH da piscina."
+    },
+    "estados": {
+      "nombre": "Estados da água",
+      "resumen": "Esquente ou esfrie a água e veja o que fazem as moléculas: no gelo vibram no lugar, no líquido deslizam e no vapor saem voando.",
+      "puntos": [
+        "Mais temperatura é mais movimento: as moléculas se agitam mais e se afastam.",
+        "Ao nível do mar o gelo derrete a 0 °C e a água ferve a 100 °C.",
+        "Enquanto muda de estado a temperatura não sobe: o calor é usado para soltar as moléculas."
+      ],
+      "prueba": [
+        "Encontre a temperatura exata em que o gelo vira líquido.",
+        "Compare a rapidez das moléculas a −50 °C e a 150 °C."
+      ],
+      "vida": "O gelo do refrigerante, a panela de pressão, o vapor do chuveiro; em lugares altos a água ferve abaixo de 100 °C porque há menos pressão."
+    },
+    "mendel": {
+      "nombre": "Herança (Mendel)",
+      "resumen": "Cruze duas plantas de ervilha e veja de que cor sairão as flores dos filhos com o quadro de Punnett.",
+      "puntos": [
+        "Cada planta tem duas cópias do gene da cor e passa uma ao acaso para cada filho.",
+        "A cópia roxa (A) é dominante: basta uma para a flor ser roxa. Só «aa» dá flores brancas.",
+        "Por isso duas plantas roxas Aa podem ter filhos brancos: um em cada quatro, em média."
+      ],
+      "prueba": [
+        "Cruze Aa × Aa: que proporção de flores roxas e brancas sai?",
+        "Encontre um cruzamento em que nenhum filho possa ser branco."
+      ],
+      "vida": "A cor dos olhos, os tipos sanguíneos, as doenças hereditárias, a criação de plantas e animais."
+    },
+    "seleccion": {
+      "nombre": "Seleção natural",
+      "resumen": "Mariposas claras e escuras vivem em troncos de uma cor. Os pássaros caçam mais as que aparecem; geração após geração, muda a cor que domina.",
+      "puntos": [
+        "As mariposas que se confundem com o tronco sobrevivem mais e têm mais filhotes da sua cor.",
+        "Ninguém decide a mudança: basta uma pequena vantagem repetida por muitas gerações.",
+        "Se o ambiente muda (a fuligem escurece os troncos ou o ar fica limpo), muda também a cor que vence."
+      ],
+      "prueba": [
+        "Com troncos de fuligem, quantas gerações as escuras levam para passar de 90 %?",
+        "Baixe a caça para 5 %: muda o final ou só a velocidade?"
+      ],
+      "vida": "A mariposa-sarapintada na Inglaterra durante a Revolução Industrial, as bactérias resistentes a antibióticos, os insetos resistentes a pesticidas."
+    },
+    "probabilidad": {
+      "nombre": "Probabilidade com dados",
+      "resumen": "Jogue dados centenas de vezes e compare quantas vezes sai cada soma com o que diz a teoria.",
+      "puntos": [
+        "Com um dado cada face sai uma vez em cada seis; com dois, o 7 é a soma mais comum porque se forma de mais maneiras.",
+        "Com poucos lançamentos os resultados oscilam; com muitos ficam cada vez mais parecidos com a teoria (lei dos grandes números).",
+        "Com mais dados as barras ganham forma de sino."
+      ],
+      "prueba": [
+        "Com dois dados, de quantas maneiras dá para tirar 7? E 12?",
+        "Passe de 20 para 2.000 lançamentos: o que acontece com a diferença entre as barras e as marcas?"
+      ],
+      "vida": "Os jogos de tabuleiro, as pesquisas eleitorais, os seguros, a previsão do tempo."
+    },
+    "fractal": {
+      "nombre": "Fractais",
+      "resumen": "Uma árvore feita repetindo uma só regra: cada galho se divide em dois galhos menores. Cada pedaço parece a árvore inteira.",
+      "puntos": [
+        "Um fractal se repete em escalas cada vez menores.",
+        "Cada nível dobra os galhos: com 9 níveis já são 511.",
+        "Se cada galho novo mede metade ou mais, o comprimento total cresce sem parar ao somar níveis, embora a árvore quase não ganhe altura."
+      ],
+      "prueba": [
+        "Mude o ângulo e o comprimento até parecer uma árvore de verdade.",
+        "Com 50 % de comprimento, quanto cada nível novo soma ao comprimento total?"
+      ],
+      "vida": "As árvores, os pulmões, os rios vistos do alto, o brócolis romanesco, os raios, os litorais."
+    },
+    "eclipses": {
+      "nombre": "Eclipses",
+      "resumen": "O Sol, a Terra e a Lua em fila. No eclipse solar a Lua cobre o Sol; no lunar a Terra faz sombra na Lua.",
+      "puntos": [
+        "A órbita da Lua é inclinada uns 5°: quase sempre ela passa por cima ou por baixo da sombra.",
+        "Só há eclipse quando a lua nova (solar) ou a cheia (lunar) cai perto de um nodo, onde a órbita cruza o plano da Terra.",
+        "A sombra da Lua é pequena e só toca uma faixa da Terra; a da Terra cobre a Lua inteira e é vista de meio planeta."
+      ],
+      "prueba": [
+        "Afaste a Lua do nodo até o eclipse solar deixar de ser total.",
+        "Por que um eclipse lunar dura muito mais que um solar?"
+      ],
+      "vida": "O eclipse de 1919 em Sobral, que confirmou a relatividade de Einstein, a Lua vermelha de um eclipse lunar. Nunca olhe para o Sol sem filtro especial."
+    },
+    "cicloAgua": {
+      "nombre": "Ciclo da água",
+      "resumen": "O Sol evapora a água do mar, o vapor sobe, esfria e forma nuvens; chove na montanha e o rio a devolve ao mar.",
+      "puntos": [
+        "O ar quente guarda mais vapor: cerca de 7 % a mais por grau.",
+        "Ao subir o ar esfria; quando chega ao ponto de orvalho o vapor se condensa em gotinhas: nasce a nuvem.",
+        "Com mais umidade o ponto de orvalho se aproxima da temperatura e as nuvens nascem mais baixo."
+      ],
+      "prueba": [
+        "Coloque a umidade em 100 %: a que altura nascem as nuvens?",
+        "Com a mesma umidade, compare a água no ar a 10 °C e a 35 °C."
+      ],
+      "vida": "O orvalho na grama, o copo gelado que sua, a neblina da manhã, as chuvas de verão no fim da tarde."
     }
   },
   "opciones": {
@@ -273,7 +413,40 @@ export const TEXTOS: Partial<TextosLab> = {
     "formaTransformante": "Falhas e terremotos",
     "ejDivergente": "Dorsal Mesoatlântica",
     "ejConvergente": "Os Andes · o Himalaia",
-    "ejTransformante": "Falha de San Andreas"
+    "ejTransformante": "Falha de San Andreas",
+    "agua": "Água",
+    "vidrio": "Vidro",
+    "diamante": "Diamante",
+    "serie": "Em série",
+    "paralelo": "Em paralelo",
+    "acido": "Ácido",
+    "neutro": "Neutro",
+    "basico": "Básico",
+    "phBateria": "Ácido de bateria",
+    "phLimon": "Suco de limão",
+    "phVinagre": "Vinagre",
+    "phCafe": "Café",
+    "phLeche": "Leite",
+    "phAgua": "Água pura",
+    "phBicarbonato": "Bicarbonato na água",
+    "phJabon": "Água com sabão",
+    "phAmoniaco": "Amoníaco de limpeza",
+    "phCloro": "Água sanitária",
+    "solido": "Sólido (gelo)",
+    "liquido": "Líquido",
+    "gas": "Gás (vapor)",
+    "troncoClaro": "Claros",
+    "troncoHollin": "Com fuligem",
+    "solar": "Solar",
+    "lunar": "Lunar",
+    "total": "Eclipse total",
+    "parcial": "Eclipse parcial",
+    "ninguno": "Não há eclipse",
+    "franja": "Uma faixa estreita da Terra",
+    "mitadNoche": "Toda a metade da Terra onde é noite",
+    "AA": "AA",
+    "Aa": "Aa",
+    "aa": "aa"
   },
   "elementos": [
     "Hidrogênio",

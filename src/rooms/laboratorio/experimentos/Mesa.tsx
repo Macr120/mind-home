@@ -9,6 +9,7 @@ import {
   EXPERIMENTOS,
   MES_LUNAR,
   MOL_IDS,
+  polillas,
   ORGANELOS,
   PARAMS,
   POB,
@@ -110,6 +111,7 @@ function Ficha({ id, tx, onVolver }: { id: ExpId; tx: TextosLab; onVolver: () =>
           </Suspense>
           {id === 'celula' && <Organelos tipo={TIPOS_CELULA[v.tipo] as 'animal' | 'vegetal'} sel={org} onSel={setOrg} tx={tx} />}
           {id === 'poblacion' && <GraficaPoblacion v={v} />}
+          {id === 'seleccion' && <GraficaPolillas v={v} />}
           {id === 'fasesLuna' && <VistaLuna dia={v.diaLunar} />}
           {id === 'sistemaSolar' && (
             <p className="text-center text-xs text-white/45">
@@ -127,7 +129,7 @@ function Ficha({ id, tx, onVolver }: { id: ExpId; tx: TextosLab; onVolver: () =>
                 {filas.map((f) => (
                   <div key={f.clave} className="flex justify-between gap-2 border-b border-white/5 pb-1">
                     <dt className="shrink-0 text-white/60">{t(f.clave, f.es)}</dt>
-                    <dd className="min-w-0 break-all text-end font-mono font-semibold">{f.valor}</dd>
+                    <dd className="min-w-0 text-end font-mono [overflow-wrap:anywhere] font-semibold">{f.valor}</dd>
                   </div>
                 ))}
               </dl>
@@ -284,6 +286,31 @@ function GraficaPoblacion({ v }: { v: Record<string, number> }) {
       <svg viewBox={`0 0 ${W} ${H}`} className="h-28 w-full" preserveAspectRatio="none">
         <path d={linea('x')} fill="none" stroke="#e7e5e4" strokeWidth={2} vectorEffect="non-scaling-stroke" />
         <path d={linea('y')} fill="none" stroke="#f97316" strokeWidth={2} vectorEffect="non-scaling-stroke" />
+      </svg>
+    </div>
+  )
+}
+
+/** El porcentaje de polillas oscuras en cada generación, en SVG. */
+function GraficaPolillas({ v }: { v: Record<string, number> }) {
+  const t = useT()
+  const serie = useMemo(() => polillas(v), [v])
+  const W = 600
+  const H = 120
+  const d = serie.map((p, i) => `${i ? 'L' : 'M'}${((i / Math.max(1, serie.length - 1)) * W).toFixed(1)},${(H - 4 - p * (H - 8)).toFixed(1)}`).join(' ')
+  return (
+    <div className={`${TARJETA} space-y-1`}>
+      <div className="flex gap-4 text-xs text-white/70">
+        <span className="flex items-center gap-1.5">
+          <span className="h-0.5 w-4 rounded bg-stone-400" /> {t('laboratorio.res.oscuras', 'Polillas oscuras')}
+        </span>
+        <span className="ms-auto text-white/40">
+          {t('laboratorio.param.generaciones', 'Generaciones')}: {v.generaciones}
+        </span>
+      </div>
+      <svg viewBox={`0 0 ${W} ${H}`} className="h-24 w-full" preserveAspectRatio="none">
+        <line x1={0} x2={W} y1={H / 2} y2={H / 2} stroke="#475569" strokeDasharray="6 6" vectorEffect="non-scaling-stroke" />
+        <path d={d} fill="none" stroke="#a8a29e" strokeWidth={2} vectorEffect="non-scaling-stroke" />
       </svg>
     </div>
   )

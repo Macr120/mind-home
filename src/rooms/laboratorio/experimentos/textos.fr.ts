@@ -225,6 +225,146 @@ export const TEXTOS: Partial<TextosLab> = {
         "Compare la vitesse des plaques à celle de tes ongles."
       ],
       "vida": "Les séismes au Mexique et au Japon, l'Himalaya, les volcans de la ceinture de feu, l'Islande coupée en deux."
+    },
+    "refraccion": {
+      "nombre": "La lumière qui se courbe",
+      "resumen": "Un rayon de lumière passe de l'air à un matériau transparent et change de direction. Choisis l'eau, le verre ou le diamant et l'angle d'entrée.",
+      "puntos": [
+        "La lumière va plus lentement dans l'eau ou le verre ; en ralentissant de biais, le rayon se courbe vers la perpendiculaire (la normale).",
+        "Loi de Snell-Descartes : n₁·sin(entrée) = n₂·sin(intérieur). Plus n est grand, plus il se courbe.",
+        "À la sortie c'est l'inverse ; au-delà de l'angle limite, la lumière ne sort plus et rebondit en entier : réflexion totale."
+      ],
+      "prueba": [
+        "Entre à 0° : le rayon se courbe-t-il ?",
+        "Compare l'angle limite de l'eau et celui du diamant : pourquoi le diamant brille-t-il autant ?"
+      ],
+      "vida": "La cuillère qui semble cassée dans le verre, les lunettes, la fibre optique d'internet, l'arc-en-ciel."
+    },
+    "circuito": {
+      "nombre": "Circuit électrique",
+      "resumen": "Une pile et deux ampoules identiques, branchées l'une après l'autre (en série) ou chacune de son côté (en parallèle). Regarde le courant et leur éclat.",
+      "puntos": [
+        "La pile pousse les électrons ; la résistance de chaque ampoule les freine. Loi d'Ohm : courant = tension ÷ résistance.",
+        "En série le courant traverse les deux ampoules : les résistances s'additionnent et les ampoules brillent moins.",
+        "En parallèle chaque ampoule reçoit toute la tension : elles brillent plus, mais la pile fournit deux fois plus de courant et s'use plus vite."
+      ],
+      "prueba": [
+        "Passe de série à parallèle : combien de fois plus de puissance reçoit chaque ampoule ?",
+        "Double la tension : qu'arrive-t-il au courant et à la puissance ?"
+      ],
+      "vida": "Les maisons sont câblées en parallèle (éteindre une lampe n'éteint pas les autres) ; les vieilles guirlandes de Noël étaient en série."
+    },
+    "ph": {
+      "nombre": "Acides et bases (pH)",
+      "resumen": "Le pH indique à quel point un liquide est acide ou basique, de 0 à 14. L'indicateur universel change de couleur et chaque cran vaut dix fois le suivant.",
+      "puntos": [
+        "Les acides libèrent des ions H₃O⁺ dans l'eau ; les bases, des ions OH⁻ qui les leur prennent.",
+        "7 est neutre (eau pure). En dessous c'est acide ; au-dessus, basique.",
+        "L'échelle est logarithmique : pH 3 a dix fois plus de H₃O⁺ que pH 4 et cent fois plus que pH 5."
+      ],
+      "prueba": [
+        "Combien de fois le citron (pH 2) est-il plus acide que le café (pH 5) ?",
+        "Trouve la couleur de l'indicateur avec du savon."
+      ],
+      "vida": "Le suc gastrique, le jus de citron, le bicarbonate contre les brûlures d'estomac, l'eau de Javel, le pH de la piscine."
+    },
+    "estados": {
+      "nombre": "Les états de l'eau",
+      "resumen": "Chauffe ou refroidis de l'eau et regarde ce que font ses molécules : dans la glace elles vibrent sur place, dans le liquide elles glissent et dans la vapeur elles s'envolent.",
+      "puntos": [
+        "Plus de température, c'est plus de mouvement : les molécules s'agitent davantage et s'écartent.",
+        "Au niveau de la mer la glace fond à 0 °C et l'eau bout à 100 °C.",
+        "Pendant le changement d'état la température ne monte pas : la chaleur sert à libérer les molécules."
+      ],
+      "prueba": [
+        "Trouve la température exacte où la glace devient liquide.",
+        "Compare la vitesse des molécules à −50 °C et à 150 °C."
+      ],
+      "vida": "Les glaçons d'une boisson, l'autocuiseur, la vapeur de la douche ; en haute montagne l'eau bout sous 100 °C car la pression est plus faible."
+    },
+    "mendel": {
+      "nombre": "Hérédité (Mendel)",
+      "resumen": "Croise deux plants de petits pois et regarde de quelle couleur seront les fleurs de leurs descendants, avec l'échiquier de Punnett.",
+      "puntos": [
+        "Chaque plante a deux copies du gène de la couleur et en transmet une au hasard à chaque descendant.",
+        "La copie violette (A) domine : une seule suffit pour que la fleur soit violette. Seul « aa » donne des fleurs blanches.",
+        "C'est pourquoi deux plantes violettes Aa peuvent avoir des descendants blancs : un sur quatre, en moyenne."
+      ],
+      "prueba": [
+        "Croise Aa × Aa : quelle proportion de fleurs violettes et blanches obtiens-tu ?",
+        "Trouve un croisement où aucun descendant ne peut être blanc."
+      ],
+      "vida": "La couleur des yeux, les groupes sanguins, les maladies héréditaires, la sélection des plantes et des animaux."
+    },
+    "seleccion": {
+      "nombre": "Sélection naturelle",
+      "resumen": "Des papillons de nuit clairs et foncés vivent sur des troncs d'une couleur. Les oiseaux attrapent surtout ceux qu'on voit ; génération après génération, la couleur dominante change.",
+      "puntos": [
+        "Les papillons qui se confondent avec le tronc survivent mieux et ont plus de petits de leur couleur.",
+        "Personne ne décide le changement : un petit avantage répété sur beaucoup de générations suffit.",
+        "Si l'environnement change (la suie noircit les troncs ou l'air redevient propre), la couleur gagnante change aussi."
+      ],
+      "prueba": [
+        "Avec des troncs couverts de suie, combien de générations faut-il aux papillons foncés pour dépasser 90 % ?",
+        "Baisse la chasse à 5 % : est-ce que le résultat final change, ou seulement la vitesse ?"
+      ],
+      "vida": "La phalène du bouleau en Angleterre pendant la révolution industrielle, les bactéries résistantes aux antibiotiques, les insectes résistants aux pesticides."
+    },
+    "probabilidad": {
+      "nombre": "Probabilités avec des dés",
+      "resumen": "Lance des dés des centaines de fois et compare combien de fois sort chaque somme avec ce que dit la théorie.",
+      "puntos": [
+        "Avec un dé chaque face sort une fois sur six ; avec deux, le 7 est la somme la plus fréquente car on peut l'obtenir de plus de façons.",
+        "Avec peu de lancers les résultats bougent beaucoup ; avec beaucoup ils se rapprochent de la théorie (loi des grands nombres).",
+        "Avec plus de dés les barres prennent la forme d'une cloche."
+      ],
+      "prueba": [
+        "Avec deux dés, de combien de façons peut-on faire 7 ? Et 12 ?",
+        "Passe de 20 à 2 000 lancers : que devient l'écart entre les barres et les repères ?"
+      ],
+      "vida": "Les jeux de société, les sondages, les assurances, la météo."
+    },
+    "fractal": {
+      "nombre": "Fractales",
+      "resumen": "Un arbre construit en répétant une seule règle : chaque branche se divise en deux branches plus petites. Chaque morceau ressemble à l'arbre entier.",
+      "puntos": [
+        "Une fractale se répète elle-même à des échelles de plus en plus petites.",
+        "Chaque niveau double les branches : avec 9 niveaux il y en a déjà 511.",
+        "Si chaque nouvelle branche mesure la moitié ou plus, la longueur totale grandit sans fin en ajoutant des niveaux, même si l'arbre ne gagne presque pas en hauteur."
+      ],
+      "prueba": [
+        "Change l'angle et la longueur jusqu'à ce qu'il ressemble à un vrai arbre.",
+        "Avec 50 % de longueur, combien chaque nouveau niveau ajoute-t-il à la longueur totale ?"
+      ],
+      "vida": "Les arbres, les poumons, les fleuves vus d'avion, le chou romanesco, les éclairs, les côtes."
+    },
+    "eclipses": {
+      "nombre": "Éclipses",
+      "resumen": "Le Soleil, la Terre et la Lune alignés. Dans une éclipse solaire la Lune cache le Soleil ; dans une éclipse lunaire la Terre fait de l'ombre à la Lune.",
+      "puntos": [
+        "L'orbite de la Lune est inclinée d'environ 5° : elle passe presque toujours au-dessus ou en dessous de l'ombre.",
+        "Il n'y a éclipse que si la nouvelle Lune (solaire) ou la pleine Lune (lunaire) tombe près d'un nœud, là où l'orbite croise le plan de la Terre.",
+        "L'ombre de la Lune est petite et ne touche qu'une bande de la Terre ; celle de la Terre couvre toute la Lune et se voit depuis la moitié de la planète."
+      ],
+      "prueba": [
+        "Éloigne la Lune du nœud jusqu'à ce que l'éclipse solaire ne soit plus totale.",
+        "Pourquoi une éclipse lunaire dure-t-elle bien plus qu'une éclipse solaire ?"
+      ],
+      "vida": "L'éclipse totale du 11 août 1999 en France, la Lune rouge d'une éclipse lunaire. Ne regarde jamais le Soleil sans filtre spécial."
+    },
+    "cicloAgua": {
+      "nombre": "Le cycle de l'eau",
+      "resumen": "Le Soleil évapore l'eau de la mer, la vapeur monte, se refroidit et forme des nuages ; il pleut sur la montagne et la rivière la ramène à la mer.",
+      "puntos": [
+        "L'air chaud garde plus de vapeur : environ 7 % de plus par degré.",
+        "En montant l'air se refroidit ; quand il atteint le point de rosée, la vapeur se condense en gouttelettes : le nuage naît.",
+        "Avec plus d'humidité le point de rosée se rapproche de la température et les nuages naissent plus bas."
+      ],
+      "prueba": [
+        "Mets l'humidité à 100 % : à quelle altitude naissent les nuages ?",
+        "Avec la même humidité, compare l'eau dans l'air à 10 °C et à 35 °C."
+      ],
+      "vida": "La rosée sur l'herbe, le verre froid qui transpire, le brouillard du matin, les orages d'été."
     }
   },
   "opciones": {
@@ -273,7 +413,40 @@ export const TEXTOS: Partial<TextosLab> = {
     "formaTransformante": "Failles et séismes",
     "ejDivergente": "Dorsale médio-atlantique",
     "ejConvergente": "Les Andes · l'Himalaya",
-    "ejTransformante": "Faille de San Andreas"
+    "ejTransformante": "Faille de San Andreas",
+    "agua": "Eau",
+    "vidrio": "Verre",
+    "diamante": "Diamant",
+    "serie": "En série",
+    "paralelo": "En parallèle",
+    "acido": "Acide",
+    "neutro": "Neutre",
+    "basico": "Basique",
+    "phBateria": "Acide de batterie",
+    "phLimon": "Jus de citron",
+    "phVinagre": "Vinaigre",
+    "phCafe": "Café",
+    "phLeche": "Lait",
+    "phAgua": "Eau pure",
+    "phBicarbonato": "Bicarbonate dans l'eau",
+    "phJabon": "Eau savonneuse",
+    "phAmoniaco": "Ammoniaque ménagère",
+    "phCloro": "Eau de Javel",
+    "solido": "Solide (glace)",
+    "liquido": "Liquide",
+    "gas": "Gaz (vapeur)",
+    "troncoClaro": "Clairs",
+    "troncoHollin": "Couverts de suie",
+    "solar": "Solaire",
+    "lunar": "Lunaire",
+    "total": "Éclipse totale",
+    "parcial": "Éclipse partielle",
+    "ninguno": "Pas d'éclipse",
+    "franja": "Une bande étroite de la Terre",
+    "mitadNoche": "Toute la moitié de la Terre où il fait nuit",
+    "AA": "AA",
+    "Aa": "Aa",
+    "aa": "aa"
   },
   "elementos": [
     "Hydrogène",

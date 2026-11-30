@@ -114,7 +114,7 @@ export const DESCRIPCIONES: Record<string, string> = {
     'Tu editor de video por guion: escenas con clips, imágenes, títulos, filtros, narración con voz IA y música, vistas a la vez como guion y como línea de tiempo, con export a archivo de video.',
   archivos:
     'Tu nube: carpetas y archivos de cualquier tipo con vista previa de fotos, video, audio y PDF, en todos tus dispositivos. Con Pro guardas 10, 30 o 100 GB según tu nivel.',
-  laboratorio: 'Experimentos científicos en 3D: péndulo, tiro parabólico, el átomo, moléculas, gases, la célula, el ADN, depredador y presa, funciones, sólidos, trigonometría, el sistema solar, las estaciones, las fases de la Luna y las placas tectónicas, con controles y números en vivo.',
+  laboratorio: '26 experimentos científicos en 3D de física, química, biología, matemáticas y Tierra y espacio: del péndulo y los circuitos al pH, la herencia, los fractales y los eclipses, con controles y números en vivo.',
   museo: 'Una colección universal de arte, literatura y música de uso libre: salas curadas, un buscador en catálogos abiertos y tu propia colección.',
   taller: 'Máquinas en 3D para entender cómo funcionan: palanca, poleas, engranajes, pistón, bicicleta, moto y más, animadas y explicadas, y un constructor para armar las tuyas.',
 }

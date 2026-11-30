@@ -29,7 +29,7 @@ export const cuerpoEsencial: CuerpoTutorial = {
       titulo: T('tut.app-laboratorio--esencial.2.titulo', 'Física y química'),
       texto: T(
         'tut.app-laboratorio--esencial.2.texto',
-        'Péndulo, tiro parabólico y resorte; el átomo del hidrógeno al calcio, moléculas en 3D y un gas que choca dentro de una caja.',
+        'Péndulo, tiro parabólico, resorte, luz que se dobla y circuitos; el átomo, moléculas en 3D, un gas en una caja, el pH y los estados del agua.',
       ),
       alEntrar: aPestana('quimica'),
     },
@@ -38,7 +38,7 @@ export const cuerpoEsencial: CuerpoTutorial = {
       titulo: T('tut.app-laboratorio--esencial.3.titulo', 'Biología y matemáticas'),
       texto: T(
         'tut.app-laboratorio--esencial.3.texto',
-        'La célula animal y vegetal por dentro, la doble hélice del ADN, conejos y zorros que suben y bajan en ciclos; funciones en 3D, sólidos con su volumen y el círculo trigonométrico.',
+        'La célula por dentro, el ADN, conejos y zorros, la herencia de Mendel y la selección natural; funciones en 3D, sólidos, el círculo trigonométrico, probabilidad con dados y fractales.',
       ),
       alEntrar: aPestana('biologia'),
     },
@@ -47,7 +47,7 @@ export const cuerpoEsencial: CuerpoTutorial = {
       titulo: T('tut.app-laboratorio--esencial.5.titulo', 'Tierra y espacio'),
       texto: T(
         'tut.app-laboratorio--esencial.5.texto',
-        'El sistema solar con los tiempos reales de cada planeta, por qué hay estaciones, las fases de la Luna y las placas tectónicas que forman montañas y sismos.',
+        'El sistema solar con los tiempos reales de cada planeta, las estaciones, las fases de la Luna, las placas tectónicas, los eclipses y el ciclo del agua.',
       ),
       alEntrar: aPestana('tierra'),
     },

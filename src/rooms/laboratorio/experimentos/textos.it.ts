@@ -225,6 +225,146 @@ export const TEXTOS: Partial<TextosLab> = {
         "Confronta la velocità delle placche con quella delle tue unghie."
       ],
       "vida": "I terremoti in Messico e Giappone, l'Himalaya, i vulcani dell'Anello di fuoco, l'Islanda divisa in due."
+    },
+    "refraccion": {
+      "nombre": "La luce che si piega",
+      "resumen": "Un raggio di luce passa dall'aria a un materiale trasparente e cambia direzione. Scegli acqua, vetro o diamante e l'angolo con cui entra.",
+      "puntos": [
+        "La luce va più piano nell'acqua o nel vetro; frenando di sbieco, il raggio si piega verso la perpendicolare (la normale).",
+        "Legge di Snell: n₁·sen(ingresso) = n₂·sen(dentro). Più n è grande, più si piega.",
+        "All'uscita succede il contrario; oltre l'angolo limite la luce non esce più e rimbalza tutta: riflessione totale."
+      ],
+      "prueba": [
+        "Entra a 0°: il raggio si piega?",
+        "Confronta l'angolo limite dell'acqua e del diamante: perché il diamante brilla tanto?"
+      ],
+      "vida": "Il cucchiaino che sembra spezzato nel bicchiere, gli occhiali, la fibra ottica di internet, l'arcobaleno."
+    },
+    "circuito": {
+      "nombre": "Circuito elettrico",
+      "resumen": "Una pila e due lampadine uguali, collegate una dopo l'altra (in serie) o ognuna per conto suo (in parallelo). Guarda la corrente e quanto si illuminano.",
+      "puntos": [
+        "La pila spinge gli elettroni; la resistenza di ogni lampadina li frena. Legge di Ohm: corrente = tensione ÷ resistenza.",
+        "In serie la corrente passa per entrambe: le resistenze si sommano e le lampadine fanno meno luce.",
+        "In parallelo ogni lampadina riceve tutta la tensione: fanno più luce, ma la pila dà il doppio della corrente e si scarica prima."
+      ],
+      "prueba": [
+        "Passa da serie a parallelo: quante volte più potenza ha ogni lampadina?",
+        "Raddoppia la tensione: cosa succede a corrente e potenza?"
+      ],
+      "vida": "Le case sono cablate in parallelo (spegnere una luce non spegne le altre); le vecchie luci di Natale erano in serie."
+    },
+    "ph": {
+      "nombre": "Acidi e basi (pH)",
+      "resumen": "Il pH dice quanto è acido o basico un liquido, da 0 a 14. L'indicatore universale cambia colore e ogni scalino vale dieci volte il successivo.",
+      "puntos": [
+        "Gli acidi liberano ioni H₃O⁺ nell'acqua; le basi, ioni OH⁻ che glieli tolgono.",
+        "Il 7 è neutro (acqua pura). Sotto è acido; sopra, basico.",
+        "La scala è logaritmica: pH 3 ha dieci volte più H₃O⁺ di pH 4 e cento volte più di pH 5."
+      ],
+      "prueba": [
+        "Quante volte il limone (pH 2) è più acido del caffè (pH 5)?",
+        "Scopri di che colore diventa l'indicatore con il sapone."
+      ],
+      "vida": "I succhi gastrici, il succo di limone, il bicarbonato per l'acidità, la candeggina, il pH della piscina."
+    },
+    "estados": {
+      "nombre": "Stati dell'acqua",
+      "resumen": "Scalda o raffredda l'acqua e guarda cosa fanno le sue molecole: nel ghiaccio vibrano sul posto, nel liquido scivolano e nel vapore volano via.",
+      "puntos": [
+        "Più temperatura vuol dire più movimento: le molecole si agitano di più e si allontanano.",
+        "Al livello del mare il ghiaccio fonde a 0 °C e l'acqua bolle a 100 °C.",
+        "Mentre cambia stato la temperatura non sale: il calore serve a liberare le molecole."
+      ],
+      "prueba": [
+        "Trova la temperatura esatta in cui il ghiaccio diventa liquido.",
+        "Confronta la velocità delle molecole a −50 °C e a 150 °C."
+      ],
+      "vida": "I cubetti di ghiaccio nella bibita, la pentola a pressione, il vapore della doccia; in alta montagna l'acqua bolle sotto i 100 °C perché c'è meno pressione."
+    },
+    "mendel": {
+      "nombre": "Ereditarietà (Mendel)",
+      "resumen": "Incrocia due piante di pisello e guarda di che colore saranno i fiori dei figli, con il quadrato di Punnett.",
+      "puntos": [
+        "Ogni pianta ha due copie del gene del colore e ne passa una a caso a ogni figlio.",
+        "La copia viola (A) è dominante: ne basta una perché il fiore sia viola. Solo «aa» dà fiori bianchi.",
+        "Per questo due piante viola Aa possono avere figli bianchi: uno su quattro, in media."
+      ],
+      "prueba": [
+        "Incrocia Aa × Aa: che proporzione di fiori viola e bianchi esce?",
+        "Trova un incrocio in cui nessun figlio possa essere bianco."
+      ],
+      "vida": "Il colore degli occhi, i gruppi sanguigni, le malattie ereditarie, la selezione di piante e animali."
+    },
+    "seleccion": {
+      "nombre": "Selezione naturale",
+      "resumen": "Falene chiare e scure vivono su tronchi di un colore. Gli uccelli cacciano di più quelle che si notano; generazione dopo generazione cambia il colore che domina.",
+      "puntos": [
+        "Le falene che si confondono con il tronco sopravvivono di più e hanno più figli del loro colore.",
+        "Nessuno decide il cambiamento: basta un piccolo vantaggio ripetuto per molte generazioni.",
+        "Se l'ambiente cambia (la fuliggine annerisce i tronchi o l'aria torna pulita), cambia anche il colore vincente."
+      ],
+      "prueba": [
+        "Con i tronchi anneriti, quante generazioni servono alle scure per superare il 90 %?",
+        "Abbassa la caccia al 5 %: cambia il risultato finale o solo la velocità?"
+      ],
+      "vida": "La falena delle betulle in Inghilterra durante la rivoluzione industriale, i batteri resistenti agli antibiotici, gli insetti resistenti ai pesticidi."
+    },
+    "probabilidad": {
+      "nombre": "Probabilità con i dadi",
+      "resumen": "Lancia i dadi centinaia di volte e confronta quante volte esce ogni somma con quello che dice la teoria.",
+      "puntos": [
+        "Con un dado ogni faccia esce una volta su sei; con due, il 7 è la somma più frequente perché si ottiene in più modi.",
+        "Con pochi lanci i risultati ballano; con tanti si avvicinano sempre di più alla teoria (legge dei grandi numeri).",
+        "Con più dadi le barre prendono la forma di una campana."
+      ],
+      "prueba": [
+        "Con due dadi, in quanti modi si può fare 7? E 12?",
+        "Passa da 20 a 2.000 lanci: cosa succede alla differenza tra barre e segni?"
+      ],
+      "vida": "I giochi da tavolo, i sondaggi, le assicurazioni, le previsioni del tempo."
+    },
+    "fractal": {
+      "nombre": "Frattali",
+      "resumen": "Un albero costruito ripetendo una sola regola: ogni ramo si divide in due rami più piccoli. Ogni pezzo assomiglia all'albero intero.",
+      "puntos": [
+        "Un frattale ripete se stesso a scale sempre più piccole.",
+        "Ogni livello raddoppia i rami: con 9 livelli ce ne sono già 511.",
+        "Se ogni nuovo ramo misura la metà o più, la lunghezza totale cresce senza fine aggiungendo livelli, anche se l'albero quasi non si alza."
+      ],
+      "prueba": [
+        "Cambia angolo e lunghezza finché non sembra un albero vero.",
+        "Con il 50 % di lunghezza, quanto aggiunge ogni nuovo livello alla lunghezza totale?"
+      ],
+      "vida": "Gli alberi, i polmoni, i fiumi visti dall'alto, il broccolo romanesco, i fulmini, le coste."
+    },
+    "eclipses": {
+      "nombre": "Eclissi",
+      "resumen": "Il Sole, la Terra e la Luna in fila. Nell'eclissi solare la Luna copre il Sole; in quella lunare la Terra fa ombra alla Luna.",
+      "puntos": [
+        "L'orbita della Luna è inclinata di circa 5°: quasi sempre passa sopra o sotto l'ombra.",
+        "C'è eclissi solo quando la luna nuova (solare) o la luna piena (lunare) cade vicino a un nodo, dove l'orbita incrocia il piano della Terra.",
+        "L'ombra della Luna è piccola e tocca solo una striscia della Terra; quella della Terra copre tutta la Luna e si vede da mezzo pianeta."
+      ],
+      "prueba": [
+        "Allontana la Luna dal nodo finché l'eclissi solare non è più totale.",
+        "Perché un'eclissi lunare dura molto più di una solare?"
+      ],
+      "vida": "L'eclissi totale dell'8 aprile 2024 in Nord America, la Luna rossa di un'eclissi lunare. Non guardare mai il Sole senza un filtro speciale."
+    },
+    "cicloAgua": {
+      "nombre": "Ciclo dell'acqua",
+      "resumen": "Il Sole fa evaporare l'acqua del mare, il vapore sale, si raffredda e forma le nuvole; piove sulla montagna e il fiume la riporta al mare.",
+      "puntos": [
+        "L'aria calda trattiene più vapore: circa il 7 % in più per ogni grado.",
+        "Salendo l'aria si raffredda; quando arriva al punto di rugiada il vapore si condensa in goccioline: nasce la nuvola.",
+        "Con più umidità il punto di rugiada si avvicina alla temperatura e le nuvole nascono più in basso."
+      ],
+      "prueba": [
+        "Metti l'umidità al 100 %: a che quota nascono le nuvole?",
+        "Con la stessa umidità, confronta l'acqua nell'aria a 10 °C e a 35 °C."
+      ],
+      "vida": "La rugiada sull'erba, il bicchiere freddo che si appanna, la nebbia del mattino, i temporali estivi."
     }
   },
   "opciones": {
@@ -273,7 +413,40 @@ export const TEXTOS: Partial<TextosLab> = {
     "formaTransformante": "Faglie e terremoti",
     "ejDivergente": "Dorsale medio-atlantica",
     "ejConvergente": "Le Ande · l'Himalaya",
-    "ejTransformante": "Faglia di Sant'Andrea"
+    "ejTransformante": "Faglia di Sant'Andrea",
+    "agua": "Acqua",
+    "vidrio": "Vetro",
+    "diamante": "Diamante",
+    "serie": "In serie",
+    "paralelo": "In parallelo",
+    "acido": "Acido",
+    "neutro": "Neutro",
+    "basico": "Basico",
+    "phBateria": "Acido della batteria",
+    "phLimon": "Succo di limone",
+    "phVinagre": "Aceto",
+    "phCafe": "Caffè",
+    "phLeche": "Latte",
+    "phAgua": "Acqua pura",
+    "phBicarbonato": "Bicarbonato in acqua",
+    "phJabon": "Acqua e sapone",
+    "phAmoniaco": "Ammoniaca per pulire",
+    "phCloro": "Candeggina",
+    "solido": "Solido (ghiaccio)",
+    "liquido": "Liquido",
+    "gas": "Gas (vapore)",
+    "troncoClaro": "Chiari",
+    "troncoHollin": "Anneriti dalla fuliggine",
+    "solar": "Solare",
+    "lunar": "Lunare",
+    "total": "Eclissi totale",
+    "parcial": "Eclissi parziale",
+    "ninguno": "Nessuna eclissi",
+    "franja": "Una striscia stretta della Terra",
+    "mitadNoche": "Tutta la metà della Terra dove è notte",
+    "AA": "AA",
+    "Aa": "Aa",
+    "aa": "aa"
   },
   "elementos": [
     "Idrogeno",

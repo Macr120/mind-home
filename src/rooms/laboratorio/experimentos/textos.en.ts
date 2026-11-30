@@ -225,6 +225,146 @@ export const TEXTOS: Partial<TextosLab> = {
         "Compare the speed of the plates with that of your nails."
       ],
       "vida": "Earthquakes in Mexico and Japan, the Himalayas, the volcanoes of the Ring of Fire, Iceland split in two."
+    },
+    "refraccion": {
+      "nombre": "Bending light",
+      "resumen": "A ray of light goes from air into a transparent material and changes direction. Choose water, glass or diamond and the angle it enters at.",
+      "puntos": [
+        "Light travels more slowly in water or glass; slowing down at an angle bends the ray towards the perpendicular line (the normal).",
+        "Snell's law: n₁·sin(entry) = n₂·sin(inside). The bigger n is, the more it bends.",
+        "On the way out it happens in reverse; past the critical angle the light no longer leaves and bounces back entirely: total internal reflection."
+      ],
+      "prueba": [
+        "Enter at 0°: does the ray bend?",
+        "Compare the critical angle of water and diamond: why does a diamond sparkle so much?"
+      ],
+      "vida": "The spoon that looks broken in a glass, glasses and lenses, the optical fibre of the internet, rainbows."
+    },
+    "circuito": {
+      "nombre": "Electric circuit",
+      "resumen": "A battery and two identical bulbs, connected one after the other (in series) or each on its own path (in parallel). Watch the current and how bright they glow.",
+      "puntos": [
+        "The battery pushes the electrons; the resistance of each bulb holds them back. Ohm's law: current = voltage ÷ resistance.",
+        "In series the current goes through both bulbs: the resistances add up and the bulbs glow dimmer.",
+        "In parallel each bulb gets the full voltage: they glow brighter, but the battery delivers twice the current and runs down sooner."
+      ],
+      "prueba": [
+        "Switch from series to parallel: how many times more power does each bulb get?",
+        "Double the voltage: what happens to the current and the power?"
+      ],
+      "vida": "Homes are wired in parallel (switching off one light doesn't switch off the others); old Christmas lights were in series."
+    },
+    "ph": {
+      "nombre": "Acids and bases (pH)",
+      "resumen": "pH tells you how acidic or basic a liquid is, from 0 to 14. Universal indicator changes colour, and each step is ten times stronger than the next.",
+      "puntos": [
+        "Acids release H₃O⁺ ions into water; bases release OH⁻ ions that take them away.",
+        "7 is neutral (pure water). Below is acidic; above, basic.",
+        "The scale is logarithmic: pH 3 has ten times more H₃O⁺ than pH 4 and a hundred times more than pH 5."
+      ],
+      "prueba": [
+        "How many times more acidic is lemon (pH 2) than coffee (pH 5)?",
+        "Find what colour the indicator turns with soap."
+      ],
+      "vida": "Stomach acid, lemon juice, baking soda for heartburn, bleach for cleaning, the pH of a swimming pool."
+    },
+    "estados": {
+      "nombre": "States of water",
+      "resumen": "Heat or cool water and watch what its molecules do: in ice they vibrate in place, in liquid they slide past each other and in steam they fly off.",
+      "puntos": [
+        "Higher temperature means more motion: the molecules jiggle more and spread apart.",
+        "At sea level ice melts at 0 °C and water boils at 100 °C.",
+        "While it changes state the temperature doesn't rise: the heat is used to set the molecules free."
+      ],
+      "prueba": [
+        "Find the exact temperature at which ice turns liquid.",
+        "Compare how fast the molecules move at −50 °C and at 150 °C."
+      ],
+      "vida": "Ice cubes in a drink, the pressure cooker, steam in the shower; high up in the mountains water boils below 100 °C because there's less pressure."
+    },
+    "mendel": {
+      "nombre": "Heredity (Mendel)",
+      "resumen": "Cross two pea plants and see what colour their offspring's flowers will be, with a Punnett square.",
+      "puntos": [
+        "Each plant has two copies of the colour gene and passes one at random to each offspring.",
+        "The purple copy (A) is dominant: one is enough for the flower to be purple. Only “aa” gives white flowers.",
+        "That's why two purple Aa plants can have white offspring: one in four, on average."
+      ],
+      "prueba": [
+        "Cross Aa × Aa: what proportion of purple and white flowers do you get?",
+        "Find a cross in which no offspring can be white."
+      ],
+      "vida": "Eye colour, blood groups, inherited diseases, breeding plants and animals."
+    },
+    "seleccion": {
+      "nombre": "Natural selection",
+      "resumen": "Light and dark moths live on trunks of one colour. Birds catch more of the ones that stand out; generation after generation, the colour that dominates changes.",
+      "puntos": [
+        "Moths that blend in with the trunk survive more and have more young with their colour.",
+        "Nobody decides the change: a small advantage repeated over many generations is enough.",
+        "If the environment changes (soot darkens the trunks or the air gets cleaner), the winning colour changes too."
+      ],
+      "prueba": [
+        "With sooty trunks, how many generations do dark moths take to pass 90 %?",
+        "Lower the catching to 5 %: does the end result change or only how fast it gets there?"
+      ],
+      "vida": "The peppered moth in England during the Industrial Revolution, bacteria that resist antibiotics, insects resistant to pesticides."
+    },
+    "probabilidad": {
+      "nombre": "Probability with dice",
+      "resumen": "Roll dice hundreds of times and compare how often each total comes up with what theory says.",
+      "puntos": [
+        "With one die each face comes up one time in six; with two, 7 is the most common total because it can be made in more ways.",
+        "With few rolls the results jump around; with many they get closer and closer to theory (the law of large numbers).",
+        "With more dice the bars take the shape of a bell."
+      ],
+      "prueba": [
+        "With two dice, how many ways are there to roll 7? And 12?",
+        "Go from 20 to 2,000 rolls: what happens to the gap between the bars and the marks?"
+      ],
+      "vida": "Board games, opinion polls, insurance, the weather forecast."
+    },
+    "fractal": {
+      "nombre": "Fractals",
+      "resumen": "A tree built by repeating a single rule: each branch splits into two smaller branches. Every piece looks like the whole tree.",
+      "puntos": [
+        "A fractal repeats itself at smaller and smaller scales.",
+        "Each level doubles the branches: with 9 levels there are already 511.",
+        "If each new branch is half as long or more, the total length keeps growing as you add levels, even though the tree barely gets taller."
+      ],
+      "prueba": [
+        "Change the angle and length until it looks like a real tree.",
+        "At 50 % length, how much does each new level add to the total length?"
+      ],
+      "vida": "Trees, lungs, rivers seen from above, romanesco broccoli, lightning, coastlines."
+    },
+    "eclipses": {
+      "nombre": "Eclipses",
+      "resumen": "The Sun, the Earth and the Moon in a line. In a solar eclipse the Moon covers the Sun; in a lunar eclipse the Earth casts its shadow on the Moon.",
+      "puntos": [
+        "The Moon's orbit is tilted about 5°: it almost always passes above or below the shadow.",
+        "There's only an eclipse when the new Moon (solar) or the full Moon (lunar) falls near a node, where the orbit crosses the Earth's plane.",
+        "The Moon's shadow is small and only touches a strip of the Earth; the Earth's shadow covers the whole Moon and can be seen from half the planet."
+      ],
+      "prueba": [
+        "Move the Moon away from the node until the solar eclipse is no longer total.",
+        "Why does a lunar eclipse last much longer than a solar one?"
+      ],
+      "vida": "The total eclipse of 8 April 2024 across North America, the red Moon of a lunar eclipse. Never look at the Sun without a special filter."
+    },
+    "cicloAgua": {
+      "nombre": "Water cycle",
+      "resumen": "The Sun evaporates water from the sea, the vapour rises, cools and forms clouds; it rains on the mountain and the river carries it back to the sea.",
+      "puntos": [
+        "Warm air holds more vapour: about 7 % more for every degree.",
+        "As air rises it cools; when it reaches the dew point the vapour condenses into droplets: a cloud is born.",
+        "With more humidity the dew point gets closer to the temperature and clouds form lower down."
+      ],
+      "prueba": [
+        "Set the humidity to 100 %: at what height do the clouds form?",
+        "With the same humidity, compare the water in the air at 10 °C and at 35 °C."
+      ],
+      "vida": "Dew on the grass, a cold glass that sweats, morning fog, afternoon storms in the rainy season."
     }
   },
   "opciones": {
@@ -273,7 +413,40 @@ export const TEXTOS: Partial<TextosLab> = {
     "formaTransformante": "Faults and earthquakes",
     "ejDivergente": "Mid-Atlantic Ridge",
     "ejConvergente": "The Andes · the Himalayas",
-    "ejTransformante": "San Andreas Fault"
+    "ejTransformante": "San Andreas Fault",
+    "agua": "Water",
+    "vidrio": "Glass",
+    "diamante": "Diamond",
+    "serie": "In series",
+    "paralelo": "In parallel",
+    "acido": "Acidic",
+    "neutro": "Neutral",
+    "basico": "Basic",
+    "phBateria": "Battery acid",
+    "phLimon": "Lemon juice",
+    "phVinagre": "Vinegar",
+    "phCafe": "Coffee",
+    "phLeche": "Milk",
+    "phAgua": "Pure water",
+    "phBicarbonato": "Baking soda in water",
+    "phJabon": "Soapy water",
+    "phAmoniaco": "Household ammonia",
+    "phCloro": "Bleach",
+    "solido": "Solid (ice)",
+    "liquido": "Liquid",
+    "gas": "Gas (steam)",
+    "troncoClaro": "Light",
+    "troncoHollin": "Sooty",
+    "solar": "Solar",
+    "lunar": "Lunar",
+    "total": "Total eclipse",
+    "parcial": "Partial eclipse",
+    "ninguno": "No eclipse",
+    "franja": "A narrow strip of the Earth",
+    "mitadNoche": "The whole half of the Earth where it's night",
+    "AA": "AA",
+    "Aa": "Aa",
+    "aa": "aa"
   },
   "elementos": [
     "Hydrogen",

@@ -225,6 +225,146 @@ export const TEXTOS: Partial<TextosLab> = {
         "Vergelijk de snelheid van de platen met die van je nagels."
       ],
       "vida": "Aardbevingen in Mexico en Japan, de Himalaya, de vulkanen van de Ring van Vuur, het in tweeën gedeelde IJsland."
+    },
+    "refraccion": {
+      "nombre": "Licht dat breekt",
+      "resumen": "Een lichtstraal gaat van lucht naar een doorzichtig materiaal en verandert van richting. Kies water, glas of diamant en de hoek waaronder hij binnenkomt.",
+      "puntos": [
+        "Licht gaat langzamer in water of glas; door schuin af te remmen buigt de straal naar de loodlijn (de normaal).",
+        "Wet van Snellius: n₁·sin(inval) = n₂·sin(binnen). Hoe groter n, hoe meer hij buigt.",
+        "Bij het uittreden gebeurt het omgekeerde; voorbij de grenshoek komt het licht er niet meer uit en kaatst het helemaal terug: totale reflectie."
+      ],
+      "prueba": [
+        "Laat hem binnenkomen onder 0°: buigt de straal?",
+        "Vergelijk de grenshoek van water en van diamant: waarom fonkelt een diamant zo?"
+      ],
+      "vida": "De lepel die geknakt lijkt in het glas, brillen, de glasvezel van het internet, de regenboog."
+    },
+    "circuito": {
+      "nombre": "Stroomkring",
+      "resumen": "Een batterij en twee gelijke lampjes, achter elkaar (in serie) of elk via een eigen weg (parallel) geschakeld. Bekijk de stroom en hoe fel ze branden.",
+      "puntos": [
+        "De batterij duwt de elektronen; de weerstand van elk lampje remt ze af. Wet van Ohm: stroom = spanning ÷ weerstand.",
+        "In serie gaat de stroom door beide lampjes: de weerstanden tellen op en de lampjes branden zwakker.",
+        "Parallel krijgt elk lampje de volle spanning: ze branden feller, maar de batterij levert twee keer zoveel stroom en is sneller leeg."
+      ],
+      "prueba": [
+        "Schakel van serie naar parallel: hoeveel keer meer vermogen krijgt elk lampje?",
+        "Verdubbel de spanning: wat gebeurt er met de stroom en het vermogen?"
+      ],
+      "vida": "Huizen zijn parallel bedraad (één lamp uitdoen doet de andere niet uit); oude kerstverlichting zat in serie."
+    },
+    "ph": {
+      "nombre": "Zuren en basen (pH)",
+      "resumen": "De pH zegt hoe zuur of basisch een vloeistof is, van 0 tot 14. Universeel indicatorpapier verandert van kleur en elke stap is tien keer zo sterk als de volgende.",
+      "puntos": [
+        "Zuren geven H₃O⁺-ionen af aan het water; basen OH⁻-ionen die ze wegnemen.",
+        "7 is neutraal (zuiver water). Daaronder zuur, daarboven basisch.",
+        "De schaal is logaritmisch: pH 3 heeft tien keer meer H₃O⁺ dan pH 4 en honderd keer meer dan pH 5."
+      ],
+      "prueba": [
+        "Hoeveel keer zuurder is citroen (pH 2) dan koffie (pH 5)?",
+        "Zoek uit welke kleur de indicator krijgt met zeep."
+      ],
+      "vida": "Maagzuur, citroensap, zuiveringszout tegen maagzuur, bleekwater, de pH van het zwembad."
+    },
+    "estados": {
+      "nombre": "Toestanden van water",
+      "resumen": "Verwarm of koel water en kijk wat de moleculen doen: in ijs trillen ze op hun plek, in vloeistof glijden ze langs elkaar en in stoom vliegen ze weg.",
+      "puntos": [
+        "Hogere temperatuur betekent meer beweging: de moleculen wiebelen harder en gaan uit elkaar.",
+        "Op zeeniveau smelt ijs bij 0 °C en kookt water bij 100 °C.",
+        "Tijdens de faseovergang stijgt de temperatuur niet: de warmte gaat op aan het losmaken van de moleculen."
+      ],
+      "prueba": [
+        "Zoek de precieze temperatuur waarbij ijs vloeibaar wordt.",
+        "Vergelijk de snelheid van de moleculen bij −50 °C en bij 150 °C."
+      ],
+      "vida": "IJsblokjes in je drankje, de snelkookpan, stoom onder de douche; hoog in de bergen kookt water onder 100 °C omdat de druk lager is."
+    },
+    "mendel": {
+      "nombre": "Erfelijkheid (Mendel)",
+      "resumen": "Kruis twee erwtenplanten en kijk met het kruisingsschema van Punnett welke kleur de bloemen van hun nakomelingen krijgen.",
+      "puntos": [
+        "Elke plant heeft twee kopieën van het kleurgen en geeft er willekeurig één door aan elke nakomeling.",
+        "De paarse kopie (A) is dominant: één is genoeg voor een paarse bloem. Alleen „aa” geeft witte bloemen.",
+        "Daarom kunnen twee paarse Aa-planten witte nakomelingen krijgen: gemiddeld één op de vier."
+      ],
+      "prueba": [
+        "Kruis Aa × Aa: welke verhouding paarse en witte bloemen komt eruit?",
+        "Zoek een kruising waarbij geen enkele nakomeling wit kan zijn."
+      ],
+      "vida": "Oogkleur, bloedgroepen, erfelijke ziekten, het fokken van planten en dieren."
+    },
+    "seleccion": {
+      "nombre": "Natuurlijke selectie",
+      "resumen": "Lichte en donkere motten leven op stammen van één kleur. Vogels vangen vooral de opvallende; generatie na generatie verandert welke kleur de overhand heeft.",
+      "puntos": [
+        "Motten die opgaan in de stam overleven vaker en krijgen meer jongen met hun kleur.",
+        "Niemand beslist de verandering: een klein voordeel, vele generaties herhaald, is genoeg.",
+        "Als de omgeving verandert (roet maakt de stammen zwart of de lucht wordt schoner), verandert ook de winnende kleur."
+      ],
+      "prueba": [
+        "Hoeveel generaties hebben de donkere motten bij beroete stammen nodig om boven 90 % te komen?",
+        "Zet de jacht op 5 %: verandert de uitkomst of alleen het tempo?"
+      ],
+      "vida": "De berkenspanner in Engeland tijdens de industriële revolutie, bacteriën die resistent zijn tegen antibiotica, insecten die bestand zijn tegen bestrijdingsmiddelen."
+    },
+    "probabilidad": {
+      "nombre": "Kansrekening met dobbelstenen",
+      "resumen": "Gooi honderden keren met dobbelstenen en vergelijk hoe vaak elke som valt met wat de theorie zegt.",
+      "puntos": [
+        "Met één dobbelsteen valt elke kant één op de zes keer; met twee is 7 de vaakste som omdat die op meer manieren te gooien is.",
+        "Met weinig worpen schommelen de uitkomsten; met veel komen ze steeds dichter bij de theorie (wet van de grote aantallen).",
+        "Met meer dobbelstenen krijgen de staven de vorm van een klok."
+      ],
+      "prueba": [
+        "Op hoeveel manieren kun je met twee dobbelstenen 7 gooien? En 12?",
+        "Ga van 20 naar 2.000 worpen: wat gebeurt er met het verschil tussen de staven en de streepjes?"
+      ],
+      "vida": "Bordspellen, peilingen, verzekeringen, het weerbericht."
+    },
+    "fractal": {
+      "nombre": "Fractals",
+      "resumen": "Een boom die ontstaat door één regel te herhalen: elke tak splitst in twee kleinere takken. Elk stukje lijkt op de hele boom.",
+      "puntos": [
+        "Een fractal herhaalt zichzelf op steeds kleinere schaal.",
+        "Elk niveau verdubbelt de takken: bij 9 niveaus zijn het er al 511.",
+        "Is elke nieuwe tak half zo lang of langer, dan groeit de totale lengte eindeloos door met elk niveau, ook al wordt de boom nauwelijks hoger."
+      ],
+      "prueba": [
+        "Verander de hoek en de lengte tot het op een echte boom lijkt.",
+        "Bij 50 % lengte: hoeveel voegt elk nieuw niveau toe aan de totale lengte?"
+      ],
+      "vida": "Bomen, longen, rivieren van bovenaf, romanesco, bliksem, kustlijnen."
+    },
+    "eclipses": {
+      "nombre": "Verduisteringen",
+      "resumen": "De Zon, de Aarde en de Maan op een rij. Bij een zonsverduistering bedekt de Maan de Zon; bij een maansverduistering werpt de Aarde haar schaduw op de Maan.",
+      "puntos": [
+        "De baan van de Maan helt ongeveer 5°: meestal gaat ze boven of onder de schaduw langs.",
+        "Er is alleen een verduistering als nieuwe maan (zon) of volle maan (maan) dicht bij een knoop valt, waar de baan het vlak van de Aarde kruist.",
+        "De schaduw van de Maan is klein en raakt maar een strook van de Aarde; die van de Aarde bedekt de hele Maan en is vanaf de halve planeet te zien."
+      ],
+      "prueba": [
+        "Schuif de Maan van de knoop af tot de zonsverduistering niet meer totaal is.",
+        "Waarom duurt een maansverduistering veel langer dan een zonsverduistering?"
+      ],
+      "vida": "De totale zonsverduistering van 8 april 2024 in Noord-Amerika, de rode Maan bij een maansverduistering. Kijk nooit zonder speciaal filter naar de Zon."
+    },
+    "cicloAgua": {
+      "nombre": "Waterkringloop",
+      "resumen": "De Zon laat zeewater verdampen, de damp stijgt op, koelt af en vormt wolken; het regent op de berg en de rivier brengt het water terug naar zee.",
+      "puntos": [
+        "Warme lucht kan meer damp bevatten: ongeveer 7 % meer per graad.",
+        "Opstijgende lucht koelt af; bij het dauwpunt condenseert de damp tot druppeltjes: er ontstaat een wolk.",
+        "Bij meer vocht ligt het dauwpunt dichter bij de temperatuur en ontstaan de wolken lager."
+      ],
+      "prueba": [
+        "Zet de luchtvochtigheid op 100 %: op welke hoogte ontstaan de wolken?",
+        "Vergelijk bij dezelfde vochtigheid het water in de lucht bij 10 °C en bij 35 °C."
+      ],
+      "vida": "Dauw op het gras, een koud glas dat beslaat, ochtendmist, zomerse onweersbuien."
     }
   },
   "opciones": {
@@ -273,7 +413,40 @@ export const TEXTOS: Partial<TextosLab> = {
     "formaTransformante": "Breuken en aardbevingen",
     "ejDivergente": "Mid-Atlantische Rug",
     "ejConvergente": "De Andes · de Himalaya",
-    "ejTransformante": "San Andreasbreuk"
+    "ejTransformante": "San Andreasbreuk",
+    "agua": "Water",
+    "vidrio": "Glas",
+    "diamante": "Diamant",
+    "serie": "In serie",
+    "paralelo": "Parallel",
+    "acido": "Zuur",
+    "neutro": "Neutraal",
+    "basico": "Basisch",
+    "phBateria": "Accuzuur",
+    "phLimon": "Citroensap",
+    "phVinagre": "Azijn",
+    "phCafe": "Koffie",
+    "phLeche": "Melk",
+    "phAgua": "Zuiver water",
+    "phBicarbonato": "Zuiveringszout in water",
+    "phJabon": "Zeepsop",
+    "phAmoniaco": "Ammonia",
+    "phCloro": "Bleekwater",
+    "solido": "Vast (ijs)",
+    "liquido": "Vloeibaar",
+    "gas": "Gas (stoom)",
+    "troncoClaro": "Licht",
+    "troncoHollin": "Beroet",
+    "solar": "Zon",
+    "lunar": "Maan",
+    "total": "Totale verduistering",
+    "parcial": "Gedeeltelijke verduistering",
+    "ninguno": "Geen verduistering",
+    "franja": "Een smalle strook van de Aarde",
+    "mitadNoche": "De hele helft van de Aarde waar het nacht is",
+    "AA": "AA",
+    "Aa": "Aa",
+    "aa": "aa"
   },
   "elementos": [
     "Waterstof",

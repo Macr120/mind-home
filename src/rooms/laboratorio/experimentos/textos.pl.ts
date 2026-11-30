@@ -225,6 +225,146 @@ export const TEXTOS: Partial<TextosLab> = {
         "Porównaj prędkość płyt z prędkością rośnięcia twoich paznokci."
       ],
       "vida": "Trzęsienia ziemi w Meksyku i Japonii, Himalaje, wulkany Pacyficznego Pierścienia Ognia, Islandia podzielona na pół."
+    },
+    "refraccion": {
+      "nombre": "Załamanie światła",
+      "resumen": "Promień światła przechodzi z powietrza do przezroczystego materiału i zmienia kierunek. Wybierz wodę, szkło albo diament i kąt, pod jakim wpada.",
+      "puntos": [
+        "Światło zwalnia w wodzie i szkle; hamując ukosem, promień skręca w stronę prostopadłej (normalnej).",
+        "Prawo Snelliusa: n₁·sin(padania) = n₂·sin(wewnątrz). Im większe n, tym mocniej się załamuje.",
+        "Przy wyjściu jest odwrotnie; za kątem granicznym światło już nie wychodzi i odbija się w całości: całkowite wewnętrzne odbicie."
+      ],
+      "prueba": [
+        "Wpuść promień pod kątem 0°: czy się załamie?",
+        "Porównaj kąt graniczny wody i diamentu: dlaczego diament tak błyszczy?"
+      ],
+      "vida": "Łyżeczka, która w szklance wygląda na złamaną, okulary, światłowody internetu, tęcza."
+    },
+    "circuito": {
+      "nombre": "Obwód elektryczny",
+      "resumen": "Bateria i dwie jednakowe żarówki połączone jedna za drugą (szeregowo) albo każda osobno (równolegle). Patrz na prąd i na to, jak mocno świecą.",
+      "puntos": [
+        "Bateria popycha elektrony; opór każdej żarówki je hamuje. Prawo Ohma: prąd = napięcie ÷ opór.",
+        "Szeregowo prąd płynie przez obie żarówki: opory się sumują i żarówki świecą słabiej.",
+        "Równolegle każda żarówka dostaje pełne napięcie: świecą jaśniej, ale bateria daje dwa razy większy prąd i szybciej się wyczerpuje."
+      ],
+      "prueba": [
+        "Zmień połączenie z szeregowego na równoległe: ile razy większą moc ma każda żarówka?",
+        "Podwój napięcie: co dzieje się z prądem i mocą?"
+      ],
+      "vida": "Instalacja w domach jest równoległa (zgaszenie jednej lampy nie gasi innych); stare lampki choinkowe były łączone szeregowo."
+    },
+    "ph": {
+      "nombre": "Kwasy i zasady (pH)",
+      "resumen": "pH mówi, jak kwaśna lub zasadowa jest ciecz, od 0 do 14. Wskaźnik uniwersalny zmienia kolor, a każdy stopień jest dziesięć razy silniejszy od następnego.",
+      "puntos": [
+        "Kwasy oddają do wody jony H₃O⁺; zasady jony OH⁻, które je zabierają.",
+        "7 to odczyn obojętny (czysta woda). Poniżej kwaśny, powyżej zasadowy.",
+        "Skala jest logarytmiczna: pH 3 ma dziesięć razy więcej H₃O⁺ niż pH 4 i sto razy więcej niż pH 5."
+      ],
+      "prueba": [
+        "Ile razy cytryna (pH 2) jest kwaśniejsza od kawy (pH 5)?",
+        "Sprawdź, jaki kolor przybiera wskaźnik z mydłem."
+      ],
+      "vida": "Sok żołądkowy, sok z cytryny, soda oczyszczona na zgagę, wybielacz, pH wody w basenie."
+    },
+    "estados": {
+      "nombre": "Stany skupienia wody",
+      "resumen": "Podgrzej albo ochłodź wodę i zobacz, co robią jej cząsteczki: w lodzie drgają w miejscu, w cieczy prześlizgują się, a w parze odlatują.",
+      "puntos": [
+        "Wyższa temperatura to więcej ruchu: cząsteczki drgają mocniej i się oddalają.",
+        "Na poziomie morza lód topi się w 0 °C, a woda wrze w 100 °C.",
+        "Podczas zmiany stanu temperatura nie rośnie: ciepło idzie na uwalnianie cząsteczek."
+      ],
+      "prueba": [
+        "Znajdź dokładną temperaturę, w której lód staje się cieczą.",
+        "Porównaj prędkość cząsteczek w −50 °C i w 150 °C."
+      ],
+      "vida": "Kostki lodu w napoju, szybkowar, para pod prysznicem; wysoko w górach woda wrze poniżej 100 °C, bo ciśnienie jest niższe."
+    },
+    "mendel": {
+      "nombre": "Dziedziczenie (Mendel)",
+      "resumen": "Skrzyżuj dwie rośliny grochu i zobacz w kwadracie Punnetta, jakiego koloru będą kwiaty ich potomstwa.",
+      "puntos": [
+        "Każda roślina ma dwie kopie genu koloru i każdemu potomkowi przekazuje losowo jedną z nich.",
+        "Kopia fioletowa (A) dominuje: wystarczy jedna, żeby kwiat był fioletowy. Tylko „aa” daje białe kwiaty.",
+        "Dlatego dwie fioletowe rośliny Aa mogą mieć białe potomstwo: średnio jedno na cztery."
+      ],
+      "prueba": [
+        "Skrzyżuj Aa × Aa: jaki wychodzi stosunek kwiatów fioletowych do białych?",
+        "Znajdź krzyżówkę, w której żaden potomek nie może być biały."
+      ],
+      "vida": "Kolor oczu, grupy krwi, choroby dziedziczne, hodowla roślin i zwierząt."
+    },
+    "seleccion": {
+      "nombre": "Dobór naturalny",
+      "resumen": "Jasne i ciemne ćmy żyją na pniach jednego koloru. Ptaki łapią głównie te widoczne; z pokolenia na pokolenie zmienia się, który kolor przeważa.",
+      "puntos": [
+        "Ćmy, które zlewają się z pniem, częściej przeżywają i mają więcej potomstwa w swoim kolorze.",
+        "Nikt nie decyduje o zmianie: wystarczy mała przewaga powtarzana przez wiele pokoleń.",
+        "Gdy zmienia się środowisko (sadza czerni pnie albo powietrze robi się czystsze), zmienia się też zwycięski kolor."
+      ],
+      "prueba": [
+        "Przy okopconych pniach: po ilu pokoleniach ciemne ćmy przekroczą 90 %?",
+        "Zmniejsz polowanie do 5 %: czy zmienia się wynik końcowy, czy tylko tempo?"
+      ],
+      "vida": "Krępak nabrzozak w Anglii podczas rewolucji przemysłowej, bakterie odporne na antybiotyki, owady odporne na pestycydy."
+    },
+    "probabilidad": {
+      "nombre": "Prawdopodobieństwo z kostkami",
+      "resumen": "Rzucaj kostkami setki razy i porównaj, jak często wypada każda suma, z tym, co mówi teoria.",
+      "puntos": [
+        "Przy jednej kostce każda ścianka wypada raz na sześć; przy dwóch 7 jest najczęstszą sumą, bo da się ją ułożyć na najwięcej sposobów.",
+        "Przy małej liczbie rzutów wyniki skaczą; przy dużej coraz bardziej zbliżają się do teorii (prawo wielkich liczb).",
+        "Im więcej kostek, tym bardziej słupki przypominają dzwon."
+      ],
+      "prueba": [
+        "Na ile sposobów można wyrzucić 7 dwiema kostkami? A 12?",
+        "Przejdź z 20 do 2000 rzutów: co dzieje się z różnicą między słupkami a znacznikami?"
+      ],
+      "vida": "Gry planszowe, sondaże, ubezpieczenia, prognoza pogody."
+    },
+    "fractal": {
+      "nombre": "Fraktale",
+      "resumen": "Drzewo zbudowane przez powtarzanie jednej zasady: każda gałąź dzieli się na dwie mniejsze. Każdy kawałek wygląda jak całe drzewo.",
+      "puntos": [
+        "Fraktal powtarza sam siebie w coraz mniejszej skali.",
+        "Każdy poziom podwaja liczbę gałęzi: przy 9 poziomach jest ich już 511.",
+        "Jeśli każda nowa gałąź ma połowę długości lub więcej, łączna długość rośnie bez końca z każdym poziomem, choć drzewo prawie nie rośnie w górę."
+      ],
+      "prueba": [
+        "Zmieniaj kąt i długość, aż będzie wyglądało jak prawdziwe drzewo.",
+        "Przy długości 50 %: ile każdy nowy poziom dodaje do długości całkowitej?"
+      ],
+      "vida": "Drzewa, płuca, rzeki widziane z góry, kalafior romanesco, błyskawice, linie brzegowe."
+    },
+    "eclipses": {
+      "nombre": "Zaćmienia",
+      "resumen": "Słońce, Ziemia i Księżyc w jednej linii. Przy zaćmieniu Słońca Księżyc je zasłania; przy zaćmieniu Księżyca Ziemia rzuca na niego cień.",
+      "puntos": [
+        "Orbita Księżyca jest nachylona o około 5°: prawie zawsze przechodzi on nad cieniem albo pod nim.",
+        "Zaćmienie jest tylko wtedy, gdy nów (Słońca) albo pełnia (Księżyca) wypada blisko węzła, gdzie orbita przecina płaszczyznę Ziemi.",
+        "Cień Księżyca jest mały i dotyka tylko pasa Ziemi; cień Ziemi zakrywa cały Księżyc i widać go z połowy planety."
+      ],
+      "prueba": [
+        "Odsuwaj Księżyc od węzła, aż zaćmienie Słońca przestanie być całkowite.",
+        "Dlaczego zaćmienie Księżyca trwa dużo dłużej niż zaćmienie Słońca?"
+      ],
+      "vida": "Całkowite zaćmienie Słońca 8 kwietnia 2024 w Ameryce Północnej, czerwony Księżyc podczas zaćmienia. Nigdy nie patrz na Słońce bez specjalnego filtra."
+    },
+    "cicloAgua": {
+      "nombre": "Obieg wody",
+      "resumen": "Słońce odparowuje wodę z morza, para unosi się, stygnie i tworzy chmury; w górach pada deszcz, a rzeka oddaje wodę do morza.",
+      "puntos": [
+        "Ciepłe powietrze mieści więcej pary: około 7 % więcej na każdy stopień.",
+        "Wznoszące się powietrze się ochładza; gdy osiąga punkt rosy, para skrapla się w kropelki: rodzi się chmura.",
+        "Przy większej wilgotności punkt rosy zbliża się do temperatury i chmury tworzą się niżej."
+      ],
+      "prueba": [
+        "Ustaw wilgotność na 100 %: na jakiej wysokości rodzą się chmury?",
+        "Przy tej samej wilgotności porównaj wodę w powietrzu w 10 °C i w 35 °C."
+      ],
+      "vida": "Rosa na trawie, zimna szklanka, która paruje, poranna mgła, letnie burze."
     }
   },
   "opciones": {
@@ -273,7 +413,40 @@ export const TEXTOS: Partial<TextosLab> = {
     "formaTransformante": "Uskoki i trzęsienia ziemi",
     "ejDivergente": "Grzbiet Śródatlantycki",
     "ejConvergente": "Andy · Himalaje",
-    "ejTransformante": "Uskok San Andreas"
+    "ejTransformante": "Uskok San Andreas",
+    "agua": "Woda",
+    "vidrio": "Szkło",
+    "diamante": "Diament",
+    "serie": "Szeregowo",
+    "paralelo": "Równolegle",
+    "acido": "Kwaśny",
+    "neutro": "Obojętny",
+    "basico": "Zasadowy",
+    "phBateria": "Kwas akumulatorowy",
+    "phLimon": "Sok z cytryny",
+    "phVinagre": "Ocet",
+    "phCafe": "Kawa",
+    "phLeche": "Mleko",
+    "phAgua": "Czysta woda",
+    "phBicarbonato": "Soda oczyszczona w wodzie",
+    "phJabon": "Woda z mydłem",
+    "phAmoniaco": "Amoniak do czyszczenia",
+    "phCloro": "Wybielacz",
+    "solido": "Ciało stałe (lód)",
+    "liquido": "Ciecz",
+    "gas": "Gaz (para)",
+    "troncoClaro": "Jasne",
+    "troncoHollin": "Okopcone",
+    "solar": "Słońca",
+    "lunar": "Księżyca",
+    "total": "Zaćmienie całkowite",
+    "parcial": "Zaćmienie częściowe",
+    "ninguno": "Brak zaćmienia",
+    "franja": "Wąski pas Ziemi",
+    "mitadNoche": "Cała połowa Ziemi, na której jest noc",
+    "AA": "AA",
+    "Aa": "Aa",
+    "aa": "aa"
   },
   "elementos": [
     "Wodór",
