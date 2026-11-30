@@ -10,11 +10,12 @@ const TABS: ItemPestana<Ciencia>[] = [
   { id: 'quimica', icono: 'atomo', labelEs: 'Química' },
   { id: 'biologia', icono: 'rama', labelEs: 'Biología' },
   { id: 'matematicas', icono: 'sigma', labelEs: 'Matemáticas' },
+  { id: 'tierra', icono: 'planeta', labelEs: 'Tierra y espacio' },
 ]
 
 /**
- * El Laboratorio: experimentos científicos en 3D de física, química, biología y
- * matemáticas, con controles, números en vivo y explicación. Todo local y gratis.
+ * El Laboratorio: experimentos científicos en 3D de física, química, biología,
+ * matemáticas y Tierra y espacio, con controles, números en vivo y explicación. Todo local y gratis.
  * La ruta de ciencias naturales que vivía aquí se estudia desde Biblioteca · Aprender
  * (`rooms/laboratorio/aprender/`, ámbito `laboratorio`).
  */

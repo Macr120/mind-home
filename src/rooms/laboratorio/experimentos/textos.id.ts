@@ -169,6 +169,62 @@ export const TEXTOS: Partial<TextosLab> = {
         "Di kuadran mana kosinus bernilai negatif?"
       ],
       "vida": "Gelombang bunyi, arus bolak-balik, pasang surut, posisi kabin bianglala."
+    },
+    "sistemaSolar": {
+      "nombre": "Tata surya",
+      "resumen": "Delapan planet mengelilingi Matahari dengan waktu aslinya. Pilih satu untuk melihat seberapa jauh, berapa lama satu tahunnya, dan berapa beratmu di sana.",
+      "puntos": [
+        "Gravitasi Matahari menjaga mereka tetap di orbit: tanpanya mereka akan melesat lurus.",
+        "Makin jauh, makin lambat: Merkurius mengelilingi Matahari dalam 88 hari, Neptunus 165 tahun.",
+        "Hukum ketiga Kepler: tahun kuadrat dibagi jarak pangkat tiga hasilnya sama untuk semua (dalam tahun dan SA, hampir 1)."
+      ],
+      "prueba": [
+        "Naikkan hari per detik dan hitung berapa putaran Merkurius selagi Bumi berputar sekali.",
+        "Bandingkan gravitasi Jupiter dengan Bumi: berapa beratmu di sana?"
+      ],
+      "vida": "Kalender (satu tahun = satu putaran mengelilingi Matahari), planet yang terlihat saat senja, misi NASA ke Mars."
+    },
+    "estaciones": {
+      "nombre": "Musim",
+      "resumen": "Bumi mengelilingi Matahari dengan sumbu miring. Kemiringan itu, bukan jarak ke Matahari, yang menyebabkan musim panas dan dingin.",
+      "puntos": [
+        "Sumbu selalu menunjuk ke titik yang sama di langit: di pertengahan tahun belahan utara menghadap Matahari, di akhir tahun belahan selatan.",
+        "Saat Matahari lebih tinggi, sinarnya datang lebih tegak dan siang lebih panjang: musim panas.",
+        "Karena itu saat musim panas di utara, di selatan musim dingin, dan di khatulistiwa hampir tidak berubah."
+      ],
+      "prueba": [
+        "Setel kemiringan ke 0°: apakah masih ada musim?",
+        "Cari lintangmu dan bandingkan jam siang tanggal 21 Juni (hari 172) dan 21 Desember (hari 355)."
+      ],
+      "vida": "Siang panjang di musim panas, matahari tengah malam di Norwegia, Natal di musim panas di Argentina."
+    },
+    "fasesLuna": {
+      "nombre": "Fase Bulan",
+      "resumen": "Separuh Bulan selalu disinari Matahari; tergantung posisinya di orbit, dari Bumi kita melihat lebih banyak atau lebih sedikit dari separuh itu.",
+      "puntos": [
+        "Bulan tidak punya cahaya sendiri: ia memantulkan cahaya Matahari.",
+        "Saat bulan baru ia berada di antara Bumi dan Matahari (kita melihat sisi gelapnya); saat purnama, di sisi lain.",
+        "Satu siklus penuh sekitar 29,5 hari: dari situlah gagasan «bulan» dalam kalender."
+      ],
+      "prueba": [
+        "Temukan hari ketika separuh kanan terang (kuartal pertama).",
+        "Cari tahu berapa hari antara satu purnama dan purnama berikutnya."
+      ],
+      "vida": "Pasang surut, kalender bulan (Ramadan, Imlek), Paskah, gerhana."
+    },
+    "placas": {
+      "nombre": "Tektonik lempeng",
+      "resumen": "Kerak Bumi terpecah menjadi lempeng yang mengapung di atas mantel dan bergeser beberapa sentimeter per tahun. Di tempat mereka bertemu lahir gunung, gunung api, dan gempa.",
+      "puntos": [
+        "Divergen: lempeng saling menjauh dan magma naik membentuk dasar baru.",
+        "Konvergen: saling bertabrakan; yang lebih padat menunjam ke bawah yang lain, lalu muncul gunung dan gunung api.",
+        "Transform: bergeser berdampingan; tegangan menumpuk lalu lepas sekaligus dalam gempa."
+      ],
+      "prueba": [
+        "Berapa juta tahun yang dibutuhkan untuk membuka samudra selebar 3.000 km dengan 5 cm per tahun?",
+        "Bandingkan kecepatan lempeng dengan kecepatan tumbuh kukumu."
+      ],
+      "vida": "Gempa di Meksiko, Jepang, dan Indonesia, Himalaya, gunung api Cincin Api, Islandia yang terbelah dua."
     }
   },
   "opciones": {
@@ -191,7 +247,33 @@ export const TEXTOS: Partial<TextosLab> = {
     "angular": "Bengkok",
     "tetraedrica": "Tetrahedral",
     "piramidal": "Limas segitiga",
-    "plana": "Datar"
+    "plana": "Datar",
+    "mercurio": "Merkurius",
+    "venus": "Venus",
+    "saturno": "Saturnus",
+    "urano": "Uranus",
+    "neptuno": "Neptunus",
+    "primavera": "Musim semi",
+    "verano": "Musim panas",
+    "otono": "Musim gugur",
+    "invierno": "Musim dingin",
+    "nueva": "Bulan baru",
+    "creciente": "Sabit awal",
+    "cuartoCreciente": "Kuartal pertama",
+    "gibosaCreciente": "Cembung awal",
+    "llena": "Bulan purnama",
+    "gibosaMenguante": "Cembung akhir",
+    "cuartoMenguante": "Kuartal ketiga",
+    "menguante": "Sabit akhir",
+    "divergente": "Divergen",
+    "convergente": "Konvergen",
+    "transformante": "Transform",
+    "formaDivergente": "Punggung samudra dan dasar laut baru",
+    "formaConvergente": "Gunung, gunung api, dan palung",
+    "formaTransformante": "Sesar dan gempa",
+    "ejDivergente": "Punggung Atlantik Tengah",
+    "ejConvergente": "Andes · Himalaya",
+    "ejTransformante": "Sesar San Andreas"
   },
   "elementos": [
     "Hidrogen",

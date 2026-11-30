@@ -169,6 +169,62 @@ export const TEXTOS: Partial<TextosLab> = {
         "In quali quadranti il coseno è negativo?"
       ],
       "vida": "Le onde sonore, la corrente alternata, le maree, la posizione di una cabina della ruota panoramica."
+    },
+    "sistemaSolar": {
+      "nombre": "Sistema solare",
+      "resumen": "Gli otto pianeti girano intorno al Sole con i loro tempi reali. Scegline uno per vedere quanto è lontano, quanto dura il suo anno e quanto peseresti lì.",
+      "puntos": [
+        "La gravità del Sole li tiene in orbita: senza, partirebbero in linea retta.",
+        "Più è lontano, più è lento: Mercurio fa il giro in 88 giorni e Nettuno impiega 165 anni.",
+        "Terza legge di Keplero: l'anno al quadrato diviso la distanza al cubo dà lo stesso valore per tutti (in anni e UA, quasi 1)."
+      ],
+      "prueba": [
+        "Aumenta i giorni al secondo e conta quanti giri fa Mercurio mentre la Terra ne fa uno.",
+        "Confronta la gravità di Giove con quella della Terra: quanto peseresti lì?"
+      ],
+      "vida": "Il calendario (un anno = un giro intorno al Sole), i pianeti che vedi al tramonto, le missioni della NASA su Marte."
+    },
+    "estaciones": {
+      "nombre": "Le stagioni",
+      "resumen": "La Terra gira intorno al Sole con l'asse inclinato. È questa inclinazione, e non la distanza dal Sole, a creare l'estate e l'inverno.",
+      "puntos": [
+        "L'asse punta sempre allo stesso punto del cielo: a metà anno il nord guarda il Sole, a fine anno il sud.",
+        "Con il Sole più alto, i raggi arrivano più diretti e il giorno dura di più: è estate.",
+        "Per questo quando al nord è estate al sud è inverno, e all'equatore quasi non cambia."
+      ],
+      "prueba": [
+        "Metti l'inclinazione a 0°: esistono ancora le stagioni?",
+        "Cerca la tua latitudine e confronta le ore di luce del 21 giugno (giorno 172) e del 21 dicembre (giorno 355)."
+      ],
+      "vida": "Le lunghe giornate d'estate, il sole di mezzanotte in Norvegia, il Natale d'estate in Argentina."
+    },
+    "fasesLuna": {
+      "nombre": "Fasi della Luna",
+      "resumen": "Metà della Luna è sempre illuminata dal Sole; a seconda di dove si trova nella sua orbita, dalla Terra vediamo più o meno di quella metà.",
+      "puntos": [
+        "La Luna non ha luce propria: riflette quella del Sole.",
+        "Con la luna nuova è tra la Terra e il Sole (ne vediamo il lato buio); con la luna piena, dall'altra parte.",
+        "Un ciclo completo dura circa 29,5 giorni: da qui nasce l'idea di «mese»."
+      ],
+      "prueba": [
+        "Trova il giorno in cui è illuminata la metà destra (primo quarto).",
+        "Trova quanti giorni passano tra una luna piena e la successiva."
+      ],
+      "vida": "Le maree, i calendari lunari (Ramadan, Capodanno cinese), la Pasqua, le eclissi."
+    },
+    "placas": {
+      "nombre": "Tettonica delle placche",
+      "resumen": "La crosta terrestre è divisa in placche che galleggiano sul mantello e si muovono di pochi centimetri all'anno. Dove si toccano nascono montagne, vulcani e terremoti.",
+      "puntos": [
+        "Divergenti: le placche si allontanano e il magma sale a formare nuovo suolo.",
+        "Convergenti: si scontrano; la più densa sprofonda sotto l'altra e si alzano montagne e vulcani.",
+        "Trasformi: scorrono una accanto all'altra; la tensione si accumula e si libera di colpo in un terremoto."
+      ],
+      "prueba": [
+        "Quanti milioni di anni servono per aprire un oceano di 3.000 km a 5 cm all'anno?",
+        "Confronta la velocità delle placche con quella delle tue unghie."
+      ],
+      "vida": "I terremoti in Messico e Giappone, l'Himalaya, i vulcani dell'Anello di fuoco, l'Islanda divisa in due."
     }
   },
   "opciones": {
@@ -191,7 +247,33 @@ export const TEXTOS: Partial<TextosLab> = {
     "angular": "Piegata",
     "tetraedrica": "Tetraedrica",
     "piramidal": "Piramide trigonale",
-    "plana": "Planare"
+    "plana": "Planare",
+    "mercurio": "Mercurio",
+    "venus": "Venere",
+    "saturno": "Saturno",
+    "urano": "Urano",
+    "neptuno": "Nettuno",
+    "primavera": "Primavera",
+    "verano": "Estate",
+    "otono": "Autunno",
+    "invierno": "Inverno",
+    "nueva": "Luna nuova",
+    "creciente": "Falce crescente",
+    "cuartoCreciente": "Primo quarto",
+    "gibosaCreciente": "Gibbosa crescente",
+    "llena": "Luna piena",
+    "gibosaMenguante": "Gibbosa calante",
+    "cuartoMenguante": "Ultimo quarto",
+    "menguante": "Falce calante",
+    "divergente": "Divergente",
+    "convergente": "Convergente",
+    "transformante": "Trasforme",
+    "formaDivergente": "Dorsale oceanica e nuovo fondale",
+    "formaConvergente": "Montagne, vulcani e fosse",
+    "formaTransformante": "Faglie e terremoti",
+    "ejDivergente": "Dorsale medio-atlantica",
+    "ejConvergente": "Le Ande · l'Himalaya",
+    "ejTransformante": "Faglia di Sant'Andrea"
   },
   "elementos": [
     "Idrogeno",

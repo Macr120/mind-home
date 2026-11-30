@@ -1,13 +1,15 @@
 import { createContext, useContext, useEffect, useMemo, useRef, type MutableRefObject } from 'react'
 import { Canvas, useFrame } from '@react-three/fiber'
-import { Line, OrbitControls } from '@react-three/drei'
+import { Line, OrbitControls, Stars } from '@react-three/drei'
 import * as THREE from 'three'
 import {
   alturaSuperficie,
   cadenaAdn,
+  DATOS_PLANETAS,
   elemento,
   FUNCIONES,
   GRAVEDAD,
+  MES_LUNAR,
   MOL_IDS,
   MOLECULAS,
   ORGANELOS,
@@ -16,6 +18,7 @@ import {
   simularPoblacion,
   SOLIDOS,
   TIPOS_CELULA,
+  TIPOS_PLACA,
   type ExpId,
   type OrgId,
 } from './experimentos'
@@ -46,10 +49,16 @@ const CAMARA: Record<ExpId, { pos: [number, number, number]; mira: [number, numb
   superficies: { pos: [5.5, 4.5, 6], mira: [0, 0, 0] },
   solidos: { pos: [4.5, 3.5, 6], mira: [0, 1, 0] },
   trigonometria: { pos: [0.5, 0, 10.5], mira: [0.5, 0, 0] },
+  sistemaSolar: { pos: [0, 10, 14], mira: [0, 0, 0] },
+  estaciones: { pos: [0, 5, 11], mira: [0, 0, 0] },
+  fasesLuna: { pos: [2, 7.5, 7.5], mira: [2, 0, 0] },
+  placas: { pos: [0, 3.5, 7.5], mira: [0, 0, 0] },
 }
 
 /** Los que no se mueven solos solo pintan cuando cambia algo. */
 const ESTATICOS: ExpId[] = ['superficies', 'trigonometria']
+
+const ESPACIO: ExpId[] = ['sistemaSolar', 'estaciones', 'fasesLuna']
 
 const COL = { suelo: '#2a3240', metal: '#94a3b8', oscuro: '#475569', acento: '#22d3ee', carga: '#f59e0b', rojo: '#ef4444', azul: '#3b82f6' }
 
@@ -90,9 +99,19 @@ function Escena({ id, v, animando, sel, onSel, rotulo, rotuloRef }: Props3D & { 
     <RelojCtx.Provider value={t}>
       {/* Fondo fijo: el 3D se lee igual con la interfaz clara u oscura. */}
       <color attach="background" args={['#161b24']} />
-      <ambientLight intensity={0.75} />
-      <directionalLight position={[5, 8, 6]} intensity={1.3} />
-      <directionalLight position={[-6, 2, -4]} intensity={0.35} />
+      {ESPACIO.includes(id) ? (
+        <>
+          {/* En el espacio la única luz fuerte es el Sol: así se ve el lado de noche. */}
+          <ambientLight intensity={0.12} />
+          <Stars radius={60} depth={30} count={1500} factor={3} fade />
+        </>
+      ) : (
+        <>
+          <ambientLight intensity={0.75} />
+          <directionalLight position={[5, 8, 6]} intensity={1.3} />
+          <directionalLight position={[-6, 2, -4]} intensity={0.35} />
+        </>
+      )}
       <OrbitControls makeDefault enableDamping={false} target={CAMARA[id].mira} maxDistance={25} minDistance={2} />
       {id === 'pendulo' && <Pendulo v={v} />}
       {id === 'tiro' && <Tiro v={v} />}
@@ -106,6 +125,10 @@ function Escena({ id, v, animando, sel, onSel, rotulo, rotuloRef }: Props3D & { 
       {id === 'superficies' && <Superficie v={v} />}
       {id === 'solidos' && <Solido v={v} />}
       {id === 'trigonometria' && <Circulo v={v} />}
+      {id === 'sistemaSolar' && <SistemaSolar v={v} />}
+      {id === 'estaciones' && <Estaciones v={v} />}
+      {id === 'fasesLuna' && <FasesLuna v={v} />}
+      {id === 'placas' && <Placas v={v} />}
     </RelojCtx.Provider>
   )
 }
@@ -886,6 +909,219 @@ function Circulo({ v }: { v: Record<string, number> }) {
         <sphereGeometry args={[0.08, 16, 12]} />
         <meshStandardMaterial color={COL.rojo} emissive={COL.rojo} emissiveIntensity={0.5} />
       </mesh>
+    </>
+  )
+}
+
+/* ─────────────── Tierra y espacio ─────────────── */
+
+const circulo = (r: number, n = 128) =>
+  Array.from({ length: n + 1 }, (_, i) => [Math.cos((i / n) * 2 * Math.PI) * r, 0, Math.sin((i / n) * 2 * Math.PI) * r] as [number, number, number])
+
+function Sol({ r }: { r: number }) {
+  return (
+    <>
+      <mesh>
+        <sphereGeometry args={[r, 40, 28]} />
+        <meshBasicMaterial color="#fde047" />
+      </mesh>
+      <mesh>
+        <sphereGeometry args={[r * 1.25, 32, 20]} />
+        <meshBasicMaterial color="#fbbf24" transparent opacity={0.18} depthWrite={false} />
+      </mesh>
+      <pointLight intensity={3} decay={0} distance={0} />
+    </>
+  )
+}
+
+/** Distancia al Sol en la escena: comprimida con raíz cuadrada para que Neptuno quepa. */
+const radioOrbita = (ua: number) => 1.1 + Math.sqrt(ua) * 1.75
+const tamPlaneta = (radio: number) => 0.08 + Math.cbrt(radio / 6371) * 0.12
+
+function SistemaSolar({ v }: { v: Record<string, number> }) {
+  const planetas = useRef<(THREE.Group | null)[]>([])
+  useReloj((t) => {
+    const dias = t * v.diasPorSegundo
+    planetas.current.forEach((g, i) => {
+      if (!g) return
+      // Cada uno empieza en un ángulo distinto; los periodos son los reales.
+      const a = (dias / DATOS_PLANETAS[i].dias) * 2 * Math.PI + i * 1.3
+      const r = radioOrbita(DATOS_PLANETAS[i].ua)
+      g.position.set(Math.cos(a) * r, 0, -Math.sin(a) * r)
+    })
+  })
+  return (
+    <>
+      <Sol r={0.6} />
+      {DATOS_PLANETAS.map((d, i) => {
+        const elegido = i === v.planeta
+        const tam = tamPlaneta(d.radio)
+        return (
+          <group key={i}>
+            <Line points={circulo(radioOrbita(d.ua))} color={elegido ? COL.acento : '#334155'} lineWidth={elegido ? 2 : 1} />
+            <group ref={(g) => void (planetas.current[i] = g)}>
+              <mesh>
+                <sphereGeometry args={[tam, 24, 16]} />
+                <meshStandardMaterial color={d.color} roughness={0.7} />
+              </mesh>
+              {i === 5 && (
+                <mesh rotation={[Math.PI / 2 - 0.45, 0, 0]}>
+                  <ringGeometry args={[tam * 1.3, tam * 2.1, 40]} />
+                  <meshStandardMaterial color="#d6c48f" side={THREE.DoubleSide} transparent opacity={0.8} />
+                </mesh>
+              )}
+              {elegido && (
+                <mesh rotation={[Math.PI / 2, 0, 0]}>
+                  <torusGeometry args={[tam + 0.18, 0.025, 8, 48]} />
+                  <meshBasicMaterial color={COL.acento} />
+                </mesh>
+              )}
+            </group>
+          </group>
+        )
+      })}
+    </>
+  )
+}
+
+function Estaciones({ v }: { v: Record<string, number> }) {
+  const R = 4.5
+  // En el solsticio de junio (día 172) la Tierra queda del lado −x y el polo norte apunta al Sol (+x).
+  const ang = (2 * Math.PI * (v.dia - 172)) / 365 + Math.PI
+  const pos: [number, number, number] = [Math.cos(ang) * R, 0, -Math.sin(ang) * R]
+  const incl = (v.inclinacion * Math.PI) / 180
+  const lat = (v.latitud * Math.PI) / 180
+  const giro = useRef<THREE.Group>(null)
+  useReloj((t) => {
+    if (giro.current) giro.current.rotation.y = t * 0.8
+  })
+  const r = 0.9
+  const ecuador = useMemo(() => circulo(r * 1.005, 64), [])
+  const paralelo = useMemo(() => circulo(r * Math.cos(lat) * 1.01, 64).map(([x, , z]) => [x, r * Math.sin(lat), z] as [number, number, number]), [lat])
+  return (
+    <>
+      <Sol r={0.7} />
+      <Line points={circulo(R)} color="#334155" lineWidth={1} />
+      <group position={pos} rotation={[0, 0, -incl]}>
+        {/* Eje de giro: atraviesa los polos y no cambia de dirección en todo el año. */}
+        <Line points={[[0, -1.5, 0], [0, 1.5, 0]]} color="#e2e8f0" lineWidth={1.5} />
+        <group ref={giro}>
+          <mesh>
+            <sphereGeometry args={[r, 48, 32]} />
+            <meshStandardMaterial color="#2563eb" roughness={0.8} />
+          </mesh>
+          <Line points={ecuador} color="#94a3b8" lineWidth={1} />
+          <Line points={paralelo} color="#f59e0b" lineWidth={2} />
+          <mesh position={[r * Math.cos(lat) * 1.02, r * Math.sin(lat), 0]}>
+            <sphereGeometry args={[0.07, 12, 8]} />
+            <meshBasicMaterial color="#ef4444" />
+          </mesh>
+        </group>
+      </group>
+    </>
+  )
+}
+
+const RAYOS = [-1.5, -0.5, 0.5, 1.5].map((z) => [[6.2, 0, z], [3.8, 0, z]] as [number, number, number][])
+
+function FasesLuna({ v }: { v: Record<string, number> }) {
+  const R = 3
+  const a = (2 * Math.PI * v.diaLunar) / MES_LUNAR
+  const tierra = useRef<THREE.Mesh>(null)
+  useReloj((t) => {
+    if (tierra.current) tierra.current.rotation.y = t * 0.6
+  })
+  return (
+    <>
+      {/* El Sol queda lejos a la derecha: su luz llega en rayos paralelos. */}
+      <directionalLight position={[20, 0, 0]} intensity={2.6} />
+      <mesh position={[7.2, 0, 0]}>
+        <sphereGeometry args={[0.65, 32, 20]} />
+        <meshBasicMaterial color="#fde047" />
+      </mesh>
+      {RAYOS.map((p, i) => (
+        <Line key={i} points={p} color="#fde047" lineWidth={1} dashed dashSize={0.3} gapSize={0.2} transparent opacity={0.5} />
+      ))}
+      <Line points={circulo(R)} color="#334155" lineWidth={1} />
+      <mesh ref={tierra}>
+        <sphereGeometry args={[0.7, 40, 28]} />
+        <meshStandardMaterial color="#2563eb" roughness={0.8} />
+      </mesh>
+      <mesh position={[Math.cos(a) * R, 0, -Math.sin(a) * R]}>
+        <sphereGeometry args={[0.3, 32, 24]} />
+        <meshStandardMaterial color="#e5e7eb" roughness={0.95} />
+      </mesh>
+    </>
+  )
+}
+
+function Placas({ v }: { v: Record<string, number> }) {
+  const tipo = TIPOS_PLACA[v.tipoPlaca]
+  const izq = useRef<THREE.Group>(null)
+  const der = useRef<THREE.Group>(null)
+  const magma = useRef<THREE.Mesh>(null)
+  const montes = useRef<THREE.Group>(null)
+  // Más velocidad = el ciclo de la animación va más rápido.
+  const ritmo = 0.15 + v.cmAnio * 0.03
+  useReloj((t) => {
+    const s = (t * ritmo) % 1
+    if (!izq.current || !der.current) return
+    if (tipo === 'divergente') {
+      izq.current.position.set(-1.6 - s * 0.6, 0, 0)
+      der.current.position.set(1.6 + s * 0.6, 0, 0)
+      izq.current.rotation.z = 0
+      if (magma.current) magma.current.scale.set(0.2 + s * 2.4, 1, 1)
+    } else if (tipo === 'convergente') {
+      // La placa oceánica (izquierda) se mete por debajo de la continental.
+      izq.current.position.set(-1.7 + s * 0.9, -s * 0.35, 0)
+      izq.current.rotation.z = -0.25 * s
+      der.current.position.set(1.6, 0, 0)
+      if (montes.current) montes.current.scale.set(1, 0.4 + s * 0.8, 1)
+    } else {
+      izq.current.position.set(-0.8 + s * 0.8, 0, -1.05)
+      der.current.position.set(0.8 - s * 0.8, 0, 1.05)
+      izq.current.rotation.z = 0
+    }
+  })
+  const transf = tipo === 'transformante'
+  const largo = transf ? 4 : 3
+  const fondo = transf ? 2 : 2.4
+  return (
+    <>
+      <group ref={izq}>
+        <mesh>
+          <boxGeometry args={[largo, 0.45, fondo]} />
+          <meshStandardMaterial color={tipo === 'convergente' ? '#1e3a8a' : '#2f6d4f'} roughness={0.9} />
+        </mesh>
+      </group>
+      <group ref={der}>
+        <mesh>
+          <boxGeometry args={[largo, 0.45, fondo]} />
+          <meshStandardMaterial color={tipo === 'convergente' ? '#7c5a3a' : '#2f6d4f'} roughness={0.9} />
+        </mesh>
+        {tipo === 'convergente' && (
+          <group ref={montes} position={[-0.9, 0.22, 0]}>
+            {[-0.7, 0, 0.7].map((z, i) => (
+              <mesh key={z} position={[i * 0.25, 0.4, z]}>
+                <coneGeometry args={[0.45, 0.8, 4]} />
+                <meshStandardMaterial color={i === 1 ? '#b45309' : '#8b6b4a'} />
+              </mesh>
+            ))}
+          </group>
+        )}
+      </group>
+      {tipo === 'divergente' && (
+        <mesh ref={magma} position={[0, -0.05, 0]}>
+          <boxGeometry args={[0.5, 0.4, 2.4]} />
+          <meshStandardMaterial color="#ef4444" emissive="#f97316" emissiveIntensity={0.8} />
+        </mesh>
+      )}
+      {/* El manto: debajo de todas las placas. */}
+      <mesh position={[0, -1.1, 0]}>
+        <boxGeometry args={[9, 1.2, 4.5]} />
+        <meshStandardMaterial color="#7f1d1d" emissive="#7f1d1d" emissiveIntensity={0.35} />
+      </mesh>
+      {transf && <Line points={[[-4, 0.24, 0], [4, 0.24, 0]]} color="#fde047" lineWidth={2} dashed dashSize={0.2} gapSize={0.12} />}
     </>
   )
 }

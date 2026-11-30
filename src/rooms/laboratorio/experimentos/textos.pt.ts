@@ -169,6 +169,62 @@ export const TEXTOS: Partial<TextosLab> = {
         "Em quais quadrantes o cosseno é negativo?"
       ],
       "vida": "As ondas sonoras, a corrente alternada, as marés, a posição de uma cabine da roda-gigante."
+    },
+    "sistemaSolar": {
+      "nombre": "Sistema solar",
+      "resumen": "Os oito planetas girando ao redor do Sol com seus tempos reais. Escolha um para ver a que distância está, quanto dura seu ano e quanto você pesaria lá.",
+      "puntos": [
+        "A gravidade do Sol os mantém em órbita: sem ela, sairiam em linha reta.",
+        "Quanto mais longe, mais devagar: Mercúrio dá a volta em 88 dias e Netuno leva 165 anos.",
+        "Terceira lei de Kepler: o ano ao quadrado dividido pela distância ao cubo dá o mesmo para todos (em anos e UA, quase 1)."
+      ],
+      "prueba": [
+        "Aumente os dias por segundo e conte quantas voltas Mercúrio dá enquanto a Terra dá uma.",
+        "Compare a gravidade de Júpiter com a da Terra: quanto você pesaria lá?"
+      ],
+      "vida": "O calendário (um ano = uma volta ao Sol), os planetas que você vê ao anoitecer, as missões da NASA a Marte."
+    },
+    "estaciones": {
+      "nombre": "As estações",
+      "resumen": "A Terra dá a volta ao Sol com o eixo inclinado. Essa inclinação, e não a distância ao Sol, é o que causa o verão e o inverno.",
+      "puntos": [
+        "O eixo sempre aponta para o mesmo lugar do céu: no meio do ano o norte fica voltado para o Sol e, no fim do ano, o sul.",
+        "Com o Sol mais alto, os raios chegam mais diretos e o dia dura mais: é verão.",
+        "Por isso, quando é verão no norte, é inverno no sul, e no equador quase não muda."
+      ],
+      "prueba": [
+        "Coloque a inclinação em 0°: ainda existem estações?",
+        "Procure sua latitude e compare as horas de luz de 21 de junho (dia 172) e de 21 de dezembro (dia 355)."
+      ],
+      "vida": "Os dias longos de verão, o sol da meia-noite na Noruega, o Natal com calor no Brasil."
+    },
+    "fasesLuna": {
+      "nombre": "Fases da Lua",
+      "resumen": "A Lua sempre tem uma metade iluminada pelo Sol; dependendo de onde está na órbita, da Terra vemos mais ou menos dessa metade.",
+      "puntos": [
+        "A Lua não tem luz própria: reflete a do Sol.",
+        "Na lua nova ela está entre a Terra e o Sol (vemos seu lado escuro); na lua cheia, do outro lado.",
+        "Um ciclo completo dura uns 29,5 dias: daí vem a ideia de «mês»."
+      ],
+      "prueba": [
+        "Encontre o dia em que a metade direita aparece iluminada (quarto crescente).",
+        "Descubra quantos dias há entre uma lua cheia e a seguinte."
+      ],
+      "vida": "As marés, os calendários lunares (Ramadã, Ano-Novo chinês), a Páscoa, os eclipses."
+    },
+    "placas": {
+      "nombre": "Placas tectônicas",
+      "resumen": "A crosta da Terra é dividida em placas que flutuam sobre o manto e se movem alguns centímetros por ano. Onde se encontram nascem montanhas, vulcões e terremotos.",
+      "puntos": [
+        "Divergentes: as placas se afastam e o magma sobe para formar chão novo.",
+        "Convergentes: elas se chocam; a mais densa afunda sob a outra e surgem montanhas e vulcões.",
+        "Transformantes: deslizam lado a lado; a tensão se acumula e se solta de uma vez num terremoto."
+      ],
+      "prueba": [
+        "Quantos milhões de anos leva para abrir um oceano de 3.000 km a 5 cm por ano?",
+        "Compare a velocidade das placas com a das suas unhas."
+      ],
+      "vida": "Os terremotos no México e no Japão, o Himalaia, os vulcões do Círculo de Fogo, a Islândia partida em duas."
     }
   },
   "opciones": {
@@ -191,7 +247,33 @@ export const TEXTOS: Partial<TextosLab> = {
     "angular": "Angular",
     "tetraedrica": "Tetraédrica",
     "piramidal": "Pirâmide trigonal",
-    "plana": "Plana"
+    "plana": "Plana",
+    "mercurio": "Mercúrio",
+    "venus": "Vênus",
+    "saturno": "Saturno",
+    "urano": "Urano",
+    "neptuno": "Netuno",
+    "primavera": "Primavera",
+    "verano": "Verão",
+    "otono": "Outono",
+    "invierno": "Inverno",
+    "nueva": "Lua nova",
+    "creciente": "Crescente",
+    "cuartoCreciente": "Quarto crescente",
+    "gibosaCreciente": "Gibosa crescente",
+    "llena": "Lua cheia",
+    "gibosaMenguante": "Gibosa minguante",
+    "cuartoMenguante": "Quarto minguante",
+    "menguante": "Minguante",
+    "divergente": "Divergente",
+    "convergente": "Convergente",
+    "transformante": "Transformante",
+    "formaDivergente": "Dorsal oceânica e novo fundo do mar",
+    "formaConvergente": "Montanhas, vulcões e fossas",
+    "formaTransformante": "Falhas e terremotos",
+    "ejDivergente": "Dorsal Mesoatlântica",
+    "ejConvergente": "Os Andes · o Himalaia",
+    "ejTransformante": "Falha de San Andreas"
   },
   "elementos": [
     "Hidrogênio",

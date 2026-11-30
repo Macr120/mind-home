@@ -44,6 +44,15 @@ export const cuerpoEsencial: CuerpoTutorial = {
     },
     {
       sel: 'laboratorio.mesa',
+      titulo: T('tut.app-laboratorio--esencial.5.titulo', 'Tierra y espacio'),
+      texto: T(
+        'tut.app-laboratorio--esencial.5.texto',
+        'El sistema solar con los tiempos reales de cada planeta, por qué hay estaciones, las fases de la Luna y las placas tectónicas que forman montañas y sismos.',
+      ),
+      alEntrar: aPestana('tierra'),
+    },
+    {
+      sel: 'laboratorio.mesa',
       titulo: T('tut.app-laboratorio--esencial.4.titulo', 'Dentro de un experimento'),
       texto: T(
         'tut.app-laboratorio--esencial.4.texto',

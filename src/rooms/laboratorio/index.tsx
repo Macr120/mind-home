@@ -41,6 +41,11 @@ const laboratorio: Plantilla = {
       etiqueta: 'Experimentos de matemáticas',
       nombres: ['experimentos de matematicas', 'funciones en 3d', 'volumen de solidos', 'circulo trigonometrico', 'seno y coseno'],
     },
+    {
+      seccion: 'tierra',
+      etiqueta: 'Experimentos de la Tierra y el espacio',
+      nombres: ['sistema solar', 'planetas', 'estaciones del ano', 'fases de la luna', 'placas tectonicas', 'tierra y espacio'],
+    },
   ],
 }
 

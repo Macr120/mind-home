@@ -169,6 +169,62 @@ export const TEXTOS: Partial<TextosLab> = {
         "Dans quels quadrants le cosinus est-il négatif ?"
       ],
       "vida": "Les ondes sonores, le courant alternatif, les marées, la position d'une nacelle de grande roue."
+    },
+    "sistemaSolar": {
+      "nombre": "Système solaire",
+      "resumen": "Les huit planètes tournent autour du Soleil avec leurs durées réelles. Choisis-en une pour voir à quelle distance elle est, combien dure son année et combien tu y pèserais.",
+      "puntos": [
+        "La gravité du Soleil les garde en orbite : sans elle, elles partiraient en ligne droite.",
+        "Plus c'est loin, plus c'est lent : Mercure fait le tour en 88 jours et Neptune met 165 ans.",
+        "Troisième loi de Kepler : l'année au carré divisée par la distance au cube donne la même chose pour toutes (en années et en UA, presque 1)."
+      ],
+      "prueba": [
+        "Augmente les jours par seconde et compte combien de tours fait Mercure pendant que la Terre en fait un.",
+        "Compare la gravité de Jupiter à celle de la Terre : combien y pèserais-tu ?"
+      ],
+      "vida": "Le calendrier (une année = un tour du Soleil), les planètes visibles au crépuscule, les missions de la NASA vers Mars."
+    },
+    "estaciones": {
+      "nombre": "Les saisons",
+      "resumen": "La Terre tourne autour du Soleil avec son axe incliné. C'est cette inclinaison, et non la distance au Soleil, qui fait l'été et l'hiver.",
+      "puntos": [
+        "L'axe pointe toujours vers le même endroit du ciel : en milieu d'année le nord regarde le Soleil, et en fin d'année, le sud.",
+        "Avec le Soleil plus haut, ses rayons arrivent plus droit et le jour dure plus longtemps : c'est l'été.",
+        "C'est pourquoi quand c'est l'été au nord, c'est l'hiver au sud, et à l'équateur ça change à peine."
+      ],
+      "prueba": [
+        "Mets l'inclinaison à 0° : y a-t-il encore des saisons ?",
+        "Cherche ta latitude et compare les heures de jour du 21 juin (jour 172) et du 21 décembre (jour 355)."
+      ],
+      "vida": "Les longues journées d'été, le soleil de minuit en Norvège, les fêtes de décembre en plein été en Argentine."
+    },
+    "fasesLuna": {
+      "nombre": "Phases de la Lune",
+      "resumen": "La Lune a toujours une moitié éclairée par le Soleil ; selon sa place sur son orbite, depuis la Terre on voit plus ou moins de cette moitié.",
+      "puntos": [
+        "La Lune n'a pas de lumière propre : elle renvoie celle du Soleil.",
+        "À la nouvelle lune, elle est entre la Terre et le Soleil (on voit sa face sombre) ; à la pleine lune, de l'autre côté.",
+        "Un cycle complet dure environ 29,5 jours : c'est de là que vient l'idée de « mois »."
+      ],
+      "prueba": [
+        "Trouve le jour où la moitié droite est éclairée (premier quartier).",
+        "Trouve combien de jours séparent deux pleines lunes."
+      ],
+      "vida": "Les marées, les calendriers lunaires (Ramadan, Nouvel An chinois), Pâques, les éclipses."
+    },
+    "placas": {
+      "nombre": "Tectonique des plaques",
+      "resumen": "La croûte terrestre est découpée en plaques qui flottent sur le manteau et bougent de quelques centimètres par an. Là où elles se touchent naissent montagnes, volcans et séismes.",
+      "puntos": [
+        "Divergentes : les plaques s'écartent et le magma monte former un sol nouveau.",
+        "Convergentes : elles se heurtent ; la plus dense plonge sous l'autre et des montagnes et des volcans surgissent.",
+        "Transformantes : elles glissent côte à côte ; la tension s'accumule puis se libère d'un coup dans un séisme."
+      ],
+      "prueba": [
+        "Combien de millions d'années faut-il pour ouvrir un océan de 3 000 km à 5 cm par an ?",
+        "Compare la vitesse des plaques à celle de tes ongles."
+      ],
+      "vida": "Les séismes au Mexique et au Japon, l'Himalaya, les volcans de la ceinture de feu, l'Islande coupée en deux."
     }
   },
   "opciones": {
@@ -191,7 +247,33 @@ export const TEXTOS: Partial<TextosLab> = {
     "angular": "Coudée",
     "tetraedrica": "Tétraédrique",
     "piramidal": "Pyramide trigonale",
-    "plana": "Plane"
+    "plana": "Plane",
+    "mercurio": "Mercure",
+    "venus": "Vénus",
+    "saturno": "Saturne",
+    "urano": "Uranus",
+    "neptuno": "Neptune",
+    "primavera": "Printemps",
+    "verano": "Été",
+    "otono": "Automne",
+    "invierno": "Hiver",
+    "nueva": "Nouvelle lune",
+    "creciente": "Premier croissant",
+    "cuartoCreciente": "Premier quartier",
+    "gibosaCreciente": "Gibbeuse croissante",
+    "llena": "Pleine lune",
+    "gibosaMenguante": "Gibbeuse décroissante",
+    "cuartoMenguante": "Dernier quartier",
+    "menguante": "Dernier croissant",
+    "divergente": "Divergente",
+    "convergente": "Convergente",
+    "transformante": "Transformante",
+    "formaDivergente": "Dorsale océanique et nouveau plancher marin",
+    "formaConvergente": "Montagnes, volcans et fosses",
+    "formaTransformante": "Failles et séismes",
+    "ejDivergente": "Dorsale médio-atlantique",
+    "ejConvergente": "Les Andes · l'Himalaya",
+    "ejTransformante": "Faille de San Andreas"
   },
   "elementos": [
     "Hydrogène",

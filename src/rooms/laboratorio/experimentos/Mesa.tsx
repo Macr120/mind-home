@@ -7,6 +7,7 @@ import {
   calcular,
   elemento,
   EXPERIMENTOS,
+  MES_LUNAR,
   MOL_IDS,
   ORGANELOS,
   PARAMS,
@@ -109,6 +110,12 @@ function Ficha({ id, tx, onVolver }: { id: ExpId; tx: TextosLab; onVolver: () =>
           </Suspense>
           {id === 'celula' && <Organelos tipo={TIPOS_CELULA[v.tipo] as 'animal' | 'vegetal'} sel={org} onSel={setOrg} tx={tx} />}
           {id === 'poblacion' && <GraficaPoblacion v={v} />}
+          {id === 'fasesLuna' && <VistaLuna dia={v.diaLunar} />}
+          {id === 'sistemaSolar' && (
+            <p className="text-center text-xs text-white/45">
+              {t('laboratorio.comprimidas', 'Las distancias y los tamaños están comprimidos para que quepan; los tiempos de cada órbita son reales.')}
+            </p>
+          )}
           <div className={`${TARJETA} grid gap-3 ${filas.length ? 'sm:grid-cols-2' : ''}`} data-tut="laboratorio.controles">
             <div className="space-y-2.5">
               {params.map((p) => (
@@ -231,6 +238,26 @@ function Organelos({ tipo, sel, onSel, tx }: { tipo: 'animal' | 'vegetal'; sel: 
       ) : (
         <p className="text-xs text-white/55">{t('laboratorio.tocaOrganelo', 'Toca una parte de la célula (o su nombre) para ver qué hace. Arrastra para girarla.')}</p>
       )}
+    </div>
+  )
+}
+
+/** La Luna como se ve desde el hemisferio norte: la parte iluminada en SVG. */
+function VistaLuna({ dia }: { dia: number }) {
+  const t = useT()
+  const a = (2 * Math.PI * dia) / MES_LUNAR
+  const r = 40
+  const rx = Math.abs(Math.cos(a)) * r
+  // Mitad derecha iluminada y la sombra cortada por una elipse; al menguar, en espejo.
+  const giba = Math.cos(a) < 0 ? 1 : 0
+  const d = `M0,${-r} A${r},${r} 0 0 1 0,${r} A${rx},${r} 0 0 ${giba} 0,${-r} Z`
+  return (
+    <div className={`${TARJETA} flex items-center gap-4`}>
+      <svg viewBox="-50 -50 100 100" className="h-24 w-24 shrink-0">
+        <circle r={r} fill="#1f2937" stroke="#475569" strokeWidth={1} />
+        {dia > 0.2 && dia < MES_LUNAR - 0.2 && <path d={d} fill="#e5e7eb" transform={a > Math.PI ? 'scale(-1,1)' : undefined} />}
+      </svg>
+      <p className="text-sm text-white/70">{t('laboratorio.vistaTierra', 'Así se ve desde la Tierra (hemisferio norte; en el sur se ve al revés).')}</p>
     </div>
   )
 }

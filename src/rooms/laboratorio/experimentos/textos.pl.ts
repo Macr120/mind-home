@@ -169,6 +169,62 @@ export const TEXTOS: Partial<TextosLab> = {
         "W których ćwiartkach cosinus jest ujemny?"
       ],
       "vida": "Fale dźwiękowe, prąd przemienny, pływy, położenie gondoli diabelskiego młyna."
+    },
+    "sistemaSolar": {
+      "nombre": "Układ Słoneczny",
+      "resumen": "Osiem planet krąży wokół Słońca w prawdziwym tempie. Wybierz jedną, żeby zobaczyć, jak daleko jest, ile trwa jej rok i ile byś tam ważył.",
+      "puntos": [
+        "Grawitacja Słońca trzyma je na orbicie: bez niej poleciałyby prosto przed siebie.",
+        "Im dalej, tym wolniej: Merkury okrąża Słońce w 88 dni, a Neptun w 165 lat.",
+        "Trzecie prawo Keplera: rok do kwadratu podzielony przez odległość do sześcianu daje dla wszystkich to samo (w latach i au prawie 1)."
+      ],
+      "prueba": [
+        "Zwiększ dni na sekundę i policz, ile okrążeń zrobi Merkury, gdy Ziemia zrobi jedno.",
+        "Porównaj grawitację Jowisza z ziemską: ile byś tam ważył?"
+      ],
+      "vida": "Kalendarz (rok = jedno okrążenie Słońca), planety widoczne o zmierzchu, misje NASA na Marsa."
+    },
+    "estaciones": {
+      "nombre": "Pory roku",
+      "resumen": "Ziemia krąży wokół Słońca z nachyloną osią. To nachylenie, a nie odległość od Słońca, powoduje lato i zimę.",
+      "puntos": [
+        "Oś zawsze wskazuje to samo miejsce na niebie: w połowie roku północ jest zwrócona ku Słońcu, a pod koniec roku – południe.",
+        "Gdy Słońce jest wyżej, promienie padają bardziej prosto i dzień trwa dłużej: jest lato.",
+        "Dlatego gdy na północy jest lato, na południu jest zima, a na równiku prawie nic się nie zmienia."
+      ],
+      "prueba": [
+        "Ustaw nachylenie na 0°: czy nadal są pory roku?",
+        "Znajdź swoją szerokość i porównaj godziny światła 21 czerwca (dzień 172) i 21 grudnia (dzień 355)."
+      ],
+      "vida": "Długie letnie dni, słońce o północy w Norwegii, Boże Narodzenie w upale w Argentynie."
+    },
+    "fasesLuna": {
+      "nombre": "Fazy Księżyca",
+      "resumen": "Połowa Księżyca jest zawsze oświetlona przez Słońce; zależnie od tego, gdzie jest na orbicie, z Ziemi widzimy więcej lub mniej tej połowy.",
+      "puntos": [
+        "Księżyc nie świeci sam: odbija światło Słońca.",
+        "Przy nowiu jest między Ziemią a Słońcem (widzimy jego ciemną stronę); przy pełni – po drugiej stronie.",
+        "Pełny cykl trwa około 29,5 dnia: stąd pomysł na „miesiąc”."
+      ],
+      "prueba": [
+        "Znajdź dzień, w którym oświetlona jest prawa połowa (pierwsza kwadra).",
+        "Sprawdź, ile dni mija między jedną pełnią a następną."
+      ],
+      "vida": "Pływy, kalendarze księżycowe (ramadan, chiński Nowy Rok), Wielkanoc, zaćmienia."
+    },
+    "placas": {
+      "nombre": "Tektonika płyt",
+      "resumen": "Skorupa ziemska jest podzielona na płyty, które pływają po płaszczu i przesuwają się o kilka centymetrów rocznie. Tam, gdzie się stykają, powstają góry, wulkany i trzęsienia ziemi.",
+      "puntos": [
+        "Rozbieżne: płyty się rozsuwają, a magma wznosi się i tworzy nowe dno.",
+        "Zbieżne: zderzają się; gęstsza wsuwa się pod drugą, a wypiętrzają się góry i wulkany.",
+        "Przesuwcze: przesuwają się obok siebie; napięcie narasta i uwalnia się nagle w trzęsieniu ziemi."
+      ],
+      "prueba": [
+        "Ile milionów lat trzeba, by przy 5 cm rocznie otworzył się ocean szeroki na 3000 km?",
+        "Porównaj prędkość płyt z prędkością rośnięcia twoich paznokci."
+      ],
+      "vida": "Trzęsienia ziemi w Meksyku i Japonii, Himalaje, wulkany Pacyficznego Pierścienia Ognia, Islandia podzielona na pół."
     }
   },
   "opciones": {
@@ -191,7 +247,33 @@ export const TEXTOS: Partial<TextosLab> = {
     "angular": "Zgięta",
     "tetraedrica": "Tetraedryczna",
     "piramidal": "Piramida trygonalna",
-    "plana": "Płaska"
+    "plana": "Płaska",
+    "mercurio": "Merkury",
+    "venus": "Wenus",
+    "saturno": "Saturn",
+    "urano": "Uran",
+    "neptuno": "Neptun",
+    "primavera": "Wiosna",
+    "verano": "Lato",
+    "otono": "Jesień",
+    "invierno": "Zima",
+    "nueva": "Nów",
+    "creciente": "Przybywający sierp",
+    "cuartoCreciente": "Pierwsza kwadra",
+    "gibosaCreciente": "Garbaty przybywający",
+    "llena": "Pełnia",
+    "gibosaMenguante": "Garbaty ubywający",
+    "cuartoMenguante": "Ostatnia kwadra",
+    "menguante": "Ubywający sierp",
+    "divergente": "Rozbieżna",
+    "convergente": "Zbieżna",
+    "transformante": "Przesuwcza",
+    "formaDivergente": "Grzbiet oceaniczny i nowe dno morskie",
+    "formaConvergente": "Góry, wulkany i rowy oceaniczne",
+    "formaTransformante": "Uskoki i trzęsienia ziemi",
+    "ejDivergente": "Grzbiet Śródatlantycki",
+    "ejConvergente": "Andy · Himalaje",
+    "ejTransformante": "Uskok San Andreas"
   },
   "elementos": [
     "Wodór",

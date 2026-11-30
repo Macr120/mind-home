@@ -169,6 +169,62 @@ export const TEXTOS: Partial<TextosLab> = {
         "In welke kwadranten is de cosinus negatief?"
       ],
       "vida": "Geluidsgolven, wisselstroom, de getijden, de plek van een gondel in het reuzenrad."
+    },
+    "sistemaSolar": {
+      "nombre": "Zonnestelsel",
+      "resumen": "De acht planeten draaien met hun echte omlooptijden rond de zon. Kies er een om te zien hoe ver weg hij is, hoe lang zijn jaar duurt en hoeveel je daar zou wegen.",
+      "puntos": [
+        "De zwaartekracht van de zon houdt ze in hun baan: zonder zouden ze rechtdoor wegschieten.",
+        "Hoe verder weg, hoe trager: Mercurius doet er 88 dagen over en Neptunus 165 jaar.",
+        "Derde wet van Kepler: het jaar in het kwadraat gedeeld door de afstand tot de derde macht is voor allemaal gelijk (in jaren en AE bijna 1)."
+      ],
+      "prueba": [
+        "Zet de dagen per seconde hoger en tel hoeveel rondjes Mercurius maakt terwijl de aarde er één maakt.",
+        "Vergelijk de zwaartekracht van Jupiter met die van de aarde: hoeveel zou je daar wegen?"
+      ],
+      "vida": "De kalender (een jaar = één rondje om de zon), de planeten die je bij schemering ziet, de NASA-missies naar Mars."
+    },
+    "estaciones": {
+      "nombre": "De seizoenen",
+      "resumen": "De aarde draait rond de zon met een scheve as. Die scheefstand, en niet de afstand tot de zon, zorgt voor zomer en winter.",
+      "puntos": [
+        "De as wijst altijd naar dezelfde plek aan de hemel: halverwege het jaar kijkt het noorden naar de zon, aan het eind van het jaar het zuiden.",
+        "Staat de zon hoger, dan vallen de stralen steiler in en duurt de dag langer: het is zomer.",
+        "Daarom is het winter in het zuiden als het zomer is in het noorden, en verandert er bij de evenaar bijna niets."
+      ],
+      "prueba": [
+        "Zet de scheefstand op 0°: zijn er dan nog seizoenen?",
+        "Zoek je breedtegraad en vergelijk de uren daglicht op 21 juni (dag 172) en 21 december (dag 355)."
+      ],
+      "vida": "Lange zomerdagen, de middernachtzon in Noorwegen, Kerstmis in de zomer in Argentinië."
+    },
+    "fasesLuna": {
+      "nombre": "Schijngestalten van de maan",
+      "resumen": "De helft van de maan wordt altijd door de zon verlicht; afhankelijk van waar hij in zijn baan staat, zien we vanaf de aarde meer of minder van die helft.",
+      "puntos": [
+        "De maan geeft zelf geen licht: hij weerkaatst het zonlicht.",
+        "Bij nieuwe maan staat hij tussen de aarde en de zon (we zien zijn donkere kant); bij volle maan aan de andere kant.",
+        "Een hele cyclus duurt ongeveer 29,5 dagen: daar komt het idee van een „maand” vandaan."
+      ],
+      "prueba": [
+        "Zoek de dag waarop de rechterhelft verlicht is (eerste kwartier).",
+        "Zoek uit hoeveel dagen er tussen twee volle manen zitten."
+      ],
+      "vida": "Eb en vloed, maankalenders (ramadan, Chinees nieuwjaar), Pasen, verduisteringen."
+    },
+    "placas": {
+      "nombre": "Platentektoniek",
+      "resumen": "De aardkorst is in platen gebroken die op de mantel drijven en een paar centimeter per jaar bewegen. Waar ze elkaar raken, ontstaan bergen, vulkanen en aardbevingen.",
+      "puntos": [
+        "Divergent: de platen gaan uit elkaar en magma stijgt op en vormt nieuwe bodem.",
+        "Convergent: ze botsen; de zwaarste duikt onder de andere en er rijzen bergen en vulkanen op.",
+        "Transform: ze schuiven langs elkaar; spanning bouwt zich op en komt in één klap vrij bij een aardbeving."
+      ],
+      "prueba": [
+        "Hoeveel miljoen jaar duurt het om bij 5 cm per jaar een oceaan van 3.000 km te openen?",
+        "Vergelijk de snelheid van de platen met die van je nagels."
+      ],
+      "vida": "Aardbevingen in Mexico en Japan, de Himalaya, de vulkanen van de Ring van Vuur, het in tweeën gedeelde IJsland."
     }
   },
   "opciones": {
@@ -191,7 +247,33 @@ export const TEXTOS: Partial<TextosLab> = {
     "angular": "Gebogen",
     "tetraedrica": "Tetraëdrisch",
     "piramidal": "Trigonale piramide",
-    "plana": "Vlak"
+    "plana": "Vlak",
+    "mercurio": "Mercurius",
+    "venus": "Venus",
+    "saturno": "Saturnus",
+    "urano": "Uranus",
+    "neptuno": "Neptunus",
+    "primavera": "Lente",
+    "verano": "Zomer",
+    "otono": "Herfst",
+    "invierno": "Winter",
+    "nueva": "Nieuwe maan",
+    "creciente": "Wassende sikkel",
+    "cuartoCreciente": "Eerste kwartier",
+    "gibosaCreciente": "Wassende maan",
+    "llena": "Volle maan",
+    "gibosaMenguante": "Afnemende maan",
+    "cuartoMenguante": "Laatste kwartier",
+    "menguante": "Afnemende sikkel",
+    "divergente": "Divergent",
+    "convergente": "Convergent",
+    "transformante": "Transform",
+    "formaDivergente": "Oceaanrug en nieuwe zeebodem",
+    "formaConvergente": "Bergen, vulkanen en troggen",
+    "formaTransformante": "Breuken en aardbevingen",
+    "ejDivergente": "Mid-Atlantische Rug",
+    "ejConvergente": "De Andes · de Himalaya",
+    "ejTransformante": "San Andreasbreuk"
   },
   "elementos": [
     "Waterstof",

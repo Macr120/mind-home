@@ -169,6 +169,62 @@ export const TEXTOS: Partial<TextosLab> = {
         "Kosinüs hangi bölgelerde negatiftir?"
       ],
       "vida": "Ses dalgaları, alternatif akım, gelgitler, dönme dolaptaki bir kabinin konumu."
+    },
+    "sistemaSolar": {
+      "nombre": "Güneş Sistemi",
+      "resumen": "Sekiz gezegen gerçek süreleriyle Güneş'in çevresinde dönüyor. Birini seç: ne kadar uzakta, yılı ne kadar sürüyor ve orada kaç kilo gelirdin, gör.",
+      "puntos": [
+        "Güneş'in çekimi onları yörüngede tutar: o olmasa düz bir çizgide fırlayıp giderlerdi.",
+        "Uzaklaştıkça yavaşlar: Merkür turunu 88 günde atar, Neptün 165 yılda.",
+        "Kepler'in üçüncü yasası: yılın karesi bölü uzaklığın küpü hepsinde aynıdır (yıl ve AB cinsinden neredeyse 1)."
+      ],
+      "prueba": [
+        "Saniyedeki günü artır ve Dünya bir tur atarken Merkür'ün kaç tur attığını say.",
+        "Jüpiter'in çekimini Dünya'nınkiyle karşılaştır: orada kaç kilo gelirdin?"
+      ],
+      "vida": "Takvim (bir yıl = Güneş çevresinde bir tur), akşam görünen gezegenler, NASA'nın Mars görevleri."
+    },
+    "estaciones": {
+      "nombre": "Mevsimler",
+      "resumen": "Dünya eğik bir eksenle Güneş'in çevresinde döner. Yazı ve kışı yapan Güneş'e uzaklık değil, bu eğikliktir.",
+      "puntos": [
+        "Eksen hep gökyüzünün aynı noktasını gösterir: yıl ortasında kuzey Güneş'e döner, yıl sonunda güney.",
+        "Güneş daha yüksekteyken ışınlar daha dik gelir ve gün daha uzun sürer: yazdır.",
+        "Bu yüzden kuzeyde yaz olunca güneyde kış olur, ekvatorda ise neredeyse hiçbir şey değişmez."
+      ],
+      "prueba": [
+        "Eğikliği 0° yap: hâlâ mevsim olur mu?",
+        "Enlemini bul ve 21 Haziran (172. gün) ile 21 Aralık'ın (355. gün) gün ışığı saatlerini karşılaştır."
+      ],
+      "vida": "Uzun yaz günleri, Norveç'te gece yarısı güneşi, Arjantin'de sıcak aralık tatili."
+    },
+    "fasesLuna": {
+      "nombre": "Ay'ın evreleri",
+      "resumen": "Ay'ın yarısı her zaman Güneş tarafından aydınlatılır; yörüngesinde nerede olduğuna göre Dünya'dan bu yarının daha çoğunu ya da azını görürüz.",
+      "puntos": [
+        "Ay'ın kendi ışığı yoktur: Güneş'inkini yansıtır.",
+        "Yeni ayda Dünya ile Güneş arasındadır (karanlık yüzünü görürüz); dolunayda öbür taraftadır.",
+        "Tam bir döngü yaklaşık 29,5 gün sürer: «ay» fikri buradan gelir."
+      ],
+      "prueba": [
+        "Sağ yarının aydınlık olduğu günü bul (ilk dördün).",
+        "Bir dolunayla sonraki arasında kaç gün olduğunu bul."
+      ],
+      "vida": "Gelgitler, ay takvimleri (Ramazan, Çin Yeni Yılı), Paskalya, tutulmalar."
+    },
+    "placas": {
+      "nombre": "Levha tektoniği",
+      "resumen": "Yer kabuğu, manto üzerinde yüzen ve yılda birkaç santimetre kayan levhalara bölünmüştür. Birbirine değdikleri yerde dağlar, volkanlar ve depremler doğar.",
+      "puntos": [
+        "Uzaklaşan: levhalar ayrılır ve magma yükselip yeni zemin oluşturur.",
+        "Yakınlaşan: çarpışırlar; daha yoğun olan diğerinin altına dalar, dağlar ve volkanlar yükselir.",
+        "Dönüşüm: yan yana kayarlar; gerilim birikir ve bir anda depremle boşalır."
+      ],
+      "prueba": [
+        "Yılda 5 cm ile 3.000 km'lik bir okyanusun açılması kaç milyon yıl sürer?",
+        "Levhaların hızını tırnaklarınınkiyle karşılaştır."
+      ],
+      "vida": "Meksika ve Japonya'daki depremler, Himalayalar, Ateş Çemberi'nin volkanları, ikiye ayrılan İzlanda."
     }
   },
   "opciones": {
@@ -191,7 +247,33 @@ export const TEXTOS: Partial<TextosLab> = {
     "angular": "Kırık",
     "tetraedrica": "Düzgün dörtyüzlü",
     "piramidal": "Üçgen piramit",
-    "plana": "Düzlemsel"
+    "plana": "Düzlemsel",
+    "mercurio": "Merkür",
+    "venus": "Venüs",
+    "saturno": "Satürn",
+    "urano": "Uranüs",
+    "neptuno": "Neptün",
+    "primavera": "İlkbahar",
+    "verano": "Yaz",
+    "otono": "Sonbahar",
+    "invierno": "Kış",
+    "nueva": "Yeni ay",
+    "creciente": "Büyüyen hilal",
+    "cuartoCreciente": "İlk dördün",
+    "gibosaCreciente": "Büyüyen şişkin ay",
+    "llena": "Dolunay",
+    "gibosaMenguante": "Küçülen şişkin ay",
+    "cuartoMenguante": "Son dördün",
+    "menguante": "Küçülen hilal",
+    "divergente": "Uzaklaşan",
+    "convergente": "Yakınlaşan",
+    "transformante": "Dönüşüm",
+    "formaDivergente": "Okyanus sırtı ve yeni deniz tabanı",
+    "formaConvergente": "Dağlar, volkanlar ve çukurlar",
+    "formaTransformante": "Faylar ve depremler",
+    "ejDivergente": "Orta Atlantik Sırtı",
+    "ejConvergente": "And Dağları · Himalayalar",
+    "ejTransformante": "San Andreas Fayı"
   },
   "elementos": [
     "Hidrojen",

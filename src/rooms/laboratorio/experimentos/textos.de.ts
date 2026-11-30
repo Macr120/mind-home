@@ -169,6 +169,62 @@ export const TEXTOS: Partial<TextosLab> = {
         "In welchen Quadranten ist der Kosinus negativ?"
       ],
       "vida": "Schallwellen, Wechselstrom, die Gezeiten, die Position einer Riesenradgondel."
+    },
+    "sistemaSolar": {
+      "nombre": "Sonnensystem",
+      "resumen": "Die acht Planeten kreisen mit ihren echten Umlaufzeiten um die Sonne. Wähle einen, um zu sehen, wie weit er entfernt ist, wie lange sein Jahr dauert und wie viel du dort wiegen würdest.",
+      "puntos": [
+        "Die Schwerkraft der Sonne hält sie in der Umlaufbahn: Ohne sie würden sie geradeaus davonfliegen.",
+        "Je weiter draußen, desto langsamer: Merkur braucht 88 Tage für eine Runde, Neptun 165 Jahre.",
+        "Drittes Keplersches Gesetz: Jahr hoch zwei geteilt durch Abstand hoch drei ist für alle gleich (in Jahren und AE fast 1)."
+      ],
+      "prueba": [
+        "Erhöhe die Tage pro Sekunde und zähle, wie viele Runden Merkur dreht, während die Erde eine schafft.",
+        "Vergleiche die Schwerkraft des Jupiters mit der der Erde: Wie viel würdest du dort wiegen?"
+      ],
+      "vida": "Der Kalender (ein Jahr = eine Runde um die Sonne), die Planeten in der Abenddämmerung, die NASA-Missionen zum Mars."
+    },
+    "estaciones": {
+      "nombre": "Die Jahreszeiten",
+      "resumen": "Die Erde kreist mit geneigter Achse um die Sonne. Diese Neigung, nicht der Abstand zur Sonne, macht Sommer und Winter.",
+      "puntos": [
+        "Die Achse zeigt immer zur selben Stelle am Himmel: Mitte des Jahres ist der Norden der Sonne zugewandt, am Jahresende der Süden.",
+        "Steht die Sonne höher, treffen ihre Strahlen steiler auf und der Tag dauert länger: Es ist Sommer.",
+        "Deshalb ist im Süden Winter, wenn im Norden Sommer ist, und am Äquator ändert sich fast nichts."
+      ],
+      "prueba": [
+        "Stell die Neigung auf 0°: Gibt es dann noch Jahreszeiten?",
+        "Such deinen Breitengrad und vergleiche die Stunden Tageslicht am 21. Juni (Tag 172) und am 21. Dezember (Tag 355)."
+      ],
+      "vida": "Lange Sommertage, die Mitternachtssonne in Norwegen, Weihnachten im Hochsommer in Argentinien."
+    },
+    "fasesLuna": {
+      "nombre": "Mondphasen",
+      "resumen": "Eine Hälfte des Mondes wird immer von der Sonne beleuchtet; je nachdem, wo er auf seiner Bahn steht, sehen wir von der Erde mehr oder weniger davon.",
+      "puntos": [
+        "Der Mond leuchtet nicht selbst: Er wirft das Sonnenlicht zurück.",
+        "Bei Neumond steht er zwischen Erde und Sonne (wir sehen seine dunkle Seite); bei Vollmond auf der anderen Seite.",
+        "Ein ganzer Zyklus dauert etwa 29,5 Tage: Daher kommt die Idee des „Monats“."
+      ],
+      "prueba": [
+        "Finde den Tag, an dem die rechte Hälfte beleuchtet ist (erstes Viertel).",
+        "Finde heraus, wie viele Tage zwischen zwei Vollmonden liegen."
+      ],
+      "vida": "Die Gezeiten, Mondkalender (Ramadan, chinesisches Neujahr), Ostern, Finsternisse."
+    },
+    "placas": {
+      "nombre": "Plattentektonik",
+      "resumen": "Die Erdkruste ist in Platten zerbrochen, die auf dem Mantel schwimmen und sich ein paar Zentimeter pro Jahr bewegen. Wo sie sich treffen, entstehen Gebirge, Vulkane und Erdbeben.",
+      "puntos": [
+        "Divergent: Die Platten rücken auseinander und Magma steigt auf und bildet neuen Boden.",
+        "Konvergent: Sie stoßen zusammen; die dichtere taucht unter die andere ab, und Gebirge und Vulkane steigen auf.",
+        "Transform: Sie gleiten aneinander vorbei; Spannung staut sich und entlädt sich plötzlich in einem Erdbeben."
+      ],
+      "prueba": [
+        "Wie viele Millionen Jahre dauert es, bis sich bei 5 cm pro Jahr ein 3.000 km breiter Ozean öffnet?",
+        "Vergleiche die Geschwindigkeit der Platten mit der deiner Nägel."
+      ],
+      "vida": "Erdbeben in Mexiko und Japan, der Himalaya, die Vulkane des Pazifischen Feuerrings, das zweigeteilte Island."
     }
   },
   "opciones": {
@@ -191,7 +247,33 @@ export const TEXTOS: Partial<TextosLab> = {
     "angular": "Gewinkelt",
     "tetraedrica": "Tetraedrisch",
     "piramidal": "Trigonale Pyramide",
-    "plana": "Eben"
+    "plana": "Eben",
+    "mercurio": "Merkur",
+    "venus": "Venus",
+    "saturno": "Saturn",
+    "urano": "Uranus",
+    "neptuno": "Neptun",
+    "primavera": "Frühling",
+    "verano": "Sommer",
+    "otono": "Herbst",
+    "invierno": "Winter",
+    "nueva": "Neumond",
+    "creciente": "Zunehmende Sichel",
+    "cuartoCreciente": "Erstes Viertel",
+    "gibosaCreciente": "Zunehmender Mond",
+    "llena": "Vollmond",
+    "gibosaMenguante": "Abnehmender Mond",
+    "cuartoMenguante": "Letztes Viertel",
+    "menguante": "Abnehmende Sichel",
+    "divergente": "Divergent",
+    "convergente": "Konvergent",
+    "transformante": "Transform",
+    "formaDivergente": "Mittelozeanischer Rücken und neuer Meeresboden",
+    "formaConvergente": "Gebirge, Vulkane und Tiefseegräben",
+    "formaTransformante": "Verwerfungen und Erdbeben",
+    "ejDivergente": "Mittelatlantischer Rücken",
+    "ejConvergente": "Die Anden · der Himalaya",
+    "ejTransformante": "San-Andreas-Verwerfung"
   },
   "elementos": [
     "Wasserstoff",

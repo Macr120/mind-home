@@ -169,6 +169,62 @@ export const TEXTOS: Partial<TextosLab> = {
         "In which quadrants is the cosine negative?"
       ],
       "vida": "Sound waves, alternating current, tides, the position of a Ferris wheel seat."
+    },
+    "sistemaSolar": {
+      "nombre": "Solar system",
+      "resumen": "The eight planets going around the Sun with their real timing. Pick one to see how far away it is, how long its year lasts and how much you'd weigh there.",
+      "puntos": [
+        "The Sun's gravity keeps them in orbit: without it they'd shoot off in a straight line.",
+        "The farther out, the slower: Mercury goes round in 88 days and Neptune takes 165 years.",
+        "Kepler's third law: the year squared divided by the distance cubed is the same for all (in years and AU, almost 1)."
+      ],
+      "prueba": [
+        "Raise the days per second and count how many laps Mercury makes while Earth makes one.",
+        "Compare Jupiter's gravity with Earth's: how much would you weigh there?"
+      ],
+      "vida": "The calendar (one year = one trip around the Sun), the planets you see at dusk, NASA's missions to Mars."
+    },
+    "estaciones": {
+      "nombre": "The seasons",
+      "resumen": "Earth goes around the Sun with its axis tilted. That tilt, not the distance to the Sun, is what causes summer and winter.",
+      "puntos": [
+        "The axis always points to the same spot in the sky: mid-year the north faces the Sun, and at the end of the year, the south.",
+        "With the Sun higher, its rays arrive more directly and the day lasts longer: it's summer.",
+        "That's why when it's summer in the north it's winter in the south, and at the equator it hardly changes."
+      ],
+      "prueba": [
+        "Set the tilt to 0°: are there still seasons?",
+        "Find your latitude and compare the hours of daylight on 21 June (day 172) and 21 December (day 355)."
+      ],
+      "vida": "Long summer days, the midnight sun in Norway, hot December holidays in Argentina."
+    },
+    "fasesLuna": {
+      "nombre": "Phases of the Moon",
+      "resumen": "Half of the Moon is always lit by the Sun; depending on where it is in its orbit, from Earth we see more or less of that half.",
+      "puntos": [
+        "The Moon has no light of its own: it reflects the Sun's.",
+        "At new moon it's between Earth and the Sun (we see its dark side); at full moon, on the other side.",
+        "A full cycle lasts about 29.5 days: that's where the idea of a «month» comes from."
+      ],
+      "prueba": [
+        "Find the day when the right half is lit (first quarter).",
+        "Work out how many days there are between one full moon and the next."
+      ],
+      "vida": "Tides, lunar calendars (Ramadan, Chinese New Year), Easter, eclipses."
+    },
+    "placas": {
+      "nombre": "Plate tectonics",
+      "resumen": "Earth's crust is broken into plates that float on the mantle and move a few centimetres a year. Where they meet, mountains, volcanoes and earthquakes are born.",
+      "puntos": [
+        "Divergent: the plates pull apart and magma rises to make new ground.",
+        "Convergent: they collide; the denser one sinks under the other and mountains and volcanoes rise.",
+        "Transform: they slide past each other; stress builds up and is released all at once in an earthquake."
+      ],
+      "prueba": [
+        "How many million years does it take to open a 3,000 km ocean at 5 cm a year?",
+        "Compare the speed of the plates with that of your nails."
+      ],
+      "vida": "Earthquakes in Mexico and Japan, the Himalayas, the volcanoes of the Ring of Fire, Iceland split in two."
     }
   },
   "opciones": {
@@ -191,7 +247,33 @@ export const TEXTOS: Partial<TextosLab> = {
     "angular": "Bent",
     "tetraedrica": "Tetrahedral",
     "piramidal": "Trigonal pyramid",
-    "plana": "Planar"
+    "plana": "Planar",
+    "mercurio": "Mercury",
+    "venus": "Venus",
+    "saturno": "Saturn",
+    "urano": "Uranus",
+    "neptuno": "Neptune",
+    "primavera": "Spring",
+    "verano": "Summer",
+    "otono": "Autumn",
+    "invierno": "Winter",
+    "nueva": "New moon",
+    "creciente": "Waxing crescent",
+    "cuartoCreciente": "First quarter",
+    "gibosaCreciente": "Waxing gibbous",
+    "llena": "Full moon",
+    "gibosaMenguante": "Waning gibbous",
+    "cuartoMenguante": "Last quarter",
+    "menguante": "Waning crescent",
+    "divergente": "Divergent",
+    "convergente": "Convergent",
+    "transformante": "Transform",
+    "formaDivergente": "Ocean ridge and new sea floor",
+    "formaConvergente": "Mountains, volcanoes and trenches",
+    "formaTransformante": "Faults and earthquakes",
+    "ejDivergente": "Mid-Atlantic Ridge",
+    "ejConvergente": "The Andes · the Himalayas",
+    "ejTransformante": "San Andreas Fault"
   },
   "elementos": [
     "Hydrogen",

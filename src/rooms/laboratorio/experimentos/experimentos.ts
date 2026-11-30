@@ -7,8 +7,12 @@ import type { TextosLab } from './textos'
  * las funciones de aquí (`elemento`, `MOLECULAS`, `simularPoblacion`, `cadenaAdn`…).
  */
 
-export type Ciencia = 'fisica' | 'quimica' | 'biologia' | 'matematicas'
+export type Ciencia = 'fisica' | 'quimica' | 'biologia' | 'matematicas' | 'tierra'
 export type ExpId =
+  | 'sistemaSolar'
+  | 'estaciones'
+  | 'fasesLuna'
+  | 'placas'
   | 'pendulo'
   | 'tiro'
   | 'resorte'
@@ -41,6 +45,10 @@ export const EXPERIMENTOS: EntradaExp[] = [
   { id: 'superficies', ciencia: 'matematicas', icono: 'grafica' },
   { id: 'solidos', ciencia: 'matematicas', icono: 'cubo-vistas' },
   { id: 'trigonometria', ciencia: 'matematicas', icono: 'compas' },
+  { id: 'sistemaSolar', ciencia: 'tierra', icono: 'planeta' },
+  { id: 'estaciones', ciencia: 'tierra', icono: 'amanecer' },
+  { id: 'fasesLuna', ciencia: 'tierra', icono: 'luna-nueva' },
+  { id: 'placas', ciencia: 'tierra', icono: 'mundo' },
 ]
 
 /** Opciones de los controles de elección; sus nombres viven en `textos.opciones`. */
@@ -65,6 +73,32 @@ export type OpcionId =
   | 'tetraedrica'
   | 'piramidal'
   | 'plana'
+  | 'mercurio'
+  | 'venus'
+  | 'saturno'
+  | 'urano'
+  | 'neptuno'
+  | 'primavera'
+  | 'verano'
+  | 'otono'
+  | 'invierno'
+  | 'nueva'
+  | 'creciente'
+  | 'cuartoCreciente'
+  | 'gibosaCreciente'
+  | 'llena'
+  | 'gibosaMenguante'
+  | 'cuartoMenguante'
+  | 'menguante'
+  | 'divergente'
+  | 'convergente'
+  | 'transformante'
+  | 'formaDivergente'
+  | 'formaConvergente'
+  | 'formaTransformante'
+  | 'ejDivergente'
+  | 'ejConvergente'
+  | 'ejTransformante'
 
 export type MolId = 'agua' | 'co2' | 'metano' | 'amoniaco' | 'oxigeno' | 'etileno'
 export type OrgId =
@@ -117,6 +151,39 @@ export const FUNCIONES: OpcionId[] = ['paraboloide', 'silla', 'onda', 'campana']
 export const SOLIDOS: OpcionId[] = ['cubo', 'cilindro', 'cono', 'esfera', 'piramide']
 export const MOL_IDS: MolId[] = ['agua', 'co2', 'metano', 'amoniaco', 'oxigeno', 'etileno']
 
+/** Los ocho planetas: distancia media al Sol (UA), año (días), gravedad (m/s²), lunas conocidas, radio (km) y color. */
+export const PLANETAS_SOL: OpcionId[] = ['mercurio', 'venus', 'tierra', 'marte', 'jupiter', 'saturno', 'urano', 'neptuno']
+export const DATOS_PLANETAS = [
+  { ua: 0.387, dias: 87.97, g: 3.7, lunas: 0, radio: 2440, color: '#a8a29e' },
+  { ua: 0.723, dias: 224.7, g: 8.87, lunas: 0, radio: 6052, color: '#e7c27d' },
+  { ua: 1, dias: 365.26, g: 9.81, lunas: 1, radio: 6371, color: '#3b82f6' },
+  { ua: 1.524, dias: 686.98, g: 3.71, lunas: 2, radio: 3390, color: '#dc6b3f' },
+  { ua: 5.203, dias: 4332.6, g: 24.79, lunas: 95, radio: 69911, color: '#d9a066' },
+  { ua: 9.537, dias: 10759, g: 10.44, lunas: 146, radio: 58232, color: '#e8d49a' },
+  { ua: 19.19, dias: 30687, g: 8.87, lunas: 28, radio: 25362, color: '#7dd3fc' },
+  { ua: 30.07, dias: 60190, g: 11.15, lunas: 16, radio: 24622, color: '#4f6bed' },
+]
+export const TIPOS_PLACA: OpcionId[] = ['divergente', 'convergente', 'transformante']
+const FORMA_PLACA: OpcionId[] = ['formaDivergente', 'formaConvergente', 'formaTransformante']
+const EJEMPLO_PLACA: OpcionId[] = ['ejDivergente', 'ejConvergente', 'ejTransformante']
+const FASES: OpcionId[] = ['nueva', 'creciente', 'cuartoCreciente', 'gibosaCreciente', 'llena', 'gibosaMenguante', 'cuartoMenguante', 'menguante']
+export const MES_LUNAR = 29.53
+
+/** Declinación del Sol (°) el día `dia` del año con el eje inclinado `incl` grados. */
+export const declinacion = (dia: number, incl: number) => -incl * Math.cos((2 * Math.PI * (dia + 10)) / 365)
+
+/** Horas de luz a una latitud con el Sol en esa declinación (0 o 24 en los polos). */
+export function horasDeLuz(lat: number, decl: number) {
+  const x = -Math.tan(rad(lat)) * Math.tan(rad(decl))
+  if (x <= -1) return 24
+  if (x >= 1) return 0
+  return (24 / Math.PI) * Math.acos(x)
+}
+
+/** Estación astronómica del hemisferio norte: 0 primavera, 1 verano, 2 otoño, 3 invierno. */
+const estacionNorte = (dia: number) => (dia >= 79 && dia < 172 ? 0 : dia >= 172 && dia < 266 ? 1 : dia >= 266 && dia < 355 ? 2 : 3)
+const ESTACIONES: OpcionId[] = ['primavera', 'verano', 'otono', 'invierno']
+
 const conAltura = (v: Record<string, number>) => SOLIDOS[v.solido] !== 'cubo' && SOLIDOS[v.solido] !== 'esfera'
 
 export const PARAMS: Record<ExpId, ParamDef[]> = {
@@ -136,6 +203,10 @@ export const PARAMS: Record<ExpId, ParamDef[]> = {
     { ...p('altura', 'Altura', 1, 20, 0.5, 6, 'cm'), visible: conAltura },
   ],
   trigonometria: [p('grados', 'Ángulo', 0, 360, 1, 30, '°')],
+  sistemaSolar: [elegir('planeta', 'Planeta', PLANETAS_SOL, 2), p('diasPorSegundo', 'Días por segundo', 1, 200, 1, 30)],
+  estaciones: [p('dia', 'Día del año', 1, 365, 1, 172), p('latitud', 'Latitud', -90, 90, 1, 19, '°'), p('inclinacion', 'Inclinación del eje', 0, 45, 0.5, 23.5, '°')],
+  fasesLuna: [p('diaLunar', 'Día del ciclo lunar', 0, 29.5, 0.5, 7)],
+  placas: [elegir('tipoPlaca', 'Tipo de límite', TIPOS_PLACA), p('cmAnio', 'Velocidad de la placa (por año)', 1, 15, 0.5, 5, 'cm'), p('millones', 'Tiempo (millones de años)', 1, 100, 1, 10)],
 }
 
 export const valoresPorDefecto = (id: ExpId): Record<string, number> =>
@@ -520,6 +591,47 @@ export function calcular(id: ExpId, v: Record<string, number>, tx: TextosLab): F
         f('cos', 'Coseno (ancho)', n(cero(c), 3)),
         f('tan', 'Tangente', Math.abs(c) < 1e-9 ? '∞' : n(cero(s / c), 3)),
         f('cuadrante', 'Cuadrante', cuadrante),
+      ]
+    }
+    case 'sistemaSolar': {
+      const d = DATOS_PLANETAS[v.planeta]
+      const km = d.ua * 149.6
+      const anios = d.dias / 365.26
+      return [
+        f('distanciaSol', 'Distancia al Sol (UA · millones de km)', `${n(d.ua, 3)} · ${n(km, 0)}`),
+        f('anio', 'Un año dura', `${n(d.dias, 0)} d · ${n(anios, 2)} × ${tx.opciones.tierra}`),
+        f('vOrbital', 'Velocidad alrededor del Sol', `${n((2 * Math.PI * km * 1e6) / (d.dias * 86400), 1)} km/s`),
+        f('gravedad', 'Gravedad', `${n(d.g)} m/s²`),
+        f('lunas', 'Lunas conocidas', n(d.lunas, 0)),
+        f('kepler', 'Kepler: años² ÷ UA³', n((anios * anios) / d.ua ** 3, 3)),
+      ]
+    }
+    case 'estaciones': {
+      const decl = declinacion(v.dia, v.inclinacion)
+      const e = estacionNorte(v.dia)
+      return [
+        f('estacion', 'Estación (norte · sur)', `${tx.opciones[ESTACIONES[e]]} · ${tx.opciones[ESTACIONES[(e + 2) % 4]]}`),
+        f('horasLuz', 'Horas de luz', `${n(horasDeLuz(v.latitud, decl), 1)} h`),
+        f('alturaSol', 'Altura del Sol a mediodía', `${n(Math.max(0, 90 - Math.abs(v.latitud - decl)), 1)}°`),
+        f('declinacion', 'Latitud donde el Sol cae a plomo', `${n(decl, 1)}°`),
+      ]
+    }
+    case 'fasesLuna': {
+      const d = v.diaLunar
+      const fase = FASES[Math.round((d / MES_LUNAR) * 8) % 8]
+      return [
+        f('fase', 'Fase', tx.opciones[fase]),
+        f('iluminada', 'Parte iluminada', `${n(((1 - Math.cos((2 * Math.PI * d) / MES_LUNAR)) / 2) * 100, 0)} %`),
+        f('faltaLlena', 'Días para la luna llena', n((MES_LUNAR / 2 - d + MES_LUNAR) % MES_LUNAR, 1)),
+      ]
+    }
+    case 'placas': {
+      const km = v.cmAnio * v.millones * 10
+      return [
+        f('recorrido', 'Lo que se mueve', `${n(km, 0)} km`),
+        f('seForma', 'Qué se forma', tx.opciones[FORMA_PLACA[v.tipoPlaca]]),
+        f('ejemplo', 'Ejemplo', tx.opciones[EJEMPLO_PLACA[v.tipoPlaca]]),
+        f('unas', 'Comparado con tus uñas (≈ 4 cm/año)', `×${n(v.cmAnio / 4, 2)}`),
       ]
     }
   }
