@@ -17,6 +17,7 @@ const ACCION_APP = (t: TFunc): Record<string, string> => ({
   sala: t('interact.sala', 'Explorar el mundo'),
   jardin: t('interact.jardin', 'Meditar'),
   garage: t('interact.garage', 'Mantenimiento'),
+  mantenimiento: t('interact.mantenimiento', 'Reparar'),
   diario: t('interact.diario', 'Leer noticias'),
   hobbies: t('interact.hobbies', 'Practicar'),
 })

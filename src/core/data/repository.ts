@@ -413,6 +413,12 @@ export const registrosMantenimientoRepo = createRepository(db.registrosMantenimi
 export const tramitesVehiculoRepo = createRepository(db.tramitesVehiculo, 'fecha', false)
 export const talleresVehiculoRepo = createRepository(db.talleresVehiculo, 'nombre', false)
 
+// Mantenimiento de la casa
+export const trabajosCasaRepo = createRepository(db.trabajosCasa, 'creadoEn')
+/** Preventivo, del más próximo al último. */
+export const mantenimientosCasaRepo = createRepository(db.mantenimientosCasa, 'fecha', false)
+export const tecnicosCasaRepo = createRepository(db.tecnicosCasa, 'nombre', false)
+
 export const hobbiesRepo = createRepository(db.hobbies, 'creadoEn', false)
 export const sesionesHobbyRepo = createRepository(db.sesionesHobby)
 export const proyectosHobbyRepo = createRepository(db.proyectosHobby, 'creadoEn', false)

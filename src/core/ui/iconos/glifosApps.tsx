@@ -154,6 +154,16 @@ const GLIFOS: Record<string, ReactNode> = {
       <circle cx="24" cy="40.5" r="2" fill={R} />
     </g>
   ),
+  // Mantenimiento de la casa: casa con un desarmador encima.
+  '🪛': (
+    <>
+      <path d="M24 4 44 21v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V21z" fill={M} />
+      <g transform="rotate(40 24 28)">
+        <rect x="19.5" y="10" width="9" height="15" rx="4" fill={R} />
+        <rect x="22.25" y="25" width="3.5" height="15" rx="1" fill={N} />
+      </g>
+    </>
+  ),
   // Cómputo: calculadora.
   '🧮': (
     <>

@@ -1337,6 +1337,91 @@ export interface TallerVehiculo {
   creadoEn: string
 }
 
+// ----- Mantenimiento de la casa -----
+
+/** Especialidad de un trabajo de la casa (y oficio del técnico que lo hace). */
+export type AreaCasa =
+  | 'plomeria'
+  | 'electricidad'
+  | 'gas'
+  | 'climatizacion'
+  | 'electrodomesticos'
+  | 'carpinteria'
+  | 'pintura'
+  | 'techo'
+  | 'cerrajeria'
+  | 'seguridad'
+  | 'red'
+  | 'jardin'
+  | 'limpieza'
+  | 'plagas'
+  | 'otro'
+
+/**
+ * Reparación o trabajo técnico de la casa (una fuga, un contacto que no sirve,
+ * pintar un cuarto). Al marcarlo hecho se queda como historial con su costo;
+ * el preventivo cumplido también deja aquí su fila (`mantId`).
+ */
+export interface TrabajoCasa {
+  id?: number
+  uid?: string
+  /** Id estable ('tc-…') entre dispositivos. */
+  trabajoId: string
+  titulo: string
+  area: AreaCasa
+  estado: 'pendiente' | 'en_curso' | 'hecho'
+  prioridad: 'urgente' | 'normal' | 'baja'
+  /** Dónde está el problema: «baño de arriba», «azotea». */
+  ubicacion?: string
+  /** Técnico que lo atiende (`TecnicoCasa.tecnicoId`). */
+  tecnicoId?: string
+  costo?: number
+  /** yyyy-mm-dd en que se terminó. */
+  fechaHecho?: string
+  /** Preventivo del que salió, si fue uno cumplido. */
+  mantId?: string
+  nota?: string
+  creadoEn: string
+}
+
+/**
+ * Mantenimiento preventivo: algo que toca cada tantos meses (lavar el tinaco,
+ * cambiar las pilas del detector). Mismo diseño que `TramiteVehiculo`: `fecha`
+ * es SIEMPRE la próxima vez y «Ya lo hice» la empuja `cadaMeses` adelante.
+ */
+export interface MantenimientoCasa {
+  id?: number
+  uid?: string
+  /** Id estable ('mc-…'): amarra las rutinas que proyecta en el calendario. */
+  mantId: string
+  titulo: string
+  area: AreaCasa
+  fecha: string
+  hora?: string
+  /** 0/ausente = una sola vez. */
+  cadaMeses?: number
+  avisoDias?: number
+  costo?: number
+  tecnicoId?: string
+  nota?: string
+  activo: boolean
+  creadoEn: string
+}
+
+/** Técnico de confianza: plomero, electricista, gasero, cerrajero… */
+export interface TecnicoCasa {
+  id?: number
+  uid?: string
+  /** Id estable ('tt-…'). */
+  tecnicoId: string
+  nombre: string
+  area: AreaCasa
+  telefono?: string
+  correo?: string
+  notas?: string
+  creadoEn: string
+}
+
 // ----- Perfil y personalización de la casa (editor de mapa) -----
 
 /** Personalización visual de un cuarto. */
@@ -3035,7 +3120,7 @@ export interface GrupoPlantilla {
 export const GRUPOS_PLANTILLA_BASE: { nombre: string; emoji: string; miembros: string[] }[] = [
   { nombre: 'Cuerpo', emoji: '💪', miembros: ['ejercicio', 'cocina', 'descanso'] },
   { nombre: 'Estudio', emoji: '📚', miembros: ['biblioteca', 'idiomas', 'ideas', 'computo', 'laboratorio', 'museo', 'taller'] },
-  { nombre: 'Administración', emoji: '🗂️', miembros: ['despacho', 'garage', 'agenda', 'sala'] },
+  { nombre: 'Administración', emoji: '🗂️', miembros: ['despacho', 'garage', 'mantenimiento', 'agenda', 'sala'] },
   { nombre: 'Pasatiempos', emoji: '🎉', miembros: ['entretenimiento', 'diario', 'hobbies'] },
   { nombre: 'Salud mental', emoji: '🧠', miembros: ['anecdotario', 'jardin', 'metas', 'archivos'] },
   { nombre: 'Studio', emoji: '🎬', miembros: ['audio', 'arte', 'escritura', 'video'] },
@@ -4894,6 +4979,9 @@ class MindHomeDB extends Dexie {
   registrosMantenimiento!: Table<RegistroMantenimiento, number>
   tramitesVehiculo!: Table<TramiteVehiculo, number>
   talleresVehiculo!: Table<TallerVehiculo, number>
+  trabajosCasa!: Table<TrabajoCasa, number>
+  mantenimientosCasa!: Table<MantenimientoCasa, number>
+  tecnicosCasa!: Table<TecnicoCasa, number>
   juegosMesa!: Table<JuegoMesa, number>
   conversacionesBiblio!: Table<ConversacionBiblio, number>
   mensajesBiblio!: Table<MensajeBiblio, number>
@@ -6782,6 +6870,23 @@ class MindHomeDB extends Dexie {
     this.version(155).stores({
       coleccionMuseo: '++id, &clave, creadoEn, &uid',
     })
+    // v156: cuarto de Mantenimiento de la casa (trabajos, preventivo y técnicos).
+    // Ids string estables (`trabajoId`/`mantId`/`tecnicoId`) como el garaje: el
+    // preventivo proyecta rutinas en el calendario amarradas por `mantId`. La app
+    // entra a ADMINISTRACIÓN (tercera carpeta base), salvo que ya esté en alguna.
+    this.version(156)
+      .stores({
+        trabajosCasa: '++id, &trabajoId, estado, area, fechaHecho, creadoEn, &uid',
+        mantenimientosCasa: '++id, &mantId, fecha, area, creadoEn, &uid',
+        tecnicosCasa: '++id, &tecnicoId, area, nombre, creadoEn, &uid',
+      })
+      .upgrade(async (tx) => {
+        const tabla = tx.table('gruposPlantilla')
+        const filas = (await tabla.toArray()) as GrupoPlantilla[]
+        const admin = filas.filter((g) => g.esBase).sort((a, b) => a.orden - b.orden)[2]
+        if (admin?.id == null || filas.some((g) => g.miembros.includes('mantenimiento'))) return
+        await tabla.update(admin.id, { miembros: [...admin.miembros, 'mantenimiento'] })
+      })
   }
 }
 

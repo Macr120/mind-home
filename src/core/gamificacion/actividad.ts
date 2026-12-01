@@ -84,6 +84,8 @@ export const FUENTES: Record<string, () => Promise<string[]>> = {
     ...(await filas(db.gratitudDiaria)).map((r) => r.fecha),
   ],
   garage: async () => (await filas(db.registrosMantenimiento)).map((r) => r.fecha),
+  mantenimiento: async () =>
+    (await filas(db.trabajosCasa)).flatMap((r) => (r.estado === 'hecho' && r.fechaHecho ? [r.fechaHecho] : [])),
   diario: async () =>
     (await filas(db.lecturasDiario)).map((l) => l.fecha),
   hobbies: async () => (await filas(db.sesionesHobby)).map((r) => r.fecha),

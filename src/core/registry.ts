@@ -28,6 +28,7 @@ import archivos from '../rooms/archivos'
 import laboratorio from '../rooms/laboratorio'
 import museo from '../rooms/museo'
 import taller from '../rooms/taller'
+import mantenimiento from '../rooms/mantenimiento'
 import { fijarPlantillasCustom, registrarPlantillasCodigo, type Plantilla } from './appContrato'
 
 /**
@@ -75,6 +76,7 @@ export const plantillas: Plantilla[] = [
   laboratorio,
   museo,
   taller,
+  mantenimiento,
 ]
 
 // Publica las apps de código en el catálogo hoja, de donde las leen todos.
@@ -117,6 +119,7 @@ export const DESCRIPCIONES: Record<string, string> = {
   laboratorio: '26 experimentos científicos en 3D de física, química, biología, matemáticas y Tierra y espacio: del péndulo y los circuitos al pH, la herencia, los fractales y los eclipses, con controles y números en vivo.',
   museo: 'Una colección universal de arte, literatura y música de uso libre: salas curadas, un buscador en catálogos abiertos y tu propia colección.',
   taller: 'Máquinas en 3D para entender cómo funcionan: palanca, poleas, engranajes, pistón, bicicleta, moto y más, animadas y explicadas, y un constructor para armar las tuyas.',
+  mantenimiento: 'El mantenimiento de tu casa: reparaciones y trabajos técnicos por hacer con su costo, el preventivo (tinaco, gas, detectores, impermeabilizado) en el calendario y tus técnicos de confianza.',
 }
 
 /**
@@ -150,6 +153,7 @@ export const CORTAS: Record<string, string> = {
   laboratorio: 'Ciencias y el espacio en 3D',
   museo: 'Arte, libros y música libres',
   taller: 'Engranajes, poleas y motores',
+  mantenimiento: 'Reparaciones, preventivo y técnicos',
 }
 
 /** Ids personalizados publicados la última vez: sus descripciones se retiran al reemplazarlos. */

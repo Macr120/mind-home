@@ -1618,6 +1618,13 @@ export const SIEMBRA: Record<string, Siembra[]> = {
     { recurso: 89, x: 1.6, z: 2.4 },
     { recurso: 31, x: 0.4, z: -2.4 },
   ],
+  // Mantenimiento de la casa: el banco de trabajo abre la app.
+  mantenimiento: [
+    { recurso: 21, x: 0, z: -1.7, principal: true },
+    { recurso: 22, x: -2.3, z: -2.35 },
+    { recurso: 22, x: 2.3, z: -2.35 },
+    { recurso: 89, x: 2.3, z: 2.3 },
+  ],
   archivos: [
     { recurso: 88, x: -0.6, z: -1.2, principal: true },
     { recurso: 89, x: -2.3, z: -2.3 },

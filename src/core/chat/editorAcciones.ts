@@ -355,6 +355,7 @@ const ALIAS_APPS: Record<string, string[]> = {
   laboratorio: ['laboratorio', 'lab de ciencias', 'experimentos'],
   museo: ['museo', 'pinacoteca'],
   taller: ['taller', 'taller de maquinas'],
+  mantenimiento: ['mantenimiento', 'mantenimiento de la casa', 'reparaciones'],
 }
 
 /** ¿El nombre pedible aparece en el texto? (multi-palabra por inclusión, simple por token). */
