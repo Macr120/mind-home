@@ -53,7 +53,7 @@ export type Textos = { [k: string]: string | Textos }
 const GUIONES = import.meta.glob<Guion>('../../../marketing/guias/*/guion.*.json', { import: 'default' })
 const TEXTOS = import.meta.glob<Textos>('../../i18n/guias/*.json', { import: 'default' })
 
-export const IDIOMAS_GUIA = ['es', 'en', 'pt', 'fr', 'de', 'it', 'ja', 'zh', 'ko', 'ru', 'hi', 'tr', 'id', 'pl', 'nl', 'ar']
+export const IDIOMAS_GUIA = ['es', 'en', 'pt', 'fr', 'de', 'ja', 'zh', 'hi']
 
 /** Idiomas con guion para un tema (el selector solo ofrece esos). */
 export function idiomasDe(tema: string): string[] {

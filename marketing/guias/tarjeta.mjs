@@ -12,7 +12,7 @@ import { LADO, RAIZ, conPagina, dormir } from './cdp.mjs'
 import { LOGO, partible, sello } from './titulo.mjs'
 
 const BASE = (process.env.GUIAS_URL || 'http://localhost:5174').replace(/\/$/, '')
-const IDIOMAS = ['es', 'en', 'pt', 'fr', 'de', 'it', 'ja', 'zh', 'ko', 'ru', 'hi', 'tr', 'id', 'pl', 'nl', 'ar']
+const IDIOMAS = ['es', 'en', 'pt', 'fr', 'de', 'ja', 'zh', 'hi']
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
 
 /** Los iconos de los botones (los mismos de LogoTienda en web/src/guias/GuiaApp.tsx). */

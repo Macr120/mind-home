@@ -37,27 +37,11 @@ const FRANCEINFO = (seccion: string) => `https://www.franceinfo.fr/${seccion}.rs
 const LE_MONDE = (seccion: string) => `https://www.lemonde.fr/${seccion}/rss_full.xml`
 const TAGESSCHAU = (seccion: string) => `https://www.tagesschau.de/${seccion}/index~rss2.xml`
 const SPIEGEL = (seccion: string) => `https://www.spiegel.de/${seccion}/index.rss`
-const SOLE_24_ORE = (seccion: string) => `https://www.ilsole24ore.com/rss/${seccion}.xml`
-const IL_POST = (seccion: string) => `https://www.ilpost.it/${seccion}/feed/`
-const ANSA = (seccion: string) => `https://www.ansa.it/sito/notizie/${seccion}/${seccion}_rss.xml`
 const DW = (feed: string) => `https://rss.dw.com/xml/rss-${feed}`
 const DW_ZH = (seccion: string) => DW(`chi-${seccion}`)
 const CHINANEWS = (seccion: string) => `https://www.chinanews.com.cn/rss/${seccion}.xml`
 const AMAR_UJALA = (seccion: string) => `https://www.amarujala.com/rss/${seccion}.xml`
 const LIVE_HINDUSTAN = (seccion: string) => `https://api.livehindustan.com/feeds/rss/${seccion}/rssfeed.xml`
-const HANI = (seccion = '') => `https://www.hani.co.kr/rss${seccion ? `/${seccion}` : ''}`
-const YNA = (seccion: string) => `https://www.yna.co.kr/rss/${seccion}.xml`
-const OHMYNEWS = (seccion: string) => `https://rss.ohmynews.com/rss/${seccion}.xml`
-const CNN_TURK = (seccion: string) => `https://www.cnnturk.com/feed/rss/${seccion}/news`
-const CUMHURIYET = (seccion: string) => `https://www.cumhuriyet.com.tr/rss/${seccion}`
-const CNN_ID = (seccion: string) => `https://www.cnnindonesia.com/${seccion}/rss`
-const ANTARA = (seccion: string) => `https://www.antaranews.com/rss/${seccion}.xml`
-const RMF24 = (seccion: string) => `https://www.rmf24.pl/${seccion}/feed`
-const CNN_AR = (seccion = '') => `https://arabic.cnn.com/api/v1/rss/${seccion ? `${seccion}/` : ''}rss.xml`
-const SKY_NEWS_AR = (seccion: string) => `https://www.skynewsarabia.com/web/rss/${seccion}.xml`
-const AAWSAT = (seccion: string) => `https://aawsat.com/feed/${seccion}`
-const NOS = (feed: string) => `https://feeds.nos.nl/${feed}`
-const NU = (seccion: string) => `https://www.nu.nl/rss/${seccion}`
 
 const MEDIOS_ES: Medio[] = [
   { nombre: 'El País', categoria: 'mundo', url: EL_PAIS('internacional') },
@@ -231,49 +215,6 @@ const MEDIOS_DE: Medio[] = [
   { nombre: 'Tagesschau Kultur', categoria: 'entretenimiento', url: TAGESSCHAU('kultur') },
 ]
 
-const MEDIOS_IT: Medio[] = [
-  { nombre: 'ANSA', categoria: 'mundo', url: 'https://www.ansa.it/sito/ansait_rss.xml', proxy: true },
-  {
-    nombre: 'la Repubblica',
-    categoria: 'mundo',
-    url: 'https://www.repubblica.it/rss/homepage/rss2.0.xml',
-    proxy: true,
-  },
-  { nombre: 'Il Sole 24 Ore Mondo', categoria: 'mundo', url: SOLE_24_ORE('mondo') },
-
-  { nombre: 'Il Sole 24 Ore', categoria: 'economia', url: SOLE_24_ORE('economia') },
-  { nombre: 'Il Post Economia', categoria: 'economia', url: IL_POST('economia') },
-  { nombre: 'ANSA Economia', categoria: 'economia', url: ANSA('economia'), proxy: true },
-
-  { nombre: 'Il Sole 24 Ore Tecnologia', categoria: 'tecnologia', url: SOLE_24_ORE('tecnologia') },
-  { nombre: 'Punto Informatico', categoria: 'tecnologia', url: 'https://www.punto-informatico.it/feed/' },
-  { nombre: 'ANSA Tecnologia', categoria: 'tecnologia', url: ANSA('tecnologia'), proxy: true },
-
-  { nombre: 'Il Sole 24 Ore Salute', categoria: 'salud', url: SOLE_24_ORE('salute') },
-  { nombre: 'Il Post Scienza', categoria: 'salud', url: IL_POST('scienza') },
-  {
-    nombre: 'ANSA Salute',
-    categoria: 'salud',
-    url: 'https://www.ansa.it/canale_saluteebenessere/notizie/saluteebenessere_rss.xml',
-    proxy: true,
-  },
-  { nombre: 'RaiNews Salute', categoria: 'salud', url: 'https://www.rainews.it/rss/salute', proxy: true },
-
-  { nombre: 'Il Post Sport', categoria: 'deportes', url: IL_POST('sport') },
-  { nombre: 'Calcio e Finanza', categoria: 'deportes', url: 'https://www.calcioefinanza.it/feed/' },
-  { nombre: 'ANSA Sport', categoria: 'deportes', url: ANSA('sport'), proxy: true },
-  { nombre: 'Sky TG24 Sport', categoria: 'deportes', url: 'https://tg24.sky.it/rss/tg24_sport.xml', proxy: true },
-
-  {
-    nombre: 'la Repubblica Spettacoli',
-    categoria: 'entretenimiento',
-    url: 'https://www.repubblica.it/rss/spettacoli/rss2.0.xml',
-    proxy: true,
-  },
-  { nombre: 'Il Post Cultura', categoria: 'entretenimiento', url: IL_POST('cultura') },
-  { nombre: 'Il Sole 24 Ore Cultura', categoria: 'entretenimiento', url: SOLE_24_ORE('cultura') },
-]
-
 const MEDIOS_JA: Medio[] = [
   { nombre: '朝日新聞', categoria: 'mundo', url: 'https://www.asahi.com/rss/asahi/newsheadlines.rdf', proxy: true },
   { nombre: 'CNN.co.jp', categoria: 'mundo', url: 'https://feeds.cnn.co.jp/rss/cnn/cnn.rdf' },
@@ -315,61 +256,6 @@ const MEDIOS_ZH: Medio[] = [
   { nombre: '中国新闻网 文化', categoria: 'entretenimiento', url: CHINANEWS('culture') },
 ]
 
-const MEDIOS_KO: Medio[] = [
-  { nombre: '연합뉴스', categoria: 'mundo', url: 'https://www.yna.co.kr/rss/news.xml', proxy: true },
-  { nombre: '한겨레', categoria: 'mundo', url: HANI(), proxy: true },
-  { nombre: '동아일보', categoria: 'mundo', url: 'https://rss.donga.com/total.xml', proxy: true },
-  { nombre: '오마이뉴스', categoria: 'mundo', url: OHMYNEWS('ohmynews') },
-
-  { nombre: '오마이뉴스 경제', categoria: 'economia', url: OHMYNEWS('economy') },
-  { nombre: '연합뉴스 경제', categoria: 'economia', url: YNA('economy'), proxy: true },
-  { nombre: '한겨레 경제', categoria: 'economia', url: HANI('economy'), proxy: true },
-
-  { nombre: '게임메카', categoria: 'tecnologia', url: 'https://www.gamemeca.com/rss.php' },
-  { nombre: '전자신문', categoria: 'tecnologia', url: 'https://rss.etnews.com/Section901.xml', proxy: true },
-  { nombre: 'ZDNet Korea', categoria: 'tecnologia', url: 'https://feeds.feedburner.com/zdkorea', proxy: true },
-
-  { nombre: '헬스조선', categoria: 'salud', url: 'https://health.chosun.com/site/data/rss/rss.xml' },
-  { nombre: '연합뉴스 건강', categoria: 'salud', url: YNA('health'), proxy: true },
-
-  { nombre: '오마이뉴스 스포츠', categoria: 'deportes', url: OHMYNEWS('sports') },
-  { nombre: '연합뉴스 스포츠', categoria: 'deportes', url: YNA('sports'), proxy: true },
-  { nombre: '한겨레 스포츠', categoria: 'deportes', url: HANI('sports'), proxy: true },
-
-  { nombre: '한겨레 문화', categoria: 'entretenimiento', url: HANI('culture'), proxy: true },
-  { nombre: '오마이뉴스 문화', categoria: 'entretenimiento', url: OHMYNEWS('culture') },
-]
-
-const MEDIOS_RU: Medio[] = [
-  { nombre: 'Meduza', categoria: 'mundo', url: 'https://meduza.io/rss/all', proxy: true },
-  { nombre: 'РБК', categoria: 'mundo', url: 'https://rssexport.rbc.ru/rbcnews/news/30/full.rss', proxy: true },
-  { nombre: 'Lenta.ru', categoria: 'mundo', url: 'https://lenta.ru/rss/news', proxy: true },
-  { nombre: 'ТАСС', categoria: 'mundo', url: 'https://tass.ru/rss/v2.xml', proxy: true },
-  { nombre: 'DW', categoria: 'mundo', url: DW('ru-all') },
-
-  { nombre: 'DW Экономика', categoria: 'economia', url: DW('ru-eco') },
-  {
-    nombre: 'Коммерсантъ Экономика',
-    categoria: 'economia',
-    url: 'https://www.kommersant.ru/rss/section-economics.xml',
-    proxy: true,
-  },
-  { nombre: 'Ведомости', categoria: 'economia', url: 'https://www.vedomosti.ru/rss/rubric/economics', proxy: true },
-
-  { nombre: 'TechInsider', categoria: 'tecnologia', url: 'https://www.techinsider.ru/out/public-all.xml' },
-  { nombre: 'Хабр', categoria: 'tecnologia', url: 'https://habr.com/ru/rss/news/', proxy: true },
-  { nombre: '3DNews', categoria: 'tecnologia', url: 'https://3dnews.ru/news/rss/', proxy: true },
-
-  { nombre: 'Доктор Питер', categoria: 'salud', url: 'https://doctorpiter.ru/rss/' },
-  { nombre: 'N + 1', categoria: 'salud', url: 'https://nplus1.ru/rss', proxy: true },
-
-  { nombre: 'Спорт-Экспресс', categoria: 'deportes', url: 'https://www.sport-express.ru/services/materials/news/se/' },
-  { nombre: 'Чемпионат', categoria: 'deportes', url: 'https://www.championat.com/rss/news/' },
-
-  { nombre: 'Lenta.ru Культура', categoria: 'entretenimiento', url: 'https://lenta.ru/rss/news/culture', proxy: true },
-  { nombre: 'DW Культура', categoria: 'entretenimiento', url: DW('ru-cul') },
-]
-
 const MEDIOS_HI: Medio[] = [
   { nombre: 'BBC News हिंदी', categoria: 'mundo', url: 'https://feeds.bbci.co.uk/hindi/rss.xml', proxy: true },
   { nombre: 'अमर उजाला', categoria: 'mundo', url: AMAR_UJALA('breaking-news') },
@@ -390,153 +276,6 @@ const MEDIOS_HI: Medio[] = [
   { nombre: 'लाइव हिन्दुस्तान मनोरंजन', categoria: 'entretenimiento', url: LIVE_HINDUSTAN('entertainment') },
 ]
 
-const MEDIOS_TR: Medio[] = [
-  { nombre: 'Hürriyet', categoria: 'mundo', url: 'https://www.hurriyet.com.tr/rss/anasayfa', proxy: true },
-  { nombre: 'Cumhuriyet', categoria: 'mundo', url: 'https://www.cumhuriyet.com.tr/rss' },
-
-  { nombre: 'CNN Türk Ekonomi', categoria: 'economia', url: CNN_TURK('ekonomi') },
-  { nombre: 'Cumhuriyet Ekonomi', categoria: 'economia', url: CUMHURIYET('ekonomi') },
-  { nombre: 'Bloomberg HT', categoria: 'economia', url: 'https://www.bloomberght.com/rss/tum-haberler.xml', proxy: true },
-
-  { nombre: 'CNN Türk Teknoloji', categoria: 'tecnologia', url: CNN_TURK('teknoloji') },
-  { nombre: 'Cumhuriyet Bilim-Teknoloji', categoria: 'tecnologia', url: CUMHURIYET('bilim-teknoloji') },
-  { nombre: 'Webtekno', categoria: 'tecnologia', url: 'https://www.webtekno.com/rss.xml', proxy: true },
-
-  { nombre: 'CNN Türk Sağlık', categoria: 'salud', url: CNN_TURK('saglik') },
-  { nombre: 'Cumhuriyet Sağlık', categoria: 'salud', url: CUMHURIYET('saglik') },
-
-  { nombre: 'CNN Türk Spor', categoria: 'deportes', url: CNN_TURK('spor') },
-  { nombre: 'Cumhuriyet Spor', categoria: 'deportes', url: CUMHURIYET('spor') },
-
-  {
-    nombre: 'CNN Türk Kültür Sanat',
-    categoria: 'entretenimiento',
-    url: 'https://www.cnnturk.com/feed/rss/kultur-sanat/news',
-  },
-  { nombre: 'Cumhuriyet Kültür-Sanat', categoria: 'entretenimiento', url: CUMHURIYET('kultur-sanat') },
-]
-
-const MEDIOS_ID: Medio[] = [
-  { nombre: 'Antara News', categoria: 'mundo', url: 'https://www.antaranews.com/rss/terkini.xml' },
-  { nombre: 'Tempo', categoria: 'mundo', url: 'https://rss.tempo.co/nasional', proxy: true },
-  { nombre: 'CNN Indonesia', categoria: 'mundo', url: CNN_ID('nasional') },
-  { nombre: 'Republika', categoria: 'mundo', url: 'https://www.republika.co.id/rss', proxy: true },
-
-  { nombre: 'CNN Indonesia Ekonomi', categoria: 'economia', url: CNN_ID('ekonomi') },
-  { nombre: 'Antara Ekonomi', categoria: 'economia', url: ANTARA('ekonomi') },
-  { nombre: 'CNBC Indonesia', categoria: 'economia', url: 'https://www.cnbcindonesia.com/rss', proxy: true },
-
-  { nombre: 'CNN Indonesia Teknologi', categoria: 'tecnologia', url: CNN_ID('teknologi') },
-  { nombre: 'Antara Tekno', categoria: 'tecnologia', url: ANTARA('tekno') },
-  { nombre: 'Liputan6 Tekno', categoria: 'tecnologia', url: 'https://feed.liputan6.com/rss/tekno', proxy: true },
-
-  { nombre: 'CNN Indonesia Gaya Hidup', categoria: 'salud', url: CNN_ID('gaya-hidup') },
-  { nombre: 'Antara Lifestyle', categoria: 'salud', url: ANTARA('lifestyle') },
-  { nombre: 'detikHealth', categoria: 'salud', url: 'https://health.detik.com/rss', proxy: true },
-
-  { nombre: 'CNN Indonesia Olahraga', categoria: 'deportes', url: CNN_ID('olahraga') },
-  { nombre: 'Antara Olahraga', categoria: 'deportes', url: ANTARA('olahraga') },
-  { nombre: 'Liputan6 Bola', categoria: 'deportes', url: 'https://feed.liputan6.com/rss/bola', proxy: true },
-
-  { nombre: 'CNN Indonesia Hiburan', categoria: 'entretenimiento', url: CNN_ID('hiburan') },
-  { nombre: 'Antara Hiburan', categoria: 'entretenimiento', url: ANTARA('hiburan') },
-]
-
-const MEDIOS_PL: Medio[] = [
-  { nombre: 'RMF24', categoria: 'mundo', url: RMF24('fakty'), proxy: true },
-  { nombre: 'Onet Wiadomości', categoria: 'mundo', url: 'https://wiadomosci.onet.pl/.feed', proxy: true },
-  { nombre: 'TVN24', categoria: 'mundo', url: 'https://tvn24.pl/najnowsze.xml', proxy: true },
-  { nombre: 'Gazeta.pl', categoria: 'mundo', url: 'https://wiadomosci.gazeta.pl/pub/rss/wiadomosci.xml', proxy: true },
-  { nombre: 'Wirtualna Polska', categoria: 'mundo', url: 'https://wiadomosci.wp.pl/rss.xml' },
-  { nombre: 'DW', categoria: 'mundo', url: DW('pol-all') },
-
-  { nombre: 'Money.pl', categoria: 'economia', url: 'https://www.money.pl/rss/' },
-  { nombre: 'Puls Biznesu', categoria: 'economia', url: 'https://www.pb.pl/rss/najnowsze.xml' },
-  { nombre: 'Bankier.pl', categoria: 'economia', url: 'https://www.bankier.pl/rss/wiadomosci.xml', proxy: true },
-  { nombre: 'RMF24 Ekonomia', categoria: 'economia', url: RMF24('ekonomia'), proxy: true },
-
-  { nombre: 'WP Tech', categoria: 'tecnologia', url: 'https://tech.wp.pl/rss/aktualnosci' },
-  { nombre: 'Benchmark', categoria: 'tecnologia', url: 'https://www.benchmark.pl/rss/aktualnosci-pliki.xml' },
-  { nombre: "Spider's Web", categoria: 'tecnologia', url: 'https://spidersweb.pl/feed', proxy: true },
-
-  { nombre: 'abcZdrowie', categoria: 'salud', url: 'https://portal.abczdrowie.pl/rss.xml' },
-  { nombre: 'RMF24 Zdrowie', categoria: 'salud', url: RMF24('zdrowie'), proxy: true },
-  { nombre: 'Medonet', categoria: 'salud', url: 'https://www.medonet.pl/.feed', proxy: true },
-
-  { nombre: 'Gol24', categoria: 'deportes', url: 'https://gol24.pl/rss' },
-  { nombre: 'RMF24 Sport', categoria: 'deportes', url: RMF24('sport'), proxy: true },
-  { nombre: 'Przegląd Sportowy', categoria: 'deportes', url: 'https://przegladsportowy.onet.pl/.feed', proxy: true },
-
-  { nombre: 'RMF24 Kultura', categoria: 'entretenimiento', url: RMF24('kultura'), proxy: true },
-  { nombre: 'WP Film', categoria: 'entretenimiento', url: 'https://film.wp.pl/rss.xml' },
-]
-
-const MEDIOS_AR: Medio[] = [
-  {
-    nombre: 'الجزيرة نت',
-    categoria: 'mundo',
-    url: 'https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9',
-    proxy: true,
-  },
-  { nombre: 'BBC Arabic', categoria: 'mundo', url: 'https://feeds.bbci.co.uk/arabic/rss.xml', proxy: true },
-  { nombre: 'France 24', categoria: 'mundo', url: 'https://www.france24.com/ar/rss', proxy: true },
-  { nombre: 'CNN بالعربية', categoria: 'mundo', url: CNN_AR() },
-  { nombre: 'سكاي نيوز عربية', categoria: 'mundo', url: SKY_NEWS_AR('world') },
-
-  { nombre: 'سكاي نيوز عربية اقتصاد', categoria: 'economia', url: SKY_NEWS_AR('business') },
-  { nombre: 'الشرق الأوسط اقتصاد', categoria: 'economia', url: AAWSAT('economy') },
-  {
-    nombre: 'France 24 اقتصاد',
-    categoria: 'economia',
-    url: 'https://www.france24.com/ar/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/rss',
-    proxy: true,
-  },
-
-  { nombre: 'سكاي نيوز عربية علوم وتكنولوجيا', categoria: 'tecnologia', url: SKY_NEWS_AR('technology') },
-  { nombre: 'الشرق الأوسط علوم', categoria: 'tecnologia', url: AAWSAT('science') },
-  { nombre: 'البوابة العربية للأخبار التقنية', categoria: 'tecnologia', url: 'https://aitnews.com/feed/', proxy: true },
-
-  { nombre: 'CNN بالعربية علوم وصحة', categoria: 'salud', url: CNN_AR('science_and_health') },
-  { nombre: 'الشرق الأوسط صحة', categoria: 'salud', url: AAWSAT('health') },
-
-  { nombre: 'CNN بالعربية رياضة', categoria: 'deportes', url: CNN_AR('sport') },
-  { nombre: 'سكاي نيوز عربية رياضة', categoria: 'deportes', url: SKY_NEWS_AR('sport') },
-  {
-    nombre: 'France 24 رياضة',
-    categoria: 'deportes',
-    url: 'https://www.france24.com/ar/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/rss',
-    proxy: true,
-  },
-
-  { nombre: 'CNN بالعربية ترفيه', categoria: 'entretenimiento', url: CNN_AR('entertainment') },
-  { nombre: 'سكاي نيوز عربية منوعات', categoria: 'entretenimiento', url: SKY_NEWS_AR('varieties') },
-]
-
-const MEDIOS_NL: Medio[] = [
-  { nombre: 'NOS', categoria: 'mundo', url: NOS('nosnieuwsalgemeen'), proxy: true },
-  { nombre: 'NU.nl', categoria: 'mundo', url: 'https://www.nu.nl/rss/Algemeen', proxy: true },
-  { nombre: 'de Volkskrant', categoria: 'mundo', url: 'https://www.volkskrant.nl/voorpagina/rss.xml', proxy: true },
-  { nombre: 'NRC', categoria: 'mundo', url: 'https://www.nrc.nl/rss/', proxy: true },
-
-  { nombre: 'Emerce', categoria: 'economia', url: 'https://www.emerce.nl/feed' },
-  { nombre: 'NOS Economie', categoria: 'economia', url: NOS('nosnieuwseconomie'), proxy: true },
-  { nombre: 'NU.nl Economie', categoria: 'economia', url: NU('Economie'), proxy: true },
-
-  { nombre: 'Tweakers', categoria: 'tecnologia', url: 'https://tweakers.net/feeds/mixed.xml' },
-  { nombre: 'Bright', categoria: 'tecnologia', url: 'https://www.bright.nl/feed/news.xml' },
-  { nombre: 'NOS Tech', categoria: 'tecnologia', url: NOS('nosnieuwstech'), proxy: true },
-
-  { nombre: 'NU.nl Gezondheid', categoria: 'salud', url: NU('Gezondheid'), proxy: true },
-  { nombre: 'de Volkskrant Wetenschap', categoria: 'salud', url: 'https://www.volkskrant.nl/wetenschap/rss.xml', proxy: true },
-
-  { nombre: 'Voetbal International', categoria: 'deportes', url: 'https://www.vi.nl/feed/news.xml' },
-  { nombre: 'Voetbalprimeur', categoria: 'deportes', url: 'https://www.voetbalprimeur.nl/feed/news.xml' },
-  { nombre: 'NOS Sport', categoria: 'deportes', url: NOS('nossportalgemeen'), proxy: true },
-
-  { nombre: 'NOS Cultuur & Media', categoria: 'entretenimiento', url: NOS('nosnieuwscultuurenmedia'), proxy: true },
-  { nombre: 'NU.nl Entertainment', categoria: 'entretenimiento', url: NU('Entertainment'), proxy: true },
-]
-
 /**
  * Las cabeceras por idioma. Traducir aquí no serviría de nada: un lector en
  * francés quiere prensa francesa, no El País en francés, así que cada idioma
@@ -548,17 +287,9 @@ const MEDIOS: PorIdioma<Medio[]> = {
   pt: MEDIOS_PT,
   fr: MEDIOS_FR,
   de: MEDIOS_DE,
-  it: MEDIOS_IT,
   ja: MEDIOS_JA,
   zh: MEDIOS_ZH,
-  ko: MEDIOS_KO,
-  ru: MEDIOS_RU,
   hi: MEDIOS_HI,
-  tr: MEDIOS_TR,
-  id: MEDIOS_ID,
-  pl: MEDIOS_PL,
-  ar: MEDIOS_AR,
-  nl: MEDIOS_NL,
 }
 
 /** Titulares que se toman de cada medio. */

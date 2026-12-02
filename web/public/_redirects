@@ -52,6 +52,17 @@
 /ar https://app.mindhaos.com/ 302
 /ar/ https://app.mindhaos.com/ 302
 
+# Idiomas retirados (dic 2026: la web quedó en es, en, pt, fr, de, ja, zh, hi).
+# Sus páginas ya no existen: los enlaces viejos caen en la copia en inglés.
+/it/* /en/:splat 301
+/ko/* /en/:splat 301
+/ru/* /en/:splat 301
+/tr/* /en/:splat 301
+/id/* /en/:splat 301
+/pl/* /en/:splat 301
+/nl/* /en/:splat 301
+/ar/* /en/:splat 301
+
 # Archivos compartidos desde el cuarto Archivo (web/descarga.html). Reescritura
 # (200): la URL se queda en /d/<token>, que es de donde la página saca el token.
 # La autodetección de idioma lleva a /<id>/d/<token>, que cae en su copia.

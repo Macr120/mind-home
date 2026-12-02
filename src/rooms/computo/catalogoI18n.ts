@@ -56,14 +56,6 @@ export const CARGADORES_CATALOGO: Partial<Record<Idioma, () => Promise<Traduccio
       variables: m.VARIABLES_DE,
       unidades: m.UNIDADES_DE,
     })),
-  it: () =>
-    import('./catalogoIt').then((m) => ({
-      areas: m.AREAS_IT,
-      formulas: m.FORMULAS_IT,
-      grupos: m.GRUPOS_IT,
-      variables: m.VARIABLES_IT,
-      unidades: m.UNIDADES_IT,
-    })),
   ja: () =>
     import('./catalogoJa').then((m) => ({
       areas: m.AREAS_JA,
@@ -80,22 +72,6 @@ export const CARGADORES_CATALOGO: Partial<Record<Idioma, () => Promise<Traduccio
       variables: m.VARIABLES_ZH,
       unidades: m.UNIDADES_ZH,
     })),
-  ko: () =>
-    import('./catalogoKo').then((m) => ({
-      areas: m.AREAS_KO,
-      formulas: m.FORMULAS_KO,
-      grupos: m.GRUPOS_KO,
-      variables: m.VARIABLES_KO,
-      unidades: m.UNIDADES_KO,
-    })),
-  ru: () =>
-    import('./catalogoRu').then((m) => ({
-      areas: m.AREAS_RU,
-      formulas: m.FORMULAS_RU,
-      grupos: m.GRUPOS_RU,
-      variables: m.VARIABLES_RU,
-      unidades: m.UNIDADES_RU,
-    })),
   hi: () =>
     import('./catalogoHi').then((m) => ({
       areas: m.AREAS_HI,
@@ -103,45 +79,5 @@ export const CARGADORES_CATALOGO: Partial<Record<Idioma, () => Promise<Traduccio
       grupos: m.GRUPOS_HI,
       variables: m.VARIABLES_HI,
       unidades: m.UNIDADES_HI,
-    })),
-  tr: () =>
-    import('./catalogoTr').then((m) => ({
-      areas: m.AREAS_TR,
-      formulas: m.FORMULAS_TR,
-      grupos: m.GRUPOS_TR,
-      variables: m.VARIABLES_TR,
-      unidades: m.UNIDADES_TR,
-    })),
-  id: () =>
-    import('./catalogoId').then((m) => ({
-      areas: m.AREAS_ID,
-      formulas: m.FORMULAS_ID,
-      grupos: m.GRUPOS_ID,
-      variables: m.VARIABLES_ID,
-      unidades: m.UNIDADES_ID,
-    })),
-  pl: () =>
-    import('./catalogoPl').then((m) => ({
-      areas: m.AREAS_PL,
-      formulas: m.FORMULAS_PL,
-      grupos: m.GRUPOS_PL,
-      variables: m.VARIABLES_PL,
-      unidades: m.UNIDADES_PL,
-    })),
-  ar: () =>
-    import('./catalogoAr').then((m) => ({
-      areas: m.AREAS_AR,
-      formulas: m.FORMULAS_AR,
-      grupos: m.GRUPOS_AR,
-      variables: m.VARIABLES_AR,
-      unidades: m.UNIDADES_AR,
-    })),
-  nl: () =>
-    import('./catalogoNl').then((m) => ({
-      areas: m.AREAS_NL,
-      formulas: m.FORMULAS_NL,
-      grupos: m.GRUPOS_NL,
-      variables: m.VARIABLES_NL,
-      unidades: m.UNIDADES_NL,
     })),
 }

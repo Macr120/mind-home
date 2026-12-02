@@ -27,7 +27,7 @@ const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const args = process.argv.slice(2)
 const TODAS = args.includes('--todas')
 const idiomas = args.filter((a) => !a.startsWith('--'))
-const DESTINOS = idiomas.length ? idiomas : ['pt', 'fr', 'de', 'it', 'ja', 'zh', 'ko', 'ru', 'hi', 'tr', 'id', 'pl', 'nl', 'ar']
+const DESTINOS = idiomas.length ? idiomas : ['pt', 'fr', 'de', 'ja', 'zh', 'hi']
 
 const CADENA = String.raw`'(?:[^'\\]|\\.)*'|"(?:[^"\\]|\\.)*"`
 const desencomillar = (s) => s.slice(1, -1).replace(/\\'/g, "'").replace(/\\"/g, '"').replace(/\\\\/g, '\\')

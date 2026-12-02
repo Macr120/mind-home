@@ -41,17 +41,9 @@ const CARGADORES: Partial<Record<Idioma, () => Promise<TextosEjemplosCocina>>> =
   pt: () => import('./ejemplos.i18n.pt').then((m) => m.EJEMPLOS_COCINA_PT),
   fr: () => import('./ejemplos.i18n.fr').then((m) => m.EJEMPLOS_COCINA_FR),
   de: () => import('./ejemplos.i18n.de').then((m) => m.EJEMPLOS_COCINA_DE),
-  it: () => import('./ejemplos.i18n.it').then((m) => m.EJEMPLOS_COCINA_IT),
   ja: () => import('./ejemplos.i18n.ja').then((m) => m.EJEMPLOS_COCINA_JA),
   zh: () => import('./ejemplos.i18n.zh').then((m) => m.EJEMPLOS_COCINA_ZH),
-  ko: () => import('./ejemplos.i18n.ko').then((m) => m.EJEMPLOS_COCINA_KO),
-  ru: () => import('./ejemplos.i18n.ru').then((m) => m.EJEMPLOS_COCINA_RU),
   hi: () => import('./ejemplos.i18n.hi').then((m) => m.EJEMPLOS_COCINA_HI),
-  tr: () => import('./ejemplos.i18n.tr').then((m) => m.EJEMPLOS_COCINA_TR),
-  id: () => import('./ejemplos.i18n.id').then((m) => m.EJEMPLOS_COCINA_ID),
-  pl: () => import('./ejemplos.i18n.pl').then((m) => m.EJEMPLOS_COCINA_PL),
-  nl: () => import('./ejemplos.i18n.nl').then((m) => m.EJEMPLOS_COCINA_NL),
-  ar: () => import('./ejemplos.i18n.ar').then((m) => m.EJEMPLOS_COCINA_AR),
 }
 
 /**

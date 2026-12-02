@@ -13,17 +13,9 @@ const CARGADORES: Partial<Record<Idioma, () => Promise<Dilema[]>>> = {
   pt: () => import('./dilemas.i18n.pt').then((m) => m.DILEMAS_PT),
   fr: () => import('./dilemas.i18n.fr').then((m) => m.DILEMAS_FR),
   de: () => import('./dilemas.i18n.de').then((m) => m.DILEMAS_DE),
-  it: () => import('./dilemas.i18n.it').then((m) => m.DILEMAS_IT),
   ja: () => import('./dilemas.i18n.ja').then((m) => m.DILEMAS_JA),
   zh: () => import('./dilemas.i18n.zh').then((m) => m.DILEMAS_ZH),
-  ko: () => import('./dilemas.i18n.ko').then((m) => m.DILEMAS_KO),
-  ru: () => import('./dilemas.i18n.ru').then((m) => m.DILEMAS_RU),
   hi: () => import('./dilemas.i18n.hi').then((m) => m.DILEMAS_HI),
-  tr: () => import('./dilemas.i18n.tr').then((m) => m.DILEMAS_TR),
-  id: () => import('./dilemas.i18n.id').then((m) => m.DILEMAS_ID),
-  pl: () => import('./dilemas.i18n.pl').then((m) => m.DILEMAS_PL),
-  nl: () => import('./dilemas.i18n.nl').then((m) => m.DILEMAS_NL),
-  ar: () => import('./dilemas.i18n.ar').then((m) => m.DILEMAS_AR),
 }
 
 /**

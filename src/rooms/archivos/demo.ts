@@ -54,14 +54,13 @@ function envolver(g: CanvasRenderingContext2D, texto: string, ancho: number): st
  * Una página de documento: banda de color con el título, subtítulo y renglones.
  * `nota` = papel amarillo de libreta (para la miniatura de los .txt).
  */
-function pintarPagina(lineas: string[], color: string, rtl: boolean, nota = false): HTMLCanvasElement {
+function pintarPagina(lineas: string[], color: string, nota = false): HTMLCanvasElement {
   const c = lienzo(PAG_W, PAG_H)
   const g = c.getContext('2d')!
   const margen = 96
-  const x = rtl ? PAG_W - margen : margen
+  const x = margen
   const ancho = PAG_W - margen * 2
-  g.direction = rtl ? 'rtl' : 'ltr'
-  g.textAlign = rtl ? 'right' : 'left'
+  g.textAlign = 'left'
   g.textBaseline = 'alphabetic'
   g.fillStyle = nota ? '#fff8d6' : '#ffffff'
   g.fillRect(0, 0, PAG_W, PAG_H)
@@ -79,8 +78,8 @@ function pintarPagina(lineas: string[], color: string, rtl: boolean, nota = fals
     }
     g.strokeStyle = '#f2a1a1'
     g.beginPath()
-    g.moveTo(rtl ? PAG_W - 72 : 72, 0)
-    g.lineTo(rtl ? PAG_W - 72 : 72, PAG_H)
+    g.moveTo(72, 0)
+    g.lineTo(72, PAG_H)
     g.stroke()
     g.fillStyle = '#1f2937'
     g.font = `700 54px ${FUENTE}`
@@ -244,7 +243,6 @@ const COLOR_PDF: Record<PdfDemo, string> = {
 
 export async function construirDemoArchivos(ctx: CtxDemo): Promise<void> {
   const tx = enIdioma(TEXTOS_ARCHIVO_DEMO, ctx.idioma)
-  const rtl = ctx.idioma === 'ar'
   /** Mediodía local del día `off`, en ISO (las filas guardan instantes). */
   const cuando = (off: number) => new Date(`${ctx.fecha(off)}T12:00:00`).toISOString()
   const dia = (off: number) => ctx.fecha(off)
@@ -298,14 +296,14 @@ export async function construirDemoArchivos(ctx: CtxDemo): Promise<void> {
   const lab = textoDemo(ctx.idioma, 'ag.labSur')
   const pdf = async (clave: PdfDemo) => {
     const lineas = tx.pdf[clave].map((l) => conMontos(l.replace('{lab}', lab)))
-    const pagina = pintarPagina(lineas, COLOR_PDF[clave], rtl)
+    const pagina = pintarPagina(lineas, COLOR_PDF[clave])
     const jpeg = await aBlob(pagina, 'image/jpeg', 0.82)
     return { blob: await pdfDeJpeg(jpeg, PAG_W, PAG_H), miniatura: await miniaturaDePagina(pagina) }
   }
   const nota = async (clave: TextoDemo) => {
     const lineas = tx.textos[clave]
     const blob = new Blob([lineas.join('\n') + '\n'], { type: 'text/plain;charset=utf-8' })
-    return { blob, miniatura: await miniaturaDePagina(pintarPagina(lineas, '', rtl, true)) }
+    return { blob, miniatura: await miniaturaDePagina(pintarPagina(lineas, '', true)) }
   }
   const foto = async (clave: string, borrosa = false) => {
     const f = await ctx.foto(clave)

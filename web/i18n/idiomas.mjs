@@ -13,17 +13,9 @@ export const IDIOMAS = [
   { id: 'pt', endonimo: 'Português', flag: '🇧🇷' },
   { id: 'fr', endonimo: 'Français', flag: '🇫🇷' },
   { id: 'de', endonimo: 'Deutsch', flag: '🇩🇪' },
-  { id: 'it', endonimo: 'Italiano', flag: '🇮🇹' },
   { id: 'ja', endonimo: '日本語', flag: '🇯🇵' },
   { id: 'zh', endonimo: '中文', flag: '🇨🇳' },
-  { id: 'ko', endonimo: '한국어', flag: '🇰🇷' },
-  { id: 'ru', endonimo: 'Русский', flag: '🇷🇺' },
   { id: 'hi', endonimo: 'हिन्दी', flag: '🇮🇳' },
-  { id: 'tr', endonimo: 'Türkçe', flag: '🇹🇷' },
-  { id: 'id', endonimo: 'Indonesia', flag: '🇮🇩' },
-  { id: 'pl', endonimo: 'Polski', flag: '🇵🇱' },
-  { id: 'nl', endonimo: 'Nederlands', flag: '🇳🇱' },
-  { id: 'ar', endonimo: 'العربية', flag: '🇸🇦' },
 ]
 
 /** El de la raíz: el idioma en el que se escriben las páginas. */

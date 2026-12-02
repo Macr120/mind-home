@@ -33,8 +33,7 @@ const MONEDA_DE_REGION: Record<string, string> = {
 
 /** Sin región en el dispositivo: la moneda más probable de quien usa ese idioma. */
 const MONEDA_DE_IDIOMA: Record<Idioma, string> = {
-  es: 'MXN', en: 'USD', pt: 'BRL', fr: 'EUR', de: 'EUR', it: 'EUR', ja: 'JPY', zh: 'CNY', ko: 'KRW',
-  ru: 'RUB', hi: 'INR', tr: 'TRY', id: 'IDR', pl: 'PLN', nl: 'EUR', ar: 'SAR',
+  es: 'MXN', en: 'USD', pt: 'BRL', fr: 'EUR', de: 'EUR', ja: 'JPY', zh: 'CNY', hi: 'INR',
 }
 
 /**

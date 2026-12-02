@@ -59,17 +59,9 @@ const CARGADORES: Partial<Record<Idioma, () => Promise<Dict>>> = {
   pt: () => import('./dict.pt').then((m) => m.PT),
   fr: () => import('./dict.fr').then((m) => m.FR),
   de: () => import('./dict.de').then((m) => m.DE),
-  it: () => import('./dict.it').then((m) => m.IT),
   ja: () => import('./dict.ja').then((m) => m.JA),
   zh: () => import('./dict.zh').then((m) => m.ZH),
-  ko: () => import('./dict.ko').then((m) => m.KO),
-  ru: () => import('./dict.ru').then((m) => m.RU),
   hi: () => import('./dict.hi').then((m) => m.HI),
-  tr: () => import('./dict.tr').then((m) => m.TR),
-  id: () => import('./dict.id').then((m) => m.ID),
-  pl: () => import('./dict.pl').then((m) => m.PL),
-  nl: () => import('./dict.nl').then((m) => m.NL),
-  ar: () => import('./dict.ar').then((m) => m.AR),
 }
 
 /** Segunda capa: los textos de paso, que solo bajan al lanzar un tutorial. */
@@ -78,17 +70,9 @@ const CARGADORES_TUT: Partial<Record<Idioma, () => Promise<Dict>>> = {
   pt: () => import('./dict.pt.tut').then((m) => m.PT_TUT),
   fr: () => import('./dict.fr.tut').then((m) => m.FR_TUT),
   de: () => import('./dict.de.tut').then((m) => m.DE_TUT),
-  it: () => import('./dict.it.tut').then((m) => m.IT_TUT),
   ja: () => import('./dict.ja.tut').then((m) => m.JA_TUT),
   zh: () => import('./dict.zh.tut').then((m) => m.ZH_TUT),
-  ko: () => import('./dict.ko.tut').then((m) => m.KO_TUT),
-  ru: () => import('./dict.ru.tut').then((m) => m.RU_TUT),
   hi: () => import('./dict.hi.tut').then((m) => m.HI_TUT),
-  tr: () => import('./dict.tr.tut').then((m) => m.TR_TUT),
-  id: () => import('./dict.id.tut').then((m) => m.ID_TUT),
-  pl: () => import('./dict.pl.tut').then((m) => m.PL_TUT),
-  nl: () => import('./dict.nl.tut').then((m) => m.NL_TUT),
-  ar: () => import('./dict.ar.tut').then((m) => m.AR_TUT),
 }
 
 const enMarcha = new Map<string, Promise<void>>()

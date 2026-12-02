@@ -22,7 +22,7 @@ const BASE = (process.env.GUIAS_URL || 'http://localhost:5174').replace(/\/$/, '
 const [tema = 'ejercicio', ...pedidos] = process.argv.slice(2)
 const SALIDA = path.join(RAIZ, tema, 'salida')
 const TEXTOS = path.resolve(RAIZ, '..', '..', 'web', 'i18n', 'guias')
-const ids = pedidos.length ? pedidos : ['es', 'en', 'pt', 'fr', 'de', 'it', 'ja', 'zh', 'ko', 'ru', 'hi', 'tr', 'id', 'pl', 'nl', 'ar'].filter((id) => existsSync(path.join(SALIDA, id, 'casa-entrada.mp4')))
+const ids = pedidos.length ? pedidos : ['es', 'en', 'pt', 'fr', 'de', 'ja', 'zh', 'hi'].filter((id) => existsSync(path.join(SALIDA, id, 'casa-entrada.mp4')))
 const PEP = path.join(RAIZ, tema, 'pep-pensando.png')
 const FORMATOS = [
   { archivo: 'miniatura.jpg', ancho: 1280, alto: 720 },

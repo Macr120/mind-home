@@ -16,23 +16,14 @@ import { TEXTOS as EN } from '../i18n/cuenta/en'
 import { TEXTOS as PT } from '../i18n/cuenta/pt'
 import { TEXTOS as FR } from '../i18n/cuenta/fr'
 import { TEXTOS as DE } from '../i18n/cuenta/de'
-import { TEXTOS as IT } from '../i18n/cuenta/it'
 import { TEXTOS as JA } from '../i18n/cuenta/ja'
 import { TEXTOS as ZH } from '../i18n/cuenta/zh'
-import { TEXTOS as KO } from '../i18n/cuenta/ko'
-import { TEXTOS as RU } from '../i18n/cuenta/ru'
 import { TEXTOS as HI } from '../i18n/cuenta/hi'
-import { TEXTOS as TR } from '../i18n/cuenta/tr'
-import { TEXTOS as ID } from '../i18n/cuenta/id'
-import { TEXTOS as PL } from '../i18n/cuenta/pl'
-import { TEXTOS as NL } from '../i18n/cuenta/nl'
-import { TEXTOS as AR } from '../i18n/cuenta/ar'
 
 export type Textos = Record<string, string>
 
 const CATALOGOS: Record<string, Textos> = {
-  en: EN, pt: PT, fr: FR, de: DE, it: IT, ja: JA, zh: ZH, ko: KO,
-  ru: RU, hi: HI, tr: TR, id: ID, pl: PL, nl: NL, ar: AR,
+  en: EN, pt: PT, fr: FR, de: DE, ja: JA, zh: ZH, hi: HI,
 }
 
 const IDS = IDIOMAS.map((i) => i.id)

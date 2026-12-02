@@ -17,17 +17,9 @@ const CARGADORES = {
   pt: () => import('./pt.mjs'),
   fr: () => import('./fr.mjs'),
   de: () => import('./de.mjs'),
-  it: () => import('./it.mjs'),
   ja: () => import('./ja.mjs'),
   zh: () => import('./zh.mjs'),
-  ko: () => import('./ko.mjs'),
-  ru: () => import('./ru.mjs'),
   hi: () => import('./hi.mjs'),
-  tr: () => import('./tr.mjs'),
-  id: () => import('./id.mjs'),
-  pl: () => import('./pl.mjs'),
-  nl: () => import('./nl.mjs'),
-  ar: () => import('./ar.mjs'),
 }
 
 /**

@@ -29,7 +29,7 @@ const toca = (nombre) => !SOLO || SOLO.includes(nombre)
 const SALIDA = path.join(RAIZ, tema, 'salida')
 const TEXTOS = path.resolve(RAIZ, '..', '..', 'web', 'i18n', 'guias')
 const PUBLICO = path.resolve(RAIZ, '..', '..', 'web', 'public', 'guias', tema)
-const ids = pedidos.length ? pedidos : ['es', 'en', 'pt', 'fr', 'de', 'it', 'ja', 'zh', 'ko', 'ru', 'hi', 'tr', 'id', 'pl', 'nl', 'ar'].filter((id) => existsSync(path.join(RAIZ, tema, `guion.${id}.json`)))
+const ids = pedidos.length ? pedidos : ['es', 'en', 'pt', 'fr', 'de', 'ja', 'zh', 'hi'].filter((id) => existsSync(path.join(RAIZ, tema, `guion.${id}.json`)))
 const ANCHO = 1080
 const ALTO = 1350
 const { laminas = {} } = JSON.parse(readFileSync(path.join(RAIZ, tema, 'medios.json'), 'utf8'))

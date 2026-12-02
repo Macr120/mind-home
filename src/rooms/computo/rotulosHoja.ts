@@ -88,36 +88,6 @@ export const ROTULOS_HOJA: PorIdioma<RotulosHoja> = {
     'Datum', 'Gewicht (kg)', 'Notiz', 'Maximum', 'Minimum', 'Gewichtsverlauf',
     'Budget', 'Gewichteter Durchschnitt', 'Messprotokoll',
   ]),
-  it: r([
-    'Voce', 'Previsto', 'Effettivo', 'Differenza', 'Volo', 'Alloggio', 'Trasporti', 'Cibo', 'Biglietti', 'Extra', 'Totale', 'Previsto ed effettivo',
-    'Valutazione', 'Voto', 'Peso', 'Contributo', 'Parziale 1', 'Parziale 2', 'Compiti', 'Esame finale', 'Media', 'Peso totale', 'Voti',
-    'Data', 'Peso (kg)', 'Nota', 'Massimo', 'Minimo', 'Andamento del peso',
-    'Budget', 'Media ponderata', 'Registro misurazioni',
-  ]),
-  nl: r([
-    'Post', 'Gepland', 'Werkelijk', 'Verschil', 'Vlucht', 'Verblijf', 'Vervoer', 'Eten', 'Entree', "Extra's", 'Totaal', 'Gepland en werkelijk',
-    'Toets', 'Cijfer', 'Weging', 'Bijdrage', 'Tentamen 1', 'Tentamen 2', 'Huiswerk', 'Eindexamen', 'Gemiddelde', 'Totale weging', 'Cijfers',
-    'Datum', 'Gewicht (kg)', 'Notitie', 'Maximum', 'Minimum', 'Gewichtsverloop',
-    'Budget', 'Gewogen gemiddelde', 'Meetlogboek',
-  ]),
-  pl: r([
-    'Pozycja', 'Plan', 'Faktycznie', 'Różnica', 'Lot', 'Nocleg', 'Transport', 'Jedzenie', 'Bilety', 'Dodatki', 'Suma', 'Plan i wykonanie',
-    'Zaliczenie', 'Ocena', 'Waga', 'Wkład', 'Kolokwium 1', 'Kolokwium 2', 'Zadania', 'Egzamin', 'Średnia', 'Suma wag', 'Oceny',
-    'Data', 'Waga (kg)', 'Uwagi', 'Maksimum', 'Minimum', 'Zmiana wagi',
-    'Budżet', 'Średnia ważona', 'Dziennik pomiarów',
-  ]),
-  tr: r([
-    'Kalem', 'Planlanan', 'Gerçekleşen', 'Fark', 'Uçuş', 'Konaklama', 'Ulaşım', 'Yemek', 'Biletler', 'Ekstralar', 'Toplam', 'Planlanan ve gerçekleşen',
-    'Değerlendirme', 'Not', 'Ağırlık', 'Katkı', 'Ara sınav 1', 'Ara sınav 2', 'Ödevler', 'Final', 'Ortalama', 'Toplam ağırlık', 'Notlar',
-    'Tarih', 'Kilo (kg)', 'Açıklama', 'En yüksek', 'En düşük', 'Kilo değişimi',
-    'Bütçe', 'Ağırlıklı ortalama', 'Ölçüm günlüğü',
-  ]),
-  id: r([
-    'Pos', 'Rencana', 'Realisasi', 'Selisih', 'Penerbangan', 'Penginapan', 'Transportasi', 'Makan', 'Tiket masuk', 'Lain-lain', 'Total', 'Rencana dan realisasi',
-    'Penilaian', 'Nilai', 'Bobot', 'Kontribusi', 'UTS 1', 'UTS 2', 'Tugas', 'Ujian akhir', 'Rata-rata', 'Total bobot', 'Daftar nilai',
-    'Tanggal', 'Berat (kg)', 'Catatan', 'Maksimum', 'Minimum', 'Perkembangan berat',
-    'Anggaran', 'Rata-rata tertimbang', 'Catatan pengukuran',
-  ]),
   ja: r([
     '項目', '予定', '実績', '差額', '航空券', '宿泊', '交通', '食事', '入場料', 'その他', '合計', '予定と実績',
     '評価項目', '点数', '比重', '寄与', '中間試験1', '中間試験2', '課題', '期末試験', '平均', '比重の合計', '成績',
@@ -130,28 +100,10 @@ export const ROTULOS_HOJA: PorIdioma<RotulosHoja> = {
     '日期', '体重 (kg)', '备注', '最大值', '最小值', '体重变化',
     '预算', '加权平均', '测量记录',
   ]),
-  ko: r([
-    '항목', '예상', '실제', '차이', '항공권', '숙박', '교통', '식비', '입장료', '기타', '합계', '예상과 실제',
-    '평가', '점수', '비중', '기여', '중간고사 1', '중간고사 2', '과제', '기말고사', '평균', '비중 합계', '성적',
-    '날짜', '체중 (kg)', '메모', '최대', '최소', '체중 변화',
-    '예산', '가중 평균', '측정 기록',
-  ]),
-  ru: r([
-    'Статья', 'План', 'Факт', 'Разница', 'Перелёт', 'Жильё', 'Транспорт', 'Еда', 'Билеты', 'Прочее', 'Итого', 'План и факт',
-    'Работа', 'Оценка', 'Вес', 'Вклад', 'Контрольная 1', 'Контрольная 2', 'Домашние задания', 'Экзамен', 'Среднее', 'Сумма весов', 'Оценки',
-    'Дата', 'Вес (кг)', 'Заметка', 'Максимум', 'Минимум', 'Изменение веса',
-    'Бюджет', 'Средневзвешенное', 'Журнал измерений',
-  ]),
   hi: r([
     'मद', 'अनुमानित', 'वास्तविक', 'अंतर', 'उड़ान', 'ठहरना', 'परिवहन', 'भोजन', 'टिकट', 'अन्य', 'कुल', 'अनुमानित और वास्तविक',
     'मूल्यांकन', 'अंक', 'भार', 'योगदान', 'मध्यावधि 1', 'मध्यावधि 2', 'गृहकार्य', 'अंतिम परीक्षा', 'औसत', 'कुल भार', 'अंक तालिका',
     'तारीख', 'वज़न (kg)', 'टिप्पणी', 'अधिकतम', 'न्यूनतम', 'वज़न में बदलाव',
     'बजट', 'भारित औसत', 'मापन लॉग',
-  ]),
-  ar: r([
-    'البند', 'المتوقع', 'الفعلي', 'الفرق', 'الطيران', 'الإقامة', 'المواصلات', 'الطعام', 'التذاكر', 'إضافات', 'المجموع', 'المتوقع والفعلي',
-    'التقييم', 'الدرجة', 'الوزن', 'المساهمة', 'الاختبار 1', 'الاختبار 2', 'الواجبات', 'الامتحان النهائي', 'المعدل', 'مجموع الأوزان', 'الدرجات',
-    'التاريخ', 'الوزن (كغ)', 'ملاحظة', 'الأعلى', 'الأدنى', 'تطور الوزن',
-    'ميزانية', 'متوسط مرجح', 'سجل قياسات',
   ]),
 }

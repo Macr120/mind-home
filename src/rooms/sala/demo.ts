@@ -96,23 +96,11 @@ const ADAPTADOS: Partial<Record<Idioma, Partial<Record<ClaveLugar, LugarAdaptado
     oaxaca: { nombre: '鹿儿岛', iso: 'JP', lat: 31.5966, lng: 130.5571 },
     valle: { nombre: '长野', iso: 'JP', lat: 36.6485, lng: 138.195 },
   },
-  ko: {
-    seul: { nombre: '하노이', iso: 'VN', lat: 21.0285, lng: 105.8542 },
-  },
-  tr: {
-    oaxaca: { nombre: 'Gaziantep', iso: 'TR', lat: 37.0662, lng: 37.3833 },
-    valle: { nombre: 'Ölüdeniz', iso: 'TR', lat: 36.5494, lng: 29.115 },
-  },
-  id: {
-    oaxaca: { nombre: 'Yogyakarta', iso: 'ID', lat: -7.7956, lng: 110.3695 },
-    valle: { nombre: 'Dieng', iso: 'ID', lat: -7.2079, lng: 109.9189 },
-  },
 }
 
 /** Y las rutas cambian de nombre donde cambió el viaje. */
 const RUTAS_ADAPTADAS: Partial<Record<Idioma, { japon?: string; corea?: string }>> = {
   ja: { japon: 'メキシコ：メキシコシティからテオティワカンまで' },
-  ko: { corea: '다음은: 베트남' },
 }
 
 /** Gasto de cada día en Japón (MXN): suma 25 200 — con el vuelo, la meta. */

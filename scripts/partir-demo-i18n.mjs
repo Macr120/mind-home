@@ -20,7 +20,7 @@ const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const ROOMS = path.join(RAIZ, 'src', 'rooms')
 
 /** Orden canónico de los idiomas extra (los de `IDIOMAS` sin es/en): diffs estables. */
-export const ORDEN_IDIOMAS = ['pt', 'fr', 'de', 'it', 'ja', 'zh', 'ko', 'ru', 'hi', 'tr', 'id', 'pl', 'nl', 'ar']
+export const ORDEN_IDIOMAS = ['pt', 'fr', 'de', 'ja', 'zh', 'hi']
 
 export const cabeceraRama = (cuarto, base, idioma) => `/**
  * Rama «${idioma}» del año demo de ${cuarto}. Solo se descarga si el usuario

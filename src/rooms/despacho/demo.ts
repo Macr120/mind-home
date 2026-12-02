@@ -52,17 +52,9 @@ const AHORROS: PorIdioma<string> = {
   pt: 'Minhas economias',
   fr: 'Mon épargne',
   de: 'Meine Ersparnisse',
-  it: 'I miei risparmi',
   ja: '貯金',
   zh: '我的存款',
-  ko: '내 저축',
-  ru: 'Мои сбережения',
   hi: 'मेरी बचत',
-  tr: 'Birikimlerim',
-  id: 'Tabunganku',
-  pl: 'Moje oszczędności',
-  ar: 'مدخراتي',
-  nl: 'Mijn spaargeld',
 }
 
 type Fila = Omit<Transaccion, 'id'>
