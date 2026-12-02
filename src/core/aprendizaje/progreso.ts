@@ -116,8 +116,8 @@ export interface ProgresoPilar {
   minutos: number
   /** Ámbitos (cuartos) que aportan a este pilar. */
   ambitos: string[]
-  /** Idiomas: las «lecciones» son palabras del vocabulario. */
-  palabras?: boolean
+  /** Lengua: el vocabulario Leitner de Idiomas, que se cuenta por palabra y aparte. */
+  palabras?: { aprendidas: number; dominadas: number }
 }
 
 /** Lo practicado en TODOS los cuartos, sumado por pilar de la Biblioteca. */
@@ -133,14 +133,15 @@ export async function progresoPorPilar(): Promise<Record<string, ProgresoPilar>>
     if (!p.ambitos.includes(f.ambito)) p.ambitos.push(f.ambito)
   }
   for (const r of rondas) de(r.pilarId).minutos += r.segundos / 60
-  // El cuarto Idiomas lleva su propio Leitner por palabra: cuenta palabras, no lecciones.
+  // El cuarto Idiomas lleva su propio Leitner por palabra: suma al pilar Lengua
+  // (que absorbió a Idiomas en la reforma v157), pero en palabras, no en lecciones.
   const [tarjetas, partidas] = await Promise.all([db.tarjetasIdioma.toArray(), db.partidasEjercicio.toArray()])
   if (tarjetas.length || partidas.length) {
-    const p = de('idiomas')
-    p.palabras = true
-    p.lecciones += tarjetas.length
-    p.aprobadas += tarjetas.filter((x) => x.caja > 0).length
-    p.dominadas += tarjetas.filter((x) => esDominada(x.caja)).length
+    const p = de('lengua')
+    p.palabras = {
+      aprendidas: tarjetas.filter((x) => x.caja > 0).length,
+      dominadas: tarjetas.filter((x) => esDominada(x.caja)).length,
+    }
     p.minutos += partidas.reduce((a, x) => a + x.segundos, 0) / 60
     if (!p.ambitos.includes('idiomas')) p.ambitos.push('idiomas')
   }
@@ -240,7 +241,6 @@ export const PRACTICA_POR_PILAR: Record<string, { plantillaId: string; seccion: 
   humanidades: { plantillaId: 'biblioteca', seccion: 'aprender' },
   tecnologia: { plantillaId: 'biblioteca', seccion: 'aprender' },
   artes: { plantillaId: 'biblioteca', seccion: 'aprender' },
-  idiomas: { plantillaId: 'idiomas', seccion: 'repaso' },
   salud: { plantillaId: 'biblioteca', seccion: 'aprender' },
   psicologia: { plantillaId: 'biblioteca', seccion: 'aprender' },
   tierra: { plantillaId: 'biblioteca', seccion: 'aprender' },

@@ -3,7 +3,7 @@ import type { AjusteSemilla, EntradaBiblio, NivelIndice, TemaArbol } from '../..
 import { VACIO, ajustesSemillaRepo, borrarRamaIndice, temasArbolRepo } from '../../core/data/repository'
 import { dictStore } from '../../core/i18n/dict'
 import { idiomaActual, tGlobal, useT } from '../../core/i18n/useT'
-import { PILARES } from './pilares'
+import { PILAR_SUCESOR, PILARES } from './pilares'
 
 /**
  * Campo comodín al que van a parar las entradas que se quedan sin el suyo.
@@ -326,6 +326,7 @@ export function contarIndiceVivo(ix: Indice): { campos: number; ramas: number; t
  * `instantanea`); si el índice aún no se ha construido, responde como antes.
  */
 export function campoDe(id: string): { id: string; titulo: string; icon: string } | undefined {
+  id = PILAR_SUCESOR[id] ?? id
   const vivo = instantanea.porId.get(id)
   if (vivo?.nivel === 'campo') return { id: vivo.id, titulo: vivo.titulo, icon: vivo.icono ?? '📚' }
   const p = PILARES.find((x) => x.id === id)

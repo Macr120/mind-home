@@ -4,7 +4,7 @@ import type { EntradaBiblio } from '../../core/data/db'
 import { entradasBiblioRepo } from '../../core/data/repository'
 import { tGlobal } from '../../core/i18n/useT'
 import { PILAR_GENERAL } from './constantes'
-import { PILARES } from './pilares'
+import { PILAR_SUCESOR, PILARES } from './pilares'
 
 /**
  * Lo que la Biblioteca manda por el buzón: una entrada de la enciclopedia
@@ -79,7 +79,8 @@ export async function importarEntrada(p: Paquete): Promise<{ seccion?: string; d
   const existe = (await entradasBiblioRepo.list()).some((x) => normalizar(x.titulo) === normalizar(d.titulo!))
   if (existe && !(await confirmarDuplicado(d.titulo))) return { cancelado: true }
   const fabrica = idsDeFabrica()
-  const pilarId = typeof d.pilarId === 'string' && fabrica.has(d.pilarId) ? d.pilarId : PILAR_GENERAL.id
+  const pilarPaquete = typeof d.pilarId === 'string' ? (PILAR_SUCESOR[d.pilarId] ?? d.pilarId) : undefined
+  const pilarId = pilarPaquete && fabrica.has(pilarPaquete) ? pilarPaquete : PILAR_GENERAL.id
   const ahora = new Date().toISOString()
   const id = (await entradasBiblioRepo.add({
     pilarId,

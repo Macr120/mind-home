@@ -121,12 +121,18 @@ esencial» (`_shared/aprendizaje/tutorialAprender.ts`). Usan el mismo kit **Cóm
 ámbito `idiomas`, aparte del Leitner por palabra) e **Ideas** (pestaña Filosofía;
 `rooms/ideas/filosofia/`, ámbito `ideas`).
 La Biblioteca suma la práctica de todos por pilar (`PRACTICA_POR_PILAR`/`PRACTICA_POR_TEMA`
-en `core/aprendizaje/progreso.ts`); Idiomas entra ahí con su propio vocabulario Leitner.
-**Los 12 pilares viven en la pestaña Aprender de la Biblioteca** (`rooms/biblioteca/AprenderTab.tsx`):
-una cuadrícula de pilares y, al tocar uno, su ruta, cargada de `rooms/biblioteca/aprender/campos/<pilar>.tsx`.
+en `core/aprendizaje/progreso.ts`); el vocabulario Leitner de Idiomas suma al pilar Lengua, contado en palabras.
+**Los 12 pilares** (`rooms/biblioteca/pilares.ts`, reforma del 1 dic 2026, migración v157): Filosofía
+y religión · Psicología · Matemáticas · Ciencias naturales · Tierra y universo · Salud, alimentación y
+deporte · Tecnología, ingeniería y oficios · **Economía, trabajo y derecho** (nuevo) · Sociedad y
+política · Historia y geografía · Lengua, literatura e idiomas (absorbió el pilar `idiomas`) · Artes,
+diseño y ocio. Los ids NUNCA cambian; si una rama muda de pilar, migrar `pilarId` en `db.ts`.
+Viven en la pestaña Aprender de la Biblioteca (`rooms/biblioteca/AprenderTab.tsx`):
+una cuadrícula de pilares con ruta y, al tocar uno, su ruta, cargada de `rooms/biblioteca/aprender/campos/<pilar>.tsx`
+(Economía aún no tiene ruta y no sale en la cuadrícula).
 Salud, Psicología, Tierra y Sociales son de la Biblioteca (`aprender/<campo>/`, ámbito `biblioteca`);
 las demás son las de Cómputo, Laboratorio, Museo, Taller, Arte, Idiomas (lengua) e Ideas
-(filosofía) tal cual y con SU ámbito, así que el progreso es uno solo. Idiomas abre su cuarto.
+(filosofía) tal cual y con SU ámbito, así que el progreso es uno solo.
 Las rutas de ciencias naturales del Laboratorio, de historia del Museo y de oficios del Taller ya solo se
 estudian desde Biblioteca · Aprender (sus datos siguen en `rooms/laboratorio/aprender/`, `rooms/museo/aprender/` y
 `rooms/taller/aprender/`, ámbitos `laboratorio`, `museo` y `taller`).

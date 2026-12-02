@@ -19,13 +19,25 @@ export interface PilarConocimiento {
   ramas: RamaIndice[]
 }
 
-/** Diez pilares del conocimiento — mapa temático de la enciclopedia. */
+/**
+ * Pilares retirados en la reforma de v157 y el que los sustituye. Cubre las
+ * filas que aún lleguen de clientes viejos (sync o paquetes compartidos).
+ */
+export const PILAR_SUCESOR: Record<string, string> = { idiomas: 'lengua' }
+
+/**
+ * Los 12 pilares del conocimiento — mapa temático de la enciclopedia.
+ *
+ * Reforma del 1 dic 2026: los ids NUNCA cambian (la demo, los ejemplos y las
+ * entradas del usuario cuelgan de ellos). Las ramas que cambiaron de pilar
+ * (religión, economía, idiomas) se reasignan en la migración v157 de `db.ts`.
+ */
 export const PILARES: PilarConocimiento[] = [
   {
     id: 'filosofia',
-    titulo: 'Filosofía y pensamiento',
+    titulo: 'Filosofía y religión',
     icon: '🧠',
-    descripcion: 'Preguntas fundamentales sobre la realidad, el conocimiento, la mente y la conducta.',
+    descripcion: 'Preguntas fundamentales sobre la realidad, el conocimiento y la conducta, y las tradiciones religiosas.',
     ramas: [
       {
         id: 'fil-metafisica',
@@ -52,6 +64,48 @@ export const PILARES: PilarConocimiento[] = [
           { id: 'fil-moral', titulo: 'Teorías morales', descripcion: 'Deontología, utilitarismo, virtud.' },
           { id: 'fil-justicia', titulo: 'Justicia social', descripcion: 'Equidad, derechos y bien común.' },
           { id: 'fil-bioetica', titulo: 'Bioética', descripcion: 'Vida, medicina y tecnología aplicada.' },
+        ],
+      },
+      {
+        id: 'hum-religion',
+        titulo: 'Religión y mitología',
+        temas: [
+          { id: 'hum-comparada', titulo: 'Religiones comparadas', descripcion: 'Tradiciones, textos y prácticas.' },
+          { id: 'hum-mito', titulo: 'Mitología', descripcion: 'Narrativas fundacionales y arquetipos.' },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'psicologia',
+    titulo: 'Psicología y mente humana',
+    icon: '🧩',
+    descripcion: 'Cognición, emoción, desarrollo y bienestar psicológico.',
+    ramas: [
+      {
+        id: 'psi-cognitiva',
+        titulo: 'Psicología cognitiva',
+        temas: [
+          { id: 'psi-percepcion', titulo: 'Percepción y atención', descripcion: 'Cómo procesamos estímulos.' },
+          { id: 'psi-memoria', titulo: 'Memoria y aprendizaje', descripcion: 'Codificación, recuerdo y olvido.' },
+          { id: 'psi-lenguaje-psi', titulo: 'Psicolingüística', descripcion: 'Adquisición y procesamiento del lenguaje.' },
+        ],
+      },
+      {
+        id: 'psi-desarrollo',
+        titulo: 'Desarrollo y personalidad',
+        temas: [
+          { id: 'psi-infancia', titulo: 'Desarrollo infantil', descripcion: 'Hitos cognitivos y sociales.' },
+          { id: 'psi-personalidad', titulo: 'Personalidad', descripcion: 'Rasgos, temperamentos y modelos.' },
+          { id: 'psi-social-psi', titulo: 'Psicología social', descripcion: 'Grupos, actitudes y conformidad.' },
+        ],
+      },
+      {
+        id: 'psi-clinica',
+        titulo: 'Salud mental',
+        temas: [
+          { id: 'psi-clinica-gen', titulo: 'Psicología clínica', descripcion: 'Trastornos, diagnóstico y terapia.' },
+          { id: 'psi-neuropsi', titulo: 'Neuropsicología', descripcion: 'Cerebro, lesión y rehabilitación.' },
         ],
       },
     ],
@@ -124,13 +178,22 @@ export const PILARES: PilarConocimiento[] = [
           { id: 'nat-ecologia', titulo: 'Ecología', descripcion: 'Ecosistemas, biodiversidad y ciclos.' },
         ],
       },
+      {
+        id: 'nat-vivos',
+        titulo: 'Seres vivos',
+        temas: [
+          { id: 'nat-botanica', titulo: 'Botánica', descripcion: 'Plantas: estructura, ciclos y cultivo.' },
+          { id: 'nat-zoologia', titulo: 'Zoología', descripcion: 'Animales: diversidad, conducta y cuidado.' },
+          { id: 'nat-microbio', titulo: 'Microbiología', descripcion: 'Bacterias, virus, hongos y fermentación.' },
+        ],
+      },
     ],
   },
   {
     id: 'tierra',
-    titulo: 'Ciencias de la Tierra',
+    titulo: 'Tierra y universo',
     icon: '🌍',
-    descripcion: 'Planeta, atmósfera, océanos y procesos geológicos.',
+    descripcion: 'Planeta, atmósfera, océanos, procesos geológicos y el cosmos.',
     ramas: [
       {
         id: 'tie-geologia',
@@ -158,21 +221,124 @@ export const PILARES: PilarConocimiento[] = [
           { id: 'tie-geomorf', titulo: 'Geomorfología', descripcion: 'Paisajes y erosión.' },
         ],
       },
+      {
+        id: 'tie-universo',
+        titulo: 'Astronomía',
+        temas: [
+          { id: 'tie-sistema-solar', titulo: 'Sistema solar', descripcion: 'Sol, planetas, lunas y sus movimientos.' },
+          { id: 'tie-estrellas', titulo: 'Estrellas y galaxias', descripcion: 'Vida de las estrellas y estructura del universo.' },
+          { id: 'tie-cielo', titulo: 'Observar el cielo', descripcion: 'Constelaciones, fases y eclipses a simple vista.' },
+        ],
+      },
     ],
   },
   {
-    id: 'sociales',
-    titulo: 'Ciencias sociales',
-    icon: '👥',
-    descripcion: 'Sociedades, economías, instituciones y comportamiento humano colectivo.',
+    id: 'salud',
+    titulo: 'Salud, alimentación y deporte',
+    icon: '🏥',
+    descripcion: 'Cuerpo humano, enfermedad, prevención, comida y actividad física.',
     ramas: [
       {
-        id: 'soc-sociologia',
-        titulo: 'Sociología y antropología',
+        id: 'sal-anatomia',
+        titulo: 'Anatomía y fisiología',
         temas: [
-          { id: 'soc-estructura', titulo: 'Estructura social', descripcion: 'Clases, redes y desigualdad.' },
-          { id: 'soc-cultura', titulo: 'Antropología cultural', descripcion: 'Rituales, identidad y símbolos.' },
-          { id: 'soc-urbano', titulo: 'Estudios urbanos', descripcion: 'Ciudad, migración y territorio.' },
+          { id: 'sal-cuerpo', titulo: 'Sistemas del cuerpo', descripcion: 'Órganos, homeostasis y integración.' },
+          { id: 'sal-neuro', titulo: 'Neurociencia médica', descripcion: 'Cerebro, sensores y movimiento.' },
+        ],
+      },
+      {
+        id: 'sal-clinica',
+        titulo: 'Medicina clínica',
+        temas: [
+          { id: 'sal-patologia', titulo: 'Patología', descripcion: 'Enfermedad, diagnóstico y causas.' },
+          { id: 'sal-farmacologia', titulo: 'Farmacología', descripcion: 'Fármacos, dosis y efectos.' },
+          { id: 'sal-salud-pub', titulo: 'Salud pública', descripcion: 'Epidemiología, vacunas y políticas.' },
+        ],
+      },
+      {
+        id: 'sal-bienestar',
+        titulo: 'Bienestar y nutrición',
+        temas: [
+          { id: 'sal-nutricion', titulo: 'Nutrición clínica', descripcion: 'Dietas, metabolismo y micronutrientes.' },
+          { id: 'sal-prevencion', titulo: 'Medicina preventiva', descripcion: 'Hábitos, cribado y longevidad.' },
+          { id: 'sal-sueno', titulo: 'Sueño y descanso', descripcion: 'Ciclos del sueño, higiene y recuperación.' },
+        ],
+      },
+      {
+        id: 'sal-alimentacion',
+        titulo: 'Alimentación y cocina',
+        temas: [
+          { id: 'sal-cocina', titulo: 'Técnicas de cocina', descripcion: 'Cortes, cocción, sazón y recetas base.' },
+          { id: 'sal-alimentos', titulo: 'Alimentos y conservación', descripcion: 'Grupos de alimentos, higiene y almacenamiento.' },
+        ],
+      },
+      {
+        id: 'sal-deporte',
+        titulo: 'Actividad física y deporte',
+        temas: [
+          { id: 'sal-entrenamiento', titulo: 'Entrenamiento', descripcion: 'Fuerza, resistencia, movilidad y progresión.' },
+          { id: 'sal-deportes', titulo: 'Deportes', descripcion: 'Reglas, técnica y táctica de cada disciplina.' },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'tecnologia',
+    titulo: 'Tecnología, ingeniería y oficios',
+    icon: '⚙️',
+    descripcion: 'Aplicar el conocimiento para resolver problemas, construir y mantener lo que usamos.',
+    ramas: [
+      {
+        id: 'tec-informatica',
+        titulo: 'Informática',
+        temas: [
+          { id: 'tec-algoritmos', titulo: 'Algoritmos y estructuras', descripcion: 'Eficiencia, datos y diseño.' },
+          { id: 'tec-ia', titulo: 'Inteligencia artificial', descripcion: 'Aprendizaje automático y ética de IA.' },
+          { id: 'tec-redes', titulo: 'Redes y sistemas', descripcion: 'Internet, seguridad y distribución.' },
+          { id: 'tec-digital', titulo: 'Vida digital', descripcion: 'Seguridad, contraseñas, respaldos y privacidad.' },
+        ],
+      },
+      {
+        id: 'tec-ingenieria',
+        titulo: 'Ingeniería',
+        temas: [
+          { id: 'tec-mecanica', titulo: 'Ingeniería mecánica', descripcion: 'Máquinas, materiales y manufactura.' },
+          { id: 'tec-electrica', titulo: 'Ingeniería eléctrica', descripcion: 'Circuitos, energía y electrónica.' },
+          { id: 'tec-civil', titulo: 'Ingeniería civil', descripcion: 'Infraestructura, hidráulica y estructuras.' },
+        ],
+      },
+      {
+        id: 'tec-energia',
+        titulo: 'Energía y sostenibilidad',
+        temas: [
+          { id: 'tec-renovables', titulo: 'Energías renovables', descripcion: 'Solar, eólica e hidrógeno.' },
+          { id: 'tec-ambiental', titulo: 'Ingeniería ambiental', descripcion: 'Residuos, agua y huella ecológica.' },
+        ],
+      },
+      {
+        id: 'tec-oficios',
+        titulo: 'Oficios y hogar',
+        temas: [
+          { id: 'tec-hogar', titulo: 'Mantenimiento del hogar', descripcion: 'Plomería, electricidad doméstica, pintura y reparaciones.' },
+          { id: 'tec-vehiculos', titulo: 'Mecánica de vehículos', descripcion: 'Motor, frenos, llantas y mantenimiento.' },
+          { id: 'tec-fabricacion', titulo: 'Carpintería y fabricación', descripcion: 'Herramientas, madera, metal y proyectos.' },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'economia',
+    titulo: 'Economía, trabajo y derecho',
+    icon: '💼',
+    descripcion: 'Dinero, mercados, empresas, empleo y las reglas que los ordenan.',
+    ramas: [
+      {
+        id: 'eco-personales',
+        titulo: 'Finanzas personales',
+        temas: [
+          { id: 'eco-presupuesto', titulo: 'Presupuesto y ahorro', descripcion: 'Ingresos, gastos, fondo de emergencia y metas.' },
+          { id: 'eco-inversion', titulo: 'Inversión', descripcion: 'Interés compuesto, riesgo y diversificación.' },
+          { id: 'eco-credito', titulo: 'Crédito y deudas', descripcion: 'Tasas, tarjetas, préstamos y cómo salir de deudas.' },
         ],
       },
       {
@@ -185,6 +351,42 @@ export const PILARES: PilarConocimiento[] = [
         ],
       },
       {
+        id: 'eco-empresa',
+        titulo: 'Empresa y trabajo',
+        temas: [
+          { id: 'eco-emprender', titulo: 'Emprendimiento', descripcion: 'Idea, modelo de negocio y primeros clientes.' },
+          { id: 'eco-marketing', titulo: 'Marketing y ventas', descripcion: 'Público, mensaje, canales y precio.' },
+          { id: 'eco-carrera', titulo: 'Empleo y carrera', descripcion: 'Currículum, entrevistas, negociación y productividad.' },
+        ],
+      },
+      {
+        id: 'eco-derecho',
+        titulo: 'Derecho práctico',
+        temas: [
+          { id: 'eco-contratos', titulo: 'Contratos', descripcion: 'Qué firmar, cláusulas y obligaciones.' },
+          { id: 'eco-consumidor', titulo: 'Derechos del consumidor', descripcion: 'Garantías, devoluciones y reclamaciones.' },
+          { id: 'eco-laboral', titulo: 'Derecho laboral', descripcion: 'Contrato de trabajo, jornada y prestaciones.' },
+          { id: 'eco-impuestos', titulo: 'Impuestos', descripcion: 'Qué se paga, por qué y cómo declarar.' },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'sociales',
+    titulo: 'Sociedad y política',
+    icon: '👥',
+    descripcion: 'Sociedades, culturas, instituciones, educación y vida en común.',
+    ramas: [
+      {
+        id: 'soc-sociologia',
+        titulo: 'Sociología y antropología',
+        temas: [
+          { id: 'soc-estructura', titulo: 'Estructura social', descripcion: 'Clases, redes y desigualdad.' },
+          { id: 'soc-cultura', titulo: 'Antropología cultural', descripcion: 'Rituales, identidad y símbolos.' },
+          { id: 'soc-urbano', titulo: 'Estudios urbanos', descripcion: 'Ciudad, migración y territorio.' },
+        ],
+      },
+      {
         id: 'soc-politica',
         titulo: 'Ciencia política',
         temas: [
@@ -193,47 +395,21 @@ export const PILARES: PilarConocimiento[] = [
           { id: 'soc-relaciones', titulo: 'Relaciones internacionales', descripcion: 'Diplomacia, conflictos y cooperación.' },
         ],
       },
-    ],
-  },
-  {
-    id: 'psicologia',
-    titulo: 'Psicología y mente humana',
-    icon: '🧩',
-    descripcion: 'Cognición, emoción, desarrollo y bienestar psicológico.',
-    ramas: [
       {
-        id: 'psi-cognitiva',
-        titulo: 'Psicología cognitiva',
+        id: 'soc-educacion',
+        titulo: 'Educación',
         temas: [
-          { id: 'psi-percepcion', titulo: 'Percepción y atención', descripcion: 'Cómo procesamos estímulos.' },
-          { id: 'psi-memoria', titulo: 'Memoria y aprendizaje', descripcion: 'Codificación, recuerdo y olvido.' },
-          { id: 'psi-lenguaje-psi', titulo: 'Psicolingüística', descripcion: 'Adquisición y procesamiento del lenguaje.' },
-        ],
-      },
-      {
-        id: 'psi-desarrollo',
-        titulo: 'Desarrollo y personalidad',
-        temas: [
-          { id: 'psi-infancia', titulo: 'Desarrollo infantil', descripcion: 'Hitos cognitivos y sociales.' },
-          { id: 'psi-personalidad', titulo: 'Personalidad', descripcion: 'Rasgos, temperamentos y modelos.' },
-          { id: 'psi-social-psi', titulo: 'Psicología social', descripcion: 'Grupos, actitudes y conformidad.' },
-        ],
-      },
-      {
-        id: 'psi-clinica',
-        titulo: 'Salud mental',
-        temas: [
-          { id: 'psi-clinica-gen', titulo: 'Psicología clínica', descripcion: 'Trastornos, diagnóstico y terapia.' },
-          { id: 'psi-neuropsi', titulo: 'Neuropsicología', descripcion: 'Cerebro, lesión y rehabilitación.' },
+          { id: 'soc-pedagogia', titulo: 'Pedagogía', descripcion: 'Cómo se enseña y se aprende; sistemas educativos.' },
+          { id: 'soc-ciudadania', titulo: 'Educación cívica', descripcion: 'Participación, voto y vida en comunidad.' },
         ],
       },
     ],
   },
   {
     id: 'humanidades',
-    titulo: 'Humanidades e historia',
+    titulo: 'Historia y geografía',
     icon: '📜',
-    descripcion: 'Experiencia humana en el tiempo, el pensamiento y el patrimonio cultural.',
+    descripcion: 'La experiencia humana en el tiempo y en el espacio: historia, patrimonio, países y culturas.',
     ramas: [
       {
         id: 'hum-historia',
@@ -245,14 +421,6 @@ export const PILARES: PilarConocimiento[] = [
         ],
       },
       {
-        id: 'hum-religion',
-        titulo: 'Religión y mitología',
-        temas: [
-          { id: 'hum-comparada', titulo: 'Religiones comparadas', descripcion: 'Tradiciones, textos y prácticas.' },
-          { id: 'hum-mito', titulo: 'Mitología', descripcion: 'Narrativas fundacionales y arquetipos.' },
-        ],
-      },
-      {
         id: 'hum-patrimonio',
         titulo: 'Patrimonio y estudios culturales',
         temas: [
@@ -260,13 +428,21 @@ export const PILARES: PilarConocimiento[] = [
           { id: 'hum-memoria', titulo: 'Memoria colectiva', descripcion: 'Testimonio, archivo y olvido.' },
         ],
       },
+      {
+        id: 'hum-geografia',
+        titulo: 'Geografía humana',
+        temas: [
+          { id: 'hum-paises', titulo: 'Países y regiones', descripcion: 'Territorios, capitales, fronteras y diversidad.' },
+          { id: 'hum-geo-humana', titulo: 'Población y territorio', descripcion: 'Dónde y cómo vive la gente, y por qué.' },
+        ],
+      },
     ],
   },
   {
     id: 'lengua',
-    titulo: 'Lengua y literatura',
+    titulo: 'Lengua, literatura e idiomas',
     icon: '📖',
-    descripcion: 'Comunicación, textos, análisis lingüístico y tradición escrita.',
+    descripcion: 'Comunicación, textos, tradición escrita y aprendizaje de otras lenguas.',
     ramas: [
       {
         id: 'len-linguistica',
@@ -294,14 +470,6 @@ export const PILARES: PilarConocimiento[] = [
           { id: 'len-retorica', titulo: 'Retórica y argumentación', descripcion: 'Persuasión y debate público.' },
         ],
       },
-    ],
-  },
-  {
-    id: 'idiomas',
-    titulo: 'Idiomas',
-    icon: '🗣️',
-    descripcion: 'Aprendizaje de lenguas extranjeras: vocabulario, gramática, pronunciación y práctica.',
-    ramas: [
       {
         id: 'idi-aprendizaje',
         titulo: 'Fundamentos del aprendizaje',
@@ -333,9 +501,9 @@ export const PILARES: PilarConocimiento[] = [
   },
   {
     id: 'artes',
-    titulo: 'Artes y expresión',
+    titulo: 'Artes, diseño y ocio',
     icon: '🎨',
-    descripcion: 'Creación estética, percepción artística y cultura visual y sonora.',
+    descripcion: 'Creación estética, diseño, cultura visual y sonora, juego y aficiones.',
     ramas: [
       {
         id: 'art-visuales',
@@ -362,71 +530,20 @@ export const PILARES: PilarConocimiento[] = [
           { id: 'art-cine', titulo: 'Cine y audiovisual', descripcion: 'Guion, montaje y lenguaje fílmico.' },
         ],
       },
-    ],
-  },
-  {
-    id: 'tecnologia',
-    titulo: 'Tecnología e ingeniería',
-    icon: '⚙️',
-    descripcion: 'Aplicación del conocimiento para resolver problemas y transformar el mundo.',
-    ramas: [
       {
-        id: 'tec-informatica',
-        titulo: 'Informática',
+        id: 'art-diseno',
+        titulo: 'Diseño',
         temas: [
-          { id: 'tec-algoritmos', titulo: 'Algoritmos y estructuras', descripcion: 'Eficiencia, datos y diseño.' },
-          { id: 'tec-ia', titulo: 'Inteligencia artificial', descripcion: 'Aprendizaje automático y ética de IA.' },
-          { id: 'tec-redes', titulo: 'Redes y sistemas', descripcion: 'Internet, seguridad y distribución.' },
+          { id: 'art-grafico', titulo: 'Diseño gráfico', descripcion: 'Tipografía, color, composición y marca.' },
+          { id: 'art-producto', titulo: 'Diseño de producto y moda', descripcion: 'Objetos, prendas, materiales y uso.' },
         ],
       },
       {
-        id: 'tec-ingenieria',
-        titulo: 'Ingeniería',
+        id: 'art-ocio',
+        titulo: 'Juego y aficiones',
         temas: [
-          { id: 'tec-mecanica', titulo: 'Ingeniería mecánica', descripcion: 'Máquinas, materiales y manufactura.' },
-          { id: 'tec-electrica', titulo: 'Ingeniería eléctrica', descripcion: 'Circuitos, energía y electrónica.' },
-          { id: 'tec-civil', titulo: 'Ingeniería civil', descripcion: 'Infraestructura, hidráulica y estructuras.' },
-        ],
-      },
-      {
-        id: 'tec-energia',
-        titulo: 'Energía y sostenibilidad',
-        temas: [
-          { id: 'tec-renovables', titulo: 'Energías renovables', descripcion: 'Solar, eólica e hidrógeno.' },
-          { id: 'tec-ambiental', titulo: 'Ingeniería ambiental', descripcion: 'Residuos, agua y huella ecológica.' },
-        ],
-      },
-    ],
-  },
-  {
-    id: 'salud',
-    titulo: 'Salud y medicina',
-    icon: '🏥',
-    descripcion: 'Cuerpo humano, enfermedad, prevención y sistemas de atención.',
-    ramas: [
-      {
-        id: 'sal-anatomia',
-        titulo: 'Anatomía y fisiología',
-        temas: [
-          { id: 'sal-cuerpo', titulo: 'Sistemas del cuerpo', descripcion: 'Órganos, homeostasis y integración.' },
-          { id: 'sal-neuro', titulo: 'Neurociencia médica', descripcion: 'Cerebro, sensores y movimiento.' },
-        ],
-      },
-      {
-        id: 'sal-clinica',
-        titulo: 'Medicina clínica',
-        temas: [
-          { id: 'sal-patologia', titulo: 'Patología', descripcion: 'Enfermedad, diagnóstico y causas.' },
-          { id: 'sal-farmacologia', titulo: 'Farmacología', descripcion: 'Fármacos, dosis y efectos.' },
-          { id: 'sal-salud-pub', titulo: 'Salud pública', descripcion: 'Epidemiología, vacunas y políticas.' },
-        ],
-      },
-      {
-        id: 'sal-bienestar',
-        titulo: 'Bienestar y nutrición',
-        temas: [
-          { id: 'sal-nutricion', titulo: 'Nutrición clínica', descripcion: 'Dietas, metabolismo y micronutrientes.' },
-          { id: 'sal-prevencion', titulo: 'Medicina preventiva', descripcion: 'Hábitos, cribado y longevidad.' },
+          { id: 'art-juegos', titulo: 'Juegos', descripcion: 'Juegos de mesa, videojuegos y diseño de juegos.' },
+          { id: 'art-manualidades', titulo: 'Manualidades y aficiones', descripcion: 'Tejido, modelismo, coleccionismo y más.' },
         ],
       },
     ],

@@ -1,5 +1,4 @@
 import { lazy, Suspense, useState, type ComponentType, type LazyExoticComponent } from 'react'
-import { abrirAppOPlantilla } from '../../core/abrirApp'
 import { useProgresoPorPilar } from '../../core/aprendizaje/progreso'
 import { useT } from '../../core/i18n/useT'
 import { Icono } from '../../core/ui/iconos/Icono'
@@ -23,11 +22,6 @@ const RUTAS: Record<string, RutaPilar> = Object.fromEntries(
   ]),
 )
 
-/** Idiomas no es una ruta: su práctica (vocabulario por idioma) vive en su cuarto. */
-const FUERA: Record<string, { plantillaId: string; seccion: string }> = {
-  idiomas: { plantillaId: 'idiomas', seccion: 'repaso' },
-}
-
 /**
  * De qué pilar es un dato de `abrirApp('biblioteca', 'aprender', …)`: el id del
  * pilar, un tema del árbol (`mat-algebra`) o una lección (`lab-fuerza`).
@@ -40,8 +34,7 @@ const PREFIJOS: Record<string, string[]> = {
   sociales: ['soc-'],
   psicologia: ['psi-'],
   humanidades: ['hum-', 'mus-'],
-  lengua: ['len-'],
-  idiomas: ['idi-'],
+  lengua: ['len-', 'idi-'],
   artes: ['art-', 'dib-', 'col-', 'fot-', 'his-'],
   tecnologia: ['tec-', 'tal-'],
   salud: ['sal-'],
@@ -49,7 +42,7 @@ const PREFIJOS: Record<string, string[]> = {
 
 function pilarDe(dato?: string): string | undefined {
   if (!dato) return undefined
-  if (RUTAS[dato] || FUERA[dato]) return dato
+  if (RUTAS[dato]) return dato
   return Object.keys(PREFIJOS).find((p) => PREFIJOS[p].some((x) => dato.startsWith(x)))
 }
 
@@ -68,8 +61,6 @@ export function AprenderTab({ inicial }: { inicial?: string }) {
   const [leccion, setLeccion] = useState(inicial && inicial !== pilarId ? inicial : undefined)
 
   const abrir = (id: string) => {
-    const fuera = FUERA[id]
-    if (fuera) return abrirAppOPlantilla(fuera.plantillaId, fuera.seccion)
     setLeccion(undefined)
     setPilarId(id)
   }
@@ -106,7 +97,7 @@ export function AprenderTab({ inicial }: { inicial?: string }) {
     <div className="space-y-3">
       <p className="text-sm text-white/60">{t('biblioteca.ap.elige', 'Elige qué quieres aprender: cada campo tiene su ruta con teoría y práctica.')}</p>
       <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
-        {PILARES.filter((x) => RUTAS[x.id] || FUERA[x.id]).map((x) => {
+        {PILARES.filter((x) => RUTAS[x.id]).map((x) => {
           const p = getPilar(x.id)
           const avance = progreso?.[x.id]
           return (
@@ -122,9 +113,7 @@ export function AprenderTab({ inicial }: { inicial?: string }) {
               </span>
               <span className="text-sm font-semibold leading-tight text-white/90">{p.titulo}</span>
               <span className="mt-auto text-[11px] text-white/45">
-                {FUERA[x.id]
-                  ? t('biblioteca.ap.enIdiomas', 'Se practica en Idiomas')
-                  : avance?.aprobadas
+                {avance?.aprobadas
                     ? t('biblioteca.ap.aprobadas', '{n} aprobadas', { n: String(avance.aprobadas) })
                     : t('biblioteca.ap.sinEmpezar', 'Sin empezar')}
               </span>

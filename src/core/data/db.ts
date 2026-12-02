@@ -6887,7 +6887,51 @@ class MindHomeDB extends Dexie {
         if (admin?.id == null || filas.some((g) => g.miembros.includes('mantenimiento'))) return
         await tabla.update(admin.id, { miembros: [...admin.miembros, 'mantenimiento'] })
       })
+    // v157: reforma de los 12 pilares de la Biblioteca (1 dic 2026). Los ids no
+    // cambian, pero tres ramas mudan de pilar y el pilar «idiomas» desaparece
+    // dentro de «lengua»: las charlas, entradas, sesiones y nodos propios que
+    // colgaban de ellos pasan a su pilar nuevo (por el sync, como cualquier edición).
+    this.version(157).upgrade(async (tx) => {
+      const lista = await Promise.all(
+        ['conversacionesBiblio', 'entradasBiblio', 'sesionesEstudio', 'temasArbol'].map(async (nombre) => ({
+          tabla: tx.table(nombre),
+          filas: (await tx.table(nombre).toArray()) as { id?: number; pilarId: string; temaId?: string; padreId?: string | null }[],
+        })),
+      )
+      // Nodos propios por id, para heredar el pilar de un padre que se mudó.
+      const propios = new Map(lista[3].filas.map((n) => [n.temaId, n]))
+      const destino = (temaId: string | null | undefined, vistos = new Set<string>()): string | undefined => {
+        if (!temaId || vistos.has(temaId)) return undefined
+        vistos.add(temaId)
+        const nuevo = PILAR_MUDADO[temaId] ?? (temaId.startsWith('idi-') ? 'lengua' : undefined)
+        if (nuevo) return nuevo
+        const propio = propios.get(temaId)
+        return propio ? destino(propio.padreId, vistos) : undefined
+      }
+      for (const { tabla, filas } of lista) {
+        for (const f of filas) {
+          const nuevo =
+            destino(f.temaId) ?? destino(f.padreId) ?? (f.pilarId === 'idiomas' ? 'lengua' : undefined)
+          if (nuevo && nuevo !== f.pilarId && f.id != null) await tabla.update(f.id, { pilarId: nuevo })
+        }
+      }
+    })
   }
+}
+
+/**
+ * Ramas de fábrica que cambiaron de pilar en v157, con sus temas (los `idi-*`
+ * van todos a «lengua» y no se listan). Es una foto de la reforma: no se toca.
+ */
+const PILAR_MUDADO: Record<string, string> = {
+  'hum-religion': 'filosofia',
+  'hum-comparada': 'filosofia',
+  'hum-mito': 'filosofia',
+  'soc-economia': 'economia',
+  'soc-micro': 'economia',
+  'soc-macro': 'economia',
+  'soc-comercio': 'economia',
+  idiomas: 'lengua',
 }
 
 /**
