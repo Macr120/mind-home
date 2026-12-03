@@ -2,7 +2,7 @@ import { Suspense, useEffect, useLayoutEffect, useMemo, useRef, useState } from 
 import { useFrame, useLoader } from '@react-three/fiber'
 import { MeshReflectorMaterial } from '@react-three/drei'
 import * as THREE from 'three'
-import { MatStd } from './primitivas'
+import { CajaGeo, MatStd } from './primitivas'
 import { playerPos } from '../state/houseStore'
 import { useParque, parqueFrame, esJuegoParque, ESCALA_JUEGO, anguloColumpio } from '../state/parqueStore'
 import { TIPO_FLOTADOR } from '../state/flotadorStore'
@@ -105,24 +105,24 @@ function Marco({ w, h, color, children }: { w: number; h: number; color: string;
     <group position={[0, h / 2 + MARCO, 0]}>
       {/* Panel trasero (fondo del lienzo y tapa por detrás) */}
       <mesh position={[0, 0, -0.02]} castShadow>
-        <boxGeometry args={[w + MARCO * 2, h + MARCO * 2, 0.04]} />
+        <CajaGeo args={[w + MARCO * 2, h + MARCO * 2, 0.04]} />
         <MatStd acabado="mueble.madera" color={color} />
       </mesh>
       {/* Molduras */}
       <mesh position={[0, h / 2 + MARCO / 2, 0.01]} castShadow>
-        <boxGeometry args={[w + MARCO * 2, MARCO, 0.07]} />
+        <CajaGeo args={[w + MARCO * 2, MARCO, 0.07]} />
         <MatStd acabado="mueble.madera" color={color} />
       </mesh>
       <mesh position={[0, -h / 2 - MARCO / 2, 0.01]} castShadow>
-        <boxGeometry args={[w + MARCO * 2, MARCO, 0.07]} />
+        <CajaGeo args={[w + MARCO * 2, MARCO, 0.07]} />
         <MatStd acabado="mueble.madera" color={color} />
       </mesh>
       <mesh position={[-w / 2 - MARCO / 2, 0, 0.01]} castShadow>
-        <boxGeometry args={[MARCO, h, 0.07]} />
+        <CajaGeo args={[MARCO, h, 0.07]} />
         <MatStd acabado="mueble.madera" color={color} />
       </mesh>
       <mesh position={[w / 2 + MARCO / 2, 0, 0.01]} castShadow>
-        <boxGeometry args={[MARCO, h, 0.07]} />
+        <CajaGeo args={[MARCO, h, 0.07]} />
         <MatStd acabado="mueble.madera" color={color} />
       </mesh>
       {children}
@@ -226,13 +226,13 @@ export function Espejo({ color, simple = false }: { color: string; simple?: bool
     <group>
       {/* Peana */}
       <mesh position={[0, 0.025, 0]} castShadow>
-        <boxGeometry args={[0.56, 0.05, 0.34]} />
+        <CajaGeo args={[0.56, 0.05, 0.34]} />
         <MatStd acabado="mueble.madera" color={color} />
       </mesh>
       {/* Cuerpo reclinado, pivotando desde la peana */}
       <group position={[0, 0.05, -0.02]} rotation={[-0.096, 0, 0]}>
         <mesh position={[0, 0.86, 0]} castShadow>
-          <boxGeometry args={[0.86, 1.72, 0.05]} />
+          <CajaGeo args={[0.86, 1.72, 0.05]} />
           <MatStd acabado="mueble.madera" color={color} />
         </mesh>
         <mesh position={[0, 0.86, 0.028]}>
@@ -497,26 +497,26 @@ export function CascadaPared({ color, simple = false, fx = 1 }: { color: string;
     <group>
       {/* Muro con cornisa */}
       <mesh position={[0, 0.9, -0.25]} castShadow>
-        <boxGeometry args={[1.5, 1.8, 0.24]} />
+        <CajaGeo args={[1.5, 1.8, 0.24]} />
         <MatStd acabado="muro.concreto" color={color} roughness={0.95} />
       </mesh>
       <mesh position={[0, 1.83, -0.25]} castShadow>
-        <boxGeometry args={[1.6, 0.14, 0.34]} />
+        <CajaGeo args={[1.6, 0.14, 0.34]} />
         <MatStd acabado="muro.concreto" color={color} roughness={0.95} />
       </mesh>
       {/* Pileta al frente */}
       <mesh position={[0, 0.14, 0.12]} castShadow>
-        <boxGeometry args={[1.5, 0.28, 0.5]} />
+        <CajaGeo args={[1.5, 0.28, 0.5]} />
         <MatStd acabado="muro.concreto" color={color} roughness={0.95} />
       </mesh>
       {/* El agua sobresale del borde de la pileta: si no, la caja sólida la taparía. */}
       <mesh position={[0, 0.285, 0.12]}>
-        <boxGeometry args={[1.36, 0.05, 0.36]} />
+        <CajaGeo args={[1.36, 0.05, 0.36]} />
         <MatAgua />
       </mesh>
       {/* Lámina de agua sobre la cara frontal (fija: visible también en miniaturas) */}
       <mesh position={[0, 1.0, -0.11]}>
-        <boxGeometry args={[0.9, 1.52, 0.04]} />
+        <CajaGeo args={[0.9, 1.52, 0.04]} />
         <MatAgua opacidad={0.45} />
       </mesh>
       {!simple && (
@@ -552,15 +552,15 @@ export function Resbaladilla({ color }: { color: string }) {
     <group scale={ESCALA_JUEGO.resbaladilla}>
       {/* Plataforma con barandales */}
       <mesh position={[0, 0.93, -0.35]} castShadow>
-        <boxGeometry args={[0.6, 0.06, 0.5]} />
+        <CajaGeo args={[0.6, 0.06, 0.5]} />
         <MatStd acabado="mueble.plastico" color={color} />
       </mesh>
       <mesh position={[-0.28, 1.12, -0.35]} castShadow>
-        <boxGeometry args={[0.04, 0.32, 0.5]} />
+        <CajaGeo args={[0.04, 0.32, 0.5]} />
         <MatStd acabado="mueble.plastico" color={color} />
       </mesh>
       <mesh position={[0.28, 1.12, -0.35]} castShadow>
-        <boxGeometry args={[0.04, 0.32, 0.5]} />
+        <CajaGeo args={[0.04, 0.32, 0.5]} />
         <MatStd acabado="mueble.plastico" color={color} />
       </mesh>
       {/* Patas */}
@@ -573,27 +573,27 @@ export function Resbaladilla({ color }: { color: string }) {
       {/* Escalera */}
       {[-0.22, 0.22].map((x, i) => (
         <mesh key={i} position={[x, 0.48, -0.87]} rotation={[-1.04, 0, 0]} castShadow>
-          <boxGeometry args={[0.05, 0.05, 1.15]} />
+          <CajaGeo args={[0.05, 0.05, 1.15]} />
           <MatStd acabado="mueble.metal" color={METAL_PARQUE} metalness={0.4} roughness={0.5} />
         </mesh>
       ))}
       {[[0.23, -1.01], [0.42, -0.9], [0.61, -0.79], [0.8, -0.68]].map(([y, z], i) => (
         <mesh key={i} position={[0, y, z]} castShadow>
-          <boxGeometry args={[0.44, 0.04, 0.1]} />
+          <CajaGeo args={[0.44, 0.04, 0.1]} />
           <meshStandardMaterial color="#e5e7eb" />
         </mesh>
       ))}
       {/* Rampa con bordes */}
       <mesh position={[0, 0.49, 0.53]} rotation={[0.62, 0, 0]} castShadow>
-        <boxGeometry args={[0.5, 0.05, 1.5]} />
+        <CajaGeo args={[0.5, 0.05, 1.5]} />
         <MatStd acabado="mueble.plastico" color={color} />
       </mesh>
       <mesh position={[-0.245, 0.53, 0.53]} rotation={[0.62, 0, 0]} castShadow>
-        <boxGeometry args={[0.05, 0.12, 1.5]} />
+        <CajaGeo args={[0.05, 0.12, 1.5]} />
         <MatStd acabado="mueble.plastico" color={color} />
       </mesh>
       <mesh position={[0.245, 0.53, 0.53]} rotation={[0.62, 0, 0]} castShadow>
-        <boxGeometry args={[0.05, 0.12, 1.5]} />
+        <CajaGeo args={[0.05, 0.12, 1.5]} />
         <MatStd acabado="mueble.plastico" color={color} />
       </mesh>
     </group>
@@ -677,7 +677,7 @@ export function Carrusel({ color, objetoId }: { color: string; objetoId?: number
                 <MatStd acabado="mueble.metal" color="#d1d5db" metalness={0.5} roughness={0.4} />
               </mesh>
               <mesh position={[bx * 0.52, 0.22, bz * 0.52]} castShadow>
-                <boxGeometry args={[0.22, 0.06, 0.22]} />
+                <CajaGeo args={[0.22, 0.06, 0.22]} />
                 <MatStd acabado="mueble.plastico" color={asientos[i]} />
               </mesh>
             </group>
@@ -717,7 +717,7 @@ export function Columpio({ color, objetoId }: { color: string; objetoId?: number
         </mesh>
       ))}
       <mesh position={[0, -1.08, 0]} castShadow>
-        <boxGeometry args={[0.4, 0.05, 0.16]} />
+        <CajaGeo args={[0.4, 0.05, 0.16]} />
         <MatStd acabado="mueble.plastico" color={colorAsiento} />
       </mesh>
     </group>
@@ -728,7 +728,7 @@ export function Columpio({ color, objetoId }: { color: string; objetoId?: number
       {[-0.85, 0.85].map((x) =>
         [[0.3, -0.25], [-0.3, 0.25]].map(([rot, cz], i) => (
           <mesh key={x + ':' + i} position={[x, 0.84, cz]} rotation={[rot, 0, 0]} castShadow>
-            <boxGeometry args={[0.07, 1.72, 0.07]} />
+            <CajaGeo args={[0.07, 1.72, 0.07]} />
             <MatStd acabado="mueble.metal" color={color} />
           </mesh>
         )),
@@ -889,18 +889,18 @@ export function FarolPoste({ color, simple = false, fx = 1 }: { color: string; s
       </mesh>
       {/* Suelo de la caja del farol */}
       <mesh position={[0, yCaja - 0.24, 0]} castShadow>
-        <boxGeometry args={[0.3, 0.06, 0.3]} />
+        <CajaGeo args={[0.3, 0.06, 0.3]} />
         <MatStd acabado="mueble.metal" color={color} roughness={0.7} metalness={0.3} />
       </mesh>
       {/* Vidrio */}
       <mesh position={[0, yCaja, 0]}>
-        <boxGeometry args={[0.26, 0.4, 0.26]} />
+        <CajaGeo args={[0.26, 0.4, 0.26]} />
         <meshStandardMaterial color="#cfe8ff" transparent opacity={0.22} roughness={0.05} metalness={0.1} />
       </mesh>
       {/* Columnas de la caja */}
       {[[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([sx, sz], i) => (
         <mesh key={i} position={[sx * 0.13, yCaja, sz * 0.13]} castShadow>
-          <boxGeometry args={[0.025, 0.42, 0.025]} />
+          <CajaGeo args={[0.025, 0.42, 0.025]} />
           <MatStd acabado="mueble.metal" color={color} roughness={0.7} metalness={0.3} />
         </mesh>
       ))}
@@ -1095,12 +1095,12 @@ function CascoEspectacular({
       </mesh>
       {/* Marco/caja del panel */}
       <mesh position={[0, PANEL_Y, 0]} castShadow>
-        <boxGeometry args={[PANEL_W + 0.16, PANEL_H + 0.16, 0.1]} />
+        <CajaGeo args={[PANEL_W + 0.16, PANEL_H + 0.16, 0.1]} />
         <MatStd acabado="mueble.metal" color={color} roughness={0.7} metalness={0.25} />
       </mesh>
       {/* Pasarela de mantenimiento al frente */}
       <mesh position={[0, PANEL_Y - PANEL_H / 2 - 0.11, 0.28]} castShadow>
-        <boxGeometry args={[PANEL_W + 0.1, 0.05, 0.3]} />
+        <CajaGeo args={[PANEL_W + 0.1, 0.05, 0.3]} />
         <MatStd acabado="mueble.metal" color="#6b7280" roughness={0.7} metalness={0.4} />
       </mesh>
       {/* Focos superiores (encienden de noche) */}
@@ -1308,7 +1308,7 @@ export function LetreroVegas({
     <group>
       {/* Base y postes */}
       <mesh position={[0, 0.06, 0]} castShadow>
-        <boxGeometry args={[1.0, 0.12, 0.5]} />
+        <CajaGeo args={[1.0, 0.12, 0.5]} />
         <MatStd acabado="mueble.metal" color="#52525b" roughness={0.8} metalness={0.3} />
       </mesh>
       {[-0.38, 0.38].map((x) => (
@@ -1341,7 +1341,7 @@ export function LetreroVegas({
       <group position={[0, VEGAS_Y + VEGAS_B + 0.34, 0]}>
         {[0, 1, 2, 3].map((i) => (
           <mesh key={i} rotation={[0, 0, (i * Math.PI) / 4]} castShadow>
-            <boxGeometry args={[0.36, 0.055, 0.055]} />
+            <CajaGeo args={[0.36, 0.055, 0.055]} />
             <meshStandardMaterial
               color="#fbbf24"
               emissive="#fbbf24"
@@ -1418,7 +1418,7 @@ export function LetreroNeon({
     <group position={[0, NEON_H / 2 + 0.02, 0]}>
       {/* Caja de fondo */}
       <mesh castShadow>
-        <boxGeometry args={[NEON_W, NEON_H, 0.05]} />
+        <CajaGeo args={[NEON_W, NEON_H, 0.05]} />
         <meshStandardMaterial color="#15171c" roughness={0.85} />
       </mesh>
       {/* Tubo perimetral */}

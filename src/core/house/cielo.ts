@@ -109,6 +109,8 @@ export interface EstadoCielo {
   cieloColor: string
   /** 0 = día pleno, 1 = noche cerrada (para teñir/oscurecer). */
   nocheFactor: number
+  /** Altura del sol sobre el horizonte (−1..1); 0 = amanecer/atardecer. */
+  elev: number
   /** Es de noche: el sol está bajo el horizonte (se encienden los focos). */
   esNoche: boolean
   fase: Fase
@@ -201,6 +203,7 @@ export function estadoCielo(minutos: number, radio: number = RADIO_CIELO): Estad
     ambienteColor,
     cieloColor,
     nocheFactor,
+    elev,
     esNoche,
     fase,
     faseIcon: META[fase][0],

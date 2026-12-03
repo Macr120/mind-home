@@ -493,6 +493,7 @@ const ObjetoEnCuarto = memo(function ObjetoEnCuarto({
           <ObjetoView
             tipo={o.tipo}
             color={o.color}
+            color2={o.color2}
             piezas={o.piezas}
             modeloGlb={o.modeloGlb}
             foto={o.foto}

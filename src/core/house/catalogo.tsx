@@ -1,5 +1,6 @@
 import { Suspense, useContext, useMemo } from 'react'
 import { useGLTF } from '@react-three/drei'
+import { MuebleDetallado } from './mueblesDetallados'
 import { TB as B, TC as Cyl, TS as Sphere, TemaContext } from './primitivas'
 import { getModelo, COLISION, ALTO, piezasDesdeRecurso } from './modelosRecursos'
 import { ModeloPiezas, ModeloGLB } from './modeloPersonalizado'
@@ -98,9 +99,10 @@ export const CATALOGO: CatalogoItem[] = [
     defaultColor: '#a855f7',
     render: (c) => (
       <group>
-        <B p={[0, 0.06, 0]} s={[2, 0.08, 1.4]} c={c} acabado="mueble.tela" />
-        <B p={[0, 0.07, 0]} s={[1.6, 0.06, 1.05]} c="#ffffff" acabado="mueble.tela" />
-        <B p={[0, 0.08, 0]} s={[1.3, 0.05, 0.8]} c={c} acabado="mueble.tela" />
+        {/* Delgada: «Ordenar muebles» la agranda bajo la sala y no debe hacer escalón. */}
+        <B p={[0, 0.012, 0]} s={[2, 0.024, 1.4]} c={c} acabado="mueble.tela" />
+        <B p={[0, 0.016, 0]} s={[1.6, 0.024, 1.05]} c="#ffffff" acabado="mueble.tela" />
+        <B p={[0, 0.02, 0]} s={[1.3, 0.024, 0.8]} c={c} acabado="mueble.tela" />
       </group>
     ),
   },
@@ -488,6 +490,7 @@ function GlbObjeto({ src, escala = 1 }: { src: string; escala?: number }) {
 export function ObjetoView({
   tipo,
   color,
+  color2,
   piezas,
   modeloGlb,
   foto,
@@ -502,6 +505,8 @@ export function ObjetoView({
 }: {
   tipo: string
   color: string
+  /** Segundo color (solo muebles detallados). */
+  color2?: string
   piezas?: Pieza3D[]
   /** Objetos tipo 'glb': el modelo subido por el usuario (ya optimizado). */
   modeloGlb?: Blob
@@ -584,10 +589,16 @@ export function ObjetoView({
     ) : null
   }
   if (tipo.startsWith('recurso:')) {
-    const modelo = getModelo(Number(tipo.slice('recurso:'.length)))
+    const idRecurso = Number(tipo.slice('recurso:'.length))
+    const modelo = getModelo(idRecurso)
     if (!modelo) return null
+    const temaBase = baseDe(tema?.id)
+    const primitivas = modelo.render(color, temaBase, { separado })
     const contenido = (
-      <FotoPantallaContext.Provider value={foto}>{modelo.render(color, baseDe(tema?.id), { separado })}</FotoPantallaContext.Provider>
+      <FotoPantallaContext.Provider value={foto}>
+        {/* Un compuesto separado ya tiene sus partes como objetos: el modelo entero las duplicaría. */}
+        <MuebleDetallado id={idRecurso} color={color} color2={color2} conTema={temaBase != null || separado} fallback={primitivas} />
+      </FotoPantallaContext.Provider>
     )
     const grupo = grupoAccionDe(tipo, grupoAccion)
     if ((grupo === 'asiento' || grupo === 'acostarse') && objetoId != null) {

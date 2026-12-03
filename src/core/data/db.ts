@@ -1480,6 +1480,8 @@ export interface ObjetoCuarto {
   roomId: string
   tipo: string  // id del catálogo, `mueble:<roomId>`, `recurso:<n>` o 'piezas'
   color: string // hex
+  /** Segundo color de los muebles detallados (colcha, patas…); vacío = el de fábrica. Sin índice. */
+  color2?: string
   slot: number  // (heredado) ranura; con x/z se ignora
   x?: number    // posición libre dentro del cuarto (relativa al centro)
   z?: number

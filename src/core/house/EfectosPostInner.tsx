@@ -14,6 +14,8 @@ import {
 } from '@react-three/postprocessing'
 import type { EfectosConfig, EfectoId } from './estilos'
 import { OutlineDepth } from './efectos/OutlineDepth'
+import { useRealismo } from './materialesPBR'
+import { Gradacion } from './efectos/Gradacion'
 
 /**
  * Compone el postprocesado a partir de la config de efectos (cada efecto con su
@@ -21,16 +23,19 @@ import { OutlineDepth } from './efectos/OutlineDepth'
  * contornos (usan profundidad) → brillo → color → desenfoque/píxel → viñeta/grano.
  * El efecto 'toon' no es postFX (vive en primitivas.tsx), así que aquí se ignora.
  */
-export function EfectosPostInner({ config }: { config: EfectosConfig }) {
+export function EfectosPostInner({ config, gradacion }: { config: EfectosConfig; gradacion?: boolean }) {
   const on = (id: EfectoId) => config[id]?.on === true
   const val = (id: EfectoId) => config[id]?.val ?? 0
+  // Con «luz suave» la oclusión va a resolución completa y en calidad alta (rincones finos).
+  const aoFino = useRealismo('luzSuave')
 
   const efectos: ReactElement[] = []
   if (on('oclusion'))
-    efectos.push(<N8AO key="ao" quality="performance" halfRes aoRadius={1.2} intensity={val('oclusion') * 3} />)
+    efectos.push(<N8AO key={aoFino ? 'ao-fino' : 'ao'} quality={aoFino ? 'high' : 'performance'} halfRes={!aoFino} aoRadius={aoFino ? 0.9 : 1.2} distanceFalloff={aoFino ? 0.6 : 1} intensity={val('oclusion') * 3} />)
   if (on('contornos')) efectos.push(<OutlineDepth key="out" grosor={1.2 + val('contornos') * 2.5} />)
   if (on('bloom'))
     efectos.push(<Bloom key="bloom" mipmapBlur intensity={val('bloom') * 1.6} luminanceThreshold={0.6} radius={0.7} />)
+  if (gradacion) efectos.push(<Gradacion key="gradacion" />)
   if (on('byn')) efectos.push(<HueSaturation key="byn" saturation={-val('byn')} />)
   if (on('sepia')) efectos.push(<Sepia key="sepia" intensity={val('sepia')} />)
   if (on('miniatura')) efectos.push(<TiltShift2 key="tilt" blur={val('miniatura') * 0.45} />)

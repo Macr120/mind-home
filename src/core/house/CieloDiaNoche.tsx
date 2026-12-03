@@ -10,6 +10,8 @@ import { getFondo } from './fondos'
 import { FondoImagenCielo } from './FondoImagenCielo'
 import { SIZE } from './walls'
 import { useEscenarioVisible } from './escenarios/limitesCasa'
+import { useRealismo } from './materialesPBR'
+import { esGamaAlta } from '../gamaDispositivo'
 
 /** Disco luminoso (sol o luna) con un halo suave; no recibe tono para que "brille". */
 function Astro({ pos, color, radio, visible }: { pos: [number, number, number]; color: string; radio: number; visible: boolean }) {
@@ -86,10 +88,23 @@ export function CieloDiaNoche() {
   // La luz de escena es CONSTANTE (cenital), así que la sombra estática se renderiza una
   // sola vez y siempre coincide. Se refresca al activar/desactivar el modo edición y,
   // con el sol real, cuando la luz se mueve (una vez por minuto en vivo).
-  const clavePosLuz = cielo.luzEscena.pos.map((v) => v.toFixed(2)).join(',')
+  // Realismo «luz suave»: la luz cenital fija se inclina para que los muros den sombra
+  // larga (volumen), y parte del ambiente plano pasa a una luz de cielo (arriba fría,
+  // rebote cálido del suelo) que distingue techos, muros y bajos.
+  const luzSuave = useRealismo('luzSuave')
+  const posLuz: [number, number, number] =
+    luzSuave && !solCasa
+      ? [cielo.luzEscena.pos[0] + cielo.luzEscena.pos[1] * 0.55, cielo.luzEscena.pos[1], cielo.luzEscena.pos[2] + cielo.luzEscena.pos[1] * 0.35]
+      : cielo.luzEscena.pos
+  // La caja de sombra cubre la media diagonal del mapa (gira con la luz, así que tiene que
+  // cubrir la diagonal); antes era ±24 fija y en mapas grandes la casa quedaba fuera, sin
+  // sombra. En gama alta, el mapa de 4096 compensa los texeles más grandes.
+  const extSombra = Math.max(24, Math.ceil((Math.hypot(gridCols, gridRows) * SIZE) / 2) + 2)
+  const sombraFina = luzSuave || esGamaAlta()
+  const clavePosLuz = posLuz.map((v) => v.toFixed(2)).join(',')
   useEffect(() => {
     if (!editMode) gl.shadowMap.needsUpdate = true
-  }, [editMode, gl, clavePosLuz])
+  }, [editMode, gl, clavePosLuz, extSombra])
 
   // Con el sol de la casa el astro puede pasar por el lado de la cámara: ahí se
   // pintaría encima del terreno, así que solo se dibuja cuando queda detrás del mapa.
@@ -123,7 +138,16 @@ export function CieloDiaNoche() {
           <FondoImagenCielo />
         </>
       )}
-      <ambientLight intensity={cielo.ambienteIntensidad} color={ambienteColor} />
+      <ambientLight intensity={cielo.ambienteIntensidad * (luzSuave ? 0.35 : 1)} color={ambienteColor} />
+      {luzSuave && (
+        <>
+          <hemisphereLight
+            color={mezclar('#cfe0ff', ambienteColor, 0.4)}
+            groundColor={'#8a7560'}
+            intensity={cielo.ambienteIntensidad * 1.1 * (1 - cielo.nocheFactor)}
+          />
+        </>
+      )}
 
       {/* Relleno de luna: ilumina el PISO desde arriba (luz fría) cuando cae la noche.
           El piso exterior no tiene focos propios, así que sin esto queda casi negro.
@@ -137,17 +161,22 @@ export function CieloDiaNoche() {
       {/* Luz de escena CONSTANTE (mediodía de día / medianoche de noche): ilumina y proyecta
           las sombras de forma estable, sin seguir al disco del sol. */}
       <directionalLight
-        position={cielo.luzEscena.pos}
+        position={posLuz}
         intensity={solIntensidad}
         color={solColor}
         castShadow={!editMode}
-        shadow-mapSize={[2048, 2048]}
-        shadow-camera-left={-24}
-        shadow-camera-right={24}
-        shadow-camera-top={24}
-        shadow-camera-bottom={-24}
+        // Remonta la luz al cambiar el tamaño del mapa de sombra (three no lo realoja solo).
+        key={`${sombraFina ? 4096 : 2048}-${extSombra}`}
+        shadow-mapSize={sombraFina ? [4096, 4096] : [2048, 2048]}
+        // Borde difuso: el PCF de three (disco de Vogel) abre el muestreo a este radio en texeles.
+        shadow-radius={luzSuave ? 5 : 1}
+        shadow-bias={-0.0004}
+        shadow-camera-left={-extSombra}
+        shadow-camera-right={extSombra}
+        shadow-camera-top={extSombra}
+        shadow-camera-bottom={-extSombra}
         shadow-camera-near={0.1}
-        shadow-camera-far={200}
+        shadow-camera-far={extSombra * 6}
       />
 
       {/* Discos visibles del sol y la luna: SÍ recorren el cielo (este → oeste). */}

@@ -4,7 +4,7 @@ import type { ThreeElements } from '@react-three/fiber'
 import { matTema, type Tema } from './temas'
 import { useDiseño } from '../state/disenoStore'
 import { esMaterialPbr, useMapasPBR, useRealismo, type MaterialPbrId } from './materialesPBR'
-import { cajaMetros } from './uvMetros'
+import { cajaBiselada, cajaMetros } from './uvMetros'
 
 /**
  * Primitivas temáticas compartidas (estilo Roblox). Cualquier mesh hecho con
@@ -243,12 +243,24 @@ function MatPrimitiva({ c, rough, acabado }: { c: string; rough: number; acabado
   )
 }
 
+/**
+ * Geometría de caja para mallas hechas a mano: `<boxGeometry>` normal o, con el
+ * realismo «cantos redondeados», la caja biselada compartida por medidas.
+ */
+export function CajaGeo({ args }: { args: Vec3 }) {
+  const bisel = useRealismo('biseles')
+  return bisel ? <primitive object={cajaBiselada(...args, false)} attach="geometry" /> : <boxGeometry args={args} />
+}
+// `piezasDesdeModelo` la lee como un `<boxGeometry>` al convertir un modelo a piezas.
+CajaGeo.geometria = 'boxGeometry'
+
 /** Caja temática. `acabado`: material PBR opcional (solo con el realismo de muebles). */
 export function TB({ p, s, c, rough, acabado }: { p: Vec3; s: Vec3; c: string; rough?: number; acabado?: string }) {
   const id = useAcabado(acabado)
+  const bisel = useRealismo('biseles')
   return (
-    <mesh position={p} castShadow receiveShadow geometry={id ? cajaMetros(...s) : undefined}>
-      {!id && <boxGeometry args={s} />}
+    <mesh position={p} castShadow receiveShadow geometry={bisel ? cajaBiselada(...s, !!id) : id ? cajaMetros(...s) : undefined}>
+      {!id && !bisel && <boxGeometry args={s} />}
       <MatPrimitiva c={c} rough={rough ?? 0.7} acabado={id} />
     </mesh>
   )

@@ -552,6 +552,8 @@ interface DisenoState {
   /** Rompe el grupo: quita grupoId de todos sus miembros. */
   desagrupar: (grupoId: string) => Promise<void>
   setObjetoColor: (id: number, color: string) => Promise<void>
+  /** Segundo color de un mueble detallado (undefined = volver al de fábrica). */
+  setObjetoColor2: (id: number, color2: string | undefined) => Promise<void>
   setObjetoRotacion: (id: number, rotY: number) => Promise<void>
   /** Fija la rotación de un objeto en un eje (grados 0-359). x/z = inclinar, y = girar. */
   setObjetoRotEje: (id: number, eje: 'x' | 'y' | 'z', grados: number) => Promise<void>
@@ -3149,6 +3151,13 @@ export const useDiseño = create<DisenoState>((set, get) => ({
       objetos: s.objetos.map((x) => (x.id === id ? { ...x, color } : x)),
     }))
     await db.objetosCuarto.update(id, { color })
+  },
+
+  setObjetoColor2: async (id, color2) => {
+    set((s) => ({
+      objetos: s.objetos.map((x) => (x.id === id ? { ...x, color2 } : x)),
+    }))
+    await db.objetosCuarto.update(id, { color2 })
   },
 
   setObjetoEscala: async (id, escala) => {

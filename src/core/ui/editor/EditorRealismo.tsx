@@ -24,6 +24,34 @@ const OPCIONES: { id: keyof Realismo; clave: string; es: string; descClave: stri
     descClave: 'ajustes.realismo.hdri.desc',
     descEs: 'Reflejos y luz ambiente fotográficos.',
   },
+  {
+    id: 'luzSuave',
+    clave: 'ajustes.realismo.luzSuave',
+    es: 'Luz y sombras suaves',
+    descClave: 'ajustes.realismo.luzSuave.desc',
+    descEs: 'Sombras con penumbra, oclusión ambiental más fina y luz de cielo.',
+  },
+  {
+    id: 'biseles',
+    clave: 'ajustes.realismo.biseles',
+    es: 'Cantos redondeados',
+    descClave: 'ajustes.realismo.biseles.desc',
+    descEs: 'Los muebles y objetos pierden las aristas vivas y sus bordes atrapan la luz.',
+  },
+  {
+    id: 'gradacion',
+    clave: 'ajustes.realismo.gradacion',
+    es: 'Color de cine',
+    descClave: 'ajustes.realismo.gradacion.desc',
+    descEs: 'Contraste y color según la hora: luz dorada al atardecer, tonos fríos de noche.',
+  },
+  {
+    id: 'mueblesDetallados',
+    clave: 'ajustes.realismo.mueblesDetallados',
+    es: 'Muebles detallados',
+    descClave: 'ajustes.realismo.mueblesDetallados.desc',
+    descEs: 'Camas, sofás, sillones, mesas, burós, cocina, lámparas y plantas con modelos más finos (sin tema activo).',
+  },
 ]
 
 /**

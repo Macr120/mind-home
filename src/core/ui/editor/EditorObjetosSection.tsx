@@ -34,6 +34,8 @@ import { esVehiculo } from '../../house/vehiculos'
 import { esPantalla, GIF_MAX_BYTES } from '../../house/pantallaFoto'
 import type { GrupoAccion } from '../../state/accionCuartoStore'
 import { ColorPicker } from '../comun/ColorPicker'
+import { segundoColorDe, type ParteSegunda } from '../../house/mueblesDetallados'
+import { useRealismo } from '../../house/materialesPBR'
 import { PropiedadGrupo } from './PropiedadGrupo'
 import { PreviewObjeto3D } from './PreviewObjeto3D'
 import { EditorPiezas, plantillaObjetoPiezas } from '../comun/EditorPiezas'
@@ -63,6 +65,16 @@ const nombreRecurso = (id: number, t: TFunc) => {
 }
 
 /** Nombre legible de un objeto colocado. */
+/** Nombre del control del segundo color según la parte del mueble detallado. */
+const PARTE_SEGUNDA: Record<ParteSegunda, [string, string]> = {
+  pantalla: ['editor.obj.color2.pantalla', 'Color de la pantalla'],
+  colcha: ['editor.obj.color2.colcha', 'Color de la colcha'],
+  metal: ['editor.obj.color2.metal', 'Color del metal'],
+  patas: ['editor.obj.color2.patas', 'Color de las patas'],
+  hojas: ['editor.obj.color2.hojas', 'Color de las hojas'],
+  tiradores: ['editor.obj.color2.tiradores', 'Color de los tiradores'],
+}
+
 export function nombreObjeto(o: ObjetoCuarto, t: TFunc): string {
   // El nombre sembrado de fábrica se traduce; el que puso el usuario, tal cual.
   if (o.nombre) return nombreSembrado(t, o)
@@ -165,6 +177,8 @@ export function EditorObjetosSection() {
   const objetos = useDiseño((s) => s.objetos)
   const temaId = useDiseño((s) => s.temaGlobal)
   const setObjetoColor = useDiseño((s) => s.setObjetoColor)
+  const setObjetoColor2 = useDiseño((s) => s.setObjetoColor2)
+  const detallados = useRealismo('mueblesDetallados')
   const setObjetoEscala = useDiseño((s) => s.setObjetoEscala)
   const setObjetoFx = useDiseño((s) => s.setObjetoFx)
   const setObjetoRotEje = useDiseño((s) => s.setObjetoRotEje)
@@ -498,6 +512,7 @@ export function EditorObjetosSection() {
             key={seleccionado.id}
             tipo={seleccionado.tipo}
             color={seleccionado.color}
+            color2={seleccionado.color2}
             escala={escala}
             rotY={seleccionado.rotY ?? 0}
             rotX={seleccionado.rotX ?? 0}
@@ -676,6 +691,28 @@ export function EditorObjetosSection() {
                 />
               </PropiedadGrupo>
             )}
+
+            {/* Segundo color: solo lo pintan los muebles detallados (sin tema y sin sus partes sueltas). */}
+            {(() => {
+              const segundo = detallados && !baseDe(temaId) && !seleccionado.separado ? segundoColorDe(seleccionado.tipo) : null
+              if (!segundo || seleccionado.id == null) return null
+              const id = seleccionado.id
+              const [clave, es] = PARTE_SEGUNDA[segundo.parte]
+              return (
+                <PropiedadGrupo titulo={t(clave, es)}>
+                  <ColorPicker value={seleccionado.color2 ?? segundo.base} onChange={(c) => setObjetoColor2(id, c)} />
+                  {seleccionado.color2 && (
+                    <button
+                      type="button"
+                      onClick={() => setObjetoColor2(id, undefined)}
+                      className="mt-1 text-[11px] text-white/50 underline hover:text-white/80"
+                    >
+                      {t('prop.restablecer', 'Restablecer')}
+                    </button>
+                  )}
+                </PropiedadGrupo>
+              )
+            })()}
 
 
             {/* Tamaño/posición/rotación del objeto completo: siempre en objetos con forma

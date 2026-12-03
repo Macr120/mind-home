@@ -174,6 +174,10 @@ async function construir(onProgreso?: ProgresoDemo, apps?: string[]): Promise<vo
     // El año de paintball vive solo en localStorage (su único almacén): el
     // balance de batallas de Pep@ contra los asistentes.
     localStorage.setItem(claveLS('mh.paintballMarcador'), JSON.stringify({ victorias: 47, derrotas: 23 }))
+    // Los muebles, contra los muros y fuera del paso de las puertas: la siembra se
+    // pensó para celdas de 6 m y la demo usa 8 (ver house/ordenarCuarto.ts).
+    const { ordenarCasa } = await import('../core/house/ordenarCuarto')
+    await ordenarCasa()
     // Lo último: la foto del original contra la que se repone todo lo que el
     // visitante toque (ver demo/sandbox.ts).
     await fotografiarDemo()

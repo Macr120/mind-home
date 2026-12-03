@@ -20,6 +20,7 @@ import { BotonPreviewClaro, claseOverlayBtn, claseFondoPreview } from '../comun/
 import { EnZonaPreview, useEnZonaPreview } from './zonaPreview'
 import { useT } from '../../i18n/useT'
 import { Icono } from '../iconos/Icono'
+import { ordenarCuarto } from '../../house/ordenarCuarto'
 
 /**
  * Vista previa 3D en vivo del cuarto en edición. Reutiliza `Room3D` (modo
@@ -53,6 +54,7 @@ export function PreviewCuarto3D({
   const t = useT()
   const [verTecho, setVerTecho] = useState(techoInicial)
   const [sinObjetos, setSinObjetos] = useState(false)
+  const [ordenando, setOrdenando] = useState(false)
   const footprints = useLayout((s) => s.footprints)
   const cells = useLayout((s) => s.cells)
   const niveles = useLayout((s) => s.niveles)
@@ -186,11 +188,31 @@ export function PreviewCuarto3D({
         {/* Mover objetos: cierra el editor y deja los objetos de este cuarto arrastrables
             sueltos en el mapa 3D (se sale con el botón flotante "Listo" sobre el cuarto). */}
         {!arista && (
-          <div className="border-t border-white/10 p-2">
+          <div className="flex gap-2 border-t border-white/10 p-2">
+            {/* Ordenar: cada mueble contra un muro, fuera del paso de las puertas. */}
+            <button
+              type="button"
+              disabled={ordenando}
+              onClick={async () => {
+                setOrdenando(true)
+                try {
+                  await ordenarCuarto(roomId)
+                } finally {
+                  setOrdenando(false)
+                }
+              }}
+              className={`flex flex-1 items-center justify-center gap-1.5 rounded-lg border py-2 text-[11px] font-semibold transition active:scale-95 disabled:opacity-50 ${
+                claro
+                  ? 'border-black/10 bg-black/5 text-black/70 hover:bg-black/10'
+                  : 'border-[#ffffff]/10 bg-[#ffffff]/5 text-[#ffffff]/80 hover:bg-[#ffffff]/12'
+              }`}
+            >
+              <Icono nombre="ordenar" /> {t('preview.ordenarMuebles', 'Ordenar muebles')}
+            </button>
             <button
               type="button"
               onClick={() => setMoverObjetos(roomId)}
-              className={`flex w-full items-center justify-center gap-1.5 rounded-lg border py-2 text-[11px] font-semibold transition active:scale-95 ${
+              className={`flex flex-1 items-center justify-center gap-1.5 rounded-lg border py-2 text-[11px] font-semibold transition active:scale-95 ${
                 claro
                   ? 'border-black/10 bg-black/5 text-black/70 hover:bg-black/10'
                   : 'border-[#ffffff]/10 bg-[#ffffff]/5 text-[#ffffff]/80 hover:bg-[#ffffff]/12'

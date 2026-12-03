@@ -75,7 +75,13 @@ import { idiomaActual } from '../core/i18n/useT'
 // v46: el pizarrón pasa al muro oeste (en el norte quedaba en el vano de la cocina).
 // v45: el despacho trae fijas las entradas de su guía (el pizarrón con la pregunta, que
 // abre la guía web en el idioma activo, y la alcancía del escritorio, que abre el ahorro).
-const DEMO_VERSION = 53
+// v54: `ordenarCasa` acomoda los muebles de todos los cuartos contra los muros y fuera
+// del paso entre puertas (con celdas de 8 m flotaban lejos del muro y estorbaban).
+// v55: en la sala de tele el sofá y la mesa van en medio frente a la TV, y el billar al
+// centro, cada uno sobre una alfombra.
+// v56/57: también las salas sin tele (sillón o sofá con su mesa y su lámpara al centro) y
+// alfombra bajo la cama.
+const DEMO_VERSION = 57
 const LS_VERSION = 'mh.demo.version'
 const LS_INTENT = 'mh.demo.intent'
 

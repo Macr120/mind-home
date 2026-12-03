@@ -1,6 +1,7 @@
 import { mezclar, type TemaId } from './temas'
 import { MatAcabado, MatStd, useAcabado } from './primitivas'
-import { cajaMetros } from './uvMetros'
+import { cajaBiselada, cajaMetros } from './uvMetros'
+import { useRealismo } from './materialesPBR'
 import { piezasDesdeElemento, type Extractor } from './piezasDesdeModelo'
 import { PantallaFoto } from './pantallaFoto'
 import type { Pieza3D } from '../chat/mascotas'
@@ -84,9 +85,10 @@ const prim = (c: string, P: Paleta) => (P.mat ? mezclar(c, P.mat, P.matMix) : c)
 // `acabado`: material PBR opcional (id de materialesPBR.ts); solo se ve con el realismo de muebles.
 function B({ p, s, c, rough = 0.7, metal = 0, emi, emiI, acabado }: { p: Vec3; s: Vec3; c: string; rough?: number; metal?: number; emi?: string; emiI?: number; acabado?: string }) {
   const id = useAcabado(acabado)
+  const bisel = useRealismo('biseles')
   return (
-    <mesh position={p} castShadow receiveShadow geometry={id ? cajaMetros(...s) : undefined}>
-      {!id && <boxGeometry args={s} />}
+    <mesh position={p} castShadow receiveShadow geometry={bisel ? cajaBiselada(...s, !!id) : id ? cajaMetros(...s) : undefined}>
+      {!id && !bisel && <boxGeometry args={s} />}
       <MatAcabado id={id} color={c}>
         <meshStandardMaterial color={c} roughness={rough} metalness={metal} emissive={emi || '#000000'} emissiveIntensity={emiI ?? 0} />
       </MatAcabado>

@@ -61,8 +61,10 @@ function desdeMesh(el: ReactElement, off: Vec3): Pieza3D | null {
   Children.forEach(props.children as ReactNode, (ch) => {
     if (!isValidElement(ch)) return
     const cp = ch.props as Record<string, unknown>
-    if (typeof ch.type === 'string' && ch.type.endsWith('Geometry')) {
-      geoTipo = ch.type
+    // Geometría intrínseca o componente que declara cuál equivale (CajaGeo → boxGeometry).
+    const geoComp = typeof ch.type === 'function' ? (ch.type as { geometria?: string }).geometria : undefined
+    if ((typeof ch.type === 'string' && ch.type.endsWith('Geometry')) || geoComp) {
+      geoTipo = geoComp ?? (ch.type as string)
       geoArgs = cp.args
     } else if (
       // Material intrínseco o componente de material (MatStd, con su acabado PBR).

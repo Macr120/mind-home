@@ -1,4 +1,5 @@
 import * as THREE from 'three'
+import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js'
 
 /**
  * UV métricas: las caras horizontales o inclinadas proyectan (x, z) y las verticales
@@ -41,6 +42,29 @@ export function cajaMetros(w: number, h: number, d: number): THREE.BufferGeometr
   if (!g) {
     g = uvMetricas(new THREE.BoxGeometry(w, h, d))
     CAJAS.set(clave, g)
+  }
+  return g
+}
+
+/** Cajas con los cantos biselados (realismo «cantos redondeados»), compartidas por medidas. */
+const BISELADAS = new Map<string, THREE.BufferGeometry>()
+
+/**
+ * Caja con bisel redondeado: las aristas atrapan la luz y dejan de verse como bloques.
+ * El radio (7 cm máx.) es proporcional a la cara más fina, así un tablero
+ * delgado no se vuelve un cilindro; las piezas casi planas se quedan rectas.
+ * `uvMetros`: UV en metros para las texturas PBR (como `cajaMetros`).
+ */
+export function cajaBiselada(w: number, h: number, d: number, uvMetros: boolean): THREE.BufferGeometry {
+  const fina = Math.min(w, h, d)
+  if (fina < 0.012) return uvMetros ? cajaMetros(w, h, d) : new THREE.BoxGeometry(w, h, d)
+  const clave = `${w.toFixed(3)}|${h.toFixed(3)}|${d.toFixed(3)}|${uvMetros ? 1 : 0}`
+  let g = BISELADAS.get(clave)
+  if (!g) {
+    const radio = Math.min(0.07, fina * 0.3)
+    const base = new RoundedBoxGeometry(w, h, d, 2, radio)
+    g = uvMetros ? uvMetricas(base) : base
+    BISELADAS.set(clave, g)
   }
   return g
 }

@@ -77,6 +77,7 @@ export function encuadrar(piezas: Pieza3D[] | undefined, escala: number) {
 export function PreviewObjeto3D({
   tipo,
   color,
+  color2,
   escala = 1,
   rotY = 0,
   rotX = 0,
@@ -95,6 +96,7 @@ export function PreviewObjeto3D({
 }: {
   tipo: string
   color: string
+  color2?: string
   escala?: number
   rotY?: number
   /** Rotación en grados: X/Z inclinan, Y gira. */
@@ -167,7 +169,7 @@ export function PreviewObjeto3D({
                   position={[0, alturaY, 0]}
                 >
                   <GrupoAnimado anim={animPlay}>
-                    <ObjetoView tipo={tipo} color={color} piezas={piezas} modeloGlb={modeloGlb} foto={foto} texto={texto} anim={animPlay} fx={fx} separado={separado} />
+                    <ObjetoView tipo={tipo} color={color} color2={color2} piezas={piezas} modeloGlb={modeloGlb} foto={foto} texto={texto} anim={animPlay} fx={fx} separado={separado} />
                   </GrupoAnimado>
                 </group>
               </PiezasSeleccionContext.Provider>

@@ -252,9 +252,17 @@ export interface Realismo {
   pbrMuebles: boolean
   /** Entorno HDRI real para reflejos e iluminación. */
   hdri: boolean
+  /** Sombras con penumbra (PCSS), oclusión ambiental fina y luz de cielo. */
+  luzSuave: boolean
+  /** Cantos redondeados (bisel) en las cajas de muebles y objetos. */
+  biseles: boolean
+  /** Gradación de color por hora del día (posproceso). */
+  gradacion: boolean
+  /** Modelos low-poly detallados (Kenney, CC0) para algunos muebles. */
+  mueblesDetallados: boolean
 }
 
-export const REALISMO_APAGADO: Realismo = { pbrMuros: false, pbrMuebles: false, hdri: false }
+export const REALISMO_APAGADO: Realismo = { pbrMuros: false, pbrMuebles: false, hdri: false, luzSuave: false, biseles: false, gradacion: false, mueblesDetallados: false }
 
 function leerRealismo(): Realismo {
   try {

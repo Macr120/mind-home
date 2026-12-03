@@ -1,5 +1,6 @@
 import { lazy, Suspense } from 'react'
 import { useDiseño } from '../state/disenoStore'
+import { useRealismo } from './materialesPBR'
 
 const Inner = lazy(() =>
   import('./EfectosPostInner').then((m) => ({ default: m.EfectosPostInner })),
@@ -13,10 +14,12 @@ const Inner = lazy(() =>
 export function EfectosPost() {
   const efectosOn = useDiseño((s) => s.efectosVisuales)
   const config = useDiseño((s) => s.efectosConfig)
-  if (!efectosOn) return null
+  // La gradación de color (realismo) también necesita el composer, aunque los efectos estén apagados.
+  const gradacion = useRealismo('gradacion')
+  if (!efectosOn && !gradacion) return null
   return (
     <Suspense fallback={null}>
-      <Inner config={config} />
+      <Inner config={efectosOn ? config : {}} gradacion={gradacion} />
     </Suspense>
   )
 }
