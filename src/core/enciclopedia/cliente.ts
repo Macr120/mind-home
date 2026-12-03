@@ -73,7 +73,7 @@ export async function cargarEntrada(fila: FilaIndiceVista): Promise<EntradaFabri
  */
 const indices = new Map<string, { p: Promise<FilaIndiceVista[]>; t: number; vacio: boolean }>()
 
-function indiceDe(idioma: string): Promise<FilaIndiceVista[]> {
+export function indiceDe(idioma: string): Promise<FilaIndiceVista[]> {
   const guardado = indices.get(idioma)
   if (guardado && !indiceCaducado(guardado, Date.now())) return guardado.p
   const nuevo = { p: cargarIndice(idioma), t: Date.now(), vacio: false }

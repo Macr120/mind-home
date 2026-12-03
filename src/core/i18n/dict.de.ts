@@ -1823,7 +1823,6 @@ export const DE: Dict = {
   'biblioteca.tab.charlas': 'Chats',
   'biblioteca.tab.enciclopedia': 'Enzyklopädie',
   'biblioteca.tab.estudio': 'Lernen',
-  'biblioteca.tab.resumen': 'Übersicht',
   'biblioteca.sinIA':
     'Richte deine KI ein (Einstellungen → Künstliche Intelligenz), um mit dem Weisen zu chatten. Bis dahin kannst du Einträge von Hand in der Enzyklopädie anlegen.',
   'biblioteca.charla.nuevaBtn': 'Neuer Chat mit dem Weisen',
@@ -7822,8 +7821,7 @@ export const DE: Dict = {
   'tut.app-biblioteca--estudio.1b.texto':
     'Wähle ein Gebiet und starte: Bei Einfach laufen die Minuten am Stück, und bei Pomodoro reiht die App Konzentrationsphasen mit Pausen aneinander. Jede Phase wird von selbst erfasst, und die Uhr läuft weiter, auch wenn du den Raum verlässt.',
   'tut.app-biblioteca--resumen.titulo': 'Das Jahr auf einen Blick',
-  'tut.app-biblioteca--resumen.resumen':
-    'Übersicht bringt auf einem Bildschirm zusammen, was sich auf die anderen drei Tabs verteilt: wie viele Einträge du pro Gebiet hast, wie viel du gelernt hast und an welchen Tagen.',
+  'tut.app-biblioteca--resumen.resumen2': 'Unter dem Lern-Timer, alles auf einem Bildschirm: wie viele Einträge du pro Bereich hast, wie viel du gelernt hast und an welchen Tagen.',
   'tut.app-idiomas--charlas.titulo': 'Chats mit deinem Tutor',
   'tut.app-idiomas--charlas.resumen':
     'Der Tab Chats öffnet das Gespräch mit deinem KI-Tutor: Er antwortet auf dem GER-Niveau deines Profils, korrigiert behutsam und bietet dir beim Verlassen an, den neuen Wortschatz als Karten zu extrahieren. Jeder Chat bleibt gespeichert, Titel und Thema setzen sich von selbst.',
@@ -12429,6 +12427,17 @@ export const DE: Dict = {
   'biblioteca.fab.noDisponible': 'Dieser Eintrag ist gerade nicht verfügbar. Prüfe deine Verbindung und versuche es erneut.',
   'biblioteca.fab.notas': 'Meine Notizen',
   'biblioteca.fab.relacionadas': 'Verwandt',
+  'biblioteca.ent.unidas': 'Verknüpft mit…',
+  'biblioteca.ent.quitarUnida': 'Entfernen',
+  'biblioteca.ent.buscarUnir': 'Einen Enzyklopädie-Eintrag suchen…',
+  'biblioteca.fab.mias': 'Deine Gespräche und Notizen',
+  'biblioteca.fab.charlar': 'Über diesen Eintrag sprechen',
+  'biblioteca.fab.charlarBorrador': 'Ich möchte mehr über „{n}“ erfahren.',
+  'biblioteca.grafo.mias': 'Meine Einträge',
+  'biblioteca.grafo.mia': 'Dein Eintrag',
+  'biblioteca.modo.leer': 'Lesen',
+  'biblioteca.modo.practicar': 'Üben',
+  'biblioteca.modo.grafo': 'Graph',
   'biblioteca.fab.repaso': 'Heutige Wiederholung',
   'biblioteca.fab.repasoN': 'Heutige Wiederholung: {n} Einträge',
   'biblioteca.fab.rutaPilar': '{pilar} unter Lernen studieren',
@@ -12466,7 +12475,6 @@ export const DE: Dict = {
   'biblioteca.fab.aviso.legal': 'Allgemeine Information; keine Rechtsberatung.',
   'biblioteca.fab.proximamente': 'Demnächst',
   'biblioteca.fab.enlazanAqui': 'Links auf diese Seite',
-  'biblioteca.grafo.boton': 'Graph',
   'biblioteca.grafo.general': 'Gesamt',
   'biblioteca.grafo.pilar': 'Säule',
   'biblioteca.grafo.rama': 'Zweig',
@@ -13077,7 +13085,6 @@ export const DE: Dict = {
   'taller.ap.ahorro.kwh': 'Du ersetzt {n} Glühbirnen mit {a} W durch LEDs mit {b} W und nutzt sie {h} h am Tag. Wie viele kWh sparst du in 30 Tagen?',
   'taller.ap.ahorro.dinero': 'Du ersetzt {n} Glühbirnen mit {a} W durch LEDs mit {b} W und nutzt sie {h} h am Tag. Wenn eine kWh {precio} kostet, wie viel sparst du in 30 Tagen?',
   // Biblioteca · Aprender (Salud)
-  'biblioteca.tab.aprender': 'Lernen',
   'ia.op.biblioteca.tutor': 'Tipp des Tutors bei einer Übung',
   'ia.donde.biblioteca.aprender': 'Lernen · Üben',
   'biblioteca.ap.pulso.contar': 'Du zählst {b} Schläge in 15 Sekunden. Wie viele Schläge pro Minute sind das?',

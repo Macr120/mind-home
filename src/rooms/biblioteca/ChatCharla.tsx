@@ -132,6 +132,7 @@ export function ChatCharla({
         titulo: '',
         pilarId: anclaInicial?.pilarId ?? PILAR_GENERAL.id,
         temaId: anclaInicial?.temaId,
+        ...(anclaInicial?.deEntrada ? { deEntrada: anclaInicial.deEntrada } : {}),
         creadoEn: ahora,
         actualizadoEn: ahora,
       })

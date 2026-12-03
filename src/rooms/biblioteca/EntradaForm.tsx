@@ -1,5 +1,7 @@
-import { useState } from 'react'
+import { useMemo, useState } from 'react'
 import { entradasBiblioRepo } from '../../core/data/repository'
+import { useIndiceFabrica } from '../../core/enciclopedia/cliente'
+import { coincideBusqueda } from '../../core/enciclopedia/mias'
 import { useT } from '../../core/i18n/useT'
 import { PILAR_GENERAL } from './constantes'
 import { campos, temasDelCampo, useIndice } from './semilla'
@@ -12,6 +14,9 @@ export interface EntradaFormInicial {
   temaId?: string
   /** «Mis notas» de una entrada de fábrica: la nota queda enlazada a ella. */
   deFabrica?: string
+  /** Entradas de fábrica con que se une y las que el usuario quitó a mano. */
+  enlazaA?: string[]
+  enlazaQuitadas?: string[]
 }
 
 /**
@@ -39,6 +44,16 @@ export function EntradaForm({
   const [temaId, setTemaId] = useState(inicial.temaId ?? '')
   const [resumen, setResumen] = useState(inicial.resumen)
   const [puntos, setPuntos] = useState(inicial.puntosClave.join('\n'))
+  const [unidas, setUnidas] = useState<string[]>(inicial.enlazaA ?? [])
+  const [busca, setBusca] = useState('')
+
+  // Unión manual con la enciclopedia de fábrica (funciona sin IA).
+  const fabrica = useIndiceFabrica()
+  const tituloDe = useMemo(() => new Map((fabrica ?? []).map((f) => [f.id, f.titulo])), [fabrica])
+  const resultados = useMemo(() => {
+    if (!busca.trim()) return []
+    return (fabrica ?? []).filter((f) => !unidas.includes(f.id) && coincideBusqueda(f.titulo, busca)).slice(0, 8)
+  }, [busca, fabrica, unidas])
 
   const ix = useIndice()
   // Una sola lista JERÁRQUICA en vez de los dos grupos «Índice»/«Desbloqueados»:
@@ -55,6 +70,14 @@ export function EntradaForm({
       temaId: temaId || undefined,
       resumen: resumen.trim(),
       puntosClave: puntos.split('\n').map((x) => x.trim()).filter(Boolean),
+      enlazaA: unidas,
+      // Lo quitado a mano queda apuntado para que un nuevo destilado no lo vuelva a poner.
+      enlazaQuitadas: [
+        ...new Set([
+          ...(inicial.enlazaQuitadas ?? []),
+          ...(inicial.enlazaA ?? []).filter((id) => !unidas.includes(id)),
+        ]),
+      ].filter((id) => !unidas.includes(id)),
       actualizadoEn: ahora,
     }
     if (entradaId != null) await entradasBiblioRepo.update(entradaId, datos)
@@ -170,6 +193,50 @@ export function EntradaForm({
             placeholder={t('biblioteca.ent.puntosPh', 'Idea clave 1\nIdea clave 2')}
             className={`${inputBase} resize-y`}
           />
+        </div>
+
+        <div className="space-y-1.5">
+          <p className={labelCampo}>{t('biblioteca.ent.unidas', 'Relacionada con…')}</p>
+          {unidas.length > 0 && (
+            <div className="flex flex-wrap gap-1.5">
+              {unidas.map((id) => (
+                <span key={id} className="flex items-center gap-1 rounded-full bg-white/10 py-0.5 ps-2.5 pe-1 text-xs">
+                  {tituloDe.get(id) ?? id}
+                  <button
+                    type="button"
+                    onClick={() => setUnidas((u) => u.filter((x) => x !== id))}
+                    aria-label={t('biblioteca.ent.quitarUnida', 'Quitar')}
+                    className="rounded-full px-1 text-white/50 transition hover:bg-white/10 hover:text-white"
+                  >
+                    ✕
+                  </button>
+                </span>
+              ))}
+            </div>
+          )}
+          <input
+            value={busca}
+            onChange={(e) => setBusca(e.target.value)}
+            placeholder={t('biblioteca.ent.buscarUnir', 'Buscar una entrada de la enciclopedia…')}
+            className={inputBase}
+          />
+          {resultados.length > 0 && (
+            <div className="overflow-hidden rounded-lg border border-white/10">
+              {resultados.map((f) => (
+                <button
+                  key={f.id}
+                  type="button"
+                  onClick={() => {
+                    setUnidas((u) => [...u, f.id])
+                    setBusca('')
+                  }}
+                  className="block w-full px-2.5 py-1.5 text-start text-sm transition hover:bg-white/10"
+                >
+                  {f.titulo}
+                </button>
+              ))}
+            </div>
+          )}
         </div>
 
         <div className="flex justify-end gap-2 pt-1">

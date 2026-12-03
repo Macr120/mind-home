@@ -1805,7 +1805,6 @@ export const PT: Dict = {
   'biblioteca.tab.charlas': 'Conversas',
   'biblioteca.tab.enciclopedia': 'Enciclopédia',
   'biblioteca.tab.estudio': 'Estudo',
-  'biblioteca.tab.resumen': 'Resumo',
   'biblioteca.sinIA':
     'Configure sua IA (Ajustes → Inteligência artificial) para conversar com o Sábio. Enquanto isso, você pode criar entradas à mão na Enciclopédia.',
   'biblioteca.charla.nuevaBtn': 'Nova conversa com o Sábio',
@@ -7705,8 +7704,7 @@ export const PT: Dict = {
   'tut.app-biblioteca--estudio.1b.texto':
     'Escolha o campo e comece: no Simples os minutos correm de uma vez, e no Pomodoro o app encadeia trechos de concentração e descansos. Cada trecho se registra sozinho, e o relógio segue mesmo que você feche o cômodo.',
   'tut.app-biblioteca--resumen.titulo': 'O panorama do ano',
-  'tut.app-biblioteca--resumen.resumen':
-    'O Resumo junta em uma tela o que as outras três abas espalham: quantas entradas você tem por campo, quanto estudou e em quais dias.',
+  'tut.app-biblioteca--resumen.resumen2': 'Abaixo do cronômetro de Estudo, tudo numa só tela: quantos verbetes você tem por campo, quanto estudou e em quais dias.',
   'tut.app-idiomas--charlas.titulo': 'Conversas com seu tutor',
   'tut.app-idiomas--charlas.resumen':
     'A aba Conversas abre conversa com seu tutor de IA: ele responde no nível QECR do seu perfil, corrige com suavidade e, ao sair, oferece extrair o vocabulário novo como cartões. Cada conversa fica salva, com título e tema definidos sozinhos.',
@@ -12273,6 +12271,17 @@ export const PT: Dict = {
   'biblioteca.fab.noDisponible': 'Esta entrada não está disponível agora. Verifique sua conexão e tente de novo.',
   'biblioteca.fab.notas': 'Minhas notas',
   'biblioteca.fab.relacionadas': 'Relacionadas',
+  'biblioteca.ent.unidas': 'Relacionada com…',
+  'biblioteca.ent.quitarUnida': 'Remover',
+  'biblioteca.ent.buscarUnir': 'Buscar um verbete da enciclopédia…',
+  'biblioteca.fab.mias': 'Suas conversas e notas',
+  'biblioteca.fab.charlar': 'Conversar sobre este verbete',
+  'biblioteca.fab.charlarBorrador': 'Quero saber mais sobre «{n}».',
+  'biblioteca.grafo.mias': 'Meus verbetes',
+  'biblioteca.grafo.mia': 'Seu verbete',
+  'biblioteca.modo.leer': 'Ler',
+  'biblioteca.modo.practicar': 'Praticar',
+  'biblioteca.modo.grafo': 'Grafo',
   'biblioteca.fab.repaso': 'Revisão de hoje',
   'biblioteca.fab.repasoN': 'Revisão de hoje: {n} entradas',
   'biblioteca.fab.rutaPilar': 'Estudar {pilar} em Aprender',
@@ -12310,7 +12319,6 @@ export const PT: Dict = {
   'biblioteca.fab.aviso.legal': 'Informação geral; não é aconselhamento jurídico.',
   'biblioteca.fab.proximamente': 'Em breve',
   'biblioteca.fab.enlazanAqui': 'Páginas que apontam para cá',
-  'biblioteca.grafo.boton': 'Grafo',
   'biblioteca.grafo.general': 'Geral',
   'biblioteca.grafo.pilar': 'Pilar',
   'biblioteca.grafo.rama': 'Ramo',
@@ -12921,7 +12929,6 @@ export const PT: Dict = {
   'taller.ap.ahorro.kwh': 'Você troca {n} lâmpadas de {a} W por LEDs de {b} W e as usa {h} h por dia. Quantos kWh economiza em 30 dias?',
   'taller.ap.ahorro.dinero': 'Você troca {n} lâmpadas de {a} W por LEDs de {b} W e as usa {h} h por dia. Se o kWh custa {precio}, quanto economiza em 30 dias?',
   // Biblioteca · Aprender (Salud)
-  'biblioteca.tab.aprender': 'Aprender',
   'ia.op.biblioteca.tutor': 'Dica do tutor em um exercício',
   'ia.donde.biblioteca.aprender': 'Aprender · Prática',
   'biblioteca.ap.pulso.contar': 'Você conta {b} batimentos em 15 segundos. Quantos batimentos por minuto são?',

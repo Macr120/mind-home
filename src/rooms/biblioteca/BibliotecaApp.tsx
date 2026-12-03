@@ -1,6 +1,9 @@
 import { lazy, Suspense, useState } from 'react'
 import { useT } from '../../core/i18n/useT'
-import { intencionApp, tabInicial } from '../../core/state/intencionApp'
+import { destinoBiblioteca, type ModoEnciclopedia, type TabBiblioteca } from '../../core/enciclopedia/mias'
+import { Icono } from '../../core/ui/iconos/Icono'
+import type { NombreIcono } from '../../core/ui/iconos/catalogo'
+import { intencionApp } from '../../core/state/intencionApp'
 import { BarraEjemplo } from '../_shared/ejemplos/BarraEjemplo'
 import { PestanasCarpeta, type ItemPestana } from '../_shared/PestanasCarpeta'
 import { COLOR } from './constantes'
@@ -12,23 +15,33 @@ import { ResumenTab } from './ResumenTab'
 import { useEstudio, useAutoCierreEstudio } from './estudioStore'
 import type { AnclaTema } from './arbol'
 
-// La pestaña Aprender (rutas de los campos sin cuarto propio) baja solo al abrirla.
+// Practicar (las rutas de los 12 pilares) baja solo al abrirlo.
 const AprenderTab = lazy(() => import('./AprenderTab').then((m) => ({ default: m.AprenderTab })))
 
-type Tab = 'charlas' | 'enciclopedia' | 'estudio' | 'aprender' | 'resumen'
+type Tab = TabBiblioteca
 
 const TABS: ItemPestana<Tab>[] = [
   { id: 'charlas', icono: 'chat', labelEs: 'Charlas' },
   { id: 'enciclopedia', icono: 'cuarto-biblioteca', labelEs: 'Enciclopedia' },
   { id: 'estudio', icono: 'alarma', labelEs: 'Estudio' },
-  { id: 'aprender', icono: 'cuaderno', labelEs: 'Aprender' },
-  { id: 'resumen', icono: 'progreso', labelEs: 'Resumen' },
+]
+
+/** El selector de la Enciclopedia: leer el árbol, practicar los pilares o ver el grafo. */
+const MODOS: { id: ModoEnciclopedia; icono: NombreIcono; es: string }[] = [
+  { id: 'leer', icono: 'cuarto-biblioteca', es: 'Leer' },
+  { id: 'practicar', icono: 'cuaderno', es: 'Practicar' },
+  { id: 'grafo', icono: 'nodos', es: 'Grafo' },
 ]
 
 export function BibliotecaApp() {
   const t = useT()
   useAutoCierreEstudio()
-  const [tab, setTab] = useState<Tab>(() => tabInicial('biblioteca', TABS.map((x) => x.id), 'charlas'))
+  // Las secciones viejas (`aprender`, `resumen`) caen en su lugar nuevo.
+  const [inicio] = useState(() => destinoBiblioteca(intencionApp('biblioteca')?.seccion))
+  const [tab, setTab] = useState<Tab>(inicio.tab)
+  const [modo, setModo] = useState<ModoEnciclopedia>(inicio.modo ?? 'leer')
+  // Cambia al elegir un modo a mano: la Enciclopedia vuelve a su vista de inicio.
+  const [vezModo, setVezModo] = useState(0)
   const [plegado, setPlegado] = useState(false)
   const [charlaAbierta, setCharlaAbierta] = useState<number | 'nueva' | null>(null)
   const [borradorInicial, setBorradorInicial] = useState('')
@@ -68,14 +81,24 @@ export function BibliotecaApp() {
   const irAEnciclopedia = (f: { nodoId?: string; entradaId?: number }) => {
     setFoco(f)
     setPlegado(false)
+    setModo('leer')
     setTab('enciclopedia')
   }
 
-  /** Abre Aprender en ese campo o lección (la Enciclopedia y el Resumen enlazan aquí). */
+  /** Abre Enciclopedia · Practicar en ese campo o lección (la entrada y las estadísticas enlazan aquí). */
   const irAAprender = (dato: string) => {
     setAprender((a) => ({ dato, vez: a.vez + 1 }))
     setPlegado(false)
-    setTab('aprender')
+    setModo('practicar')
+    setTab('enciclopedia')
+  }
+
+  const elegirModo = (m: ModoEnciclopedia) => {
+    setFoco(null)
+    // Elegido a mano, Practicar empieza en la cuadrícula, no en el último pilar pedido.
+    if (m === 'practicar') setAprender((a) => ({ dato: undefined, vez: a.vez + 1 }))
+    setModo(m)
+    setVezModo((v) => v + 1)
   }
 
   return (
@@ -115,21 +138,48 @@ export function BibliotecaApp() {
             />
           )}
           {tab === 'enciclopedia' && (
-            <EnciclopediaTab
-              onConversar={(texto, ancla) => abrirCharla('nueva', texto, ancla ?? null)}
-              onAbrirCharla={(id) => abrirCharla(id)}
-              foco={foco}
-              onFocoUsado={() => setFoco(null)}
-              onAprender={irAAprender}
-            />
+            <>
+              <div className="flex rounded-xl bg-white/5 p-1 text-sm">
+                {MODOS.map((m) => (
+                  <button
+                    key={m.id}
+                    type="button"
+                    data-tut={`biblioteca.modo.${m.id}`}
+                    onClick={() => elegirModo(m.id)}
+                    className={`flex flex-1 items-center justify-center gap-1.5 rounded-lg px-2 py-1.5 font-semibold transition ${
+                      modo === m.id ? 'ui-accent-bg' : 'text-white/60 hover:bg-white/5 hover:text-white'
+                    }`}
+                  >
+                    <Icono nombre={m.icono} /> {t(`biblioteca.modo.${m.id}`, m.es)}
+                  </button>
+                ))}
+              </div>
+              {modo === 'practicar' ? (
+                <Suspense fallback={<div className="py-10 text-center text-xs text-white/40">…</div>}>
+                  <AprenderTab key={`${aprender.vez}-${vezModo}`} inicial={aprender.dato} />
+                </Suspense>
+              ) : (
+                <EnciclopediaTab
+                  key={vezModo}
+                  grafo={modo === 'grafo'}
+                  onGrafo={(ver) => setModo(ver ? 'grafo' : 'leer')}
+                  onConversar={(texto, ancla) => abrirCharla('nueva', texto, ancla ?? null)}
+                  onAbrirCharla={(id) => abrirCharla(id)}
+                  foco={foco}
+                  onFocoUsado={() => setFoco(null)}
+                  onAprender={irAAprender}
+                />
+              )}
+            </>
           )}
-          {tab === 'estudio' && <EstudioTab />}
-          {tab === 'aprender' && (
-            <Suspense fallback={<div className="py-10 text-center text-xs text-white/40">…</div>}>
-              <AprenderTab key={aprender.vez} inicial={aprender.dato} />
-            </Suspense>
+          {tab === 'estudio' && (
+            <>
+              <EstudioTab />
+              <div data-tut="biblioteca.estadisticas" className="border-t border-white/10 pt-4">
+                <ResumenTab onAprender={irAAprender} />
+              </div>
+            </>
           )}
-          {tab === 'resumen' && <ResumenTab onAprender={irAAprender} />}
 
           <BarraEjemplo paquete={ejemploBiblioteca} />
         </>

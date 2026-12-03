@@ -1809,7 +1809,6 @@ export const HI: Dict = {
   'biblioteca.tab.charlas': 'चैट',
   'biblioteca.tab.enciclopedia': 'विश्वकोश',
   'biblioteca.tab.estudio': 'अध्ययन',
-  'biblioteca.tab.resumen': 'सारांश',
   'biblioteca.sinIA':
     'गुरु से बात करने के लिए अपना AI सेट करें (सेटिंग्स → आर्टिफिशियल इंटेलिजेंस)। तब तक, विश्वकोश में एंट्री हाथ से भी बनाई जा सकती है।',
   'biblioteca.charla.nuevaBtn': 'गुरु से नई चैट',
@@ -7664,8 +7663,7 @@ export const HI: Dict = {
   'tut.app-biblioteca--estudio.1b.texto':
     'क्षेत्र चुनें और शुरू करें: सामान्य मोड में मिनट लगातार चलते हैं, और पोमोडोरो में ऐप फ़ोकस के हिस्सों को ब्रेक के साथ जोड़ता है। हर हिस्सा अपने-आप दर्ज हो जाता है, और घड़ी चलती रहती है भले ही आप कमरा बंद कर दें।',
   'tut.app-biblioteca--resumen.titulo': 'साल का सारांश',
-  'tut.app-biblioteca--resumen.resumen':
-    '«सारांश» एक स्क्रीन पर वह सब इकट्ठा करता है जो बाक़ी तीन टैब में बंटा है: हर क्षेत्र में आपकी कितनी एंट्रियां हैं, आपने कितना पढ़ा और किन दिनों में।',
+  'tut.app-biblioteca--resumen.resumen2': '«अध्ययन» के टाइमर के नीचे, सब एक ही स्क्रीन पर: हर क्षेत्र में आपकी कितनी प्रविष्टियाँ हैं, आपने कितना पढ़ा और किन दिनों में।',
   'tut.app-idiomas--charlas.titulo': 'अपने ट्यूटर से चैट',
   'tut.app-idiomas--charlas.resumen':
     '«चैट» टैब आपके एआई ट्यूटर से बातचीत खोलता है: वह आपकी प्रोफ़ाइल के स्तर पर जवाब देता है, नरमी से सुधारता है और बाहर निकलते समय नई शब्दावली कार्ड के रूप में निकालने का प्रस्ताव देता है। हर चैट सेव रहती है, शीर्षक और विषय अपने आप भरे हुए।',
@@ -12235,6 +12233,17 @@ export const HI: Dict = {
   'biblioteca.fab.noDisponible': 'यह प्रविष्टि अभी उपलब्ध नहीं है। अपना कनेक्शन जाँचें और फिर से कोशिश करें।',
   'biblioteca.fab.notas': 'मेरे नोट्स',
   'biblioteca.fab.relacionadas': 'संबंधित',
+  'biblioteca.ent.unidas': 'इससे जुड़ी…',
+  'biblioteca.ent.quitarUnida': 'हटाएँ',
+  'biblioteca.ent.buscarUnir': 'विश्वकोश की कोई प्रविष्टि खोजें…',
+  'biblioteca.fab.mias': 'आपकी बातचीत और नोट्स',
+  'biblioteca.fab.charlar': 'इस प्रविष्टि पर बात करें',
+  'biblioteca.fab.charlarBorrador': 'मुझे «{n}» के बारे में और जानना है।',
+  'biblioteca.grafo.mias': 'मेरी प्रविष्टियाँ',
+  'biblioteca.grafo.mia': 'आपकी प्रविष्टि',
+  'biblioteca.modo.leer': 'पढ़ें',
+  'biblioteca.modo.practicar': 'अभ्यास',
+  'biblioteca.modo.grafo': 'ग्राफ़',
   'biblioteca.fab.repaso': 'आज का दोहराव',
   'biblioteca.fab.repasoN': 'आज का दोहराव: {n} प्रविष्टियाँ',
   'biblioteca.fab.rutaPilar': 'सीखें में {pilar} पढ़ें',
@@ -12272,7 +12281,6 @@ export const HI: Dict = {
   'biblioteca.fab.aviso.legal': 'सामान्य जानकारी; यह कानूनी सलाह नहीं है।',
   'biblioteca.fab.proximamente': 'जल्द आ रहा है',
   'biblioteca.fab.enlazanAqui': 'यहाँ जुड़ने वाले लेख',
-  'biblioteca.grafo.boton': 'ग्राफ़',
   'biblioteca.grafo.general': 'सामान्य',
   'biblioteca.grafo.pilar': 'स्तंभ',
   'biblioteca.grafo.rama': 'शाखा',
@@ -12883,7 +12891,6 @@ export const HI: Dict = {
   'taller.ap.ahorro.kwh': 'तुम {a} W के {n} बल्ब बदलकर {b} W के LED लगाते हो और उन्हें रोज़ {h} घंटे जलाते हो। 30 दिन में कितने kWh बचेंगे?',
   'taller.ap.ahorro.dinero': 'तुम {a} W के {n} बल्ब बदलकर {b} W के LED लगाते हो और उन्हें रोज़ {h} घंटे जलाते हो। अगर 1 kWh की क़ीमत {precio} है, तो 30 दिन में कितनी बचत होगी?',
   // Biblioteca · Aprender (Salud)
-  'biblioteca.tab.aprender': 'सीखें',
   'ia.op.biblioteca.tutor': 'किसी अभ्यास प्रश्न में ट्यूटर का संकेत',
   'ia.donde.biblioteca.aprender': 'सीखें · अभ्यास',
   'biblioteca.ap.pulso.contar': 'तुम 15 सेकंड में {b} धड़कनें गिनते हो। यह प्रति मिनट कितनी धड़कनें हैं?',

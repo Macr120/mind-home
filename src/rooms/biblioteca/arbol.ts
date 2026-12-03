@@ -1,6 +1,10 @@
 import type { MensajeIA } from '../../core/chat/ia'
 import { conversacionesBiblioRepo, entradasBiblioRepo, temasArbolRepo } from '../../core/data/repository'
 import { PILAR_GENERAL, getPilar } from './constantes'
+import { PILARES } from './pilares'
+import { indiceDe } from '../../core/enciclopedia/cliente'
+import { anclaFabrica, candidatasDestilado, fusionarUnidas } from '../../core/enciclopedia/mias'
+import { idiomaActual } from '../../core/i18n/useT'
 import { cargarIndice, campos, temasDelCampo } from './semilla'
 import {
   clasificarConversacion,
@@ -10,10 +14,15 @@ import {
   type CandidatoTema,
 } from './sabio'
 
+/** La rama de cada tema de fábrica (para buscar candidatas en toda la rama). */
+const RAMA_DE_TEMA = new Map(PILARES.flatMap((p) => p.ramas.flatMap((r) => r.temas.map((t) => [t.id, r.id] as const))))
+
 /** Nodo del índice del que nace una charla (estático de pilares.ts o dinámico). */
 export interface AnclaTema {
   temaId: string
   pilarId: string
+  /** Entrada de fábrica desde la que se abrió la charla («Charlar sobre esta entrada»). */
+  deEntrada?: string
 }
 
 /** Id único para un nodo dinámico (comparte espacio de ids con pilares.ts). */
@@ -164,7 +173,12 @@ export async function destilarCharla(conversacionId: number, mensajes: MensajeIA
     const conv = (await conversacionesBiblioRepo.list()).find((c) => c.id === conversacionId)
     if (!conv) return
     const ancla = conv.temaId ? await resolverTema(conv.temaId) : null
-    const d = await destilarConversacion(mensajes, conv.pilarId, ancla)
+    // Las entradas de fábrica del tema (o de su rama) con las que el Sabio puede unirla.
+    const fabrica = await indiceDe(idiomaActual())
+    const ix = await cargarIndice()
+    const raiz = anclaFabrica(conv.temaId, ix.porId)
+    const candidatas = candidatasDestilado(raiz, fabrica, RAMA_DE_TEMA)
+    const d = await destilarConversacion(mensajes, conv.pilarId, ancla, candidatas)
     const ahora = new Date().toISOString()
     const datos = {
       titulo: d.titulo,
@@ -175,8 +189,10 @@ export async function destilarCharla(conversacionId: number, mensajes: MensajeIA
       actualizadoEn: ahora,
     }
     const previa = (await entradasBiblioRepo.list()).find((e) => e.conversacionId === conversacionId)
-    if (previa?.id != null) await entradasBiblioRepo.update(previa.id, datos)
-    else await entradasBiblioRepo.add({ ...datos, conversacionId, creadoEn: ahora })
+    // La IA solo puede unir lo que se le ofreció; lo manual y `deEntrada` no pasan por este filtro.
+    const enlazaA = fusionarUnidas(d.unidas, previa, conv.deEntrada, new Set(candidatas.map((c) => c.id)))
+    if (previa?.id != null) await entradasBiblioRepo.update(previa.id, { ...datos, enlazaA })
+    else await entradasBiblioRepo.add({ ...datos, enlazaA, conversacionId, creadoEn: ahora })
     await conversacionesBiblioRepo.update(conversacionId, { destiladaEn: ahora })
   } catch {
     // Sin entrada esta vez; el ✨ Clasificar la vuelve a intentar.

@@ -14,7 +14,12 @@ export const anclaFuente = (id: string) => `fab-fuente-${id}`
  * Para los enlaces `[[id|texto]]`: qué entradas están publicadas (las demás son planeadas:
  * gris, «próximamente») y cómo abrir una. Lo provee la vista de la entrada.
  */
-export const EnlacesFabrica = createContext<{ escritas: ReadonlySet<string>; abrir: (id: string) => void } | null>(null)
+export const EnlacesFabrica = createContext<{
+  escritas: ReadonlySet<string>
+  abrir: (id: string) => void
+  /** Todas las del índice (escritas y planeadas). Si viene, un id que no esté es texto normal (lo inventó alguien). */
+  conocidas?: ReadonlySet<string>
+} | null>(null)
 
 function EnlaceEntrada({ id, texto }: { id: string; texto: string }) {
   const t = useT()
@@ -25,6 +30,7 @@ function EnlaceEntrada({ id, texto }: { id: string; texto: string }) {
         {texto}
       </button>
     )
+  if (ctx?.conocidas && !ctx.conocidas.has(id)) return <>{texto}</>
   return (
     <span title={t('biblioteca.fab.proximamente', 'Próximamente')} className="cursor-help text-white/45 underline decoration-white/25 decoration-dotted underline-offset-2">
       {texto}
@@ -37,6 +43,11 @@ function conEnlaces(texto: string, clave: string): ReactNode[] {
   return trozosConEnlaces(texto).map((x, i) =>
     typeof x === 'string' ? <Fragment key={`${clave}-${i}`}>{x}</Fragment> : <EnlaceEntrada key={`${clave}-${i}`} id={x.id} texto={x.texto} />,
   )
+}
+
+/** Texto del usuario: solo los enlaces `[[id|texto]]` (sin fórmulas: «$500» es dinero, no TeX). */
+export function TextoConEnlaces({ texto }: { texto: string }) {
+  return <>{conEnlaces(texto, 'u')}</>
 }
 
 /** Negrita, cursiva, citas `[fN]` y enlaces `[[id]]` dentro de un trozo sin fórmulas. */

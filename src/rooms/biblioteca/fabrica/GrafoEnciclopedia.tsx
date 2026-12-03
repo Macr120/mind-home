@@ -1,5 +1,8 @@
 import { useLayoutEffect, useMemo, useRef, useState, type PointerEvent, type WheelEvent } from 'react'
 import { useGrafoFabrica, useIndiceFabrica } from '../../../core/enciclopedia/cliente'
+import { anclaFabrica, colocarMias, unidasDe } from '../../../core/enciclopedia/mias'
+import { VACIO, entradasBiblioRepo } from '../../../core/data/repository'
+import { useIndice } from '../semilla'
 import type { GrafoFabrica } from '../../../core/enciclopedia/tipos'
 import { layoutFuerzas } from '../../../core/grafo/layout'
 import { useT } from '../../../core/i18n/useT'
@@ -24,6 +27,8 @@ interface Dibujo {
   enlaces: [string, string][]
   atadas: [string, string][]
   pos: Map<string, Punto>
+  /** Tus entradas (`mia:<id>`), con las entradas o temas de fábrica a los que se atan. */
+  mias: { id: string; titulo: string; pilar: string; entradaId: number; vecinos: string[] }[]
 }
 
 /** Las entradas y temas de la vista, con sus posiciones: precalculadas en la general, en vivo en pilar y rama. */
@@ -56,6 +61,7 @@ function dibujar(g: GrafoFabrica, vista: Vista, filtro: string): Dibujo {
     enlaces,
     atadas,
     pos,
+    mias: [],
   }
 }
 
@@ -65,8 +71,20 @@ function dibujar(g: GrafoFabrica, vista: Vista, filtro: string): Dibujo {
  * Vistas General (posiciones calculadas al publicar), Pilar y Rama. Arrastrar mueve, la
  * rueda o los botones acercan, tocar un punto lo elige.
  */
-export function GrafoEnciclopedia({ onCerrar, onAbrir }: { onCerrar: () => void; onAbrir: (id: string) => void }) {
+export function GrafoEnciclopedia({
+  onCerrar,
+  onAbrir,
+  onAbrirMia,
+}: {
+  onCerrar: () => void
+  onAbrir: (id: string) => void
+  /** Abre una entrada tuya (sus nodos van punteados). */
+  onAbrirMia: (entradaId: number) => void
+}) {
   const t = useT()
+  const propias = entradasBiblioRepo.useAll() ?? VACIO
+  const ix = useIndice()
+  const [verMias, setVerMias] = useState(true)
   const grafo = useGrafoFabrica()
   const indice = useIndiceFabrica()
   const publicadas = useMemo(() => new Set((indice ?? []).map((f) => f.id)), [indice])
@@ -80,8 +98,21 @@ export function GrafoEnciclopedia({ onCerrar, onAbrir }: { onCerrar: () => void;
     const d = dibujar(grafo, vista, vista === 'pilar' ? pilar : rama)
     // grafo.json trae el título del índice (español); si la entrada existe en el idioma activo, se usa el suyo.
     const titulos = new Map((indice ?? []).map((f) => [f.id, f.titulo]))
-    return { ...d, entradas: d.entradas.map((e) => ({ ...e, titulo: titulos.get(e.id) ?? e.titulo })) }
-  }, [grafo, vista, pilar, rama, indice])
+    const entradas = d.entradas.map((e) => ({ ...e, titulo: titulos.get(e.id) ?? e.titulo }))
+    if (!verMias) return { ...d, entradas }
+    // Tus entradas: atadas a las de fábrica con que se unen o, si no hay, a su tema, rama o pilar.
+    const mias = propias
+      .filter((e) => e.id != null && e.pilarId !== 'general')
+      .map((e) => {
+        const unidas = unidasDe(e, publicadas).filter((id) => d.pos.has(id))
+        const ancla = anclaFabrica(e.temaId, ix.porId)
+        const respaldo = ancla?.nivel === 'tema' ? `tema:${ancla.id}` : ancla?.nivel === 'rama' ? `rama:${ancla.id}` : `pilar:${e.pilarId}`
+        return { id: `mia:${e.id}`, titulo: e.titulo, pilar: e.pilarId, entradaId: e.id!, vecinos: unidas.length ? unidas : [respaldo] }
+      })
+    const colocadas = colocarMias(mias, d.pos)
+    const pos = new Map([...d.pos, ...colocadas])
+    return { ...d, entradas, pos, mias: mias.filter((m) => colocadas.has(m.id)) }
+  }, [grafo, vista, pilar, rama, indice, verMias, propias, publicadas, ix])
 
   const cabecera = (
     <div className="flex flex-wrap items-center gap-2">
@@ -130,6 +161,10 @@ export function GrafoEnciclopedia({ onCerrar, onAbrir }: { onCerrar: () => void;
           ))}
         </select>
       )}
+      <label className="ms-auto flex items-center gap-1.5 text-xs text-white/60">
+        <input type="checkbox" checked={verMias} onChange={(e) => setVerMias(e.target.checked)} />
+        {t('biblioteca.grafo.mias', 'Mis entradas')}
+      </label>
     </div>
   )
 
@@ -153,6 +188,7 @@ export function GrafoEnciclopedia({ onCerrar, onAbrir }: { onCerrar: () => void;
     )
 
   const elegido = sel ? dibujo.entradas.find((e) => e.id === sel) : undefined
+  const miaElegida = sel ? dibujo.mias.find((m) => m.id === sel) : undefined
   const escritas = dibujo.entradas.filter((e) => e.escrita).length
   return (
     <div className="flex h-full min-h-[70vh] flex-col gap-2">
@@ -178,6 +214,18 @@ export function GrafoEnciclopedia({ onCerrar, onAbrir }: { onCerrar: () => void;
           ) : (
             <span className="shrink-0 rounded-lg bg-white/5 px-3 py-1.5 text-xs text-white/50">{t('biblioteca.fab.proximamente', 'Próximamente')}</span>
           )}
+        </div>
+      )}
+      {miaElegida && (
+        <div className="flex items-center gap-3 rounded-xl border border-dashed border-white/20 bg-white/5 p-3">
+          <span className="h-3 w-3 shrink-0 rounded-full border-2 border-dashed" style={{ borderColor: colorDe(miaElegida.pilar) }} />
+          <div className="min-w-0 flex-1">
+            <p className="truncate text-sm font-semibold text-white">{miaElegida.titulo}</p>
+            <p className="text-xs text-white/50">{t('biblioteca.grafo.mia', 'Tu entrada')}</p>
+          </div>
+          <button type="button" onClick={() => onAbrirMia(miaElegida.entradaId)} className="ui-accent-bg shrink-0 rounded-lg px-3 py-1.5 text-xs font-semibold">
+            {t('biblioteca.grafo.abrir', 'Abrir')}
+          </button>
         </div>
       )}
     </div>
@@ -277,6 +325,35 @@ function Lienzo({ dibujo, sel, onElegir, etiquetas }: { dibujo: Dibujo; sel: str
         {dibujo.temas.map((x) => {
           const pt = p(`tema:${x.id}`)
           return pt ? <circle key={x.id} cx={pt.x} cy={pt.y} r={2.2} fill={colorDe(x.pilar)} opacity={0.35} /> : null
+        })}
+        {dibujo.mias.map((m) => {
+          const pm = p(m.id)
+          if (!pm) return null
+          const tenue = sel && sel !== m.id
+          return (
+            <g
+              key={m.id}
+              onPointerUp={(ev) => {
+                if (arrastre.current?.movio) return
+                ev.stopPropagation()
+                arrastre.current = null
+                onElegir(m.id)
+              }}
+              className="cursor-pointer"
+              opacity={tenue ? 0.35 : 1}
+            >
+              {m.vecinos.map((v) => {
+                const pv = p(v)
+                return pv ? <line key={v} x1={pm.x} y1={pm.y} x2={pv.x} y2={pv.y} stroke={colorDe(m.pilar)} strokeOpacity={0.6} strokeWidth={k} strokeDasharray={`${3 * k} ${3 * k}`} /> : null
+              })}
+              <circle cx={pm.x} cy={pm.y} r={4.5} fill="none" stroke={sel === m.id ? '#fff' : colorDe(m.pilar)} strokeWidth={1.6 * k} strokeDasharray={`${2.5 * k} ${2 * k}`} />
+              {(etiquetas || sel === m.id) && (
+                <text x={pm.x} y={pm.y + 4.5 + 11 * k} textAnchor="middle" fontSize={10 * k} fill="currentColor" fillOpacity={0.75} fontStyle="italic">
+                  {m.titulo}
+                </text>
+              )}
+            </g>
+          )
         })}
         {dibujo.entradas.map((e) => {
           const pe = p(e.id)

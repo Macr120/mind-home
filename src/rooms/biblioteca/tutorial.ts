@@ -20,8 +20,10 @@ export const cuerpoEnciclopedia: CuerpoTutorial = {
         'tut.app-biblioteca--enciclopedia.1.texto',
         'Pep@ estudia Física: mecánica al principio del año, termodinámica hacia el parcial del mes 6, relatividad y astrofísica al final. Cada rama se abre para ver sus fichas.',
       ),
-      alEntrar: () => {
+      alEntrar: async () => {
         clickTut('biblioteca.tab.enciclopedia')
+        // Con el cuarto abierto en Practicar o Grafo, el árbol está en Leer.
+        if (await esperarTut('biblioteca.modo.leer', 2000)) clickTut('biblioteca.modo.leer')
       },
     },
     {
@@ -72,8 +74,9 @@ export const cuerpoCharlas: CuerpoTutorial = {
         'tut.app-biblioteca--charlas.2.texto2',
         'La primera respuesta ya deja la charla colocada en su rama y escrita como entrada. Desde esa entrada la ramificas: los subtemas que te dejaron con curiosidad se vuelven ramas nuevas.',
       ),
-      alEntrar: () => {
+      alEntrar: async () => {
         clickTut('biblioteca.tab.enciclopedia')
+        if (await esperarTut('biblioteca.modo.leer', 2000)) clickTut('biblioteca.modo.leer')
       },
     },
     {
@@ -120,13 +123,16 @@ export const cuerpoEstudio: CuerpoTutorial = {
 
 export const cuerpoResumen: CuerpoTutorial = {
   preparar: () => {
-    abrirApp('biblioteca', 'resumen')
+    abrirApp('biblioteca', 'estudio')
   },
   pasos: [
     {
+      // Las estadísticas viven debajo del reloj, en Estudio.
       sel: 'biblioteca.r.cabecera',
-      alEntrar: () => {
-        clickTut('biblioteca.tab.resumen')
+      alEntrar: async () => {
+        clickTut('biblioteca.tab.estudio')
+        if (await esperarTut('biblioteca.r.cabecera', 4000))
+          document.querySelector('[data-tut="biblioteca.r.cabecera"]')?.scrollIntoView({ block: 'center' })
       },
       texto: T(
         'tut.app-biblioteca--resumen.1.texto',
@@ -228,14 +234,16 @@ export const cuerpoEsencial: CuerpoTutorial = {
       },
     },
     {
-      sel: 'biblioteca.tab.resumen',
+      sel: 'biblioteca.estadisticas',
       titulo: T('tut.app-biblioteca--esencial.5.titulo', 'Resumen'),
       texto: T(
         'tut.app-biblioteca--esencial.5.texto',
         'El panorama de todo lo anterior: cuántas entradas tiene tu enciclopedia y qué parte del índice cubriste, los minutos de estudio, tu racha y los días en que estudiaste.',
       ),
-      alEntrar: () => {
-        clickTut('biblioteca.tab.resumen')
+      alEntrar: async () => {
+        clickTut('biblioteca.tab.estudio')
+        if (await esperarTut('biblioteca.estadisticas', 4000))
+          document.querySelector('[data-tut="biblioteca.estadisticas"]')?.scrollIntoView({ block: 'start' })
       },
     },
   ],

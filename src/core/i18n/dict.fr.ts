@@ -1817,7 +1817,6 @@ export const FR: Dict = {
   'biblioteca.tab.charlas': 'Discussions',
   'biblioteca.tab.enciclopedia': 'Encyclopédie',
   'biblioteca.tab.estudio': 'Étude',
-  'biblioteca.tab.resumen': 'Aperçu',
   'biblioteca.sinIA':
     'Configure ton IA (Paramètres → Intelligence artificielle) pour discuter avec le Sage. En attendant, tu peux créer des entrées à la main dans l’Encyclopédie.',
   'biblioteca.charla.nuevaBtn': 'Nouvelle discussion avec le Sage',
@@ -7799,8 +7798,7 @@ export const FR: Dict = {
   'tut.app-biblioteca--estudio.1b.texto':
     'Tu choisis un domaine et tu démarres : en mode Simple, les minutes défilent d’un trait, et en mode Pomodoro, l’app enchaîne des périodes de concentration et des pauses. Chaque période s’enregistre toute seule, et l’horloge continue même si tu quittes la pièce.',
   'tut.app-biblioteca--resumen.titulo': 'Le panorama de l’année',
-  'tut.app-biblioteca--resumen.resumen':
-    'Résumé rassemble sur un seul écran ce que les trois autres onglets répartissent : combien d’entrées tu as par domaine, combien de temps tu as étudié et quels jours.',
+  'tut.app-biblioteca--resumen.resumen2': 'Sous le minuteur d’Étude, tout sur un seul écran : combien d’articles tu as par domaine, combien tu as étudié et quels jours.',
   'tut.app-idiomas--charlas.titulo': 'Discussions avec ton tuteur',
   'tut.app-idiomas--charlas.resumen':
     'L’onglet Discussions ouvre la conversation avec ton tuteur IA : il répond au niveau CECR de ton profil, corrige en douceur et, en sortant, te propose d’extraire le nouveau vocabulaire en cartes. Chaque discussion reste enregistrée, avec son titre et son thème posés tout seuls.',
@@ -12401,6 +12399,17 @@ export const FR: Dict = {
   'biblioteca.fab.noDisponible': 'Cette entrée n’est pas disponible pour le moment. Vérifie ta connexion et réessaie.',
   'biblioteca.fab.notas': 'Mes notes',
   'biblioteca.fab.relacionadas': 'Liées',
+  'biblioteca.ent.unidas': 'Liée à…',
+  'biblioteca.ent.quitarUnida': 'Retirer',
+  'biblioteca.ent.buscarUnir': 'Chercher un article de l’encyclopédie…',
+  'biblioteca.fab.mias': 'Tes discussions et notes',
+  'biblioteca.fab.charlar': 'Discuter de cet article',
+  'biblioteca.fab.charlarBorrador': 'Je veux en savoir plus sur « {n} ».',
+  'biblioteca.grafo.mias': 'Mes articles',
+  'biblioteca.grafo.mia': 'Ton article',
+  'biblioteca.modo.leer': 'Lire',
+  'biblioteca.modo.practicar': 'S’exercer',
+  'biblioteca.modo.grafo': 'Graphe',
   'biblioteca.fab.repaso': 'Révision du jour',
   'biblioteca.fab.repasoN': 'Révision du jour : {n} entrées',
   'biblioteca.fab.rutaPilar': 'Étudier {pilar} dans Apprendre',
@@ -12438,7 +12447,6 @@ export const FR: Dict = {
   'biblioteca.fab.aviso.legal': 'Information générale ; ce n’est pas un conseil juridique.',
   'biblioteca.fab.proximamente': 'Bientôt',
   'biblioteca.fab.enlazanAqui': 'Pages liées',
-  'biblioteca.grafo.boton': 'Graphe',
   'biblioteca.grafo.general': 'Général',
   'biblioteca.grafo.pilar': 'Pilier',
   'biblioteca.grafo.rama': 'Branche',
@@ -13049,7 +13057,6 @@ export const FR: Dict = {
   'taller.ap.ahorro.kwh': 'Tu remplaces {n} ampoules de {a} W par des LED de {b} W et tu les utilises {h} h par jour. Combien de kWh économises-tu en 30 jours ?',
   'taller.ap.ahorro.dinero': 'Tu remplaces {n} ampoules de {a} W par des LED de {b} W et tu les utilises {h} h par jour. Si le kWh coûte {precio}, combien économises-tu en 30 jours ?',
   // Biblioteca · Aprender (Salud)
-  'biblioteca.tab.aprender': 'Apprendre',
   'ia.op.biblioteca.tutor': 'Indice du tuteur sur un exercice',
   'ia.donde.biblioteca.aprender': 'Apprendre · Entraînement',
   'biblioteca.ap.pulso.contar': 'Tu comptes {b} battements en 15 secondes. Combien de battements par minute cela fait-il ?',

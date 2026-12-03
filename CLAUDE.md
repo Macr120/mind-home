@@ -127,7 +127,7 @@ y religión · Psicología · Matemáticas · Ciencias naturales · Tierra y uni
 deporte · Tecnología, ingeniería y oficios · **Economía, trabajo y derecho** (nuevo) · Sociedad y
 política · Historia y geografía · Lengua, literatura e idiomas (absorbió el pilar `idiomas`) · Artes,
 diseño y ocio. Los ids NUNCA cambian; si una rama muda de pilar, migrar `pilarId` en `db.ts`.
-Viven en la pestaña Aprender de la Biblioteca (`rooms/biblioteca/AprenderTab.tsx`):
+Viven en Biblioteca · Enciclopedia · Practicar (`rooms/biblioteca/AprenderTab.tsx`; la Biblioteca tiene tres pestañas: Charlas, Enciclopedia con Leer · Practicar · Grafo, y Estudio con las estadísticas debajo del reloj):
 una cuadrícula de pilares con ruta y, al tocar uno, su ruta, cargada de `rooms/biblioteca/aprender/campos/<pilar>.tsx`
 (Economía aún no tiene ruta y no sale en la cuadrícula).
 **Enciclopedia de fábrica** (spec `docs/superpowers/specs/2026-12-01-enciclopedia-fabrica-design.md`):
@@ -153,7 +153,7 @@ en el texto de una entrada, `[[id]]` o `[[id|texto]]` enlaza otra entrada del í
 planeada = gris «próximamente»); lógica pura en `core/enciclopedia/enlaces.ts`. `publicar.mjs` genera
 `grafo.json` (nodos del índice, temas, aristas de los enlaces del español y posiciones del grafo
 general ya calculadas con `core/grafo/layout.ts`). La app lo lee con `useGrafoFabrica`: «Lo que enlaza
-aquí» al final de cada entrada y el botón «Grafo» de la pestaña Enciclopedia
+aquí» al final de cada entrada y el modo Grafo de la pestaña Enciclopedia; las entradas del usuario se unen a las de fábrica (`EntradaBiblio.enlazaA`, por IA al destilar o a mano; lógica en `core/enciclopedia/mias.ts`), salen en «Tus charlas y notas» de cada entrada y punteadas en el grafo
 (`fabrica/GrafoEnciclopedia.tsx`, vistas General · Pilar · Rama).
 Imágenes (Anexo A del spec): solo PD, CC0 1.0, CC BY y CC BY-SA, con crédito visible; se traen con
 `node scripts/enciclopedia/traer-imagen.mjs <entrada> "File:… en Commons" <local.jpg>` (comprueba la

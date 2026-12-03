@@ -57,8 +57,8 @@ const flujoResumen = tour(
   'app-biblioteca--resumen',
   T('tut.app-biblioteca--resumen.titulo', 'El panorama del año'),
   T(
-    'tut.app-biblioteca--resumen.resumen',
-    'Resumen junta en una pantalla lo que las otras tres pestañas reparten: cuántas entradas tienes por campo, cuánto has estudiado y qué días.',
+    'tut.app-biblioteca--resumen.resumen2',
+    'Debajo del reloj de Estudio, todo en una pantalla: cuántas entradas tienes por campo, cuánto has estudiado y qué días.',
   ),
   'cuerpoResumen',
 )
@@ -86,6 +86,7 @@ const flujoAprender: TutorialDef = {
           ],
           'aprender',
           'salud',
+          ['biblioteca.tab.enciclopedia', 'biblioteca.modo.practicar'],
         ),
     ),
 }

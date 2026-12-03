@@ -704,6 +704,8 @@ export interface ConversacionBiblio {
    * `actualizadoEn` es posterior (hubo mensajes nuevos). Sin índice: no migra.
    */
   destiladaEn?: string
+  /** Entrada de fábrica desde la que se abrió («Charlar sobre esta entrada»). Sin índice: no migra. */
+  deEntrada?: string
   creadoEn: string
   actualizadoEn: string
   /** Sección del ejemplo de fábrica al que pertenece (ver core/data/ejemplos.ts). */
@@ -737,6 +739,10 @@ export interface EntradaBiblio {
   conversacionId?: number
   /** «Mis notas» de una entrada de la enciclopedia de fábrica (su id). Sin índice. */
   deFabrica?: string
+  /** Entradas de fábrica con que se une (las propone el Sabio o las elige el usuario). Sin índice. */
+  enlazaA?: string[]
+  /** Las que el usuario quitó a mano: un nuevo destilado no las vuelve a poner. Sin índice. */
+  enlazaQuitadas?: string[]
   creadoEn: string
   actualizadoEn: string
   /** Sección del ejemplo de fábrica al que pertenece (ver core/data/ejemplos.ts). */

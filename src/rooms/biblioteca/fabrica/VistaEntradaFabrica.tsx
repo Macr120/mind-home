@@ -3,6 +3,8 @@ import { abrirAppOPlantilla } from '../../../core/abrirApp'
 import { PRACTICA_POR_PILAR } from '../../../core/aprendizaje/progreso'
 import { useEntradaFabrica, useGrafoFabrica, useIndiceFabrica } from '../../../core/enciclopedia/cliente'
 import { quienEnlaza } from '../../../core/enciclopedia/enlaces'
+import { sinEnlaces, unidasDe } from '../../../core/enciclopedia/mias'
+import { VACIO, entradasBiblioRepo } from '../../../core/data/repository'
 import { marcarPracticada, marcarVista } from '../../../core/enciclopedia/progreso'
 import type { EntradaFabrica, TipoParte } from '../../../core/enciclopedia/tipos'
 import { idiomaActual, localeActual, useT } from '../../../core/i18n/useT'
@@ -62,6 +64,7 @@ export function VistaEntradaFabrica({
   onAbrir,
   onAprender,
   onAbrirNota,
+  onCharlar,
 }: {
   id: string
   onCerrar: () => void
@@ -71,6 +74,8 @@ export function VistaEntradaFabrica({
   onAprender?: (dato: string) => void
   /** Abre la entrada personal «Mis notas» ya escrita. */
   onAbrirNota: (entradaId: number) => void
+  /** Abre una charla nueva con el Sabio unida a esta entrada. */
+  onCharlar?: (e: { id: string; titulo: string; temaId: string }) => void
 }) {
   const t = useT()
   const { entrada } = useEntradaFabrica(id)
@@ -78,6 +83,9 @@ export function VistaEntradaFabrica({
   const indice = useIndiceFabrica()
   const grafo = useGrafoFabrica()
   const escritas = useMemo(() => new Set((indice ?? []).map((f) => f.id)), [indice])
+  const propias = entradasBiblioRepo.useAll() ?? VACIO
+  // «Tus charlas y notas»: tus entradas unidas a esta (por la IA, a mano o «Mis notas»).
+  const mias = useMemo(() => propias.filter((e) => unidasDe(e, escritas).includes(id)), [propias, escritas, id])
   const { motor } = useMotor()
   const [verFuentes, setVerFuentes] = useState(true)
   const pilarId = entrada ? (pilarDeTema(entrada.temaId) ?? ix.porId.get(entrada.temaId)?.pilarId) : undefined
@@ -301,6 +309,37 @@ export function VistaEntradaFabrica({
         )}
 
         {pilarId && <AccionesEntrada entrada={entrada} pilarId={pilarId} onAbrirNota={onAbrirNota} />}
+
+        <section className={TARJETA}>
+          <h2 className={TITULO_SECCION}>{t('biblioteca.fab.mias', 'Tus charlas y notas')}</h2>
+          {mias.length > 0 && (
+            <div className="space-y-1.5">
+              {mias.map((e) => (
+                <button
+                  key={e.id}
+                  type="button"
+                  onClick={() => e.id != null && onAbrirNota(e.id)}
+                  className="flex w-full items-start gap-2 rounded-lg bg-white/5 px-3 py-2 text-start transition hover:bg-white/10"
+                >
+                  <Icono nombre={e.conversacionId != null ? 'chat' : 'editar'} />
+                  <span className="min-w-0">
+                    <span className="block text-sm font-medium">{e.titulo}</span>
+                    <span className="line-clamp-2 block text-xs text-white/55">{sinEnlaces(e.resumen)}</span>
+                  </span>
+                </button>
+              ))}
+            </div>
+          )}
+          {onCharlar && (
+            <button
+              type="button"
+              onClick={() => onCharlar({ id: entrada.id, titulo: entrada.titulo, temaId: entrada.temaId })}
+              className="flex items-center gap-1.5 rounded-lg bg-white/5 px-3 py-1.5 text-sm transition hover:bg-white/10"
+            >
+              <Icono nombre="chat" /> {t('biblioteca.fab.charlar', 'Charlar sobre esta entrada')}
+            </button>
+          )}
+        </section>
       </article>
       </EnlacesFabrica.Provider>
     </MotorAprender.Provider>

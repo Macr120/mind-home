@@ -19,7 +19,7 @@ import { Creditos } from '../../core/ui/Creditos'
 import { BotonEnviarAContacto } from '../_shared/BotonEnviarAContacto'
 import { empaquetarEntrada } from './compartible'
 import { OP_RAMIFICAR } from './costosIA'
-import { useIndiceFabrica } from '../../core/enciclopedia/cliente'
+import { useGrafoFabrica, useIndiceFabrica } from '../../core/enciclopedia/cliente'
 import { useGuardaProgreso, useProgresoEnciclopedia } from '../../core/enciclopedia/progreso'
 import { colgarFabrica, estadoEntrada, porcentajeComprobadas } from '../../core/enciclopedia/puro'
 import { esDominada } from '../../core/aprendizaje/srs'
@@ -27,6 +27,7 @@ import { RepasoEnciclopedia } from './fabrica/Interactivo'
 import { pilarDeTema } from './fabrica/pilarDeTema'
 import { VistaEntradaFabrica } from './fabrica/VistaEntradaFabrica'
 import { GrafoEnciclopedia } from './fabrica/GrafoEnciclopedia'
+import { EnlacesFabrica, TextoConEnlaces } from './fabrica/Bloques'
 import {
   borrarNodo,
   contarEntradas,
@@ -375,7 +376,12 @@ export function EnciclopediaTab({
   foco,
   onFocoUsado,
   onAprender,
+  grafo,
+  onGrafo,
 }: {
+  /** Modo Grafo del selector Leer · Practicar · Grafo (lo lleva BibliotecaApp). */
+  grafo: boolean
+  onGrafo: (ver: boolean) => void
   onConversar: (texto: string, ancla?: AnclaTema) => void
   onAbrirCharla: (id: number) => void
   /** A qué se llega desde una charla: un nodo del árbol o una entrada. */
@@ -390,7 +396,8 @@ export function EnciclopediaTab({
   const indiceFabrica = useIndiceFabrica()
   const [entradaId, setEntradaId] = useState<number | null>(null)
   const [fabricaId, setFabricaId] = useState<string | null>(null)
-  const [verGrafo, setVerGrafo] = useState(false)
+  // Entrada de fábrica desde la que abriste una tuya: al cerrarla se vuelve a ella.
+  const [volverAFabrica, setVolverAFabrica] = useState<string | null>(null)
   const [form, setForm] = useState<{ inicial: EntradaFormInicial; entradaId?: number } | null>(null)
   const [busqueda, setBusqueda] = useState('')
   const [borrando, setBorrando] = useState(false)
@@ -400,6 +407,13 @@ export function EnciclopediaTab({
   const [ramificando, setRamificando] = useState<EntradaBiblio | null>(null)
 
   const hoy = hoyISO()
+  const escritasFabrica = useMemo(() => new Set((indiceFabrica ?? []).map((f) => f.id)), [indiceFabrica])
+  const grafoFabrica = useGrafoFabrica()
+  // Para los [[id]] de tus entradas: los que no son ni escritas ni planeadas van como texto normal.
+  const conocidasFabrica = useMemo(
+    () => new Set([...escritasFabrica, ...(grafoFabrica?.nodos ?? []).map((n) => n.id)]),
+    [escritasFabrica, grafoFabrica],
+  )
 
   // Llegada desde una charla: el foco NO se copia a estado (eso encadenaría
   // renders), se deriva. Manda mientras el usuario no toque nada; en cuanto
@@ -416,6 +430,13 @@ export function EnciclopediaTab({
 
   /** Cualquier navegación propia suelta el foco que llegó de la charla. */
   const soltarFoco = () => onFocoUsado?.()
+  /** De una entrada tuya a la de fábrica con la que se une. */
+  const abrirDeFabrica = (id: string) => {
+    soltarFoco()
+    setEntradaId(null)
+    setVolverAFabrica(null)
+    setFabricaId(id)
+  }
 
   // Memos separados: el índice llega de Dexie, los conteos son una pasada sobre
   // las entradas y el diagrama solo arma la vista. Antes era un único useMemo
@@ -689,10 +710,15 @@ export function EnciclopediaTab({
   if (repaso) return <RepasoEnciclopedia filas={repaso} onSalir={() => setRepaso(null)} />
 
   // ----- Vista: el grafo de la enciclopedia -----
-  if (verGrafo && !fabricaVista)
+  // Abrir una entrada desde el grafo la enseña encima; al cerrarla se vuelve aquí.
+  if (grafo && !fabricaVista && entradaVista == null)
     return (
       <GrafoEnciclopedia
-        onCerrar={() => setVerGrafo(false)}
+        onAbrirMia={(id) => {
+          soltarFoco()
+          setEntradaId(id)
+        }}
+        onCerrar={() => onGrafo(false)}
         onAbrir={(id) => {
           soltarFoco()
           setFabricaId(id)
@@ -717,9 +743,17 @@ export function EnciclopediaTab({
         }}
         onAbrirNota={(id) => {
           soltarFoco()
+          setVolverAFabrica(fabricaVista)
           setFabricaId(null)
           setEntradaId(id)
         }}
+        onCharlar={(e) =>
+          onConversar(t('biblioteca.fab.charlarBorrador', 'Quiero saber más sobre «{n}».', { n: e.titulo }), {
+            temaId: e.temaId,
+            pilarId: pilarDeTema(e.temaId) ?? ix.porId.get(e.temaId)?.pilarId ?? PILAR_GENERAL.id,
+            deEntrada: e.id,
+          })
+        }
       />
     )
   }
@@ -742,6 +776,8 @@ export function EnciclopediaTab({
             soltarFoco()
             setEntradaId(null)
             setBorrando(false)
+            if (volverAFabrica) setFabricaId(volverAFabrica)
+            setVolverAFabrica(null)
           }}
           className="text-xs text-white/50 transition hover:text-white/80"
         >
@@ -810,6 +846,8 @@ export function EnciclopediaTab({
                       puntosClave: entrada.puntosClave,
                       pilarId: entrada.pilarId,
                       temaId: entrada.temaId,
+                      enlazaA: entrada.enlazaA,
+                      enlazaQuitadas: entrada.enlazaQuitadas,
                     },
                     entradaId: entrada.id,
                   })
@@ -862,18 +900,47 @@ export function EnciclopediaTab({
             }}
           />
 
-          <p className="whitespace-pre-wrap text-sm leading-relaxed text-white/80">{entrada.resumen}</p>
+          {/* Los [[id|texto]] que puso el Sabio abren la entrada de fábrica. */}
+          <EnlacesFabrica.Provider value={{ escritas: escritasFabrica, abrir: abrirDeFabrica, conocidas: grafoFabrica ? conocidasFabrica : undefined }}>
+            <p className="whitespace-pre-wrap text-sm leading-relaxed text-white/80">
+              <TextoConEnlaces texto={entrada.resumen} />
+            </p>
 
-          {entrada.puntosClave.length > 0 && (
+            {entrada.puntosClave.length > 0 && (
+              <div>
+                <p className="mb-1 text-[10px] uppercase tracking-wide text-white/40">
+                  {t('biblioteca.ent.puntosTitulo', 'Puntos clave')}
+                </p>
+                <ul className="list-disc space-y-1 ps-5 text-sm text-white/75">
+                  {entrada.puntosClave.map((p, i) => (
+                    <li key={i}>
+                      <TextoConEnlaces texto={p} />
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+          </EnlacesFabrica.Provider>
+
+          {(entrada.enlazaA ?? []).some((id) => escritasFabrica.has(id)) && (
             <div>
               <p className="mb-1 text-[10px] uppercase tracking-wide text-white/40">
-                {t('biblioteca.ent.puntosTitulo', 'Puntos clave')}
+                {t('biblioteca.ent.unidas', 'Relacionada con…')}
               </p>
-              <ul className="list-disc space-y-1 ps-5 text-sm text-white/75">
-                {entrada.puntosClave.map((p, i) => (
-                  <li key={i}>{p}</li>
-                ))}
-              </ul>
+              <div className="flex flex-wrap gap-1.5">
+                {(entrada.enlazaA ?? [])
+                  .filter((id) => escritasFabrica.has(id))
+                  .map((id) => (
+                    <button
+                      key={id}
+                      type="button"
+                      onClick={() => abrirDeFabrica(id)}
+                      className="flex items-center gap-1 rounded-lg bg-white/5 px-2 py-1 text-xs text-white/80 transition hover:bg-white/10"
+                    >
+                      <Icono nombre="registros" /> {indiceFabrica?.find((f) => f.id === id)?.titulo ?? id}
+                    </button>
+                  ))}
+              </div>
             </div>
           )}
 
@@ -961,16 +1028,6 @@ export function EnciclopediaTab({
         >
           <Icono nombre="editar" />
         </button>
-        {!edicion && (
-          <button
-            type="button"
-            onClick={() => setVerGrafo(true)}
-            className="shrink-0 rounded-lg bg-white/5 px-2.5 py-1.5 text-xs font-semibold text-white/70 transition hover:bg-white/10"
-            title={t('biblioteca.grafo.boton', 'Grafo')}
-          >
-            <Icono nombre="nodos" /> {t('biblioteca.grafo.boton', 'Grafo')}
-          </button>
-        )}
         {!edicion && (
           <button
             type="button"

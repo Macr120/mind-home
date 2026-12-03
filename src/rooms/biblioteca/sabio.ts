@@ -203,6 +203,8 @@ export interface EntradaDestilada {
   puntosClave: string[]
   pilarId: string
   temaId?: string
+  /** Ids que la IA dice que trata la charla, de las candidatas (sin filtrar: lo hace `fusionarUnidas`). */
+  unidas: string[]
 }
 
 /**
@@ -214,6 +216,8 @@ export async function destilarConversacion(
   mensajes: MensajeIA[],
   pilarActual: string,
   ancla?: { temaId: string; pilarId: string; titulo: string } | null,
+  /** Entradas de la enciclopedia de fábrica con las que la entrada se puede unir. */
+  candidatas: { id: string; titulo: string }[] = [],
 ): Promise<EntradaDestilada> {
   // Candidatos de temaId solo para charlas libres: todo el subárbol del campo
   // en el índice vivo (fábrica parcheada + lo que abrieron las charlas).
@@ -235,10 +239,16 @@ export async function destilarConversacion(
           .map((t) => `- ${t.id}: ${t.titulo}`)
           .join('\n')}`
       : '',
+    candidatas.length
+      ? [
+          'Entradas de la enciclopedia de este tema (id: título). En "unidas" pon los ids de las que trata la charla (máximo 5, [] si ninguna); en el resumen puedes enlazarlas con [[id|texto]], solo con ids de esta lista:',
+          ...candidatas.map((c) => `- ${c.id}: ${c.titulo}`),
+        ].join('\n')
+      : '',
     'Responde ÚNICAMENTE con JSON (sin texto extra ni markdown):',
     ancla
-      ? '{"titulo":"<título estilo wiki>","resumen":"<3-5 frases>","puntosClave":["<de 3 a 6 puntos>"]}'
-      : '{"titulo":"<título estilo wiki>","resumen":"<3-5 frases>","puntosClave":["<de 3 a 6 puntos>"],"pilarId":"<id>","temaId":"<id o null>"}',
+      ? '{"titulo":"<título estilo wiki>","resumen":"<3-5 frases>","puntosClave":["<de 3 a 6 puntos>"],"unidas":[]}'
+      : '{"titulo":"<título estilo wiki>","resumen":"<3-5 frases>","puntosClave":["<de 3 a 6 puntos>"],"pilarId":"<id>","temaId":"<id o null>","unidas":[]}',
     'Escribe en el idioma del usuario.',
   ]
     .filter(Boolean)
@@ -252,7 +262,8 @@ export async function destilarConversacion(
   const puntosClave = (Array.isArray(obj.puntosClave) ? obj.puntosClave : [])
     .filter((x): x is string => typeof x === 'string' && x.trim() !== '')
     .map((x) => x.trim())
-  if (ancla) return { titulo, resumen, puntosClave, pilarId: ancla.pilarId, temaId: ancla.temaId }
+  const unidas = (Array.isArray(obj.unidas) ? obj.unidas : []).filter((x): x is string => typeof x === 'string')
+  if (ancla) return { titulo, resumen, puntosClave, pilarId: ancla.pilarId, temaId: ancla.temaId, unidas }
   const pilarId =
     typeof obj.pilarId === 'string' && disponibles.some((p) => p.id === obj.pilarId)
       ? obj.pilarId
@@ -261,5 +272,5 @@ export async function destilarConversacion(
     typeof obj.temaId === 'string' && candidatos.some((t) => t.id === obj.temaId)
       ? obj.temaId
       : undefined
-  return { titulo, resumen, puntosClave, pilarId, temaId }
+  return { titulo, resumen, puntosClave, pilarId, temaId, unidas }
 }
