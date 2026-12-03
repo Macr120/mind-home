@@ -163,8 +163,9 @@ async function subirR2() {
   try {
     const n = await escribir(tmp)
     const destino = 'r2:mindhaos-media/enciclopedia'
-    rclone(env, ['copy', tmp, destino, '--exclude', 'indice.*', '--header-upload', CACHE_INMUTABLE])
-    rclone(env, ['copy', tmp, destino, '--include', 'indice.*', '--header-upload', CACHE_INDICE])
+    // Los índices y el grafo cambian con cada entrada nueva: caché corta y al final.
+    rclone(env, ['copy', tmp, destino, '--exclude', 'indice.*', '--exclude', 'grafo.json', '--header-upload', CACHE_INMUTABLE])
+    rclone(env, ['copy', tmp, destino, '--include', 'indice.*', '--include', 'grafo.json', '--header-upload', CACHE_INDICE])
     console.log(`${n} archivos publicados en media.mindhaos.com/enciclopedia`)
   } finally {
     rmSync(tmp, { recursive: true, force: true })
