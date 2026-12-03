@@ -1,0 +1,153 @@
+{
+  "titulo": "A regra 50/30/20",
+  "esencial": "É um guia para distribuir a renda líquida: cerca de 50 % para necessidades, 30 % para desejos e 20 % para poupança e pagamento extra de dívidas. Serve como ponto de partida, não como lei: com renda baixa, as necessidades costumam passar de 50 %.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Foi proposta por Elizabeth Warren e sua filha Amelia Warren Tyagi no livro *All Your Worth* (2005) como uma forma simples de equilibrar o [[presupuesto-personal|orçamento pessoal]] sem controlar dezenas de categorias [f1]. Aplica-se sobre a **renda líquida**, ou seja, o que chega depois de impostos e descontos em folha."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Bloco", "O que entra", "Teste para classificar"],
+          "filas": [
+            ["50 % Necessidades", "Moradia, serviços básicos, compras do supermercado, transporte para o trabalho, seguros obrigatórios, cuidado dos filhos e o [[pago-minimo|pagamento mínimo]] das dívidas.", "Você teria que pagar isso mesmo se perdesse o emprego amanhã? [f1]"],
+            ["30 % Desejos", "Comer fora, entretenimento, assinaturas, roupa além do básico, viagens, melhorias que você poderia adiar.", "Você poderia ficar um mês sem isso sem consequências graves?"],
+            ["20 % Poupança e dívidas", "[[fondo-de-emergencia|Reserva de emergência]], [[ahorro-para-el-retiro|poupança para a aposentadoria]], metas e investimento; também o que você paga das suas dívidas **acima** do mínimo.", "Isso melhora a sua situação futura?"]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "Calcule sua renda líquida mensal (se você recebe por quinzena, some as duas; se sua renda varia, use um mês fraco)." },
+            { "texto": "Multiplique por 0,5, 0,3 e 0,2 para obter os três tetos." },
+            { "texto": "Classifique cada gasto com o teste da tabela. Um mesmo item pode ser dividido: as compras do supermercado são necessidade; a comida por delivery, desejo." },
+            { "texto": "Compare a sua distribuição real com a ideal e decida qual bloco ajustar." }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "A regra não diz o que gastar dentro de cada bloco: só põe limites aos três grandes. Por isso é fácil de manter, e por isso mesmo não substitui o registro detalhado quando é preciso descobrir para onde vai o dinheiro."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": { "var": "I", "nombre": "Renda líquida mensal", "desde": 5000, "hasta": 60000 },
+          "y": { "nombre": "% da renda" },
+          "series": [
+            { "expr": "100*N/I", "nombre": "O que as suas necessidades consomem" },
+            { "expr": "50", "nombre": "Teto da regra (50 %)" }
+          ],
+          "parametros": [
+            { "var": "N", "nombre": "Custo mensal das suas necessidades", "min": 3000, "max": 20000, "paso": 500, "valor": 8000 }
+          ],
+          "pie": "Necessidades que custam o mesmo pesam muito mais sobre uma renda pequena: à esquerda do cruzamento com a linha dos 50 %, a regra não pode ser cumprida ao pé da letra."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "N = 0{,}5\\,I \\qquad D = 0{,}3\\,I \\qquad A = 0{,}2\\,I",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$I$: renda líquida do mês.",
+            "$N$: teto para necessidades.",
+            "$D$: teto para desejos.",
+            "$A$: mínimo para poupança e pagamento extra de dívidas."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Sua renda líquida é de 20.000 por mês. Hoje você gasta 11.500 em necessidades, 6.500 em desejos e poupa 2.000. Como a regra avalia você?",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Tetos da regra.", "tex": "N = 10.000 \\quad D = 6.000 \\quad A = 4.000" },
+        { "texto": "Necessidades: você passa em 1.500 (57,5 % da renda)." },
+        { "texto": "Desejos: você passa em 500 (32,5 %). Poupança: faltam 2.000 (10 %)." },
+        { "texto": "O mais rápido de mexer costuma ser o bloco dos desejos; as necessidades diminuem mais devagar (mudança de casa, troca de plano de celular, renegociação de um empréstimo)." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Dá uma ordem de prioridades clara**: primeiro o indispensável, depois o futuro e o resto com o que sobra.",
+            "**Protege a poupança**: ao fixar 20 %, a poupança deixa de ser «o que sobrar».",
+            "**Põe as dívidas no seu lugar**: o mínimo é obrigação (necessidade); o que você paga a mais acelera a saída e conta como avanço, por exemplo com o [[metodo-avalancha|método avalanche]].",
+            "**Serve como diagnóstico rápido**: se as necessidades passam de 50 %, o problema é estrutural (moradia, carro, dívidas) e não se resolve cortando cafezinhos."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Os percentuais saíram da realidade da classe média dos Estados Unidos. No México, em 2024, alimentos, bebidas e tabaco ficaram com 37,7 % do gasto monetário dos domicílios, e transporte e comunicações com 19,5 %: esses dois itens já somam mais da metade do gasto médio [f2]. Com renda baixa, as necessidades podem superar facilmente 50 %."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Ajuste as proporções ao seu caso**: 60/20/20 ou 70/20/10 são adaptações comuns; o importante é que a poupança exista e que os desejos não devorem o futuro.",
+            "**Com dívidas caras ou sem reserva de emergência**, convém passar parte dos 30 % para os 20 % até sair delas.",
+            "**Com uma renda que sobe e desce**, a regra se aplica sobre uma renda-base prudente, não sobre o mês bom (veja [[presupuesto-con-ingresos-variables|orçamento com renda variável]]).",
+            "**A fronteira entre necessidade e desejo é pessoal**: a regra funciona se você classificar com honestidade, não se tudo acabar em «necessidades»."
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "É uma regra prática de educação financeira, não um padrão oficial; os órgãos públicos em geral recomendam registrar gastos e definir metas, com a distribuição que cada família consiga sustentar [f3]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Revisar minha distribuição em Finanças",
+    "texto": "Em Fluxo › Balanço veja seus gastos por categoria e compare o total com 50 % e 30 % da sua renda do mês."
+  },
+  "comprueba": [
+    {
+      "p": "Com uma renda líquida de 15.000, quanto deveria ir para poupança e dívidas segundo a regra?",
+      "o": ["1.500", "3.000", "4.500"],
+      "c": 1,
+      "x": "20 % de 15.000 são 3.000."
+    },
+    {
+      "p": "O pagamento mínimo do seu cartão vai em qual bloco?",
+      "o": ["Necessidades", "Desejos", "Poupança e dívidas"],
+      "c": 0,
+      "x": "O mínimo é uma obrigação; só o que você paga acima do mínimo conta nos 20 %."
+    },
+    {
+      "p": "Suas necessidades fixas custam 9.000 e sua renda líquida é de 12.000. O que isso diz?",
+      "o": ["Que você gasta demais com desejos", "Que a regra não cabe ao pé da letra e o ajuste é estrutural", "Que você já poupa 25 %"],
+      "c": 1,
+      "x": "9.000 / 12.000 = 75 % em necessidades: cortar desejos não basta; é preciso mexer na moradia, no transporte, nas dívidas ou na renda."
+    },
+    {
+      "p": "Sobre qual renda a regra é calculada?",
+      "o": ["A bruta, antes dos impostos", "A líquida, o que realmente chega", "A do melhor mês do ano"],
+      "c": 1,
+      "x": "Warren e Tyagi a propõem sobre a renda depois dos impostos."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "No México, comida e transporte já consomem mais da metade do gasto de um domicílio médio." },
+    { "tipo": "error", "texto": "Colocar Netflix e comer fora em «necessidades» para a regra fechar." },
+    { "tipo": "pregunta", "texto": "Você teria que pagar isso mesmo se perdesse o emprego amanhã? É assim que se distingue necessidade de desejo." }
+  ]
+}

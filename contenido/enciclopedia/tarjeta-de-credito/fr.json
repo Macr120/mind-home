@@ -1,0 +1,216 @@
+{
+  "titulo": "Carte de crédit",
+  "esencial": "Une carte de crédit est une ligne de crédit renouvelable : la banque paie tes achats et tu la rembourses ensuite. Si chaque mois tu paies le total avant la date limite, tu ne paies pas d'intérêts ; si tu laisses un solde, ce solde génère des intérêts élevés qui s'accumulent.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "C'est un moyen de paiement lié à un [[como-funciona-un-credito|crédit]] renouvelable : tu as une **limite de crédit**, chaque achat la consomme et chaque paiement la libère pour être réutilisée [f1]. Contrairement à la carte de débit, tu ne dépenses pas ton argent, mais de l'argent prêté."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Terme",
+            "Signification"
+          ],
+          "filas": [
+            [
+              "Limite ou ligne de crédit",
+              "Le maximum que tu peux devoir à un moment donné."
+            ],
+            [
+              "Date d'arrêté",
+              "Le jour où la période se clôt et où ton relevé est établi."
+            ],
+            [
+              "Date limite de paiement",
+              "Jusqu'à quand tu peux payer les dépenses de la période sans pénalité ; elle tombe quelques jours après l'arrêté."
+            ],
+            [
+              "Paiement pour éviter les intérêts",
+              "Ce que tu dois payer pour ne pas payer d'intérêts : en général le total des achats de la période plus les mensualités échues."
+            ],
+            [
+              "Paiement minimum",
+              "Le minimum pour être à jour ; il laisse un solde qui génère des intérêts. Voir [[pago-minimo|le paiement minimum]] [f2]."
+            ],
+            [
+              "Taux et CAT",
+              "Le taux annuel sur le solde renouvelable et le coût annuel total qui le résume avec les frais [f3]."
+            ],
+            [
+              "Cotisation annuelle",
+              "Frais annuels pour détenir la carte ; certaines n'en facturent pas ou y renoncent."
+            ],
+            [
+              "Retrait d'espèces",
+              "Retirer de l'argent à un distributeur avec la carte : cela entraîne généralement des frais et des intérêts dès le premier jour."
+            ]
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "tarjeta.png",
+          "alt": "Schéma du recto d'une carte bancaire avec ses éléments numérotés de 1 à 8.",
+          "pie": "Recto d'une carte : 1, banque émettrice ; 2, puce ; 3, hologramme ; 4, numéro ; 5, logo du réseau de paiement ; 6, date d'expiration ; 7, nom du titulaire ; 8, paiement sans contact."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "Pendant la période, tu fais des achats ; ils s'ajoutent à ton solde."
+            },
+            {
+              "texto": "À la date d'arrêté, la banque émet ton relevé avec le solde, le paiement minimum et le paiement pour éviter les intérêts."
+            },
+            {
+              "texto": "Si tu paies le total de la période avant la date limite, tu as utilisé l'argent de la banque gratuitement pendant quelques semaines : il n'y a pas d'intérêts sur ces achats [f1]."
+            },
+            {
+              "texto": "Si tu paies moins, le solde restant devient un **solde renouvelable** et génère des intérêts quotidiens ou mensuels au taux de la carte, qui dans beaucoup de pays supportent en plus une taxe (au Mexique, la TVA sur les intérêts) [f2]."
+            },
+            {
+              "texto": "Ce que tu ne paies pas s'ajoute au solde, et les intérêts du mois suivant sont calculés sur une base plus élevée : des [[interes-compuesto|intérêts composés]] contre toi."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Mois sans intérêts (MSI)** : tu divises un achat en mensualités égales sans intérêts. Chaque mensualité entre dans ton paiement pour éviter les intérêts ; si tu ne la couvres pas, la banque peut facturer des intérêts sur le solde. Plusieurs MSI en même temps engagent tes revenus des mois à venir, même s'ils ne coûtent pas d'intérêts."
+        },
+        {
+          "t": "p",
+          "texto": "**Utilisation de la ligne** : devoir une part élevée de ta limite dégrade ta note de crédit ; dans le modèle FICO des États-Unis, « ce que tu dois », y compris cette proportion, pèse 30 % du score et l'historique de paiement 35 % [f4]. Voir [[historial-crediticio|historique de crédit]]."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Ta carte a une limite de 30 000. Dans le mois, tu fais 8 000 d'achats avec. À l'arrêté, on te demande 8 000 comme paiement pour éviter les intérêts et 375 comme paiement minimum. Le taux est de 42 % par an (3,5 % par mois), plus 16 % de TVA sur les intérêts. Que se passe-t-il dans chaque cas le mois suivant ?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Tu paies les 8 000 avant la date limite : il n'y a pas d'intérêts ; tu as financé tes achats gratuitement pendant quelques semaines."
+        },
+        {
+          "texto": "Tu ne paies que 375 : il reste 7 625 de solde renouvelable. Intérêts approximatifs du mois suivant :",
+          "tex": "7\\,625 \\cdot 0{,}035 \\cdot 1{,}16 \\approx 309{,}58"
+        },
+        {
+          "texto": "Sur ton prochain paiement, environ 310 partent en intérêts et en TVA avant de réduire le solde d'un seul peso, et tout nouvel achat s'y ajoute."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Bien utilisée, elle est gratuite et utile** : elle protège mieux que les espèces contre les débits non reconnus, sert pour les achats en ligne et construit un historique.",
+            "**Mal utilisée, c'est l'une des dettes les plus chères** : son taux est généralement plus élevé que celui d'un prêt personnel ou d'un crédit garanti ; compare avec le CAT [f3] et le [[tasa-de-interes-y-costo-total|taux et coût total]].",
+            "**Règle pratique** : si tu ne peux pas payer le total ce mois-ci, ne l'achète pas avec la carte, sauf urgence.",
+            "**Si tu as déjà accumulé un solde**, organise le remboursement de tes dettes (par exemple avec la [[metodo-avalancha|méthode avalanche]]) et envisage de [[consolidar-deudas|regrouper]] à un taux plus bas."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idée reçue",
+            "Ce qui se passe en réalité"
+          ],
+          "filas": [
+            [
+              "« En payant le minimum, tout va bien »",
+              "Tu es à jour, mais le solde génère des intérêts et peut mettre des années à être remboursé [f2]."
+            ],
+            [
+              "« Laisser un peu de solde améliore ma note »",
+              "Ce qui construit l'historique, c'est d'utiliser la carte et de payer à l'heure ; laisser un solde ne fait que te faire payer des intérêts."
+            ],
+            [
+              "« La limite qu'on m'a accordée, c'est ce que je peux dépenser »",
+              "La limite, c'est ce que la banque te prête, pas ce que ton budget peut supporter."
+            ],
+            [
+              "« Retirer des espèces avec la carte, c'est comme utiliser le distributeur avec une carte de débit »",
+              "Cela entraîne généralement des frais et des intérêts dès le jour du retrait."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Enregistrer ma carte dans l'espace Finances",
+    "texto": "Si ta carte a un solde, enregistre-la dans le plan de dettes de l'espace Finances et note chaque paiement pour voir ce qu'il reste."
+  },
+  "comprueba": [
+    {
+      "p": "Quel paiement évite les intérêts sur les achats de la période ?",
+      "o": [
+        "Le paiement minimum",
+        "Le paiement pour éviter les intérêts",
+        "N'importe quel paiement avant l'arrêté"
+      ],
+      "c": 1,
+      "x": "Il couvre le total de la période ; le minimum laisse un solde qui génère des intérêts."
+    },
+    {
+      "p": "Tu achètes pour 5 000 et tu paies le total avant la date limite. Combien d'intérêts paies-tu ?",
+      "o": [
+        "Zéro",
+        "3,5 % de 5 000",
+        "Cela dépend du CAT"
+      ],
+      "c": 0,
+      "x": "Si tu soldes la période à temps, il n'y a pas de solde renouvelable sur lequel facturer des intérêts."
+    },
+    {
+      "p": "Pourquoi la dette de carte grossit-elle vite si tu ne paies que peu ?",
+      "o": [
+        "Parce que la banque augmente la limite",
+        "Parce que les intérêts impayés s'ajoutent au solde",
+        "Parce que la cotisation annuelle est prélevée chaque mois"
+      ],
+      "c": 1,
+      "x": "L'intérêt du mois suivant est calculé sur un solde qui inclut déjà les intérêts précédents."
+    },
+    {
+      "p": "Tu as 4 achats en mois sans intérêts. Quel risque cours-tu ?",
+      "o": [
+        "Aucun : ils ne coûtent pas d'intérêts",
+        "Engager tes revenus futurs et te retrouver sans marge",
+        "Qu'on te facture la TVA deux fois"
+      ],
+      "c": 1,
+      "x": "Même sans intérêts, les mensualités s'additionnent et réduisent ce qu'il te reste chaque mois."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "mito",
+      "texto": "« Laisser un solde sur la carte améliore ton historique » : faux, tu ne fais que payer des intérêts."
+    },
+    {
+      "tipo": "dato",
+      "texto": "En payant le total avant la date limite, la carte te prête de l'argent gratuitement pendant quelques semaines."
+    },
+    {
+      "tipo": "error",
+      "texto": "Retirer des espèces avec la carte de crédit : frais et intérêts dès le premier jour."
+    }
+  ]
+}

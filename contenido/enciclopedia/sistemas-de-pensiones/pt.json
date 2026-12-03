@@ -1,0 +1,211 @@
+{
+  "titulo": "Sistemas previdenciários",
+  "esencial": "Um sistema previdenciário é o conjunto de regras com que um país garante uma renda às pessoas quando elas deixam de trabalhar por velhice, invalidez ou morte de quem as sustenta. Há dois grandes modelos: o de repartição, em que os trabalhadores de hoje pagam as aposentadorias de hoje, e o de capitalização individual, em que cada um acumula na própria conta; quase todos os países combinam vários pilares.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Uma pensão ou aposentadoria é uma renda periódica que substitui o salário. Normalmente o Estado a organiza como parte da [[seguridad-social|seguridade social]], financiada com contribuições de trabalhadores, empregadores e governo, e ela é complementada por planos de empresa e poupança pessoal [f2]. A primeira lei de aposentadoria obrigatória para operários foi a da Alemanha, em 1889, sob Bismarck."
+        },
+        {
+          "t": "imagen",
+          "archivo": "bismarck.jpg",
+          "alt": "Retrato a óleo de um homem idoso de bigode branco, com chapéu preto e casaco escuro, apoiado numa bengala.",
+          "pie": "Otto von Bismarck, retratado por Franz von Lenbach por volta de 1890. Seu governo criou na Alemanha, em 1889, um dos primeiros seguros públicos de velhice."
+        },
+        {
+          "t": "p",
+          "texto": "O Banco Mundial organiza os sistemas em **pilares** [f2]:"
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Pilar",
+            "O que é",
+            "Exemplo no México"
+          ],
+          "filas": [
+            [
+              "**0 · Não contributivo**",
+              "Pensão básica paga com impostos, sem ter contribuído, para evitar a pobreza na velhice.",
+              "Pensión para el Bienestar de las Personas Adultas Mayores, a partir dos 65 anos."
+            ],
+            [
+              "**1 · Público obrigatório**",
+              "Aposentadoria do sistema de seguridade social, quase sempre de repartição.",
+              "Regime da Ley del Seguro Social de 1973 (para quem contribuiu antes de julho de 1997) [f4]."
+            ],
+            [
+              "**2 · Obrigatório de contas individuais**",
+              "Contribuições obrigatórias a uma conta em seu nome, que é investida.",
+              "Afore, com a Ley del Seguro Social de 1997 [f3][f4]."
+            ],
+            [
+              "**3 · Voluntário**",
+              "Poupança adicional, muitas vezes com benefícios fiscais.",
+              "Contribuições voluntárias à Afore, planos pessoais de aposentadoria."
+            ],
+            [
+              "**4 · Apoios informais**",
+              "Família, casa própria, saúde pública.",
+              "A rede familiar, muito importante na América Latina."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "",
+            "Repartição (benefício definido)",
+            "Capitalização individual (contribuição definida)"
+          ],
+          "filas": [
+            [
+              "Quem paga a sua aposentadoria",
+              "Os que trabalham quando você estiver aposentado.",
+              "O seu próprio saldo acumulado."
+            ],
+            [
+              "Como é calculada",
+              "Com uma fórmula: salário médio, anos de contribuição, idade.",
+              "Segundo o que foi aportado, os rendimentos e as taxas."
+            ],
+            [
+              "Risco principal",
+              "Demográfico e fiscal: se há menos trabalhadores por aposentado, é preciso subir as contribuições, baixar as aposentadorias ou atrasar a idade.",
+              "De mercado e de contribuições baixas: se você contribuiu pouco ou rendeu pouco, a aposentadoria é baixa."
+            ],
+            [
+              "Vantagem",
+              "Divide os riscos entre gerações; a aposentadoria é previsível.",
+              "Cada peso é seu e pode ser herdado; a relação entre contribuição e aposentadoria é clara."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**O problema demográfico.** Com o aumento da expectativa de vida e a queda da natalidade, há cada vez menos pessoas em idade de trabalhar para cada pessoa idosa. A OCDE acompanha esse indicador e a **taxa de reposição**, a porcentagem da última renda que a aposentadoria representa, para comparar sistemas [f1]. Muitas reformas recentes elevam a idade de aposentadoria ou a vinculam à expectativa de vida."
+        },
+        {
+          "t": "p",
+          "texto": "**O México como exemplo (conforme o país).** Desde 1º de julho de 1997, os trabalhadores do setor privado filiados ao IMSS, o instituto mexicano de seguridade social, poupam numa **Afore**, uma conta individual regulada pela CONSAR, a comissão mexicana que supervisiona o sistema de aposentadoria [f3][f4]. As regras principais do regime de 1997, após a reforma de 2020 [f3][f4]:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Contribuição**: dividida entre trabalhador, empregador e governo; a total sobe gradualmente de 6,5 % do salário-base de contribuição para cerca de 15 % em 2030, e a maior parte do aumento é paga pelo empregador [f3].",
+            "**Semanas de contribuição** para se aposentar: caíram para 750 em 2021 e sobem 25 por ano até 1.000 em 2031 (em 2026 são 875) [f3][f4].",
+            "**Idade**: 60 anos para a aposentadoria por desemprego em idade avançada e 65 para a de velhice [f4].",
+            "**Pensão garantida**: um piso pago pelo governo a quem cumpre os requisitos e não alcança esse valor com o próprio saldo; o valor depende da idade, das semanas e do salário [f4].",
+            "**Se você não reunir as semanas**, pode sacar o saldo de uma só vez, mas não terá aposentadoria mensal.",
+            "**Fondo de Pensiones para el Bienestar** (2024): complementa a aposentadoria por velhice de quem se aposenta aos 65 anos ou mais pela lei de 1997, para aproximá-la do último salário, com um teto ligado ao salário médio do IMSS [f5].",
+            "Os servidores públicos têm regime próprio (ISSSTE, com o PENSIONISSSTE como administradora) e as [[trabajo-independiente|pessoas que trabalham por conta própria]] podem abrir uma Afore e contribuir de forma voluntária [f3]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Saber qual sistema se aplica a você diz **quanto você pode esperar** e quanto falta poupar por conta própria: veja [[cuanto-ahorrar-para-el-retiro|quanto poupar para a aposentadoria]].",
+            "Num sistema de contas individuais, **as suas decisões contam**: os anos de contribuição, o salário com que você é registrado, a administradora e suas [[comisiones-de-inversion|taxas]] e as contribuições voluntárias mudam a sua aposentadoria. Os [[interes-compuesto|juros compostos]] trabalham por décadas na sua conta.",
+            "O trabalho informal ou sem registro não gera semanas nem saldo: em países com muita informalidade, como o México, muitas pessoas chegam à velhice só com a pensão não contributiva [f1].",
+            "Revise periodicamente o seu extrato e confira se os seus dados e beneficiários estão atualizados; no México, isso se consulta na sua Afore ou no app AforeMóvil [f3]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "«A aposentadoria vai ser igual ao meu salário.» Na maioria dos sistemas a taxa de reposição é menor que 100 % do último salário; a OCDE a compara entre países [f1].",
+            "«Minha Afore é do governo.» O saldo é seu; quem o administra é uma empresa autorizada, e quem a supervisiona é a CONSAR [f3].",
+            "«As contas individuais garantem uma boa aposentadoria.» Garantem que o saldo é seu, não o valor dele: isso depende de quanto e por quanto tempo se contribuiu."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "nota",
+          "texto": "As regras de aposentadoria mudam com as reformas e são diferentes em cada país; os números desta entrada são os do México na data da revisão. Para o seu caso, consulte a autoridade do seu país: no México, a CONSAR, o IMSS ou o ISSSTE [f3][f5]. Para comparar sistemas, a OCDE publica a cada dois anos o *Pensions at a Glance* [f1]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Registrar minha Afore",
+    "texto": "Anote em Finanças, na aba Patrimônio líquido, o saldo da sua conta de aposentadoria como ativo e atualize-o a cada extrato."
+  },
+  "comprueba": [
+    {
+      "p": "Num sistema de repartição, de onde sai o dinheiro das aposentadorias atuais?",
+      "o": [
+        "Da conta individual de cada aposentado",
+        "Das contribuições de quem trabalha hoje",
+        "Da venda de títulos do aposentado"
+      ],
+      "c": 1,
+      "x": "Na repartição, as contribuições de hoje pagam as aposentadorias de hoje; por isso a demografia o afeta tanto."
+    },
+    {
+      "p": "Que risco pesa mais num sistema de capitalização individual?",
+      "o": [
+        "Haver menos jovens que aposentados",
+        "Ter contribuído pouco ou a poupança render pouco",
+        "O governo mudar a fórmula"
+      ],
+      "c": 1,
+      "x": "A sua aposentadoria depende do seu saldo: contribuições, anos, rendimentos e taxas."
+    },
+    {
+      "p": "O que é a taxa de reposição?",
+      "o": [
+        "A taxa de administração da Afore",
+        "A porcentagem da última renda que a aposentadoria representa",
+        "A idade de aposentadoria"
+      ],
+      "c": 1,
+      "x": "Mede quanto da renda do trabalho a aposentadoria substitui; a OCDE a usa para comparar países."
+    },
+    {
+      "p": "Uma pessoa nunca contribuiu porque trabalhou na informalidade. Que pilar pode protegê-la na velhice?",
+      "o": [
+        "O pilar não contributivo",
+        "O de contas individuais",
+        "Nenhum"
+      ],
+      "c": 0,
+      "x": "O pilar 0 é pago com impostos e não exige ter contribuído."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "A primeira aposentadoria obrigatória para operários foi criada por Bismarck na Alemanha em 1889."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Quem vai pagar a sua aposentadoria: você mesmo ou os jovens do futuro?"
+    },
+    {
+      "tipo": "mito",
+      "texto": "«Minha aposentadoria vai ser igual ao meu último salário»: quase nunca é."
+    }
+  ]
+}

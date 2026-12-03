@@ -1,0 +1,19 @@
+{
+  "id": "cuanto-ahorrar-para-el-retiro",
+  "codigo": "8.1.43",
+  "temaId": "eco-seguros",
+  "plantilla": "concepto",
+  "cuartos": [{ "plantillaId": "despacho", "seccion": "financieras" }],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    { "id": "f1", "titulo": "Determining Withdrawal Rates Using Historical Data (Journal of Financial Planning, vol. 7, núm. 4)", "autor": "William P. Bengen", "anio": 1994 },
+    { "id": "f2", "titulo": "Retirement Savings: Choosing a Withdrawal Rate That Is Sustainable (AAII Journal)", "autor": "Philip L. Cooley, Carl M. Hubbard y Daniel T. Walz", "anio": 1998 },
+    { "id": "f3", "titulo": "Pensions at a Glance 2025: OECD and G20 Indicators", "autor": "OCDE", "url": "https://www.oecd.org/en/publications/pensions-at-a-glance-2025_e40274c1-en.html" },
+    { "id": "f4", "titulo": "Comisión Nacional del Sistema de Ahorro para el Retiro (calculadoras de retiro y estados de cuenta)", "autor": "CONSAR", "url": "https://www.gob.mx/consar" },
+    { "id": "f5", "titulo": "Principles of Corporate Finance, cap. 2: valor del dinero en el tiempo (anualidades)", "autor": "Brealey, Myers y Allen", "anio": 2020 }
+  ],
+  "imagenes": [],
+  "revisada": "2026-12-02",
+  "version": 1
+}

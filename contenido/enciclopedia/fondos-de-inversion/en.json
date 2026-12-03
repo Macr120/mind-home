@@ -1,0 +1,204 @@
+{
+  "titulo": "Investment funds",
+  "esencial": "An investment fund pools money from many people, and a professional manager invests it in a portfolio of stocks, bonds or other assets according to a written policy. Each investor owns a proportional share of the fund; they gain or lose what the portfolio gains or loses, minus fees.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Instead of buying each stock or bond yourself, you buy **units** (or fund shares) in a vehicle that already holds a large portfolio. A management or operating company decides what to buy and sell within the limits of the **prospectus**, the document that sets out the fund's objective, its risks and its fees [f1] [f2]. In Mexico funds are governed by the Investment Funds Law (Ley de Fondos de Inversión) and supervised by the CNBV, the national banking and securities commission; in other countries, by their securities regulator."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Type of fund",
+            "What it buys",
+            "What it is usually used for"
+          ],
+          "filas": [
+            [
+              "Debt or fixed income",
+              "Government or corporate [[bonos-y-renta-fija|bonds]], short or long term.",
+              "Stability and short- or medium-term goals."
+            ],
+            [
+              "Equity",
+              "[[acciones|Stocks]] from a country, sector or region.",
+              "Long-term growth."
+            ],
+            [
+              "Mixed or balanced",
+              "A mix of stocks and bonds in set proportions.",
+              "A ready-made allocation in a single product."
+            ],
+            [
+              "Money market",
+              "Very short-term, high-quality instruments.",
+              "Liquidity, with low price risk."
+            ],
+            [
+              "Index",
+              "Replicates an index, without picking securities.",
+              "Broad diversification at low cost; see [[fondos-indexados-y-etf|index funds and ETFs]]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Every day the fund calculates its **net asset value per unit** (NAV): the value of everything it holds, minus its expenses and liabilities, divided by the units outstanding. You buy and sell at that price, which is set once a day, not instantly like a stock [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "If the portfolio rises 8% in a year and the fund charges 1.5% in annual expenses, your unit rises about 6.5%. Expenses are deducted from the fund's assets little by little, which is why you don't see a separate charge: they are reflected in the price [f4]. Their cumulative effect is explained in [[comisiones-de-inversion|investment fees]]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Management",
+            "How it decides",
+            "Typical cost"
+          ],
+          "filas": [
+            [
+              "Active",
+              "The manager chooses what to buy to try to beat a benchmark index.",
+              "Higher: it pays the research team and trades more."
+            ],
+            [
+              "Passive or index",
+              "Copies an index; does not try to beat it.",
+              "Lower."
+            ]
+          ]
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Liquidity**: each fund states when you can sell (daily, weekly, monthly) and when you receive your money; some charge for leaving before a set period.",
+            "**Minimum amounts**: they are usually low, which lets you [[diversificacion|diversify]] with little money.",
+            "**Taxes**: they depend on the country and the type of fund; often the intermediary withholds part. Check the rules of your [[impuesto-sobre-la-renta|income tax]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Diversification and professional management within reach of small amounts** [f1].",
+            "**They are not guaranteed**: the fund can be worth less than you paid. A fund is not a bank deposit; in Mexico, IPAB insurance (the bank deposit protection agency) covers deposits in banks, not investments in funds [f3] [f1].",
+            "**Fees weigh for years**: a difference of one point a year compounds over the whole investment [f4].",
+            "**Choosing one is a matter of fit**: its type should match your [[perfil-de-inversionista|profile]] and the time frame of the goal."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "What actually happens"
+          ],
+          "filas": [
+            [
+              "“The fund that returned the most last year will be the best”",
+              "Past performance does not guarantee future results; the top spots change a lot from one year to the next [f2]."
+            ],
+            [
+              "“Debt funds can't lose”",
+              "If rates rise or an issuer defaults, the value of the unit falls."
+            ],
+            [
+              "“If I don't see the charge, there's no fee”",
+              "Expenses are deducted within the unit price."
+            ],
+            [
+              "“Owning many funds is diversifying”",
+              "If they invest in the same things, you only add up fees."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Before investing, read the prospectus and the key information document: objective, risks, fees, liquidity and who the manager is [f1]. Check that the operator and the distributor are authorized by your country's regulator."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Record my funds",
+    "texto": "In Net worth · Assets, record each fund with its balance and the net annual return you expect, to see its weight in your net worth."
+  },
+  "comprueba": [
+    {
+      "p": "A fund has 10 million in assets, 0 in liabilities and one million units. What is its value per unit?",
+      "o": [
+        "1",
+        "10",
+        "100"
+      ],
+      "c": 1,
+      "x": "10,000,000 / 1,000,000 = 10: net value divided by the units."
+    },
+    {
+      "p": "A fund's portfolio rises 8% and its annual expenses are 1.5%. Roughly how much does your unit rise?",
+      "o": [
+        "8%",
+        "6.5%",
+        "9.5%"
+      ],
+      "c": 1,
+      "x": "Expenses are deducted from the fund's assets: 8 − 1.5 ≈ 6.5%."
+    },
+    {
+      "p": "Does bank deposit insurance protect your money in an investment fund?",
+      "o": [
+        "Yes, just like an account",
+        "No, a fund is not a deposit",
+        "Only if it is a debt fund"
+      ],
+      "c": 1,
+      "x": "The fund is an investment: its value can fall and deposit insurance does not cover it."
+    },
+    {
+      "p": "What sets a passively managed fund apart?",
+      "o": [
+        "It has no risk",
+        "It copies an index instead of trying to beat it",
+        "It can't be sold"
+      ],
+      "c": 1,
+      "x": "It tracks an index; that is why it trades less and usually charges less."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "mito",
+      "texto": "“They don't charge me a fee because I don't see it”: it's hidden in the fund's price."
+    },
+    {
+      "tipo": "error",
+      "texto": "Picking the fund that returned the most last year."
+    },
+    {
+      "tipo": "dato",
+      "texto": "A fund is not a bank account: deposit insurance doesn't protect it."
+    }
+  ]
+}

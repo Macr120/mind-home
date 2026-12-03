@@ -1,0 +1,158 @@
+{
+  "titulo": "Wie viel für den Ruhestand sparen?",
+  "esencial": "Wie viel du sparen musst, hängt davon ab, wie viel du im Ruhestand ausgeben willst, wie viel dir deine Rente bringt, wie viele Jahre du von deinem Ersparten lebst, welche Rendite es bringt und vor allem, in welchem Alter du anfängst. Ein gängiger Richtwert ist, etwa das 25-Fache der jährlichen Ausgaben anzusparen, die deine Rente nicht deckt (die 4-%-Regel); mit einem Start mit 25 Jahren lässt sich das mit rund 10–12 % des Gehalts erreichen, mit 45 mit fast einem Drittel.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Es ist die Berechnung deines **Ruhestandsziels** und der **Sparquote**, die nötig ist, um es zu erreichen. Sie kombiniert fünf Bausteine:"
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Baustein", "Was er ist", "Wie du ihn schätzt"],
+          "filas": [
+            ["**Gewünschtes Einkommen** ($R$)", "Der Teil deines heutigen Gehalts, den du im Ruhestand haben willst (angestrebte Ersatzquote).", "Geh von deinem [[presupuesto-personal|Budget]] aus: Ohne unterhaltsberechtigte Kinder und ohne Hypothek sinken viele Ausgaben; die für Gesundheit steigen."],
+            ["**Erwartete Rente** ($p$)", "Der Teil des Gehalts, den das Pflichtsystem und die beitragsfreie Rente decken werden.", "Dein Kontoauszug und die offiziellen Rechner; in Mexiko die der CONSAR [f4]."],
+            ["**Jahre im Ruhestand** ($N$)", "Wie lange du von deinem Ersparten lebst.", "Rechne mit einer großzügigen Lebenserwartung: Mit 85 ohne Geld dazustehen ist schlimmer, als dass etwas übrig bleibt."],
+            ["**Reale Rendite** ($r$)", "Was die Anlage nach Abzug der [[rendimiento-real-e-inflacion|Inflation]] bringt.", "Moderate Annahmen; lieber zu niedrig ansetzen."],
+            ["**Sparjahre** ($T$)", "Von heute bis zum Rentenalter.", "Dieser Baustein verändert das Ergebnis am stärksten."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**1. Das Ziel: wie viel Kapital du brauchst.** Im Ruhestand entnimmst du nach und nach Geld aus deinem Ersparten. Die **4-%-Regel** stammt aus Studien mit historischen Daten aus den USA: Im ersten Jahr 4 % des Anfangsguthabens zu entnehmen und danach diesen Betrag inflationsbereinigt reichte in allen von Bengen untersuchten Zeiträumen für mindestens 30 Jahre [f1], ein Ergebnis, das die sogenannte Trinity-Studie bestätigte [f2]. Umgekehrt: Du brauchst etwa das $1 / 0{,}04 = 25$-Fache der jährlichen Ausgaben, die deine Rente nicht deckt."
+        },
+        {
+          "t": "p",
+          "texto": "**2. Das Tempo: wie viel du jedes Jahr sparst.** Das Kapital entsteht aus Einzahlungen, die sich bis zum Ruhestand verzinsen, und wird danach wie eine Annuität aufgebraucht [f5]. Setzt man das Angesparte mit dem Benötigten gleich, ergibt sich die Sparquote (siehe Formel). Die Grafik zeigt diese Quote je nach Einstiegsalter, bei Ruhestand mit 65."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": { "var": "e", "nombre": "Alter beim Start", "desde": 20, "hasta": 55 },
+          "y": { "nombre": "Nötige Sparquote (% des Gehalts)" },
+          "series": [
+            { "expr": "100 * (R - p) * (1 - (1 + r)^(-N)) / ((1 + r)^(65 - e) - 1)", "nombre": "Nötige Sparquote" }
+          ],
+          "parametros": [
+            { "var": "R", "nombre": "Gewünschtes Einkommen (% des Gehalts)", "min": 0.5, "max": 1, "paso": 0.05, "valor": 0.7, "formato": "%" },
+            { "var": "p", "nombre": "Erwartete Rente (% des Gehalts)", "min": 0, "max": 0.4, "paso": 0.05, "valor": 0.2, "formato": "%" },
+            { "var": "r", "nombre": "Reale jährliche Rendite", "min": 0.01, "max": 0.06, "paso": 0.005, "valor": 0.03, "formato": "%" },
+            { "var": "N", "nombre": "Jahre im Ruhestand", "min": 15, "max": 35, "paso": 1, "valor": 25 }
+          ],
+          "pie": "Angenommen sind ein konstantes Gehalt in heutigem Geld, eine feste reale Rendite und dass das Ersparte in N Jahren vollständig aufgebraucht wird. Verschieb das Alter: Nach 40 schießt die Kurve nach oben."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Start mit", "Sparjahre", "Nötige Sparquote (70 % gewünscht, 20 % Rente, 3 % real, 25 Jahre Ruhestand)"],
+          "filas": [
+            ["25", "40", "≈ 11,5 % des Gehalts"],
+            ["35", "30", "≈ 18,3 %"],
+            ["45", "20", "≈ 32,4 %"]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "s = (R - p)\\,\\frac{1-(1+r)^{-N}}{(1+r)^{T}-1}",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$s$: Anteil des Gehalts, den du jedes Jahr sparen musst.",
+            "$R$: gewünschtes Einkommen im Ruhestand als Anteil des Gehalts (70 % = 0,7).",
+            "$p$: erwartete Rente als Anteil des Gehalts.",
+            "$r$: reale jährliche Rendite.",
+            "$N$: Jahre im Ruhestand; $T$: Sparjahre.",
+            "Der Zähler ist der Wert, zum Rentenbeginn, $R - p$ über $N$ Jahre zu erhalten; der Nenner, wie stark eine jährliche Sparrate über $T$ Jahre wächst, beide geteilt durch $r$, das sich kürzt [f5]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Du gibst 20.000 im Monat aus und erwartest eine Rente von 8.000. Welches Kapital brauchst du nach der 4-%-Regel?",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Was dein Erspartes jedes Jahr decken muss.", "tex": "(20\\,000 - 8\\,000) \\cdot 12 = 144\\,000" },
+        { "texto": "Mit 25 multiplizieren (entspricht dem Teilen durch 0,04).", "tex": "144\\,000 \\cdot 25 = 3\\,600\\,000" },
+        { "texto": "Das ist das Ziel in heutigem Geld. Die [[interes-compuesto|Verzinsung]] deiner Einzahlungen erledigt den Rest: Die Grafik sagt dir, welchen Teil des Gehalts du je nach Alter beiseitelegen musst." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Ohne Zahl ist Sparen für den Ruhestand ein Wunsch; mit ihr ist es ein messbares [[metas-de-ahorro|Sparziel]].",
+            "Die Rechnung zeigt die **Kosten des Wartens**: Zwischen einem Start mit 25 und mit 45 verdreifacht sich die nötige Quote fast.",
+            "Sie hilft, zwischen echten Stellschrauben zu wählen: mehr sparen, später in Rente gehen (mehr Spar- und weniger Ruhestandsjahre), im Ruhestand weniger ausgeben oder mit mehr Risiko anlegen, je nach deinem [[perfil-de-inversionista|Anlegerprofil]].",
+            "Deine Pflichtrente zählt: In vielen Ländern deckt sie einen wichtigen Teil des Einkommens [f3], also verhindert ihre Kenntnis, zu viel oder zu wenig zu sparen. Siehe [[sistemas-de-pensiones|Rentensysteme]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Die 4-%-Regel beruht auf historischen Daten der US-Märkte und einem Portfolio mit einem großen Aktienanteil; in anderen Ländern, mit anderen Portfolios oder in Zukunft garantiert sie nichts [f1][f2].",
+            "Für Ruhestandsphasen von mehr als 30 Jahren oder bei hohen Gebühren empfehlen viele Analysen eine niedrigere Entnahmerate, also ein höheres Ziel.",
+            "Die Formel geht von konstanten Renditen aus. In der Realität kann eine schlechte Marktphase direkt zu Beginn des Ruhestands dem Plan stark schaden (Sequenzrisiko).",
+            "Gesundheitskosten im Alter und die Lebensdauer sind ungewiss: Eine [[seguro-de-gastos-medicos|Krankenversicherung]] und ein zusätzlicher Puffer verringern dieses Risiko."
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Das ist eine Schätzung zu Lernzwecken, kein persönlicher Plan. Renten, Steuern und verfügbare Produkte hängen vom Land ab."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Mein Ziel berechnen",
+    "texto": "Nutze bei den Finanzrechnern im Bereich Finanzen „Finanzielle Freiheit“: Gib die monatlichen Ausgaben ein, die deine Rente nicht decken wird, und die Entnahmerate, und leg mit dem Ergebnis das Ziel an."
+  },
+  "comprueba": [
+    {
+      "p": "Wie viel Kapital brauchst du nach der 4-%-Regel, um 100.000 im Jahr zu entnehmen?",
+      "o": ["400.000", "2.500.000", "4.000.000"],
+      "c": 1,
+      "x": "100.000 / 0,04 = 2.500.000, also das 25-Fache der jährlichen Ausgaben."
+    },
+    {
+      "p": "Welche Änderung senkt die nötige Sparquote am stärksten?",
+      "o": ["10 Jahre früher anfangen", "Die Bank wechseln", "In bar sparen"],
+      "c": 0,
+      "x": "Mehr Sparjahre geben dem Zinseszins mehr Zeit und verteilen die Anstrengung."
+    },
+    {
+      "p": "Was passiert mit dem, was du sparen musst, wenn deine erwartete Rente steigt?",
+      "o": ["Es steigt", "Es sinkt", "Es bleibt gleich"],
+      "c": 1,
+      "x": "Die Rente deckt einen größeren Teil des gewünschten Einkommens; dein Erspartes muss weniger decken."
+    },
+    {
+      "p": "Warum ist die 4-%-Regel keine Garantie?",
+      "o": ["Weil sie illegal ist", "Weil sie auf historischen Daten eines Landes beruht und ein bestimmtes Portfolio voraussetzt", "Weil sie nur für junge Leute gilt"],
+      "c": 1,
+      "x": "Sie hat in der Vergangenheit der US-Märkte funktioniert; die Zukunft, andere Märkte und andere Gebühren können anders sein."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Um 144.000 im Jahr aus deinem Ersparten auszugeben, brauchst du etwa 3,6 Millionen: das 25-Fache der Ausgaben." },
+    { "tipo": "pregunta", "texto": "Welchen Teil deines Gehalts müsstest du sparen, wenn du mit 45 statt mit 25 anfängst?" },
+    { "tipo": "mito", "texto": "„Die 4-%-Regel ist eine Garantie“: Sie ist eine Lehre aus der Geschichte, kein Versprechen." }
+  ]
+}

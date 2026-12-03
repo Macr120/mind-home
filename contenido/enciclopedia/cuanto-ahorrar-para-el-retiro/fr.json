@@ -1,0 +1,272 @@
+{
+  "titulo": "Combien épargner pour la retraite",
+  "esencial": "Ce que tu dois épargner dépend de ce que tu veux dépenser à la retraite, de ce que te versera ta pension, du nombre d'années où tu vivras de ton épargne, de son rendement et, surtout, de l'âge auquel tu commences. Une référence courante consiste à réunir environ 25 fois la dépense annuelle que ta pension ne couvre pas (la règle des 4 %) ; en commençant à 25 ans, on peut y arriver en épargnant environ 10 à 12 % du salaire, et à 45 ans, près d'un tiers.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "C'est le calcul de ton **objectif de retraite** et du **taux d'épargne** nécessaire pour l'atteindre. Il combine cinq éléments :"
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Élément",
+            "Ce que c'est",
+            "Comment l'estimer"
+          ],
+          "filas": [
+            [
+              "**Revenu souhaité** ($R$)",
+              "La part de ton salaire actuel que tu veux avoir à la retraite (taux de remplacement visé).",
+              "Pars de ton [[presupuesto-personal|budget]] : sans enfants à charge ni crédit immobilier, beaucoup de dépenses baissent ; celles de santé augmentent."
+            ],
+            [
+              "**Pension attendue** ($p$)",
+              "La part du salaire que couvriront le régime obligatoire et la pension non contributive.",
+              "Ton relevé et les simulateurs officiels ; au Mexique, ceux de la CONSAR, l'autorité de l'épargne retraite [f4]."
+            ],
+            [
+              "**Années de retraite** ($N$)",
+              "Combien de temps tu vivras de ton épargne.",
+              "Prends une espérance de vie généreuse : manquer d'argent à 85 ans est pire que d'en avoir en trop."
+            ],
+            [
+              "**Rendement réel** ($r$)",
+              "Ce que rapporte le placement, [[rendimiento-real-e-inflacion|inflation]] déduite.",
+              "Des hypothèses modérées ; mieux vaut rester prudent."
+            ],
+            [
+              "**Années d'épargne** ($T$)",
+              "D'aujourd'hui à l'âge de la retraite.",
+              "C'est l'élément qui fait le plus varier le résultat."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**1. L'objectif : de quel capital as-tu besoin.** Une fois à la retraite, tu retireras peu à peu de l'argent de ton épargne. La **règle des 4 %** vient d'études sur des données historiques des États-Unis : retirer 4 % du solde initial la première année, puis ce montant ajusté de l'inflation, a suffi pendant au moins 30 ans dans toutes les périodes analysées par Bengen [f1], un résultat confirmé par l'étude dite de Trinity [f2]. À l'inverse : il te faut environ $1 / 0{,}04 = 25$ fois la dépense annuelle que ta pension ne couvre pas."
+        },
+        {
+          "t": "p",
+          "texto": "**2. Le rythme : combien épargner chaque année.** Le capital se constitue par des versements qui se composent jusqu'à la retraite, puis il se consomme comme une rente [f5]. En égalisant ce que tu accumules et ce dont tu as besoin, on obtient le taux d'épargne (voir la formule). Le graphique montre ce taux selon l'âge auquel tu commences, avec une retraite à 65 ans."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "e",
+            "nombre": "Âge auquel tu commences",
+            "desde": 20,
+            "hasta": 55
+          },
+          "y": {
+            "nombre": "Épargne nécessaire (% du salaire)"
+          },
+          "series": [
+            {
+              "expr": "100 * (R - p) * (1 - (1 + r)^(-N)) / ((1 + r)^(65 - e) - 1)",
+              "nombre": "Taux d'épargne nécessaire"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "R",
+              "nombre": "Revenu souhaité (% du salaire)",
+              "min": 0.5,
+              "max": 1,
+              "paso": 0.05,
+              "valor": 0.7,
+              "formato": "%"
+            },
+            {
+              "var": "p",
+              "nombre": "Pension attendue (% du salaire)",
+              "min": 0,
+              "max": 0.4,
+              "paso": 0.05,
+              "valor": 0.2,
+              "formato": "%"
+            },
+            {
+              "var": "r",
+              "nombre": "Rendement réel annuel",
+              "min": 0.01,
+              "max": 0.06,
+              "paso": 0.005,
+              "valor": 0.03,
+              "formato": "%"
+            },
+            {
+              "var": "N",
+              "nombre": "Années de retraite",
+              "min": 15,
+              "max": 35,
+              "paso": 1,
+              "valor": 25
+            }
+          ],
+          "pie": "On suppose un salaire constant en argent d'aujourd'hui, un rendement réel fixe et une épargne entièrement consommée en N ans. Déplace l'âge : la courbe s'envole après 40 ans."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Tu commences à",
+            "Années d'épargne",
+            "Épargne nécessaire (70 % souhaité, 20 % de pension, 3 % réel, 25 ans de retraite)"
+          ],
+          "filas": [
+            [
+              "25",
+              "40",
+              "≈ 11,5 % du salaire"
+            ],
+            [
+              "35",
+              "30",
+              "≈ 18,3 %"
+            ],
+            [
+              "45",
+              "20",
+              "≈ 32,4 %"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "s = (R - p)\\,\\frac{1-(1+r)^{-N}}{(1+r)^{T}-1}",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$s$ : part du salaire que tu dois épargner chaque année.",
+            "$R$ : revenu souhaité à la retraite, en fraction du salaire (70 % = 0,7).",
+            "$p$ : pension attendue, en fraction du salaire.",
+            "$r$ : rendement réel annuel.",
+            "$N$ : années de retraite ; $T$ : années d'épargne.",
+            "Le numérateur est la valeur, au moment de la retraite, du fait de recevoir $R - p$ pendant $N$ ans ; le dénominateur, ce que devient une épargne annuelle au bout de $T$ ans, tous deux divisés par $r$, qui s'annule [f5]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Tu dépenses 20 000 par mois et tu attends une pension de 8 000. De quel capital as-tu besoin avec la règle des 4 % ?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Ce que ton épargne doit couvrir chaque année.",
+          "tex": "(20\\,000 - 8\\,000) \\cdot 12 = 144\\,000"
+        },
+        {
+          "texto": "Multiplie par 25 (cela revient à diviser par 0,04).",
+          "tex": "144\\,000 \\cdot 25 = 3\\,600\\,000"
+        },
+        {
+          "texto": "C'est l'objectif en argent d'aujourd'hui. La [[interes-compuesto|capitalisation]] de tes versements fait le reste : le graphique t'indique quelle part du salaire mettre de côté selon ton âge."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Sans chiffre, épargner pour la retraite reste un souhait ; avec lui, c'est un [[metas-de-ahorro|objectif d'épargne]] mesurable.",
+            "Le calcul montre le **coût de l'attente** : entre commencer à 25 et à 45 ans, le taux nécessaire est presque multiplié par trois.",
+            "Il aide à choisir entre de vrais leviers : épargner plus, partir plus tard (plus d'années d'épargne et moins de retraite), dépenser moins à la retraite ou investir avec plus de risque, selon ton [[perfil-de-inversionista|profil]].",
+            "Ta pension obligatoire compte : dans beaucoup de pays, elle couvre une part importante du revenu [f3] ; la connaître évite d'épargner trop ou trop peu. Voir [[sistemas-de-pensiones|systèmes de retraite]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "La règle des 4 % repose sur des données historiques des marchés américains et sur un portefeuille avec une part importante d'actions ; elle ne garantit rien dans d'autres pays, avec d'autres portefeuilles ou à l'avenir [f1][f2].",
+            "Pour des retraites de plus de 30 ans, ou avec des frais élevés, beaucoup d'analyses suggèrent un taux de retrait plus bas, c'est-à-dire un objectif plus élevé.",
+            "La formule suppose des rendements constants. En réalité, une mauvaise série sur les marchés juste au début de la retraite peut beaucoup abîmer le plan (risque de séquence).",
+            "Les dépenses de santé pendant la vieillesse et la longévité sont incertaines : une [[seguro-de-gastos-medicos|assurance frais médicaux]] et une marge supplémentaire réduisent ce risque."
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "C'est une estimation pédagogique, pas un plan personnel. Les pensions, les impôts et les produits disponibles dépendent du pays."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Calculer mon objectif",
+    "texto": "Dans les calculatrices financières de l'espace Finances, utilise « Liberté financière » : indique la dépense mensuelle que ta pension ne couvrira pas et le taux de retrait, puis crée l'objectif avec le résultat."
+  },
+  "comprueba": [
+    {
+      "p": "Avec la règle des 4 %, de quel capital as-tu besoin pour retirer 100 000 par an ?",
+      "o": [
+        "400 000",
+        "2 500 000",
+        "4 000 000"
+      ],
+      "c": 1,
+      "x": "100 000 / 0,04 = 2 500 000, soit 25 fois la dépense annuelle."
+    },
+    {
+      "p": "Quel changement réduit le plus le taux d'épargne nécessaire ?",
+      "o": [
+        "Commencer 10 ans plus tôt",
+        "Changer de banque",
+        "Épargner en liquide"
+      ],
+      "c": 0,
+      "x": "Plus d'années d'épargne donnent plus de temps aux intérêts composés et répartissent l'effort."
+    },
+    {
+      "p": "Si ta pension attendue augmente, que devient ce que tu dois épargner ?",
+      "o": [
+        "Ça augmente",
+        "Ça baisse",
+        "Ça ne change pas"
+      ],
+      "c": 1,
+      "x": "La pension couvre une plus grande part du revenu souhaité ; ton épargne doit en couvrir moins."
+    },
+    {
+      "p": "Pourquoi la règle des 4 % n'est-elle pas une garantie ?",
+      "o": [
+        "Parce qu'elle est illégale",
+        "Parce qu'elle repose sur des données historiques d'un seul pays et suppose un certain portefeuille",
+        "Parce qu'elle ne vaut que pour les jeunes"
+      ],
+      "c": 1,
+      "x": "Elle a fonctionné dans le passé des marchés américains ; l'avenir, d'autres marchés et d'autres frais peuvent être différents."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Pour dépenser 144 000 par an grâce à ton épargne, il te faut environ 3,6 millions : 25 fois la dépense."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Quelle part de ton salaire devrais-tu épargner si tu commençais à 45 ans au lieu de 25 ?"
+    },
+    {
+      "tipo": "mito",
+      "texto": "« La règle des 4 % est une garantie » : c'est une leçon de l'histoire, pas une promesse."
+    }
+  ]
+}

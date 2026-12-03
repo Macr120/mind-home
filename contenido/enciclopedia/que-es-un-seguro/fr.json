@@ -1,0 +1,243 @@
+{
+  "titulo": "Assurance",
+  "esencial": "Une assurance est un contrat par lequel tu paies une somme petite et certaine (la prime) pour qu'un assureur te rembourse une perte importante et incertaine si survient ce que couvre la police. Elle fonctionne parce que l'assureur regroupe beaucoup de personnes aux risques semblables : les pertes de quelques-uns sont payées avec les primes de tous.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Une assurance **transfère un risque** : tu échanges la possibilité d'une grosse perte (une hospitalisation, un accident de voiture, un incendie, le décès de celui qui fait vivre la famille) contre une dépense fixe et connue. C'est un [[que-es-un-contrato|contrat]] : la **police** indique quels risques elle couvre, pour quel montant, à quelles conditions et ce qui en est exclu [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Terme",
+            "Signification"
+          ],
+          "filas": [
+            [
+              "Assuré / souscripteur",
+              "Celui qui est protégé et celui qui signe et paie ; il peut s'agir de personnes différentes."
+            ],
+            [
+              "Bénéficiaire",
+              "Celui qui reçoit le paiement (en assurance vie, par exemple, les personnes que tu désignes)."
+            ],
+            [
+              "Prime",
+              "Ce que tu paies pour la protection, chaque année ou en plusieurs versements."
+            ],
+            [
+              "Sinistre",
+              "L'événement couvert qui se produit : l'accident, la maladie, le vol."
+            ],
+            [
+              "Capital assuré",
+              "Le maximum que l'assureur paie par événement ou par période de validité."
+            ],
+            [
+              "[[deducible-y-coaseguro|Franchise et coassurance]]",
+              "La part de la perte que tu paies toi-même avant et après l'intervention de l'assurance."
+            ],
+            [
+              "Exclusions",
+              "Ce que la police ne couvre pas, même si cela arrive."
+            ],
+            [
+              "Conditions générales",
+              "Le document qui contient toutes les règles ; c'est lui qui fait foi en cas de réclamation."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "On distingue deux grandes familles : les assurances **de personnes** (vie, frais médicaux, accidents corporels) et les assurances **de dommages** (auto, habitation, responsabilité civile), qui remplacent la valeur de ce qui a été perdu et ne peuvent pas te laisser plus riche qu'avant [f1]."
+        },
+        {
+          "t": "imagen",
+          "archivo": "cafe-lloyds.jpg",
+          "alt": "Gravure colorée d'un café londonien du XVIIIe siècle rempli d'hommes coiffés de tricornes qui lisent des feuilles de nouvelles et discutent.",
+          "pie": "Le café d'Edward Lloyd à Londres, sur une gravure de 1789 : marchands et assureurs de navires s'y retrouvaient ; c'est l'origine du marché de l'assurance Lloyd's."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**Mutualisation du risque.** Personne ne sait si sa maison brûlera cette année, mais sur 10 000 maisons semblables, la proportion qui brûle est assez stable. Cette régularité, c'est la **loi des grands nombres** : plus il y a d'assurés, plus la perte réelle se rapproche de la perte attendue, et l'assureur peut calculer combien facturer [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "La prime se compose de la **perte attendue** (probabilité × coût du sinistre), à laquelle s'ajoutent les frais de l'assureur, les commissions de vente, une marge pour l'incertitude et son bénéfice. C'est pourquoi, **en moyenne, l'assuré paie plus qu'il ne récupère** : ce qu'il achète n'est pas un gain, mais la garantie de ne pas être ruiné si le malheur tombe sur lui [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Exemple de calcul (simplifié)",
+            "Valeur"
+          ],
+          "filas": [
+            [
+              "Probabilité d'incendie sur un an",
+              "1 sur 1 000 (0,1 %)"
+            ],
+            [
+              "Coût s'il survient",
+              "800 000"
+            ],
+            [
+              "Perte attendue par maison",
+              "0,001 × 800 000 = 800"
+            ],
+            [
+              "Prime avec frais et marge (suppose 40 % de plus)",
+              "1 120"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Deux problèmes obligent les assureurs à fixer des règles [f1] :"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Antisélection** (sélection adverse) : celui qui se sait plus exposé a davantage intérêt à s'assurer. D'où les questionnaires, les examens médicaux, les exclusions d'affections préexistantes et les délais de carence ; et c'est pourquoi taire ou falsifier des informations peut annuler la police.",
+            "**Aléa moral** : être assuré peut te rendre moins prudent. Les franchises et la coassurance font que tu paies toujours une part et que tu as intérêt à éviter le sinistre."
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Quand le sinistre survient, tu préviens l'assureur dans le délai prévu par la police, tu fournis des preuves (factures, procès-verbaux, expertises) et il paie directement le prestataire ou te rembourse, déduction faite de ta part. S'il refuse de payer sans raison, tu peux porter plainte auprès de l'autorité financière de ton pays ; au Mexique, auprès de la CONDUSEF, l'organisme public de protection des usagers des services financiers [f2] (voir [[presentar-una-queja|déposer une réclamation]])."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "La règle pratique consiste à assurer ce que tu **ne pourrais pas payer** et à absorber toi-même le reste : une assurance se justifie quand la perte détruirait tes finances, même si elle est improbable [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "",
+            "Petite perte",
+            "Grosse perte"
+          ],
+          "filas": [
+            [
+              "**Fréquente**",
+              "La payer avec ton budget et ton [[fondo-de-emergencia|fonds d'urgence]].",
+              "Prévenir et réduire le risque ; l'assurance coûte une fortune."
+            ],
+            [
+              "**Rare**",
+              "L'absorber toi-même ; l'assurer n'en vaut généralement pas la peine.",
+              "**L'assurer** : c'est le cas idéal pour une assurance."
+            ]
+          ]
+        },
+        {
+          "t": "lista",
+          "items": [
+            "Une hospitalisation grave, un procès pour avoir renversé quelqu'un ou le décès du soutien de famille peuvent coûter des années de revenus : là, l'assurance protège tout ce que tu as construit par ailleurs.",
+            "Certaines assurances sont **obligatoires selon le pays** (par exemple la responsabilité civile automobile dans de nombreux endroits) ou exigées par un crédit, comme l'assurance dommages d'un [[credito-hipotecario|crédit immobilier]].",
+            "La prime est une dépense fixe : inscris-la dans ton [[presupuesto-personal|budget]] pour ne pas avoir de mauvaise surprise au renouvellement."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "« Si je ne m'en sers pas, j'ai jeté mon argent. » Tu as payé pour ne pas porter le risque cette année-là ; c'est comme la ceinture de sécurité dont tu n'as finalement pas eu besoin.",
+            "« Mon assurance couvre tout. » Chaque police comporte des exclusions, des plafonds et des conditions : ce qui compte, c'est ce que disent les conditions générales, pas ce qu'a promis le vendeur [f2].",
+            "« Le moins cher est le meilleur. » Une prime basse peut cacher un capital assuré faible, une franchise élevée ou de larges exclusions. On compare des garanties équivalentes.",
+            "« Mieux vaut tout assurer. » Assurer de petites pertes (un téléphone bon marché, une extension de garantie) coûte en général plus que ce que l'on récupère en moyenne."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Certains risques ne s'assurent presque pas, car ils ne remplissent pas les conditions d'un risque assurable : une perte accidentelle et mesurable, de nombreuses personnes exposées de façon semblable et qui ne soient pas toutes touchées en même temps [f1]. C'est pourquoi les guerres, les pandémies ou l'inflation sont généralement exclues, et les catastrophes naturelles sont soumises à des règles et à des franchises particulières."
+        },
+        {
+          "t": "nota",
+          "texto": "Les lois qui encadrent le contrat d'assurance, les assurances obligatoires et l'autorité de contrôle varient selon le pays. Au Mexique, le contrôle relève de la Comisión Nacional de Seguros y Fianzas et les réclamations sont traitées par la CONDUSEF [f2] ; les assureurs sont regroupés au sein de l'AMIS [f4]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Noter mes primes",
+    "texto": "Enregistre dans les Dépenses de l'espace Finances chaque assurance que tu paies, avec sa date de renouvellement, pour la voir dans ton budget."
+  },
+  "comprueba": [
+    {
+      "p": "Pourquoi un assureur peut-il calculer combien facturer s'il ne sait pas qui aura un sinistre ?",
+      "o": [
+        "Parce qu'il devine qui aura l'accident",
+        "Parce qu'avec beaucoup d'assurés, la proportion de sinistres est stable",
+        "Parce que l'État lui dit combien facturer"
+      ],
+      "c": 1,
+      "x": "C'est la loi des grands nombres : la perte totale d'un grand groupe est prévisible, même si celle de chaque personne ne l'est pas."
+    },
+    {
+      "p": "Quel risque vaut-il le plus la peine d'assurer ?",
+      "o": [
+        "Un risque rare mais qui te ruinerait",
+        "Un risque fréquent et bon marché",
+        "N'importe lequel, plus il y en a, mieux c'est"
+      ],
+      "c": 0,
+      "x": "L'assurance est la plus utile quand la perte serait impossible à payer et peu probable ; les petites pertes se couvrent avec le fonds d'urgence."
+    },
+    {
+      "p": "Un client cache une maladie en souscrivant une assurance santé. Quel problème l'assureur cherche-t-il à éviter avec son questionnaire ?",
+      "o": [
+        "L'aléa moral",
+        "L'antisélection",
+        "L'inflation"
+      ],
+      "c": 1,
+      "x": "L'antisélection, c'est quand s'assurent surtout ceux qui se savent plus exposés ; cacher des informations peut annuler la couverture."
+    },
+    {
+      "p": "En moyenne, qui gagne de l'argent avec une assurance ?",
+      "o": [
+        "L'assuré",
+        "Personne",
+        "L'assureur"
+      ],
+      "c": 2,
+      "x": "La prime ajoute des frais et un bénéfice à la perte attendue ; l'assuré achète une protection, pas un rendement."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "mito",
+      "texto": "« Si je n'ai pas utilisé mon assurance, j'ai jeté mon argent » : ce que tu as acheté, c'est de ne pas porter le risque toi-même."
+    },
+    {
+      "tipo": "dato",
+      "texto": "En moyenne, tu paies plus que tu ne récupères, et pourtant une assurance peut être une excellente décision."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Assurerais-tu ton téléphone ou ta maison ? La règle du rare et de l'impayable te donne la réponse."
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "titulo": "Cryptomonnaies",
+  "esencial": "Les cryptomonnaies sont des actifs numériques enregistrés sur un réseau décentralisé (une chaîne de blocs) plutôt que dans une banque. Aucune banque centrale ne les émet ni ne les garantit, et leur prix dépend uniquement de ce que d'autres sont prêts à payer : il est donc très volatil. Elles comportent en outre des risques de fraude, de vol, de perte des clés et de changements de réglementation.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Le bitcoin, la première d'entre elles, a été décrit en 2008 comme un système de « monnaie électronique » permettant de payer de personne à personne sans intermédiaire financier : les participants du réseau tiennent en commun un registre de toutes les transactions et s'accordent sur la version valide [f1]. Des milliers de crypto-actifs aux finalités diverses sont apparus ensuite."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Terme",
+            "Signification"
+          ],
+          "filas": [
+            [
+              "Chaîne de blocs (*blockchain*)",
+              "Registre public de transactions regroupées en blocs enchaînés par cryptographie, copié sur de nombreux ordinateurs [f1]."
+            ],
+            [
+              "Mécanisme de consensus",
+              "La règle par laquelle le réseau décide quel bloc est valide : preuve de travail (minage, très gourmand en énergie) ou preuve d'enjeu, entre autres [f2]."
+            ],
+            [
+              "Portefeuille (*wallet*)",
+              "Programme ou appareil qui conserve les clés privées permettant de déplacer tes crypto-actifs."
+            ],
+            [
+              "Clé privée",
+              "Le secret qui prouve que tu es le propriétaire. Celui qui la détient contrôle les fonds ; si elle est perdue, il n'existe aucun moyen de les récupérer."
+            ],
+            [
+              "Plateforme d'échange (*exchange*)",
+              "Entreprise qui achète, vend et souvent conserve des crypto-actifs pour toi."
+            ],
+            [
+              "*Stablecoin*",
+              "Crypto-actif qui cherche à garder une valeur fixe par rapport à une monnaie, adossé à des réserves ou à des algorithmes ; sa stabilité dépend de l'existence et du bon fonctionnement de ce soutien [f4]."
+            ]
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "cartera-papel.png",
+          "alt": "Feuille imprimée avec deux codes QR : à gauche une adresse marquée « SHARE » et à droite une clé privée marquée « SECRET ».",
+          "pie": "Un exemple de portefeuille papier : l'adresse (à gauche) se partage pour recevoir ; la clé privée (à droite) est celle qui permet de dépenser et personne ne doit la voir."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Quand tu envoies un crypto-actif, tu signes l'opération avec ta clé privée et tu la diffuses sur le réseau. Les validateurs l'incluent dans un bloc et, une fois celui-ci accepté, la modifier coûte très cher : l'opération est pratiquement **irréversible** [f1]. Aucune banque ne peut annuler un paiement erroné ou frauduleux."
+        },
+        {
+          "t": "p",
+          "texto": "Leur prix ne repose pas sur des flux comme les dividendes d'une [[acciones|action]] ou les intérêts d'une [[bonos-y-renta-fija|obligation]] : il découle de l'offre et de la demande, de la confiance dans le réseau et de la spéculation. C'est pourquoi il monte et descend bien plus fortement que les monnaies ou les actions. La Banque des règlements internationaux a souligné en 2018 qu'en tant que monnaie, elles posent des problèmes d'évolutivité, de consommation d'énergie et de stabilité de valeur [f2]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Risque",
+            "Ce que cela signifie"
+          ],
+          "filas": [
+            [
+              "Volatilité",
+              "Le prix peut monter ou baisser fortement, de façon imprévisible et en quelques heures ; tu peux perdre tout ton investissement [f4]."
+            ],
+            [
+              "Fraude",
+              "Faux projets, systèmes pyramidaux, faux conseillers et arnaques sentimentales utilisent les cryptomonnaies parce qu'elles sont rapides et irréversibles [f3] [f4]."
+            ],
+            [
+              "Conservation",
+              "Si une plateforme fait faillite, est piratée ou ferme, tu peux perdre ce que tu y as déposé ; beaucoup n'offrent pas les protections d'une banque ou d'un courtier réglementé [f4]."
+            ],
+            [
+              "Perte des clés",
+              "Sans la clé privée ou la phrase de récupération, les fonds deviennent inaccessibles pour toujours."
+            ],
+            [
+              "Réglementation",
+              "Les règles changent d'un pays à l'autre et avec le temps ; certaines activités sont restreintes ou interdites."
+            ],
+            [
+              "Liquidité",
+              "Beaucoup de crypto-actifs s'échangent moins que les actions ou les obligations, et les plus petits sont la cible de manœuvres pour gonfler puis effondrer leur prix [f4]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Elles n'ont pas cours légal dans la plupart des pays** et ne sont pas garanties par une banque centrale, contrairement à la monnaie étudiée dans [[del-trueque-al-dinero|du troc à la monnaie]]. Au Mexique, la Banque du Mexique (Banco de México) n'autorise les banques et les établissements de technologie financière à utiliser des actifs virtuels que dans des opérations internes autorisées, sans en transférer le risque aux clients [f5].",
+            "**Leur place dans un portefeuille est une question de [[riesgo-y-rendimiento|risque]]** : ceux qui décident d'en détenir limitent en général le montant à ce qu'ils pourraient perdre entièrement sans compromettre leurs objectifs, selon leur [[perfil-de-inversionista|profil]].",
+            "**Elles ne remplacent pas la [[diversificacion|diversification]]** : beaucoup de crypto-actifs ont tendance à monter et à baisser ensemble.",
+            "**Il y a des usages réels et des débats ouverts** : paiements internationaux, refuge dans les pays en [[hiperinflacion|hyperinflation]] ou soumis à un contrôle des changes, et contrats programmables ; mais aussi des critiques sur leur consommation d'énergie et leur usage dans des activités illicites [f2].",
+            "**Elles ont des coûts** : écarts entre prix d'achat et de vente, commissions de la plateforme et du réseau (voir [[comisiones-de-inversion|frais d'investissement]]), et les gains peuvent être imposables selon le pays."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idée reçue",
+            "Ce qui se passe en réalité"
+          ],
+          "filas": [
+            [
+              "« Elles sont anonymes »",
+              "La plupart des chaînes sont publiques : chaque mouvement est enregistré et peut être retracé, et les plateformes réglementées demandent une pièce d'identité."
+            ],
+            [
+              "« Ce qui est sur la chaîne de blocs est sûr »",
+              "La chaîne peut être robuste, mais les vols ont lieu sur les plateformes, dans les portefeuilles et par la tromperie des utilisateurs."
+            ],
+            [
+              "« Un stablecoin ne peut pas perdre de valeur »",
+              "Certains ont perdu leur parité et d'autres se sont effondrés [f4]."
+            ],
+            [
+              "« Si elle a beaucoup monté avant, elle remontera »",
+              "Les performances passées ne garantissent pas l'avenir, et beaucoup de projets ont disparu."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "nota",
+          "texto": "Quiconque propose des rendements garantis en « investissant dans la crypto » pour toi n'est pas une opportunité légitime ; c'est l'un des signaux de fraude les plus cités par les régulateurs [f3] [f4]. Cet article est éducatif : il ne recommande ni d'acheter ni de vendre un crypto-actif."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Voir les cryptos dans l'espace Finances",
+    "texto": "Dans Marchés · Crypto, suis le prix de quelques cryptomonnaies pendant quelques semaines et observe combien elles varient par rapport aux devises."
+  },
+  "comprueba": [
+    {
+      "p": "Tu envoies une cryptomonnaie à une mauvaise adresse. Que se passe-t-il en général ?",
+      "o": [
+        "La banque la rembourse",
+        "C'est pratiquement irréversible",
+        "Elle s'annule toute seule au bout de 24 heures"
+      ],
+      "c": 1,
+      "x": "Aucun intermédiaire ne peut annuler une opération déjà confirmée sur la chaîne."
+    },
+    {
+      "p": "De quoi dépend le prix d'une cryptomonnaie comme le bitcoin ?",
+      "o": [
+        "De ses dividendes",
+        "De l'offre et de la demande",
+        "De la banque centrale"
+      ],
+      "c": 1,
+      "x": "Il ne génère pas de flux et aucune banque centrale ne le garantit : il vaut ce que d'autres paient pour lui."
+    },
+    {
+      "p": "Tu perds la clé privée et la phrase de récupération de ton portefeuille. Que deviennent les fonds ?",
+      "o": [
+        "Le réseau te les rend",
+        "Ils deviennent inaccessibles",
+        "Ils passent à la plateforme"
+      ],
+      "c": 1,
+      "x": "Qui contrôle la clé contrôle les fonds ; sans elle, il n'y a aucun moyen de les déplacer."
+    },
+    {
+      "p": "Quelqu'un propose de doubler ton argent en un mois en « investissant dans la crypto » pour toi. Qu'est-ce que c'est, le plus probablement ?",
+      "o": [
+        "Une opportunité",
+        "Une fraude",
+        "Un produit réglementé"
+      ],
+      "c": 1,
+      "x": "Les rendements garantis et rapides sont le signal de fraude le plus cité par les régulateurs."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "mito",
+      "texto": "« Les cryptomonnaies sont anonymes » : presque toutes laissent une trace publique."
+    },
+    {
+      "tipo": "dato",
+      "texto": "Si tu perds ta clé privée, personne au monde ne peut te rendre tes cryptomonnaies."
+    },
+    {
+      "tipo": "error",
+      "texto": "Envoyer de l'argent à un « conseiller crypto » qui promet de le doubler en un mois."
+    }
+  ]
+}

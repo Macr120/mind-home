@@ -1,0 +1,225 @@
+{
+  "titulo": "Anlegerprofil",
+  "esencial": "Dein Anlegerprofil fasst zusammen, wie viel Risiko du eingehen solltest – je nach deinen Zielen, deinen Zeiträumen, deiner finanziellen Lage, deinem Wissen und wie gut du es aushältst, dein Geld fallen zu sehen. Es wird festgelegt, bevor du Anlagen auswählst, und überprüft, wenn sich dein Leben ändert.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Zu wissen, welche Anlagen zu dir passen und welche nicht – nach eigenen Kriterien statt nach der Empfehlung des Augenblicks. Das ist die Grundlage für die Entscheidung, wie du dein Geld aufteilst ([[diversificacion|Asset-Allokation]]) [f2]. Viele Vermittler sind verpflichtet, dein Profil zu ermitteln, bevor sie dir etwas empfehlen: In Mexiko verlangt das die CNBV (die Banken- und Wertpapieraufsicht) in den Regeln für Anlagedienstleistungen [f4]; in den USA die Eignungsregel der FINRA [f3]; in der Europäischen Union die MiFID-II-Vorschriften."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Profil (zur Orientierung)",
+            "Priorität",
+            "Was es verträgt"
+          ],
+          "filas": [
+            [
+              "Konservativ",
+              "Das Kapital erhalten und liquide sein.",
+              "Wenige Schwankungen; akzeptiert niedrige Renditen."
+            ],
+            [
+              "Ausgewogen",
+              "Gleichgewicht zwischen Wachstum und Stabilität.",
+              "Moderate vorübergehende Einbrüche."
+            ],
+            [
+              "Offensiv oder dynamisch",
+              "Langfristiges Wachstum.",
+              "Starke und lange Einbrüche im Austausch für eine höhere erwartete Rendite."
+            ]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Namen und Anzahl der Profile unterscheiden sich zwischen Vermittlern und Ländern; wichtig sind die Kriterien weiter unten, nicht das Etikett."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Deine Liste mit Zielen samt Betrag und Datum: Ruhestand, Wohnung, Ausbildung. Wenn du sie noch nicht hast, fang mit deinen [[metas-de-ahorro|Sparzielen]] an.",
+            "Deine monatlichen Einnahmen und Ausgaben und wie stabil dein Einkommen ist.",
+            "Deine Schulden mit ihrem Zinssatz.",
+            "Wie viel du in deinem [[fondo-de-emergencia|Notgroschen]] hast.",
+            "Eine ehrliche Vorstellung davon, welche Anlagen du kennst und welche du schon hattest."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Den Profilfragebogen führt der zugelassene Vermittler durch; niemand Seriöses braucht deine Passwörter oder verlangt, dass du Geld auf ein Privatkonto überweist, um „dein Profil zu erstellen“.",
+            "Wenn ein Berater dir nahelegt, anders zu antworten, um dir ein riskanteres Produkt „anbieten zu können“, ist das ein Warnsignal: Das Profil soll dich schützen.",
+            "Misstraue jedem, der unabhängig von deinem Profil hohe und gleichbleibende Renditen verspricht: Das ist das klassische Zeichen für Betrug [f5].",
+            "Prüfe, ob der Vermittler von der Aufsichtsbehörde deines Landes zugelassen ist (in Mexiko von der CNBV)."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Kläre zuerst das Dringende.** Bevor du mit Risiko anlegst, sorge für einen Notgroschen und tilge teure Schulden: Keine Anlage bringt sicher so viel, wie ein revolvierender Kreditkartensaldo kostet (siehe [[metodo-avalancha|Lawinenmethode]])."
+            },
+            {
+              "texto": "**Lege fest, wofür und bis wann.** Ordne jedem Ziel seinen Zeitraum zu: kurz (unter 3 Jahren), mittel oder lang (über 10). Der Zeitraum ist der Faktor, der am schwersten wiegt; das erklärt der Eintrag [[horizonte-de-inversion|Anlagehorizont]] [f2]."
+            },
+            {
+              "texto": "**Miss deine Risikofähigkeit.** Sie ist objektiv: wie viel du verlieren könntest, ohne dass es dein Leben beeinträchtigt. Stabiles Einkommen, keine Angehörigen zu versorgen und ein langer Zeitraum = mehr Fähigkeit; schwankendes Einkommen oder nahe Ziele = weniger."
+            },
+            {
+              "texto": "**Miss deine Risikotoleranz.** Sie ist psychologisch: wie du reagieren würdest, wenn deine Anlage innerhalb weniger Monate um 20 % oder 30 % fiele [f1]. Wenn du weißt, dass du in Panik verkaufen würdest, ist dein tatsächliches Profil konservativer, als deine Zahlen erlauben."
+            },
+            {
+              "texto": "**Schätze dein Wissen und deine Erfahrung ein.** Leg nur in das an, was du verstehst: wie es Geld verdient, was es kostet und wie du verlieren kannst."
+            },
+            {
+              "texto": "**Nimm den niedrigeren der beiden Werte.** Stimmen Risikofähigkeit und Risikotoleranz nicht überein, nimm den niedrigeren: Über deiner Toleranz anzulegen führt dazu, im schlechtesten Moment zu verkaufen."
+            },
+            {
+              "texto": "**Übersetze es in eine Aufteilung.** Entscheide für jedes Ziel, welcher Prozentsatz in Wachstumsanlagen (wie [[acciones|Aktien]]) und welcher Teil in Stabilität (wie [[bonos-y-renta-fija|Anleihen und festverzinsliche Wertpapiere]]) fließt [f2]."
+            },
+            {
+              "texto": "**Schreib es auf und überprüfe es.** Notiere dein Profil und deine Aufteilung; überprüfe sie einmal im Jahr und wenn sich etwas Großes ändert: Job, Kinder, Erbschaft, das Ziel rückt näher."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Fehler",
+            "Was passiert",
+            "Wie du ihn vermeidest"
+          ],
+          "filas": [
+            [
+              "Den Fragebogen als „idealer Anleger“ beantworten",
+              "Man bietet dir Produkte an, die du in einem Einbruch nicht aushältst.",
+              "Antworte danach, was du tun würdest, nicht danach, was du gern tun würdest."
+            ],
+            [
+              "Ein einziges Profil für alles",
+              "Das Geld für die Anzahlung im nächsten Jahr wird genauso angelegt wie das für den Ruhestand.",
+              "Ein Profil pro Ziel, je nach seinem Zeitraum."
+            ],
+            [
+              "Die Toleranz in einem steigenden Markt messen",
+              "Alle fühlen sich offensiv, wenn alles steigt.",
+              "Stell dir konkrete Verlustzahlen vor, in Geld und nicht in Prozent."
+            ],
+            [
+              "Das Profil eines anderen übernehmen",
+              "Sein Zeitraum, sein Einkommen und sein Temperament sind nicht deine.",
+              "Geh von deinen Zielen und deiner Lage aus."
+            ],
+            [
+              "Es nie überprüfen",
+              "Mit den Jahren passt das Risiko nicht mehr.",
+              "Überprüfe es jedes Jahr und bei jeder großen Veränderung."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Viele dieser Fehler stammen von Verzerrungen, die die [[economia-del-comportamiento|Verhaltensökonomie]] untersucht, etwa Selbstüberschätzung oder Verlustaversion."
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Du kannst für jedes Ziel sagen, welchen Zeitraum es hat und welcher Prozentsatz in Wachstumsanlagen steckt.",
+            "Wenn dein Portfolio morgen um 25 % fiele, weißt du, was du tun würdest, und du bräuchtest dieses Geld nicht.",
+            "Du verstehst, wie jede deiner Anlagen gewinnt und wie sie verliert.",
+            "Das Profil, das dein Vermittler dir zugewiesen hat, stimmt mit dem überein, das du selbst festgelegt hast."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Meine Ziele ordnen",
+    "texto": "Lege unter Ziele · Sparen/Investieren jedes Ziel mit Betrag und Datum an: Der Zeitraum jedes Ziels ist die erste Angabe deines Profils."
+  },
+  "comprueba": [
+    {
+      "p": "Deine Risikofähigkeit ist hoch, aber du weißt, dass du bei einem Einbruch von 20 % alles verkaufen würdest. Welches Profil nimmst du?",
+      "o": [
+        "Das offensive, wegen der Fähigkeit",
+        "Das konservativere der beiden",
+        "Egal"
+      ],
+      "c": 1,
+      "x": "Man nimmt das niedrigere: Ein Profil über deiner Toleranz führt dazu, im schlechtesten Moment zu verkaufen."
+    },
+    {
+      "p": "Du hast einen revolvierenden Kreditkartensaldo und willst anfangen, an der Börse anzulegen. Was kommt zuerst?",
+      "o": [
+        "Anlegen, damit das Geld wächst",
+        "Die teure Schuld tilgen und einen Notgroschen haben",
+        "Den Fragebogen der Bank ausfüllen"
+      ],
+      "c": 1,
+      "x": "Keine Anlage bringt sicher so viel, wie eine teure Schuld kostet."
+    },
+    {
+      "p": "Du sparst für die Anzahlung im nächsten Jahr und für deinen Ruhestand in 30 Jahren. Wie wendest du das Profil an?",
+      "o": [
+        "Ein Profil für alles",
+        "Eines pro Ziel, je nach seinem Zeitraum",
+        "Das für den Ruhestand, weil es das wichtigste ist"
+      ],
+      "c": 1,
+      "x": "Der Zeitraum verändert, wie viel Risiko du eingehen kannst: Geld, das du bald brauchst, sollte nicht von der Börse abhängen."
+    },
+    {
+      "p": "Ein Berater schlägt dir vor, „offensiv“ anzukreuzen, damit er dir ein Produkt verkaufen kann. Was bedeutet das?",
+      "o": [
+        "Dass er dir hilft",
+        "Ein Warnsignal",
+        "Eine normale Formalität"
+      ],
+      "c": 1,
+      "x": "Das Profil soll dich vor Produkten schützen, die nicht zu dir passen; es zu verbiegen ist schlechte Praxis."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "error",
+      "texto": "Den Anlegerfragebogen so beantworten, wie man gern wäre, nicht so, wie man ist."
+    },
+    {
+      "tipo": "dato",
+      "texto": "Stimmen deine Risikofähigkeit und deine Risikotoleranz nicht überein, gilt die niedrigere."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Wenn deine Anlage morgen um 25 % fiele, würdest du verkaufen oder abwarten?"
+    }
+  ]
+}

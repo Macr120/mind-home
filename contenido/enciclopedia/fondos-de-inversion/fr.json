@@ -1,0 +1,128 @@
+{
+  "titulo": "Fonds d'investissement",
+  "esencial": "Un fonds d'investissement réunit l'argent de nombreuses personnes, et un gérant professionnel l'investit dans un portefeuille d'actions, d'obligations ou d'autres actifs selon une politique écrite. Chaque investisseur détient une part proportionnelle du fonds ; il gagne ou perd ce que gagne ou perd le portefeuille, moins les frais.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Au lieu d'acheter toi-même chaque action ou chaque obligation, tu achètes des **parts** (ou actions du fonds) d'un véhicule qui détient déjà un grand portefeuille. Une société de gestion décide quoi acheter et vendre dans les limites du **prospectus**, le document qui fixe l'objectif du fonds, ses risques et ses frais [f1] [f2]. Au Mexique, les fonds sont régis par la Loi sur les fonds d'investissement (Ley de Fondos de Inversión) et supervisés par la CNBV, l'autorité bancaire et boursière ; dans d'autres pays, par leur régulateur des marchés financiers."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Type de fonds", "Ce qu'il achète", "À quoi il sert généralement"],
+          "filas": [
+            ["Obligataire ou de taux", "[[bonos-y-renta-fija|Obligations]] d'État ou d'entreprises, à court ou long terme.", "Stabilité et objectifs à court ou moyen terme."],
+            ["Actions", "[[acciones|Actions]] d'un pays, d'un secteur ou d'une région.", "Croissance à long terme."],
+            ["Mixte ou diversifié", "Combinaison d'actions et d'obligations dans des proportions définies.", "Une répartition toute faite en un seul produit."],
+            ["Monétaire", "Instruments à très court terme et de haute qualité.", "Liquidité, avec un faible risque de prix."],
+            ["Indiciel", "Réplique d'un indice, sans sélection de titres.", "Large diversification à faible coût ; voir [[fondos-indexados-y-etf|fonds indiciels et ETF]]."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Chaque jour, le fonds calcule sa **valeur liquidative par part** (en anglais NAV) : la valeur de tout ce qu'il possède, moins ses frais et ses dettes, divisée par le nombre de parts en circulation. Tu achètes et vends à ce prix, fixé une fois par jour, et non en continu comme une action [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "Si le portefeuille gagne 8 % en un an et que le fonds prélève 1,5 % de frais annuels, ta part progresse d'environ 6,5 %. Les frais sont déduits peu à peu de l'actif du fonds, c'est pourquoi tu ne vois pas de prélèvement séparé : ils se reflètent dans le prix [f4]. Leur effet cumulé est expliqué dans [[comisiones-de-inversion|frais d'investissement]]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Gestion", "Comment elle décide", "Coût typique"],
+          "filas": [
+            ["Active", "Le gérant choisit quoi acheter pour tenter de battre un indice de référence.", "Plus élevé : il rémunère l'équipe d'analyse et réalise plus d'opérations."],
+            ["Passive ou indicielle", "Copie un indice ; ne cherche pas à le battre.", "Plus faible."]
+          ]
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Liquidité** : chaque fonds indique quand tu peux vendre (chaque jour, chaque semaine, chaque mois) et quand tu reçois ton argent ; certains facturent une sortie avant un délai donné.",
+            "**Montants minimums** : ils sont souvent faibles, ce qui permet de [[diversificacion|diversifier]] avec peu d'argent.",
+            "**Impôts** : ils dépendent du pays et du type de fonds ; souvent, l'intermédiaire en retient une partie. Vérifie les règles de ton [[impuesto-sobre-la-renta|impôt sur le revenu]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Diversification et gestion professionnelle accessibles avec de petits montants** [f1].",
+            "**Ils ne sont pas garantis** : le fonds peut valoir moins que ce que tu as payé. Un fonds n'est pas un dépôt bancaire ; au Mexique, l'assurance de l'IPAB (le fonds de garantie des dépôts) protège les dépôts dans les banques, pas les placements en fonds [f3] [f1].",
+            "**Les frais pèsent pendant des années** : un écart d'un point par an se compose pendant toute la durée de l'investissement [f4].",
+            "**En choisir un, c'est une question d'adéquation** : son type doit correspondre à ton [[perfil-de-inversionista|profil]] et à l'horizon de l'objectif."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Idée reçue", "Ce qui se passe en réalité"],
+          "filas": [
+            ["« Le fonds qui a le plus rapporté l'an dernier sera le meilleur »", "Les performances passées ne garantissent pas l'avenir ; les premières places changent beaucoup d'une année à l'autre [f2]."],
+            ["« Les fonds obligataires ne peuvent pas perdre »", "Si les taux montent ou qu'un émetteur fait défaut, la valeur de la part baisse."],
+            ["« Si je ne vois pas de prélèvement, il n'y a pas de frais »", "Les frais sont déduits à l'intérieur du prix de la part."],
+            ["« Avoir beaucoup de fonds, c'est diversifier »", "S'ils investissent dans la même chose, tu ne fais qu'additionner les frais."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Avant d'investir, lis le prospectus et le document d'informations clés : objectif, risques, frais, liquidité et identité du gérant [f1]. Vérifie que la société de gestion et le distributeur sont agréés par le régulateur de ton pays."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Noter mes fonds",
+    "texto": "Dans Patrimoine · Actifs, enregistre chaque fonds avec son solde et le rendement annuel net que tu attends, pour voir son poids dans ton patrimoine."
+  },
+  "comprueba": [
+    {
+      "p": "Un fonds détient 10 millions d'actifs, 0 de dettes et un million de parts. Quelle est sa valeur par part ?",
+      "o": ["1", "10", "100"],
+      "c": 1,
+      "x": "10 000 000 / 1 000 000 = 10 : la valeur nette divisée par le nombre de parts."
+    },
+    {
+      "p": "Le portefeuille d'un fonds gagne 8 % et ses frais annuels sont de 1,5 %. De combien progresse environ ta part ?",
+      "o": ["8 %", "6,5 %", "9,5 %"],
+      "c": 1,
+      "x": "Les frais sont déduits de l'actif du fonds : 8 − 1,5 ≈ 6,5 %."
+    },
+    {
+      "p": "La garantie des dépôts bancaires protège-t-elle ton argent placé dans un fonds d'investissement ?",
+      "o": ["Oui, comme un compte", "Non, un fonds n'est pas un dépôt", "Seulement s'il est obligataire"],
+      "c": 1,
+      "x": "Le fonds est un placement : sa valeur peut baisser et la garantie des dépôts ne le couvre pas."
+    },
+    {
+      "p": "Qu'est-ce qui distingue un fonds à gestion passive ?",
+      "o": ["Il n'a aucun risque", "Il copie un indice au lieu de chercher à le battre", "On ne peut pas le vendre"],
+      "c": 1,
+      "x": "Il suit un indice ; c'est pourquoi il fait moins d'opérations et facture généralement moins."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "mito", "texto": "« On ne me prend pas de frais puisque je ne les vois pas » : ils sont cachés dans le prix du fonds." },
+    { "tipo": "error", "texto": "Choisir le fonds qui a le plus rapporté l'an dernier." },
+    { "tipo": "dato", "texto": "Un fonds n'est pas un compte en banque : la garantie des dépôts ne le protège pas." }
+  ]
+}

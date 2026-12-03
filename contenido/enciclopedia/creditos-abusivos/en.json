@@ -1,0 +1,204 @@
+{
+  "titulo": "Predatory loans and informal lending",
+  "esencial": "A loan is predatory when its cost is disproportionate, its terms are hidden or it is collected through threats; informal loans (private moneylenders, \"gota a gota\" daily-collection loans, unregistered apps) usually combine all three. Before borrowing, check that the lender is registered, demand the annual cost in writing and never pay up front or give access to your contacts.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "We call a **predatory loan** one that exploits the borrower's need or lack of information: it charges interest and fees far above the usual, hides the real cost, imposes [[clausulas-abusivas|unfair contract terms]] or collects through intimidation. An **informal loan** is one given by someone outside the regulated financial system: it is not supervised, it doesn't provide a clear contract or annual cost, and if there is abuse it is harder to defend yourself."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Form",
+            "How it operates"
+          ],
+          "filas": [
+            [
+              "Private moneylender (\"loan shark\", \"usurer\")",
+              "Lends cash at extremely high weekly or monthly interest; sometimes requires signing blank promissory notes or leaving documents or belongings."
+            ],
+            [
+              "\"Gota a gota\" (drip by drip)",
+              "Informal loan with daily in-person collection; late payment is punished with surcharges and threats."
+            ],
+            [
+              "Debt-trap apps (\"montadeudas\")",
+              "They promise express credit with no requirements, ask for access to contacts, photos and files, and then extort the victim by exposing or threatening them and their acquaintances; they are not registered with CONDUSEF, Mexico's financial consumer protection agency [f1]."
+            ],
+            [
+              "Payday loans",
+              "Legal in some places: a term of a few days and a flat fee that, annualized, gives rates of hundreds of percent [f2]."
+            ],
+            [
+              "Advance-fee fraud",
+              "You are \"approved\" for a loan that never arrives after being charged a fee, insurance or \"investigation costs\" [f1]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**The cost hides in the short term.** A charge that looks small becomes huge when annualized: in the US, a charge of 15 per 100 on a two-week loan is equivalent to an APR of almost 400% [f2]. See [[tasa-de-interes-y-costo-total|interest rate and total cost]]."
+        },
+        {
+          "t": "p",
+          "texto": "**The rollover cycle.** Because the term is so short, many people can't pay it back and take out another loan to pay the first, piling fees on fees. Threatening collection tactics push people to pay the predatory lender first and neglect other debts and basic expenses."
+        },
+        {
+          "t": "p",
+          "texto": "**Warning signs** [f1] [f5]:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "It doesn't appear in the official registry of financial institutions (in Mexico, CONDUSEF's SIPRES).",
+            "It asks you for money up front to \"release\" the loan.",
+            "The app asks for access to your contacts, gallery, files or microphone. See [[proteccion-de-datos-personales|personal data protection]].",
+            "There is no contract, no rate and no annual cost (CAT) in writing, or they pressure you to decide right away.",
+            "It doesn't care about your ability to pay or your history: \"no credit check, no requirements\".",
+            "Terms of days or daily collections, and surcharges for any delay."
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**What the law says (Mexico as an example).** In 2014 the Supreme Court ruled that the freedom to agree on interest is limited by usury and that a judge may, on their own initiative and prudently, reduce clearly usurious interest [f3]. In addition, the Federal Criminal Code punishes as fraud obtaining usurious advantages by exploiting a person's ignorance or poor economic circumstances [f4]. Other countries have legal rate caps or anti-usury laws; the rules vary by country."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "An app \"lends\" you 1,000 for 7 days, but deposits only 700 because it deducts a 300 fee, and after 7 days it charges you 1,000. How much does it cost in annual terms?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Cost per week on what you actually received.",
+          "tex": "\\frac{300}{700} \\approx 42.86\\,\\% \\text{ in 7 days}"
+        },
+        {
+          "texto": "Annualized simply, the way an APR is calculated.",
+          "tex": "42.86\\,\\% \\cdot \\frac{365}{7} \\approx 2{,}235\\,\\% \\text{ a year}"
+        },
+        {
+          "texto": "If, when it comes due, you take out another identical loan to pay it, the fee repeats every week: within a month you would have paid more than you received."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Check before borrowing**: look up CONDUSEF's registry (SIPRES) or the equivalent agency and compare the rate and the CAT [f1] [f5].",
+            "**Look for regulated alternatives**: a [[prestamos-personales|personal]] or payroll loan, a registered cooperative, pawning at a supervised institution, or negotiating with your lenders.",
+            "**If you've already fallen for it**: don't pay \"release fees\"; keep evidence (screenshots, messages, numbers); file a complaint with CONDUSEF and, if there are threats or extortion, report it to the police or the public prosecutor's office (Ministerio Público). See [[presentar-una-queja|filing a complaint]].",
+            "**Prevention is cheapest**: an [[fondo-de-emergencia|emergency fund]], even a small one, keeps you from depending on moneylenders in an emergency."
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "casa-empeno.jpg",
+          "alt": "Blue facade of a pawnshop with red signs advertising instant cash and loans.",
+          "pie": "A pawnshop in Louisiana, United States, advertises \"instant cash\". Quick loans are usually expensive: compare their total cost before accepting."
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "What actually happens"
+          ],
+          "filas": [
+            [
+              "“If it's in the app store, it's legal”",
+              "Being published doesn't mean being authorized; check the official registry [f1]."
+            ],
+            [
+              "“It's a small amount, the interest doesn't matter”",
+              "Over short terms, small charges are equivalent to annual rates of hundreds or thousands of percent [f2]."
+            ],
+            [
+              "“I signed, so I have to pay whatever they say”",
+              "In Mexico, clearly usurious interest can be reduced in court [f3]; get advice before paying under pressure."
+            ],
+            [
+              "“Banks can also ask me for access to my contacts”",
+              "Regulated institutions don't ask you to download another app or for access to your confidential information [f1]."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "See my debts in Finance",
+    "texto": "Record any informal loan in Finance's debt plan with its real cost, to decide which one to pay off first."
+  },
+  "comprueba": [
+    {
+      "p": "An app offers you an instant loan if you give it access to your contacts. What do you do?",
+      "o": [
+        "Accept: that's how they verify my identity",
+        "Uninstall it: it's a classic sign of fraud",
+        "Give it access only to the gallery"
+      ],
+      "c": 1,
+      "x": "Asking for contacts, photos or files is the doorway to extortion; regulated institutions don't do it."
+    },
+    {
+      "p": "A 2-week loan charges 15 per 100. Roughly what annual rate is that equivalent to?",
+      "o": [
+        "15%",
+        "30%",
+        "Almost 400%"
+      ],
+      "c": 2,
+      "x": "15% every two weeks, multiplied by the roughly 26 two-week periods in a year, gives almost 400%."
+    },
+    {
+      "p": "What is the first thing worth checking before borrowing from an unknown institution?",
+      "o": [
+        "That it has good reviews",
+        "That it is in the official registry (in Mexico, the SIPRES)",
+        "That it deposits quickly"
+      ],
+      "c": 1,
+      "x": "The registry confirms it is an entity recognized by the authority and that you can file complaints against it there."
+    },
+    {
+      "p": "They charge you surcharges and threaten to publish your photos if you don't pay. What should you do?",
+      "o": [
+        "Pay whatever they ask so they stop",
+        "Keep evidence, complain to the financial authority and report the extortion",
+        "Take out another loan to pay them"
+      ],
+      "c": 1,
+      "x": "The threat is a crime separate from the debt; paying under pressure usually brings new demands."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Receiving 700 and paying back 1,000 in a week is equivalent to more than 2,000% a year."
+    },
+    {
+      "tipo": "mito",
+      "texto": "“If the app is in the store, it's legal”: not necessarily."
+    },
+    {
+      "tipo": "error",
+      "texto": "Giving a loan app access to your contacts and photos."
+    }
+  ]
+}

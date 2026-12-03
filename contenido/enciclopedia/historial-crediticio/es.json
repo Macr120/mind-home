@@ -1,0 +1,125 @@
+{
+  "titulo": "Historial crediticio",
+  "esencial": "Tu historial crediticio es el registro de cómo has pedido y pagado tus créditos, que guardan empresas especializadas (burós de crédito) y que consultan los acreedores, con tu autorización, para decidir si te prestan y a qué tasa. Se construye pagando puntual y se daña con atrasos, que permanecen años.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Es el expediente de tu comportamiento como deudor: qué créditos tienes o tuviste, con quién, por cuánto, cuánto debes y si pagaste a tiempo [f2]. Lo integran **sociedades de información crediticia** (popularmente «burós»), que reciben los datos de bancos, financieras y comercios que otorgan crédito. En México hay dos: **Buró de Crédito** y **Círculo de Crédito**; en EE. UU., Equifax, Experian y TransUnion. Su funcionamiento lo regula la ley de cada país [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Qué contiene", "Ejemplo"],
+          "filas": [
+            ["Datos de identificación", "Nombre, domicilio, RFC o número de identificación."],
+            ["Cuentas de crédito", "Tarjetas, préstamos, hipotecas, créditos de tiendas y de algunos servicios, con su límite o monto y su saldo."],
+            ["Comportamiento de pago", "Si cada pago llegó al corriente o con cuántos días de atraso."],
+            ["Consultas", "Quién revisó tu historial y cuándo."],
+            ["Claves de observación", "Notas como cuenta en cobranza, quita o finiquito con descuento."]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Sobre ese historial se calcula una **calificación crediticia** (score): un número que estima la probabilidad de que pagues. En el modelo FICO de EE. UU. pesan el historial de pagos (35 %), lo que debes y cuánto usas de tus líneas (30 %), la antigüedad (15 %), el crédito nuevo (10 %) y la mezcla de tipos de crédito (10 %) [f3]. Cada buró y país usa su propio modelo, pero los factores se parecen."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "Cuando pides un crédito, el acreedor necesita tu **autorización expresa** para consultar tu historial (en México la exige la ley para personas físicas) [f1]." },
+            { "texto": "Con el historial y tus ingresos decide si te presta, cuánto y a qué tasa; un buen historial suele traducirse en mejores condiciones." },
+            { "texto": "Cada mes tus acreedores informan al buró el estado de tus cuentas." },
+            { "texto": "Los registros se conservan por plazos fijados en la ley; los atrasos se borran tras esos plazos aunque la deuda siga existiendo." }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Plazos en México** (Ley para Regular las Sociedades de Información Crediticia) [f1]:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "La información de un incumplimiento se elimina **72 meses (6 años)** después de que se registró el primer incumplimiento, aunque después pagues parcialmente o firmes un finiquito.",
+            "Los créditos menores a 1 000 UDIS se borran en plazos más cortos que fija Banco de México según el monto.",
+            "No se borran los incumplimientos de créditos de 400 000 UDIS o más, ni los de una persona condenada por un delito patrimonial relacionado con el crédito; si hay juicio pendiente, el borrado se pospone.",
+            "Tienes derecho a tu **Reporte de Crédito Especial gratis cada 12 meses** por correo electrónico o en la oficina del buró, entregado en 5 días hábiles, y a presentar una reclamación si hay un error (arts. 40 a 42)."
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Pagar una deuda vencida no la borra del historial: queda registrada como pagada, con su atraso, hasta que se cumple el plazo. Aun así conviene pagarla, porque la deuda no prescribe por salir del buró y un historial con la cuenta saldada pesa mejor."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Abarata o encarece tu dinero**: un [[credito-hipotecario|crédito hipotecario]] o [[credito-automotriz|automotriz]] puede costar muy distinto según tu historial.",
+            "**Lo consultan otros además de los bancos**: en algunos países también arrendadores, aseguradoras o compañías de telefonía, cuando la ley lo permite [f2].",
+            "**Cómo construirlo**: usa una [[tarjeta-de-credito|tarjeta de crédito]] para gastos que ya ibas a hacer, paga el total puntual y no uses una proporción alta de tus líneas [f3].",
+            "**Cómo cuidarlo**: revisa tu reporte al menos una vez al año, reclama los errores y desconfía de cargos o créditos que no reconoces: pueden ser robo de identidad; ver [[proteccion-de-datos-personales|protección de datos personales]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Idea", "Lo que pasa en realidad"],
+          "filas": [
+            ["«Estar en el buró es malo»", "Todo el que tiene o tuvo crédito está en el buró; lo que importa es cómo pagó."],
+            ["«Sin historial es mejor»", "Sin historial el acreedor no tiene cómo evaluarte y suele negarte el crédito o cobrarte más."],
+            ["«Alguien puede limpiar mi historial por una cuota»", "Nadie puede borrar registros verdaderos antes del plazo legal; esas ofertas suelen ser fraudes. Ver [[creditos-abusivos|créditos abusivos]] y la CONDUSEF [f4]."],
+            ["«Si pago, me sacan del buró de inmediato»", "El registro sigue el plazo legal; pagar mejora tu situación pero no borra el atraso [f1]."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Llevar mis pagos en el Despacho",
+    "texto": "Registra tus créditos en el plan de deudas del Despacho y anota cada pago para no saltarte ninguna fecha."
+  },
+  "comprueba": [
+    {
+      "p": "¿Qué factor pesa más en una calificación tipo FICO?",
+      "o": ["Los ingresos", "El historial de pagos", "El número de tarjetas"],
+      "c": 1,
+      "x": "Pagar a tiempo es el factor principal (35 % en FICO); los ingresos ni siquiera están en el historial."
+    },
+    {
+      "p": "En México, ¿cada cuánto puedes pedir gratis tu Reporte de Crédito Especial?",
+      "o": ["Cada mes", "Cada 12 meses", "Solo una vez en la vida"],
+      "c": 1,
+      "x": "La ley da derecho a un envío gratuito cada vez que transcurren 12 meses."
+    },
+    {
+      "p": "Te atrasaste y luego pagaste toda la deuda. ¿Qué muestra tu historial?",
+      "o": ["Nada: se borra al pagar", "La cuenta pagada, con su atraso, hasta que se cumpla el plazo legal", "Solo el pago final"],
+      "c": 1,
+      "x": "Pagar no borra el atraso; queda registrado hasta que vence el plazo de conservación."
+    },
+    {
+      "p": "Alguien te ofrece borrar tu mal historial a cambio de un pago. ¿Qué es lo más probable?",
+      "o": ["Un servicio legal y rápido", "Un fraude", "Un trámite de la CONDUSEF"],
+      "c": 1,
+      "x": "Los registros correctos solo se borran por plazo legal; lo que sí puedes hacer gratis es reclamar errores."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "mito", "texto": "«Estar en el buró de crédito es malo»: todo el que ha tenido crédito está ahí." },
+    { "tipo": "dato", "texto": "En México puedes pedir gratis tu reporte de crédito cada 12 meses." },
+    { "tipo": "error", "texto": "Pagar a alguien para que «limpie» tu historial crediticio." }
+  ]
+}

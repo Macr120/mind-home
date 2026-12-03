@@ -1,0 +1,134 @@
+{
+  "entrada": "revolucion-francesa",
+  "pilar": "humanidades",
+  "numero": 3,
+  "casa": "arte",
+  "lineas": [
+    {
+      "id": "gancho",
+      "voz": "Error común: creer que la Revolución francesa acabó con el rey en 1789.",
+      "pose": "rechaza",
+      "visual": {
+        "t": "titular",
+        "texto": "¿Sin rey en 1789?",
+        "marca": "mal"
+      },
+      "sfx": "faa"
+    },
+    {
+      "id": "bastilla",
+      "voz": "En 1789 cayó la Bastilla, se abolieron los privilegios",
+      "pose": "explica",
+      "visual": {
+        "t": "imagen",
+        "archivo": "toma-bastilla.jpg"
+      },
+      "titular": "1789: cae la Bastilla"
+    },
+    {
+      "id": "derechos",
+      "voz": "y se proclamaron los derechos del hombre…",
+      "pose": "aprueba",
+      "visual": {
+        "t": "imagen",
+        "archivo": "declaracion-1789.jpg"
+      },
+      "titular": "Derechos del Hombre"
+    },
+    {
+      "id": "monarquia",
+      "voz": "…pero Francia seguía siendo una monarquía. La Constitución de 1791 solo limitó el poder de Luis dieciséis.",
+      "pose": "confundido",
+      "visual": {
+        "t": "linea",
+        "hitos": [
+          {
+            "a": 1789,
+            "texto": "Bastilla"
+          },
+          {
+            "a": 1791,
+            "texto": "Constitución"
+          }
+        ],
+        "corona": true
+      },
+      "titular": "Todavía con rey"
+    },
+    {
+      "id": "republica",
+      "voz": "El rey intentó huir, estalló la guerra y en septiembre de 1792 se proclamó la República.",
+      "pose": "explica",
+      "visual": {
+        "t": "linea",
+        "hitos": [
+          {
+            "a": 1789,
+            "texto": "Bastilla"
+          },
+          {
+            "a": 1791,
+            "texto": "Constitución"
+          },
+          {
+            "a": 1792,
+            "texto": "República"
+          }
+        ]
+      },
+      "titular": "1792: República"
+    },
+    {
+      "id": "tres",
+      "voz": "Tres años después de la Bastilla.",
+      "pose": "miniatura",
+      "visual": {
+        "t": "titular",
+        "texto": "1789 → 1792",
+        "sub": "tres años con rey"
+      },
+      "sfx": "wow"
+    },
+    {
+      "id": "suscribete",
+      "voz": "Si te sorprendió, suscríbete: aquí derrocamos mitos, no reyes.",
+      "pose": "contento",
+      "visual": {
+        "t": "suscribete"
+      },
+      "sfx": "nice"
+    },
+    {
+      "id": "terror",
+      "voz": "Y lo que vino fue más extremo: la ejecución del rey y el Terror.",
+      "pose": "rechaza",
+      "visual": {
+        "t": "linea",
+        "hitos": [
+          {
+            "a": 1792,
+            "texto": "República"
+          },
+          {
+            "a": 1793,
+            "texto": "Ejecución del rey"
+          },
+          {
+            "a": 1794,
+            "texto": "Fin del Terror"
+          }
+        ],
+        "oscuro": true
+      },
+      "titular": "El Terror"
+    },
+    {
+      "id": "cierre",
+      "voz": "Construye tu casa mental o navega la enciclopedia interactiva en MindHaOS. Link en la descripción.",
+      "pose": "pulgar",
+      "visual": {
+        "t": "cierre"
+      }
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "titulo": "Hypothekenkredit",
+  "esencial": "Er ist ein langfristiges Darlehen (meist 10 bis 30 Jahre), um eine Wohnung zu kaufen, zu bauen oder zu modernisieren, und wird mit der Wohnung selbst besichert: Zahlst du nicht mehr, kann sich der Gläubiger aus ihr befriedigen. Er wird in Monatsraten zurückgezahlt, die anfangs fast nur aus Zinsen bestehen, und seine tatsächlichen Kosten vergleicht man über den CAT, nicht nur über den Zinssatz.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Er ist ein [[como-funciona-un-credito|Kredit]] mit **hypothekarischer Sicherheit**: Die Wohnung wird zugunsten der Bank oder des Instituts belastet, bis du fertig gezahlt hast, und diese Hypothek wird zusammen mit deiner Urkunde im öffentlichen Grundbuch eingetragen (siehe [[avaluo-y-escrituras|Wertgutachten und notarielle Urkunden]]). Dank dieser Sicherheit sind die Laufzeiten länger und die Zinsen niedriger als bei einem Privatkredit."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Begriff", "Bedeutung"],
+          "filas": [
+            ["Wert der Immobilie", "Der niedrigere Wert aus Kaufpreis und Gutachtenwert; danach wird berechnet, wie viel man dir leiht."],
+            ["Beleihungsauslauf", "Prozentsatz des Werts, den der Kredit finanziert; der Rest ist dein [[enganche-y-gastos-de-compra|Eigenkapital]]."],
+            ["Laufzeit", "Jahre bis zur Rückzahlung. Eine längere Laufzeit senkt die Monatsrate, erhöht aber die Gesamtzinsen stark."],
+            ["Fester Zinssatz", "Der Zinssatz ändert sich über die ganze Laufzeit nicht: Die Monatsrate ist vorhersehbar."],
+            ["Variabler Zinssatz", "Folgt einem Referenzzins: Die Monatsrate kann steigen oder sinken."],
+            ["CAT (Costo Anual Total)", "In Mexiko der Kennwert, der Zinssatz, Gebühren und andere Kosten in einem einzigen Jahresprozentsatz zusammenfasst, um Angebote zu vergleichen (ähnlich dem effektiven Jahreszins). Siehe [[tasa-de-interes-y-costo-total|Zinssatz und Gesamtkosten]]."],
+            ["Versicherungen", "Meist werden eine Lebensversicherung (tilgt die Schuld, wenn du stirbst) und eine Gebäudeversicherung verlangt; ihre Prämie steckt in der Monatsrate. Siehe [[seguro-de-vida|Lebensversicherung]]."],
+            ["Kredit in indexierten Einheiten", "Manche Kredite lauten auf Einheiten, die mit der Inflation steigen (in Mexiko UDIS); der Saldo in Pesos kann wachsen, obwohl du zahlst."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Fast alle Kredite mit festem Zinssatz werden in **gleichen Monatsraten** zurückgezahlt (Annuitätendarlehen). Jeden Monat werden die Zinsen auf die Restschuld berechnet; der Rest der Rate ist Tilgung. Weil die Schuld anfangs groß ist, geht der größte Teil der Zahlung für Zinsen drauf und der Saldo sinkt langsam; am Ende ist es umgekehrt [f5]."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": { "var": "t", "nombre": "Vergangene Jahre", "desde": 0, "hasta": 30 },
+          "y": { "nombre": "Pesos (Darlehen von 1.000.000)" },
+          "series": [
+            { "expr": "1000000*((1+a/12)^(12*N) - (1+a/12)^(12*min(t,N)))/((1+a/12)^(12*N) - 1)", "nombre": "Restschuld" },
+            { "expr": "1000000*(a/12)/(1-(1+a/12)^(-12*N))*12*min(t,N) - 1000000*((1+a/12)^(12*min(t,N)) - 1)/((1+a/12)^(12*N) - 1)", "nombre": "Bisher gezahlte Zinsen" }
+          ],
+          "parametros": [
+            { "var": "a", "nombre": "Jahreszins", "min": 0.06, "max": 0.16, "paso": 0.005, "valor": 0.105, "formato": "%" },
+            { "var": "N", "nombre": "Laufzeit (Jahre)", "min": 5, "max": 30, "paso": 5, "valor": 20 }
+          ],
+          "pie": "Der Saldo sinkt anfangs langsam und am Ende schnell. Verlängere die Laufzeit: Die Zinskurve endet viel höher. Bei 10,5 % und 20 Jahren zahlst du mehr Zinsen, als du geliehen hast."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Laufzeit (Zins 10,5 %)", "Monatsrate je 1.000.000", "Gesamtzinsen"],
+          "filas": [
+            ["10 Jahre", "13.493,50", "619.220"],
+            ["15 Jahre", "11.053,99", "989.718"],
+            ["20 Jahre", "9.983,80", "1.396.112"],
+            ["25 Jahre", "9.441,82", "1.832.545"],
+            ["30 Jahre", "9.147,39", "2.293.061"]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Von 20 auf 30 Jahre zu gehen senkt die Monatsrate nur um 8 %, erhöht aber die Zinsen um 64 %. Der Zinssatz wiegt genauso: Bei 20 Jahren kosten 1.000.000 bei 9 % monatlich 8.997,26 und bei 12 % 11.010,86. Deshalb leiht dir die Bank nicht nach dem Preis des Hauses, sondern nach deinem nachweisbaren Einkommen, deiner [[historial-crediticio|Bonitätshistorie]] und deinem Alter; die offiziellen Rechner zeigen auch das Einkommen, das du nachweisen musst [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "**Sondertilgungen.** Vorzeitig Kapital zu tilgen verringert den Saldo, auf den die Zinsen berechnet werden; du kannst verlangen, dass sich die Laufzeit verkürzt (spart mehr Zinsen) oder die Monatsrate sinkt. Die Bedingungen für vorzeitige Rückzahlung müssen im Vertrag stehen [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "M = \\frac{P\\,j}{1-(1+j)^{-n}}",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$M$: Monatsrate (ohne Versicherungen und Gebühren).",
+            "$P$: geliehener Betrag.",
+            "$j$: Monatszins, der Jahreszins geteilt durch 12 ($j = a/12$).",
+            "$n$: Anzahl der Monatsraten (Jahre × 12).",
+            "Saldo nach $m$ Zahlungen: $S_m = P\\,\\dfrac{(1+j)^n-(1+j)^m}{(1+j)^n-1}$."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Du leihst dir 1.600.000 auf 20 Jahre zu einem festen Zinssatz von 10,5 % pro Jahr. Wie hoch ist die Monatsrate, wie viel der ersten Zahlung sind Zinsen, und wie viel zahlst du insgesamt?",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Monatszins und Anzahl der Zahlungen:", "tex": "j = 0{,}105/12 = 0{,}00875,\\quad n = 240" },
+        { "texto": "Monatsrate:", "tex": "M = \\frac{1\\,600\\,000 \\cdot 0{,}00875}{1-1{,}00875^{-240}} \\approx 15\\,974{,}08" },
+        { "texto": "Erster Monat: Die Zinsen betragen 1.600.000 × 0,00875 = 14.000; nur 1.974,08 gehen in die Tilgung." },
+        { "texto": "Insgesamt gezahlt: 15.974,08 × 240 ≈ 3.833.779, davon 2.233.779 Zinsen (Versicherungen und Gebühren kommen hinzu)." },
+        { "texto": "Nach 10 Jahren, also nach der Hälfte der Laufzeit, schuldest du noch rund 1.183.835: 74 % des geliehenen Betrags." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Angebote zu vergleichen spart viel Geld**: Ein halber Prozentpunkt über 20 Jahre macht Zehntausende aus. In Mexiko vergleicht der Rechner der CONDUSEF, der Verbraucherschutzbehörde für Finanzdienstleistungen, Banken nach Monatsrate, Anfangsauszahlung, Gesamtzahlung, Zinssatz und CAT [f1].",
+            "**Verbindliches Angebot**: In Mexiko muss dir die Bank kostenlos ein schriftliches Angebot mit den Kreditbedingungen geben, an das sie 20 Kalendertage gebunden ist; es dient zum Vergleich zwischen Instituten [f2].",
+            "**Du kannst die Bank wechseln**: Das mexikanische Recht sieht den Gläubigerwechsel (Subrogation) vor, also dass ein anderes Institut deinen Kredit ablöst und zu besseren Bedingungen übernimmt; bei Krediten mit variablem Zinssatz darf die Gebühr für diese vorzeitige Rückzahlung 1 % des Saldos nicht übersteigen [f2].",
+            "**Steuervorteil je nach Land**: In Mexiko sind die realen Zinsen eines Hypothekenkredits für die selbst genutzte Wohnung in der Jahressteuererklärung absetzbar, wenn der Kredit 750.000 UDIS nicht übersteigt [f3]. Siehe [[deducciones-personales|persönliche Abzüge]].",
+            "**Kredite für Arbeitnehmer**: In Mexiko vergeben Infonavit (mit dem Wohnungsunterkonto, das der Arbeitgeber mit 5 % des Lohns speist) und Fovissste, die staatlichen Wohnungsbaufonds, eigene oder mit Banken kombinierte Kredite [f4].",
+            "**Wenn du nicht zahlen kannst**, sprich mit dem Institut, bevor du in Verzug gerätst: Eine Umschuldung ist besser, als die Wohnung zu verlieren. Die [[seguro-de-hogar|Gebäudeversicherung]] und die Lebensversicherung schützen die Sicherheit und deine Familie."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Vorstellung", "Was tatsächlich passiert"],
+          "filas": [
+            ["„Die längste Laufzeit ist am besten, weil ich weniger im Monat zahle.“", "Du zahlst etwas weniger im Monat und insgesamt viel mehr: Von 20 auf 30 Jahre steigen die Zinsen bei 10,5 % um 64 %."],
+            ["„Der Zinssatz ist alles, was es kostet.“", "Gebühren, Versicherungen und Nebenkosten erhöhen die Kosten; vergleiche den CAT und die Anfangsauszahlung."],
+            ["„Am Anfang extra zu tilgen bringt nichts.“", "Gerade am Anfang spart es am meisten: Es senkt den Saldo, auf den fast alle Zinsen berechnet werden."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Im Bereich Finanzen erfassen",
+    "texto": "Trag deine Hypothek unter Vermögen · Passiva mit Saldo, Zinssatz und Monatsrate ein, um in der Prognose zu sehen, wie deine Schuld sinkt."
+  },
+  "comprueba": [
+    {
+      "p": "Wohin fließt in den ersten Jahren einer Hypothek mit gleichen Monatsraten der größte Teil jeder Zahlung?",
+      "o": ["In die Tilgung", "In die Zinsen", "Immer halb und halb"],
+      "c": 1,
+      "x": "Die Zinsen werden auf den Saldo berechnet, der anfangs fast das ganze Darlehen ist."
+    },
+    {
+      "p": "Du verlängerst die Laufzeit bei gleichem Zinssatz von 20 auf 30 Jahre. Was passiert?",
+      "o": ["Die Monatsrate sinkt und die Gesamtzinsen sinken", "Die Monatsrate sinkt etwas und die Gesamtzinsen steigen stark", "Alles bleibt gleich"],
+      "c": 1,
+      "x": "Du zahlst 10 Jahre länger Zinsen auf einen Saldo, der langsamer sinkt."
+    },
+    {
+      "p": "Zwei Banken bieten denselben Zinssatz, aber eine hat eine Bearbeitungsgebühr und teurere Versicherungen. Welcher Kennwert unterscheidet sie?",
+      "o": ["Der Nominalzins", "Der CAT", "Die Laufzeit"],
+      "c": 1,
+      "x": "Der CAT berücksichtigt außer dem Zinssatz auch Gebühren und andere Kosten."
+    },
+    {
+      "p": "Du bekommst zusätzliches Geld und tilgst damit Kapital, wobei du eine kürzere Laufzeit verlangst. Was erreichst du?",
+      "o": ["Nichts, du zahlst nur früher", "Du zahlst insgesamt weniger Zinsen", "Die Monatsrate steigt"],
+      "c": 1,
+      "x": "Der Saldo sinkt, auf den die Zinsen aller verbleibenden Monate berechnet werden."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Bei einer Hypothek zu 10,5 % über 20 Jahre zahlst du mehr Zinsen, als du geliehen hast." },
+    { "tipo": "error", "texto": "Die längste Laufzeit nur wählen, um die Monatsrate zu senken: Von 20 auf 30 Jahre steigen die Zinsen um 64 %." },
+    { "tipo": "pregunta", "texto": "Wusstest du, dass du deine Hypothek zu einer anderen Bank mit besserem Zinssatz mitnehmen kannst?" }
+  ]
+}

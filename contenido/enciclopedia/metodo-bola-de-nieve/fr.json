@@ -1,0 +1,282 @@
+{
+  "titulo": "Sortir des dettes : la méthode boule de neige",
+  "esencial": "Tu paies le minimum de toutes tes dettes et tout l'argent en plus va à celle dont le solde est le plus petit ; une fois qu'elle est soldée, tu ajoutes ce que tu lui versais à la suivante la plus petite, et ainsi de suite. Ce n'est pas l'ordre qui fait économiser le plus d'intérêts, mais les victoires rapides aident beaucoup de gens à ne pas abandonner le plan.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Un ordre clair pour rembourser plusieurs dettes à la fois, qui te donne vite des résultats visibles : chaque dette que tu clôtures libère son paiement, qui s'ajoute à l'attaque contre la suivante et fait grossir la « boule » [f1]. Une étude portant sur environ 6 000 personnes inscrites à un programme de remboursement de dettes de carte a montré que le nombre de comptes clôturés, plus que leur montant, prédisait qu'elles iraient au bout du programme [f2]."
+        },
+        {
+          "t": "p",
+          "texto": "Le prix de cette motivation, c'est que tu peux payer plus d'intérêts qu'avec la [[metodo-avalancha|méthode avalanche]], qui commence par la dette la plus chère [f1]. L'exemple ci-dessous le mesure."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "La liste complète de tes dettes : créancier, solde actuel, taux d'intérêt et paiement minimum ou mensualité (tu les trouves sur tes relevés).",
+            "Ton [[presupuesto-personal|budget]] mensuel, pour savoir combien tu peux consacrer au total à tes dettes chaque mois.",
+            "Un endroit pour noter soldes et paiements : un tableur, un carnet ou le plan de dettes de l'espace Finances.",
+            "Des rappels ou le prélèvement automatique des paiements minimums pour n'être en retard sur aucun."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Ne cesse jamais de payer les minimums** des autres dettes pour en accélérer une : le retard entraîne des intérêts de retard, des frais et des dommages à ton [[historial-crediticio|historique de crédit]].",
+            "**D'abord un petit coussin** : si tu n'as pas d'épargne, mets de côté un minimum pour les urgences avant d'accélérer ; sinon, le premier imprévu repart sur la carte. Voir [[fondo-de-emergencia|épargne de précaution]].",
+            "**Les priorités à part** : les dettes garanties (maison, voiture), les pensions alimentaires et les impôts ont des conséquences graves en cas de défaut ; maintiens-les à jour quel que soit l'ordre de la méthode.",
+            "**Si tu n'arrives même pas à payer les minimums**, la méthode ne suffit pas : parle à tes créanciers pour restructurer, cherche des conseils gratuits et envisage de [[consolidar-deudas|regrouper]] ; ne te tourne pas vers des prêteurs qui aggraveraient le problème ([[creditos-abusivos|crédits abusifs]])."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Arrête de t'endetter** : ne mets pas de nouveaux achats sur les cartes que tu rembourses."
+            },
+            {
+              "texto": "**Dresse la liste** de toutes tes dettes et classe-les **du plus petit au plus gros solde**, sans regarder le taux (si deux ont un solde proche, mets d'abord celle au taux le plus élevé)."
+            },
+            {
+              "texto": "**Fixe ton paiement mensuel total** consacré aux dettes selon ton budget. La différence entre ce total et la somme des minimums est ton **paiement supplémentaire**."
+            },
+            {
+              "texto": "**Chaque mois, paie le minimum de toutes** et consacre l'intégralité du paiement supplémentaire à la première de la liste [f1]."
+            },
+            {
+              "texto": "**Quand tu soldes une dette**, prends tout ce que tu lui versais (son minimum plus le supplément) et ajoute-le au minimum de la suivante sur la liste."
+            },
+            {
+              "texto": "**Recommence** jusqu'à solder la dernière. Garde le même paiement total même si les minimums baissent : c'est ce qui fait accélérer la boule."
+            },
+            {
+              "texto": "**Note les soldes chaque mois** et mets l'ordre à jour si quelque chose change (un nouveau solde, un taux différent)."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Exemple.** Tu as trois dettes et tu peux payer 3 500 par mois ; les minimums totalisent 2 300, ton supplément est donc de 1 200. Pour simplifier, les minimums sont fixes et il n'y a ni TVA ni nouveaux achats ; l'intérêt de chaque mois est le taux annuel divisé par 12, appliqué au solde."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Dette",
+            "Solde",
+            "Taux annuel",
+            "Minimum"
+          ],
+          "filas": [
+            [
+              "A · prêt",
+              "4 000",
+              "30 %",
+              "300"
+            ],
+            [
+              "B · carte",
+              "18 000",
+              "65 %",
+              "900"
+            ],
+            [
+              "C · prêt sur salaire",
+              "30 000",
+              "25 %",
+              "1 100"
+            ]
+          ]
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Méthode",
+            "Ordre",
+            "Dettes soldées (mois)",
+            "Mois au total",
+            "Intérêts payés"
+          ],
+          "filas": [
+            [
+              "Boule de neige",
+              "A → B → C",
+              "A : 3 · B : 13 · C : 21",
+              "21",
+              "18 023"
+            ],
+            [
+              "Avalanche",
+              "B → A → C",
+              "B : 12 · A : 13 · C : 20",
+              "20",
+              "16 764"
+            ],
+            [
+              "Minimums seulement",
+              "—",
+              "B ne baisse jamais",
+              "Tu n'en finis jamais",
+              "Sans limite"
+            ]
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "bola-de-nieve.jpg",
+          "alt": "Photographie en noir et blanc de 1914 : des femmes en robes longues penchées pour faire rouler des boules de neige sur une pente.",
+          "pie": "Une boule de neige commence petite et grossit en roulant. La méthode tient son nom de là : chaque dette soldée libère de l'argent qui s'ajoute au paiement de la suivante."
+        },
+        {
+          "t": "p",
+          "texto": "La boule de neige te donne la première victoire au mois 3, contre le mois 12 pour l'avalanche, en échange de 1 259 d'intérêts en plus et d'un mois de plus. En ne payant que les minimums, la carte B ne baisse jamais : son premier intérêt, 18 000 × 0,65 / 12 = 975, dépasse déjà son minimum de 900. C'est ainsi que les [[interes-compuesto|intérêts composés]] travaillent contre toi."
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Erreur",
+            "Ce qui se passe",
+            "Comment l'éviter"
+          ],
+          "filas": [
+            [
+              "Continuer à utiliser la carte que tu rembourses",
+              "Le solde remonte et la boule n'avance pas.",
+              "Range la carte ou réserve-la aux seuls remboursements."
+            ],
+            [
+              "Baisser le paiement total quand les minimums baissent",
+              "Tu perds l'effet cumulatif et le plan s'allonge.",
+              "Garde le total mensuel fixe jusqu'à la fin."
+            ],
+            [
+              "Ignorer une dette très chère parce qu'elle est grosse",
+              "Ses intérêts peuvent grossir plus vite que tes paiements.",
+              "Si un minimum ne couvre pas les intérêts, augmente-le ou avance cette dette (variante hybride)."
+            ],
+            [
+              "Retarder un minimum pour payer plus sur la petite",
+              "Les intérêts de retard et les dommages à l'historique effacent le gain.",
+              "D'abord tous les minimums, ensuite le supplément."
+            ],
+            [
+              "Ne pas avoir de coussin",
+              "Un imprévu te renvoie à la carte.",
+              "Mets de côté une petite épargne d'urgence avant d'accélérer."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Avalanche** : la même procédure en classant par taux, du plus élevé au plus bas ; elle fait économiser plus d'intérêts. Voir [[metodo-avalancha|méthode avalanche]].",
+            "**Hybride** : solde d'abord une ou deux dettes très petites pour prendre de l'élan, puis continue par taux.",
+            "**Avec regroupement** : si tu obtiens un prêt à taux plus bas pour réunir plusieurs dettes, il te reste moins de paiements à ordonner. Voir [[consolidar-deudas|regroupement de dettes]].",
+            "La tendance à rembourser d'abord les petites dettes même si ce ne sont pas les plus chères est documentée par des expériences d'économie comportementale [f3] : la connaître t'aide à décider en connaissance de cause."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Le solde total de tes dettes baisse chaque mois ; s'il monte un mois, vérifie les nouveaux achats ou les intérêts de retard.",
+            "Le nombre de dettes en cours baisse selon le calendrier que tu as calculé.",
+            "Tous les minimums sont payés à temps ; ton historique ne montre aucun retard.",
+            "À la fin, l'argent que tu consacrais aux dettes va à l'épargne plutôt qu'à de nouveaux achats à crédit."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Monter ma boule de neige",
+    "texto": "Enregistre tes dettes dans le plan de dettes de l'espace Finances, classe-les du plus petit au plus gros solde et note chaque paiement pour les voir se clôturer une à une."
+  },
+  "comprueba": [
+    {
+      "p": "Dans la boule de neige, à quelle dette va l'argent supplémentaire ?",
+      "o": [
+        "À celle qui a le taux le plus élevé",
+        "À celle qui a le plus petit solde",
+        "À la plus ancienne"
+      ],
+      "c": 1,
+      "x": "On classe par solde, du plus petit au plus gros ; c'est l'avalanche qui classe par taux."
+    },
+    {
+      "p": "Tu as soldé la plus petite dette, à laquelle tu versais 1 500 par mois. Que fais-tu de cet argent ?",
+      "o": [
+        "Je le dépense : j'en ai fini une",
+        "Je l'ajoute au paiement de la dette suivante sur la liste",
+        "Je le répartis entre toutes"
+      ],
+      "c": 1,
+      "x": "C'est ce paiement libéré qui fait grossir la boule."
+    },
+    {
+      "p": "Dans l'exemple, que coûte le choix de la boule de neige plutôt que de l'avalanche ?",
+      "o": [
+        "Rien : cela revient au même",
+        "Environ 1 259 d'intérêts en plus et un mois de plus",
+        "Le double d'intérêts"
+      ],
+      "c": 1,
+      "x": "18 023 contre 16 764 d'intérêts et 21 mois contre 20 ; en échange, la première dette tombe au mois 3."
+    },
+    {
+      "p": "Une carte coûte 975 d'intérêts par mois et son minimum est de 900. Si tu ne paies que le minimum, que se passe-t-il ?",
+      "o": [
+        "Elle baisse lentement",
+        "Elle ne baisse jamais : elle grossit",
+        "Elle est soldée en un an"
+      ],
+      "c": 1,
+      "x": "Si le paiement ne couvre pas l'intérêt, la différence s'ajoute au solde et la dette grossit."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Avec la boule de neige, tu clôtures ta première dette au mois 3 ; avec l'avalanche, au mois 12. Laquelle choisis-tu ?"
+    },
+    {
+      "tipo": "error",
+      "texto": "Baisser ce que tu paies quand les minimums baissent : c'est ainsi que la boule de neige fond."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Vaut-il la peine de payer un peu plus d'intérêts pour voir des victoires rapidement ?"
+    }
+  ]
+}

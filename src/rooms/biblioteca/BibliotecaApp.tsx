@@ -40,10 +40,11 @@ export function BibliotecaApp() {
   // Qué debe enseñar la enciclopedia al entrar desde una charla: un nodo del
   // índice (enlaces a la semilla) o una entrada concreta. También llega de
   // fuera del cuarto («nodo:<id>» / «entrada:<id>» en la intención de la app).
-  const [foco, setFoco] = useState<{ nodoId?: string; entradaId?: number } | null>(() => {
+  const [foco, setFoco] = useState<{ nodoId?: string; entradaId?: number; fabricaId?: string } | null>(() => {
     const dato = intencionApp('biblioteca')?.dato ?? ''
     if (dato.startsWith('nodo:')) return { nodoId: dato.slice(5) }
     if (dato.startsWith('entrada:')) return { entradaId: Number(dato.slice(8)) }
+    if (dato.startsWith('fabrica:')) return { fabricaId: dato.slice(8) }
     return null
   })
   // Qué campo o lección abre Aprender (`abrirApp('biblioteca', 'aprender', '<pilar|lección>')`).

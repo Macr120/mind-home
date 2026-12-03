@@ -1,0 +1,293 @@
+{
+  "titulo": "Mortgage",
+  "esencial": "It is a long-term loan (usually 10 to 30 years) to buy, build or improve a home, secured by the home itself: if you stop paying, the lender can recover the debt from it. It is repaid in monthly payments that at first are almost all interest, and its real cost is compared using the CAT (Mexico's total annual cost, similar to an APR), not just the interest rate.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "It is a [[como-funciona-un-credito|loan]] with a **mortgage guarantee**: the home is encumbered in favor of the bank or institution until you finish paying, and that mortgage is recorded in the public property registry together with your deed (see [[avaluo-y-escrituras|appraisal and deeds]]). Thanks to that guarantee, terms are longer and rates lower than on a personal loan."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Term",
+            "Meaning"
+          ],
+          "filas": [
+            [
+              "Home value",
+              "The lower of the price and the appraised value; how much you can borrow is calculated on it."
+            ],
+            [
+              "Loan-to-value (aforo)",
+              "The percentage of the value the loan finances; the rest is your [[enganche-y-gastos-de-compra|down payment]]."
+            ],
+            [
+              "Term",
+              "Years to pay. A longer term lowers the monthly payment but raises total interest a lot."
+            ],
+            [
+              "Fixed rate",
+              "The rate doesn't change over the whole loan: the monthly payment is predictable."
+            ],
+            [
+              "Variable rate",
+              "It follows a reference rate: the monthly payment can go up or down."
+            ],
+            [
+              "CAT (Costo Anual Total, total annual cost)",
+              "In Mexico, the indicator that combines the rate, fees and other costs into a single annual percentage to compare offers, similar to an APR. See [[tasa-de-interes-y-costo-total|interest rate and total cost]]."
+            ],
+            [
+              "Insurance",
+              "Usually required: life insurance (pays off the debt if you die) and property insurance on the home; their premiums are included in the monthly payment. See [[seguro-de-vida|life insurance]]."
+            ],
+            [
+              "Loan in indexed units",
+              "Some loans are denominated in units that rise with inflation (in Mexico, UDIS); the balance in pesos can grow even though you are paying."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Almost all fixed-rate loans are repaid with **equal monthly payments** (the French amortization system). Each month the interest is calculated on what you still owe; the rest of the payment goes to principal. Since the debt is large at first, most of the payment goes to interest and the balance falls slowly; at the end the opposite happens [f5]."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "t",
+            "nombre": "Years elapsed",
+            "desde": 0,
+            "hasta": 30
+          },
+          "y": {
+            "nombre": "Pesos (loan of 1,000,000)"
+          },
+          "series": [
+            {
+              "expr": "1000000*((1+a/12)^(12*N) - (1+a/12)^(12*min(t,N)))/((1+a/12)^(12*N) - 1)",
+              "nombre": "Balance you still owe"
+            },
+            {
+              "expr": "1000000*(a/12)/(1-(1+a/12)^(-12*N))*12*min(t,N) - 1000000*((1+a/12)^(12*min(t,N)) - 1)/((1+a/12)^(12*N) - 1)",
+              "nombre": "Cumulative interest paid"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "a",
+              "nombre": "Annual rate",
+              "min": 0.06,
+              "max": 0.16,
+              "paso": 0.005,
+              "valor": 0.105,
+              "formato": "%"
+            },
+            {
+              "var": "N",
+              "nombre": "Term (years)",
+              "min": 5,
+              "max": 30,
+              "paso": 5,
+              "valor": 20
+            }
+          ],
+          "pie": "The balance falls slowly at first and quickly at the end. Lengthen the term: the interest curve ends up much higher. At 10.5% over 20 years you pay more in interest than you borrowed."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Term (10.5% rate)",
+            "Monthly payment per 1,000,000",
+            "Total interest"
+          ],
+          "filas": [
+            [
+              "10 years",
+              "13,493.50",
+              "619,220"
+            ],
+            [
+              "15 years",
+              "11,053.99",
+              "989,718"
+            ],
+            [
+              "20 years",
+              "9,983.80",
+              "1,396,112"
+            ],
+            [
+              "25 years",
+              "9,441.82",
+              "1,832,545"
+            ],
+            [
+              "30 years",
+              "9,147.39",
+              "2,293,061"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Going from 20 to 30 years lowers the monthly payment by only 8%, but raises interest by 64%. The rate matters just as much: over 20 years, each 1,000,000 costs 8,997.26 a month at 9% and 11,010.86 at 12%. That's why the bank doesn't lend based on the price of the house, but on your verifiable income, your [[historial-crediticio|credit history]] and your age; official simulators also show the income you'll be asked to prove [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "**Prepayments.** Paying down principal early reduces the balance on which interest is calculated; you can ask to shorten the term (saves more interest) or lower the monthly payment. The prepayment conditions must be stated in the contract [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "M = \\frac{P\\,j}{1-(1+j)^{-n}}",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$M$: monthly payment (without insurance or fees).",
+            "$P$: amount borrowed.",
+            "$j$: monthly rate, the annual rate divided by 12 ($j = a/12$).",
+            "$n$: number of monthly payments (years × 12).",
+            "Balance after $m$ payments: $S_m = P\\,\\dfrac{(1+j)^n-(1+j)^m}{(1+j)^n-1}$."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "You borrow 1,600,000 over 20 years at a fixed annual rate of 10.5%. What is the monthly payment, how much of the first payment is interest and how much do you pay in total?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Monthly rate and number of payments:",
+          "tex": "j = 0.105/12 = 0.00875,\\quad n = 240"
+        },
+        {
+          "texto": "Monthly payment:",
+          "tex": "M = \\frac{1{,}600{,}000 \\cdot 0.00875}{1-1.00875^{-240}} \\approx 15{,}974.08"
+        },
+        {
+          "texto": "First month: the interest is 1,600,000 × 0.00875 = 14,000; only 1,974.08 goes to principal."
+        },
+        {
+          "texto": "Total paid: 15,974.08 × 240 ≈ 3,833,779, of which 2,233,779 is interest (plus insurance and fees on top)."
+        },
+        {
+          "texto": "After 10 years, with half the term done, you still owe about 1,183,835: 74% of what you borrowed."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Comparing offers saves a lot of money**: half a point of interest over 20 years is tens of thousands. In Mexico, the simulator from CONDUSEF, the financial consumer protection agency, compares banks by monthly payment, upfront cost, total payment, rate and CAT [f1].",
+            "**Binding offer**: in Mexico, the bank must give you, free of charge, a written offer with the loan's terms, which binds it for 20 calendar days; it is useful for comparing institutions [f2].",
+            "**You can switch banks**: Mexican law provides for subrogation of the creditor, meaning another institution pays off your loan and takes it over on better terms; on variable-rate loans, the fee for that prepayment cannot exceed 1% of the balance [f2].",
+            "**Tax benefit depending on the country**: in Mexico, the real interest paid on a mortgage for your home is deductible on the annual tax return if the loan does not exceed 750,000 UDIS [f3]. See [[deducciones-personales|personal deductions]].",
+            "**Loans for workers**: in Mexico, Infonavit (with the housing sub-account the employer funds with 5% of salary) and Fovissste grant their own loans or loans combined with banks [f4].",
+            "**If you can't pay**, talk to the institution before you fall behind: restructuring is better than losing the home. [[seguro-de-hogar|Property insurance]] and life insurance protect the collateral and your family."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "What really happens"
+          ],
+          "filas": [
+            [
+              "\"The longest term is best because I pay less each month.\"",
+              "You pay a little less each month and much more in total: from 20 to 30 years, interest rises 64% at 10.5%."
+            ],
+            [
+              "\"The rate is all it costs.\"",
+              "Fees, insurance and expenses raise the cost; compare the CAT and the upfront cost."
+            ],
+            [
+              "\"Paying extra at the start doesn't help.\"",
+              "The start is when it saves the most: it reduces the balance on which almost all the interest is charged."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Record it in Finance",
+    "texto": "Record your mortgage in Net worth · Liabilities with its balance, rate and monthly payment to see how your debt goes down in the forecast."
+  },
+  "comprueba": [
+    {
+      "p": "In the first years of a mortgage with equal monthly payments, where does most of each payment go?",
+      "o": [
+        "To principal",
+        "To interest",
+        "Always half and half"
+      ],
+      "c": 1,
+      "x": "Interest is calculated on the balance, which at first is almost the whole loan."
+    },
+    {
+      "p": "You lengthen the term from 20 to 30 years at the same rate. What happens?",
+      "o": [
+        "The monthly payment and total interest both go down",
+        "The monthly payment goes down a little and total interest goes up a lot",
+        "Everything stays the same"
+      ],
+      "c": 1,
+      "x": "You pay interest for 10 more years on a balance that falls more slowly."
+    },
+    {
+      "p": "Two banks offer the same rate, but one has an origination fee and more expensive insurance. Which indicator tells them apart?",
+      "o": [
+        "The nominal rate",
+        "The CAT",
+        "The term"
+      ],
+      "c": 1,
+      "x": "The CAT includes fees and other costs in addition to the rate."
+    },
+    {
+      "p": "You receive some extra money and put it toward principal, asking to shorten the term. What do you achieve?",
+      "o": [
+        "Nothing, you just pay ahead",
+        "You pay less interest in total",
+        "You raise the monthly payment"
+      ],
+      "c": 1,
+      "x": "It lowers the balance on which the interest for all remaining months is calculated."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "With a mortgage at 10.5% over 20 years you pay more in interest than you borrowed."
+    },
+    {
+      "tipo": "error",
+      "texto": "Choosing the longest term just to lower the monthly payment: from 20 to 30 years, interest rises 64%."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Did you know you can move your mortgage to another bank that gives you a better rate?"
+    }
+  ]
+}

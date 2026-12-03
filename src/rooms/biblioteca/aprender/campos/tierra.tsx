@@ -16,7 +16,7 @@ export default function Aprender({ leccion }: { leccion?: string }) {
       ruta={RUTA_TIERRA}
       generadores={GEN_TIERRA}
       contenido={useContenidoTierra()}
-      tituloPilar={t('biblioteca.nodo.tierra', 'Ciencias de la Tierra')}
+      tituloPilar={t('biblioteca.nodo.tierra', 'Tierra y universo')}
       color={COLOR}
       opTutor={OP_TUTOR}
       leccionInicial={leccion}

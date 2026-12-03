@@ -1,0 +1,255 @@
+{
+  "titulo": "Persönliches Budget",
+  "esencial": "Ein Plan, der das Einkommen eines Zeitraums (meist eines Monats) im Voraus auf Ausgaben, Sparen und Schuldentilgung verteilt; am Ende des Zeitraums wird er mit dem verglichen, was tatsächlich ausgegeben wurde, und korrigiert.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Ein Budget blickt **nach vorn**: Es legt fest, wie viel in jeden Bereich fließt, bevor das Geld ausgegeben wird. Das [[registrar-los-gastos|Erfassen der Ausgaben]] blickt **zurück**: Es hält fest, was schon passiert ist. Man braucht beides: Ohne Erfassung ist das Budget ein Ratespiel, und ohne Budget zählt die Erfassung nur auf, was weg ist [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Bestandteil",
+            "Was dazugehört"
+          ],
+          "filas": [
+            [
+              "Nettoeinkommen",
+              "Was du tatsächlich bekommst: Gehalt nach Steuern und Abzügen plus andere Einnahmen (Mieteinnahmen, Zuschüsse, Nebenjobs)."
+            ],
+            [
+              "Fixkosten",
+              "Ausgaben, die sich mit gleichem Betrag wiederholen: Miete oder Hypothek, Schulgebühren, Abos, Ratenzahlungen. Siehe [[gastos-fijos-y-variables|Fixkosten und variable Kosten]]."
+            ],
+            [
+              "Variable Kosten",
+              "Ausgaben, die sich von Monat zu Monat ändern: Essen, Verkehr, Ausgehen, Kleidung."
+            ],
+            [
+              "Sparen",
+              "Was du für den [[fondo-de-emergencia|Notgroschen]] und für deine Ziele zurücklegst."
+            ],
+            [
+              "Schuldentilgung",
+              "Was du auf Kredite und Karten einzahlst, wenn möglich mehr als die Mindestzahlung."
+            ],
+            [
+              "Saldo",
+              "Was übrig bleibt: Einkommen minus alles Vorherige. Geplant sollte er null oder positiv sein."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Jedes Budget beruht auf einer buchhalterischen Gleichung: $\\text{Saldo} = \\text{Nettoeinkommen} - \\text{Ausgaben} - \\text{Sparen} - \\text{Schuldentilgung}$. Ist der geplante Saldo negativ, ist der Plan schon vor dem Start gescheitert: Du musst das Einkommen erhöhen oder einen Posten kürzen."
+        },
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Schätze das Nettoeinkommen des Zeitraums.** Schwankt es, nimm einen schwachen Monat und nicht den Durchschnitt (siehe [[presupuesto-con-ingresos-variables|Budget bei schwankendem Einkommen]])."
+            },
+            {
+              "texto": "**Weise jedem Bereich seinen Betrag zu.** Zuerst das Verpflichtende (notwendige Fixkosten und Mindestzahlungen auf Schulden), dann das Sparen und zuletzt das Frei-Verfügbare."
+            },
+            {
+              "texto": "**Erfasse deine Ausgaben** während des Zeitraums nach Kategorien [f4]."
+            },
+            {
+              "texto": "**Vergleiche und passe an.** Prüfe am Monatsende, in welchen Kategorien du drüber lagst und warum, und korrigiere den Plan für den nächsten Monat."
+            }
+          ]
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Methode",
+            "Wie sie verteilt",
+            "Für wen sie passt"
+          ],
+          "filas": [
+            [
+              "Nach Kategorien",
+              "Eine Obergrenze für jeden Posten (Essen, Verkehr, Freizeit …).",
+              "Wer es detailliert will und seine Ausgaben schon erfasst."
+            ],
+            [
+              "Nullbasiert",
+              "Verteilt jeden Peso des Einkommens, bis der geplante Saldo genau 0 ist.",
+              "Wer volle Kontrolle will; kostet mehr Zeit."
+            ],
+            [
+              "[[regla-50-30-20|50/30/20-Regel]]",
+              "50 % Bedürfnisse, 30 % Wünsche, 20 % Sparen und Schulden.",
+              "Wer gerade anfängt und eine einfache Richtschnur will."
+            ],
+            [
+              "Umschläge oder Unterkonten",
+              "Trennt das Geld jedes Postens physisch (Bargeld oder Unterkonten).",
+              "Wer mit Karte zu viel ausgibt."
+            ],
+            [
+              "Bezahl dich zuerst selbst",
+              "Lege das Sparen am Zahltag beiseite und lebe vom Rest. Siehe [[ahorro-automatico|automatisches Sparen]].",
+              "Wer nicht spart, weil „nie etwas übrig bleibt“."
+            ]
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "sobres.jpg",
+          "alt": "Hände, die Geldscheine in Kunststoffumschläge eines Ringordners stecken; einer der Umschläge trägt die Aufschrift „Vacation“.",
+          "pie": "Die Umschlagmethode: Das Bargeld jeder Kategorie kommt in einen eigenen Umschlag (hier der für den Urlaub), und ist er leer, ist Schluss mit den Ausgaben für diesen Posten."
+        },
+        {
+          "t": "p",
+          "texto": "Das funktioniert zu einem guten Teil, weil wir so über Geld denken: Menschen verteilen ihre Ausgaben auf „mentale Konten“ nach Kategorien, und eine Obergrenze pro Kategorie bremst die Ausgaben darin, auch wenn sich das Gesamteinkommen nicht ändert [f3]. Das ist Verhaltensökonomie zu deinen Gunsten."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Du verdienst 18.000 netto im Monat. Du planst: Fixkosten 9.000 (Miete, Nebenkosten, Verkehr, Handy), variable Kosten 5.400, Sparen 2.000 und Schuldentilgung 1.000. Am Monatsende lagen die variablen Kosten bei 6.300. Welchen Saldo hast du geplant und welchen erreicht?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Geplanter Saldo.",
+          "tex": "18\\,000 - 9\\,000 - 5\\,400 - 2\\,000 - 1\\,000 = 600"
+        },
+        {
+          "texto": "Tatsächlicher Saldo: Die variablen Kosten stiegen um 900.",
+          "tex": "18\\,000 - 9\\,000 - 6\\,300 - 2\\,000 - 1\\,000 = -300"
+        },
+        {
+          "texto": "Es fehlen 300. Wird das nicht korrigiert, kommen sie von der Karte oder aus den Ersparnissen. Jetzt gilt es herauszufinden, welche variable Kategorie übergelaufen ist, und ihre Obergrenze oder die Ausgaben im nächsten Monat anzupassen."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Nur wenige behalten den Überblick.** In Mexiko führten 2023 53,2 % der Erwachsenen irgendeine Aufzeichnung ihrer Einnahmen und Ausgaben, und nur 32,8 % sagten, dass sie sich auch daran halten [f2].",
+            "**Es verhindert, dass die Lücke in teuren Schulden endet**: Was nicht aufgeht, landet meist auf der [[tarjeta-de-credito|Kreditkarte]], die Zinsen auf Zinsen verlangt.",
+            "**Es macht aus Zielen Raten**: Du weißt, wie viel du jeden Monat zurücklegen kannst und wie lange du bis zum Ziel brauchst.",
+            "**Es bringt Lecks ans Licht**: Viele merken beim Erfassen, dass sie für Kleinigkeiten ausgeben, die sich summieren und nicht zu ihren Prioritäten passen [f4]. Siehe [[gastos-hormiga|Kleinstausgaben]].",
+            "**Es verringert die Unsicherheit**: Zu wissen, was im Monat ansteht, senkt den Stress bei Unvorhergesehenem und zeigt rechtzeitig, ob ein Monat knapp wird."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Annahme",
+            "Was tatsächlich passiert"
+          ],
+          "filas": [
+            [
+              "„Budgetieren ist etwas für Leute, die viel verdienen“",
+              "Bei wenig Spielraum ist das Budget wichtiger: Ein Fehler von 500 Pesos wiegt bei einem kleinen Einkommen schwerer."
+            ],
+            [
+              "„Wenn nichts übrig bleibt, kann ich nicht sparen“",
+              "Wenn Sparen das ist, was übrig bleibt, bleibt fast nie etwas übrig. Es wird am Anfang eingeplant, wie eine Fixausgabe."
+            ],
+            [
+              "„Ein Budget gilt für immer“",
+              "Es wird jeden Monat überprüft und ändert sich, wenn sich das Einkommen, [[finanzas-en-pareja-y-familia|die Familie]] oder die Ziele ändern."
+            ],
+            [
+              "„Wenn ich einen Monat drüber liege, taugt es nichts mehr“",
+              "Abweichungen sind normal; der Wert liegt darin, zu sehen, wo, und es im nächsten Monat zu korrigieren."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Ein Budget ist eine Schätzung: Es sieht das Unvorhergesehene nicht voraus, deshalb braucht es einen Notgroschen im Hintergrund. Ausgaben, die einmal im Jahr anfallen (Versicherung, Grundsteuer, Einschreibegebühren), sprengen den Monat, in den sie fallen, wenn man sie nicht verteilt: Teile ihren Betrag durch 12 und lege ihn jeden Monat zurück."
+        },
+        {
+          "t": "nota",
+          "texto": "Das Budget ordnet das Geld, das du hast; es ersetzt nicht, das Einkommen zu erhöhen, wenn die notwendigen Ausgaben nicht mehr hineinpassen."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Cashflow in Finanzen öffnen",
+    "texto": "Trage dein Monatsbudget unter Cashflow › Saldo ein und vergleiche es mit deinen Ausgaben nach Kategorien im Zeitraum."
+  },
+  "comprueba": [
+    {
+      "p": "Was ist der Unterschied zwischen Budget und Ausgabenerfassung?",
+      "o": [
+        "Es ist dasselbe unter anderem Namen",
+        "Das Budget plant vorher; die Erfassung notiert hinterher",
+        "Die Erfassung ist nur für Unternehmen"
+      ],
+      "c": 1,
+      "x": "Das Budget teilt das Geld zu, bevor es ausgegeben wird; die Erfassung notiert, was schon ausgegeben wurde, und dient dazu, den Plan zu korrigieren."
+    },
+    {
+      "p": "Nettoeinkommen 12.000; Ausgaben 9.500; Sparen 1.500; Schulden 1.500. Was zeigt der geplante Saldo?",
+      "o": [
+        "Dass 500 übrig bleiben",
+        "Dass der Plan genau aufgeht",
+        "Dass schon vor dem Start 500 fehlen"
+      ],
+      "c": 2,
+      "x": "12.000 − 9.500 − 1.500 − 1.500 = −500: Du musst einen Posten kürzen oder das Einkommen erhöhen."
+    },
+    {
+      "p": "Wie hoch ist der geplante Saldo bei einem nullbasierten Budget?",
+      "o": [
+        "Null, weil jeder Peso einen Zweck hat",
+        "Was am Monatsende übrig bleibt",
+        "20 % des Einkommens"
+      ],
+      "c": 0,
+      "x": "Nullbasiert heißt, das gesamte Einkommen (einschließlich Sparen) zu verteilen, bis kein Geld mehr ohne Zweck bleibt."
+    },
+    {
+      "p": "Die Autoversicherung wird einmal im Jahr bezahlt. Wie kommt sie in ein Monatsbudget?",
+      "o": [
+        "Nur in dem Monat, in dem sie bezahlt wird",
+        "Sie wird durch 12 geteilt und jeden Monat zurückgelegt",
+        "Gar nicht: Sie ist etwas Unvorhergesehenes"
+      ],
+      "c": 1,
+      "x": "Jährliche Ausgaben anteilig zu verteilen verhindert, dass der Zahlungsmonat überläuft."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "In Mexiko sagen nur 32,8 % der Erwachsenen, dass sie sich an ihre Ausgabenerfassung halten."
+    },
+    {
+      "tipo": "mito",
+      "texto": "„Ich spare, was übrig bleibt“: Genau deshalb bleibt nie etwas übrig."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Weißt du, ohne aufs Konto zu schauen, wie viel du letzten Monat für Essen außer Haus ausgegeben hast?"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "titulo": "Cuánto ahorrar para el retiro",
+  "esencial": "Lo que necesitas ahorrar depende de cuánto quieres gastar al retirarte, cuánto te dará tu pensión, cuántos años vivirás de tu ahorro, cuánto rinde y, sobre todo, a qué edad empiezas. Una referencia común es reunir unas 25 veces el gasto anual que tu pensión no cubre (la regla del 4 %); empezando a los 25 años, eso puede lograrse ahorrando alrededor de un 10–12 % del sueldo, y a los 45, cerca de un tercio.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Es el cálculo de tu **meta de retiro** y de la **tasa de ahorro** necesaria para alcanzarla. Combina cinco piezas:"
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Pieza", "Qué es", "Cómo estimarla"],
+          "filas": [
+            ["**Ingreso deseado** ($R$)", "La parte de tu sueldo actual que quieres tener al retirarte (tasa de reemplazo objetivo).", "Parte de tu [[presupuesto-personal|presupuesto]]: sin hijos a cargo ni hipoteca, muchos gastos bajan; los de salud suben."],
+            ["**Pensión esperada** ($p$)", "La parte del sueldo que cubrirá el sistema obligatorio y la pensión no contributiva.", "Tu estado de cuenta y las calculadoras oficiales; en México, las de la CONSAR [f4]."],
+            ["**Años de retiro** ($N$)", "Cuánto tiempo vivirás del ahorro.", "Usa una esperanza de vida generosa: quedarte sin dinero a los 85 es peor que que te sobre."],
+            ["**Rendimiento real** ($r$)", "Lo que rinde la inversión descontada la [[rendimiento-real-e-inflacion|inflación]].", "Supuestos moderados; mejor quedarse corto."],
+            ["**Años de ahorro** ($T$)", "De hoy a la edad de retiro.", "Es la pieza que más mueve el resultado."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**1. La meta: cuánto capital necesitas.** Una vez retirado, irás retirando dinero de tu ahorro. La **regla del 4 %** sale de estudios con datos históricos de Estados Unidos: retirar el 4 % del saldo inicial el primer año, y después esa cantidad ajustada por inflación, alcanzó para al menos 30 años en todos los periodos analizados por Bengen [f1], resultado que confirmó el llamado estudio Trinity [f2]. Al revés: necesitas unas $1 / 0{,}04 = 25$ veces el gasto anual que tu pensión no cubra."
+        },
+        {
+          "t": "p",
+          "texto": "**2. El ritmo: cuánto ahorrar cada año.** El capital se forma con aportaciones que se componen hasta el retiro, y luego se consume como una anualidad [f5]. Igualando lo que acumulas con lo que necesitas sale la tasa de ahorro (ve la fórmula). La gráfica muestra esa tasa según la edad a la que empiezas, con retiro a los 65."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": { "var": "e", "nombre": "Edad a la que empiezas", "desde": 20, "hasta": 55 },
+          "y": { "nombre": "Ahorro necesario (% del sueldo)" },
+          "series": [
+            { "expr": "100 * (R - p) * (1 - (1 + r)^(-N)) / ((1 + r)^(65 - e) - 1)", "nombre": "Tasa de ahorro necesaria" }
+          ],
+          "parametros": [
+            { "var": "R", "nombre": "Ingreso deseado (% del sueldo)", "min": 0.5, "max": 1, "paso": 0.05, "valor": 0.7, "formato": "%" },
+            { "var": "p", "nombre": "Pensión esperada (% del sueldo)", "min": 0, "max": 0.4, "paso": 0.05, "valor": 0.2, "formato": "%" },
+            { "var": "r", "nombre": "Rendimiento real anual", "min": 0.01, "max": 0.06, "paso": 0.005, "valor": 0.03, "formato": "%" },
+            { "var": "N", "nombre": "Años de retiro", "min": 15, "max": 35, "paso": 1, "valor": 25 }
+          ],
+          "pie": "Supone sueldo constante en dinero de hoy, rendimiento real fijo y que el ahorro se consume por completo en N años. Mueve la edad: la curva se dispara después de los 40."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Empiezas a los", "Años de ahorro", "Ahorro necesario (70 % deseado, 20 % de pensión, 3 % real, 25 años de retiro)"],
+          "filas": [
+            ["25", "40", "≈ 11,5 % del sueldo"],
+            ["35", "30", "≈ 18,3 %"],
+            ["45", "20", "≈ 32,4 %"]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "s = (R - p)\\,\\frac{1-(1+r)^{-N}}{(1+r)^{T}-1}",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$s$: parte del sueldo que debes ahorrar cada año.",
+            "$R$: ingreso deseado en el retiro, como fracción del sueldo (70 % = 0,7).",
+            "$p$: pensión esperada, como fracción del sueldo.",
+            "$r$: rendimiento real anual.",
+            "$N$: años de retiro; $T$: años de ahorro.",
+            "El numerador es el valor, al retirarte, de recibir $R - p$ durante $N$ años; el denominador, cuánto crece un ahorro anual durante $T$ años, ambos divididos entre $r$, que se cancela [f5]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Gastas 20 000 al mes y esperas una pensión de 8 000. ¿Qué capital necesitas con la regla del 4 %?",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Lo que debe cubrir tu ahorro cada año.", "tex": "(20\\,000 - 8\\,000) \\cdot 12 = 144\\,000" },
+        { "texto": "Multiplica por 25 (equivale a dividir entre 0,04).", "tex": "144\\,000 \\cdot 25 = 3\\,600\\,000" },
+        { "texto": "Esa es la meta en dinero de hoy. La [[interes-compuesto|capitalización]] de tus aportaciones hace el resto: la gráfica te dice qué parte del sueldo apartar según tu edad." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Sin una cifra, ahorrar para el retiro es un deseo; con ella, es una [[metas-de-ahorro|meta de ahorro]] medible.",
+            "El cálculo muestra el **costo de esperar**: entre empezar a los 25 y a los 45, la tasa necesaria casi se triplica.",
+            "Ayuda a decidir entre palancas reales: ahorrar más, retirarse más tarde (más años de ahorro y menos de retiro), gastar menos en el retiro o invertir con más riesgo, según tu [[perfil-de-inversionista|perfil]].",
+            "Tu pensión obligatoria cuenta: en muchos países cubre una parte importante del ingreso [f3], así que conocerla evita ahorrar de más o de menos. Ve [[sistemas-de-pensiones|sistemas de pensiones]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "La regla del 4 % se basa en datos históricos de mercados de Estados Unidos y una cartera con una parte importante en acciones; no garantiza nada en otros países, con otras carteras o en el futuro [f1][f2].",
+            "Para retiros de más de 30 años, o con comisiones altas, muchos análisis sugieren una tasa de retiro más baja, es decir, una meta mayor.",
+            "La fórmula supone rendimientos constantes. En la realidad, una mala racha de mercado justo al empezar el retiro puede dañar mucho el plan (riesgo de secuencia).",
+            "Los gastos de salud en la vejez y la longevidad son inciertos: un [[seguro-de-gastos-medicos|seguro de gastos médicos]] y un margen extra reducen ese riesgo."
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Es una estimación educativa, no un plan personal. Las pensiones, los impuestos y los productos disponibles dependen del país."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Calcular mi meta",
+    "texto": "En las calculadoras financieras del Despacho usa «Libertad financiera»: pon el gasto mensual que tu pensión no cubrirá y la tasa de retiro, y crea la meta con el resultado."
+  },
+  "comprueba": [
+    {
+      "p": "Con la regla del 4 %, ¿cuánto capital necesitas para retirar 100 000 al año?",
+      "o": ["400 000", "2 500 000", "4 000 000"],
+      "c": 1,
+      "x": "100 000 / 0,04 = 2 500 000, es decir, 25 veces el gasto anual."
+    },
+    {
+      "p": "¿Qué cambio reduce más la tasa de ahorro necesaria?",
+      "o": ["Empezar 10 años antes", "Cambiar de banco", "Ahorrar en efectivo"],
+      "c": 0,
+      "x": "Más años de ahorro dan más tiempo al interés compuesto y reparten el esfuerzo."
+    },
+    {
+      "p": "Si tu pensión esperada sube, ¿qué pasa con lo que debes ahorrar?",
+      "o": ["Sube", "Baja", "No cambia"],
+      "c": 1,
+      "x": "La pensión cubre una parte mayor del ingreso deseado; tu ahorro debe cubrir menos."
+    },
+    {
+      "p": "¿Por qué la regla del 4 % no es una garantía?",
+      "o": ["Porque es ilegal", "Porque se basa en datos históricos de un país y supone cierta cartera", "Porque solo vale para jóvenes"],
+      "c": 1,
+      "x": "Funcionó en el pasado de los mercados de EE. UU.; el futuro, otros mercados y otras comisiones pueden ser distintos."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Para gastar 144 000 al año de tu ahorro necesitas unos 3,6 millones: 25 veces el gasto." },
+    { "tipo": "pregunta", "texto": "¿Qué parte de tu sueldo tendrías que ahorrar si empiezas a los 45 en vez de a los 25?" },
+    { "tipo": "mito", "texto": "«La regla del 4 % es una garantía»: es una lección de la historia, no una promesa." }
+  ]
+}

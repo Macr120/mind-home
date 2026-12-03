@@ -1,0 +1,257 @@
+{
+  "titulo": "Fonds d'urgence",
+  "esencial": "C'est de l'argent mis de côté uniquement pour les imprévus (une réparation, une maladie, une perte de revenu), conservé dans un endroit sûr et disponible immédiatement. L'objectif habituel est de couvrir trois à six mois de dépenses essentielles, en commençant par une petite somme.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Une réserve de liquidités pour des dépenses que tu n'avais pas prévues —réparer la voiture ou la maison, une facture médicale, une perte de revenus—, séparée de l'argent du quotidien [f1]. Sa fonction n'est pas de rapporter, mais **d'éviter qu'un imprévu se transforme en dette** ou en vente précipitée à mauvais prix."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "C'est une urgence",
+            "Ce n'est pas une urgence"
+          ],
+          "filas": [
+            [
+              "Perdre son emploi ou une forte baisse de revenu.",
+              "Les promotions, les vacances, le nouveau téléphone."
+            ],
+            [
+              "Une dépense médicale urgente non couverte par une assurance.",
+              "Des dépenses que tu savais à venir : taxe foncière, inscriptions, l'assurance annuelle (celles-là vont dans le budget)."
+            ],
+            [
+              "Une réparation indispensable de la voiture qui te sert à travailler ou de la maison.",
+              "Les cadeaux et les fêtes de fin d'année."
+            ]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Définis par écrit ce qui compte comme une urgence pour toi et applique-le toujours de la même façon ; ainsi le fonds ne se dilue pas dans des dépenses qui étaient en fait prévisibles [f1]."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Il se calcule sur les **dépenses essentielles**, celles que tu devrais continuer à payer même si tu cessais de gagner de l'argent : logement, nourriture, factures, transport, santé et minimums des dettes (surtout les [[gastos-fijos-y-variables|dépenses fixes]] nécessaires). La référence la plus utilisée est de trois à six mois de ces dépenses [f2]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Ta situation",
+            "Vers quoi viser"
+          ],
+          "filas": [
+            [
+              "Emploi stable, deux revenus dans le foyer, sans personnes à charge",
+              "Environ 3 mois."
+            ],
+            [
+              "Un seul revenu, enfants ou personnes à ta charge",
+              "Environ 6 mois."
+            ],
+            [
+              "Revenu variable, indépendant ou carrière très spécialisée",
+              "Plus de 6 mois : il te faut plus de temps pour retrouver des revenus [f2]. Voir [[presupuesto-con-ingresos-variables|budget avec des revenus variables]]."
+            ]
+          ]
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "m",
+            "nombre": "Mois d'épargne",
+            "desde": 0,
+            "hasta": 60
+          },
+          "y": {
+            "nombre": "Pesos"
+          },
+          "series": [
+            {
+              "expr": "A*m",
+              "nombre": "Fonds accumulé"
+            },
+            {
+              "expr": "k*G",
+              "nombre": "Objectif du fonds"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "A",
+              "nombre": "Versement mensuel",
+              "min": 500,
+              "max": 10000,
+              "paso": 250,
+              "valor": 1500
+            },
+            {
+              "var": "G",
+              "nombre": "Dépenses essentielles par mois",
+              "min": 3000,
+              "max": 40000,
+              "paso": 500,
+              "valor": 12000
+            },
+            {
+              "var": "k",
+              "nombre": "Mois de couverture",
+              "min": 1,
+              "max": 12,
+              "paso": 1,
+              "valor": 3
+            }
+          ],
+          "pie": "Le croisement des deux lignes est le mois où tu complètes le fonds. Augmente le versement ou baisse les dépenses essentielles et regarde de combien il avance."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Où le placer** : liquide et sûr, sur un compte d'épargne d'une banque ou d'une coopérative réglementée, séparé du compte courant [f1][f2]. Au Mexique, l'IPAB (l'organisme public de garantie des dépôts bancaires) protège les dépôts jusqu'à 400 000 UDIS (unités de compte indexées sur l'inflation) par personne et par banque [f5].",
+            "**Où ne pas le placer** : dans des placements qui peuvent baisser juste au moment où tu en as besoin, ni dans quelque chose qui met des jours à se transformer en argent. Qu'il rapporte un peu aide face à l'[[rendimiento-real-e-inflacion|inflation]], mais la priorité est la disponibilité.",
+            "**Comment le remplir** : avec un objectif concret, des versements réguliers, des virements automatiques et l'argent exceptionnel (prime de fin d'année, remboursement d'impôts, cadeaux en espèces) [f1]. Voir [[ahorro-automatico|épargne automatique]].",
+            "**Après l'avoir utilisé** : on le reconstitue avec les mêmes stratégies avant de revenir à d'autres objectifs [f1]."
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "alcancia.jpg",
+          "alt": "Récipient en plastique transparent rempli de billets et de pièces, posé sur un tapis.",
+          "pie": "Une épargne gardée à la maison est à portée de main, mais elle ne rapporte rien et peut se perdre ou être volée. Pour le fonds d'urgence, mieux vaut un compte protégé et disponible."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "F = k \\cdot G \\qquad m = \\frac{F - S}{A}",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$F$ : taille du fonds.",
+            "$k$ : mois de couverture (en général de 3 à 6).",
+            "$G$ : dépenses essentielles d'un mois.",
+            "$S$ : ce que tu as déjà mis de côté pour cela.",
+            "$A$ : versement mensuel ; $m$ : mois qu'il te faudra pour le compléter."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Tes dépenses essentielles sont de 12 000 par mois, tu n'as rien d'épargné et tu peux mettre 1 500 de côté par mois. Combien de temps te faut-il pour avoir un mois de couverture, et combien pour en avoir trois ?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Premier objectif, un mois de dépenses.",
+          "tex": "m = 12\\,000 / 1\\,500 = 8 \\text{ mois}"
+        },
+        {
+          "texto": "Objectif de trois mois.",
+          "tex": "F = 3 \\cdot 12\\,000 = 36\\,000 \\qquad m = 36\\,000 / 1\\,500 = 24 \\text{ mois}"
+        },
+        {
+          "texto": "Si tu y ajoutes en plus la moitié d'une prime de fin d'année de 9 000, tu retires 4 500 de ce qui manque : trois mois de couverture en 21 mois au lieu de 24."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Beaucoup de ménages n'en ont pas.** Aux États-Unis, 63 % des adultes ont déclaré en 2025 qu'ils couvriraient une dépense imprévue de 400 dollars avec des liquidités ou leur équivalent ; les autres devraient emprunter, vendre quelque chose ou ne pourraient pas payer [f3].",
+            "**Au Mexique, le coussin est souvent mince** : en 2023, 52,0 % des adultes avaient une forme d'épargne, et pour 57,3 % d'entre eux elle équivalait à une quinzaine de revenu ou moins ; seuls 10,3 % avaient plus de trois mois. 34,6 % ont dit avoir une capacité faible ou nulle à faire face à des dépenses inattendues [f4].",
+            "**Évite la dette chère** : sans fonds, l'imprévu finit sur la [[tarjeta-de-credito|carte de crédit]] ou en prêts à taux élevés [f1].",
+            "**Te donne de la marge face au [[desempleo|chômage]]** : chercher du travail avec des mois couverts permet de mieux choisir.",
+            "**Protège tes placements** : avec un fonds à part, tu n'as pas à vendre quand le marché est en baisse [f2]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Trois à six mois est une référence, pas un chiffre exact : différents spécialistes proposent plus ou moins selon la stabilité du revenu. Un fonds ne remplace pas une assurance : un accident ou une longue hospitalisation peuvent coûter bien plus que six mois de dépenses, et c'est à cela que sert l'[[seguro-de-gastos-medicos|assurance frais médicaux]]."
+        },
+        {
+          "t": "nota",
+          "texto": "Si tu as des dettes à taux très élevés, une stratégie fréquente consiste à réunir d'abord un petit fonds (par exemple, un mois de dépenses), puis à partager l'effort entre la dette et l'achèvement du fonds."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Créer mon fonds dans Finances",
+    "texto": "Dans Objectifs › Épargne/Investissement, crée l'objectif « Fonds d'urgence » avec le montant de trois mois de tes dépenses essentielles et note chaque versement."
+  },
+  "comprueba": [
+    {
+      "p": "Tes dépenses essentielles sont de 10 000 par mois. Quelle fourchette de fonds est la référence habituelle ?",
+      "o": [
+        "De 10 000 à 20 000",
+        "De 30 000 à 60 000",
+        "De 100 000 à 120 000"
+      ],
+      "c": 1,
+      "x": "De trois à six mois de dépenses essentielles : de 3 × 10 000 à 6 × 10 000."
+    },
+    {
+      "p": "Quel est le meilleur endroit pour le fonds d'urgence ?",
+      "o": [
+        "Les actions d'une seule entreprise",
+        "Un compte d'épargne réglementé, séparé et disponible",
+        "Un dépôt à terme sur cinq ans"
+      ],
+      "c": 1,
+      "x": "Il doit être disponible immédiatement et ne pas perdre de valeur juste quand tu en as besoin."
+    },
+    {
+      "p": "Tu travailles à ton compte et tes revenus changent beaucoup d'un mois à l'autre. Que fais-tu de l'objectif ?",
+      "o": [
+        "Je le baisse à un mois",
+        "Je le monte au-delà de six mois",
+        "Je n'ai pas besoin de fonds"
+      ],
+      "c": 1,
+      "x": "Avec un revenu variable ou difficile à remplacer, une réserve plus grande est préférable."
+    },
+    {
+      "p": "Tu as utilisé la moitié du fonds pour une réparation. Et ensuite ?",
+      "o": [
+        "Le reconstituer avant de revenir à d'autres objectifs",
+        "Le laisser ainsi : il a rempli son rôle",
+        "Emprunter pour le reconstituer"
+      ],
+      "c": 0,
+      "x": "Le fonds existe pour être utilisé, puis il se reconstruit avec des versements."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Au Mexique, parmi ceux qui épargnent, plus de la moitié n'a qu'une quinzaine de côté."
+    },
+    {
+      "tipo": "error",
+      "texto": "Utiliser le fonds d'urgence pour les vacances ou la taxe foncière : ce n'est pas une urgence."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Si demain tu n'as plus de revenu, combien de mois tiens-tu ?"
+    }
+  ]
+}

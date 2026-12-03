@@ -1,0 +1,204 @@
+{
+  "titulo": "Crédits abusifs et prêts informels",
+  "esencial": "Un crédit est abusif quand son coût est disproportionné, que ses conditions sont cachées ou qu'il est recouvré par la menace ; les prêts informels (prêteurs particuliers, « gota a gota », applications non enregistrées) réunissent souvent les trois. Avant d'emprunter, vérifie que le créancier est enregistré, exige le coût annuel par écrit, et ne paie jamais d'avance ni ne donne accès à tes contacts.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "On appelle **crédit abusif** celui qui profite du besoin ou du manque d'information de l'emprunteur : il applique des intérêts et des frais bien au-delà de l'usage, cache le coût réel, impose des [[clausulas-abusivas|clauses abusives]] ou recouvre par l'intimidation. Un **prêt informel** est accordé par quelqu'un en dehors du système financier réglementé : il n'est pas supervisé, ne fournit ni contrat clair ni coût annuel, et en cas d'abus il est plus difficile de se défendre."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Forme",
+            "Comment ça fonctionne"
+          ],
+          "filas": [
+            [
+              "Prêteur particulier (« agiotista », « usurier »)",
+              "Prête en espèces avec des intérêts hebdomadaires ou mensuels exorbitants ; exige parfois de signer des billets à ordre en blanc ou de laisser des documents ou des biens."
+            ],
+            [
+              "« Gota a gota » (« goutte à goutte »)",
+              "Prêt informel avec recouvrement quotidien en personne ; le retard est puni par des pénalités et des menaces."
+            ],
+            [
+              "Applications « montadeudas » (de prêts frauduleux)",
+              "Elles promettent un crédit express sans conditions, demandent l'accès aux contacts, aux photos et aux fichiers, puis extorquent la victime en l'exposant ou en la menaçant, elle et ses proches ; elles ne sont pas enregistrées auprès de la CONDUSEF, l'organisme mexicain de protection des usagers des services financiers [f1]."
+            ],
+            [
+              "Prêts « jour de paie » (payday)",
+              "Légaux à certains endroits : quelques jours de durée et des frais fixes qui, annualisés, donnent des taux de plusieurs centaines de pour cent [f2]."
+            ],
+            [
+              "Arnaque à l'avance de frais",
+              "On t'« accorde » un prêt qui n'arrive jamais, après t'avoir fait payer des frais, une assurance ou des « frais d'enquête » [f1]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**Le coût se cache dans la durée courte.** Des frais qui paraissent faibles deviennent énormes une fois annualisés : aux États-Unis, des frais de 15 pour 100 sur un prêt de deux semaines équivalent à une APR de près de 400 % [f2]. Voir [[tasa-de-interes-y-costo-total|taux d'intérêt et coût total]]."
+        },
+        {
+          "t": "p",
+          "texto": "**Le cycle de renouvellement.** Comme la durée est très courte, beaucoup de gens ne peuvent pas rembourser et empruntent de nouveau pour payer le premier prêt, en accumulant frais sur frais. Le recouvrement par la menace pousse à payer d'abord le prêteur abusif et à négliger d'autres dettes et dépenses essentielles."
+        },
+        {
+          "t": "p",
+          "texto": "**Signaux d'alerte** [f1] [f5] :"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "Il ne figure pas au registre officiel des établissements financiers (au Mexique, le SIPRES de la CONDUSEF).",
+            "Il te demande de l'argent d'avance pour « débloquer » le prêt.",
+            "L'application demande l'accès à tes contacts, ta galerie, tes fichiers ou ton micro. Voir [[proteccion-de-datos-personales|protection des données personnelles]].",
+            "Il n'y a ni contrat, ni taux, ni coût annuel (CAT) par écrit, ou on te presse de décider tout de suite.",
+            "Ta capacité de remboursement et ton historique ne l'intéressent pas : « sans bureau de crédit, sans conditions ».",
+            "Des durées de quelques jours ou des recouvrements quotidiens, et des pénalités pour le moindre retard."
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Ce que dit la loi (le Mexique comme exemple).** La Cour suprême a jugé en 2014 que la liberté de fixer les intérêts a pour limite l'usure et que le juge peut réduire d'office, de manière prudente, des intérêts manifestement usuraires [f3]. En outre, le Code pénal fédéral sanctionne comme escroquerie le fait d'obtenir des avantages usuraires en profitant de l'ignorance ou de la mauvaise situation économique d'une personne [f4]. Dans d'autres pays, il existe des plafonds légaux de taux ou des lois contre l'usure ; les règles changent selon le pays."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Une application te « prête » 1 000 sur 7 jours, mais ne te verse que 700 parce qu'elle retient 300 de frais, et au bout de 7 jours elle te prélève 1 000. Combien cela coûte-t-il en termes annuels ?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Coût par semaine rapporté à ce que tu as réellement reçu.",
+          "tex": "\\frac{300}{700} \\approx 42{,}86\\,\\% \\text{ en 7 jours}"
+        },
+        {
+          "texto": "Annualisé de façon simple, comme on calcule une APR.",
+          "tex": "42{,}86\\,\\% \\cdot \\frac{365}{7} \\approx 2\\,235\\,\\% \\text{ par an}"
+        },
+        {
+          "texto": "Si à l'échéance tu empruntes à nouveau la même somme pour rembourser, les frais se répètent chaque semaine : en un mois, tu aurais payé plus que ce que tu as reçu."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Vérifie avant d'emprunter** : consulte le registre de la CONDUSEF (SIPRES) ou de l'organisme équivalent et compare le taux et le CAT [f1] [f5].",
+            "**Cherche des solutions réglementées** : un [[prestamos-personales|prêt personnel]] ou sur salaire, une coopérative enregistrée, le prêt sur gage dans un établissement supervisé, ou une négociation avec tes créanciers.",
+            "**Si tu t'es déjà fait piéger** : ne paie pas de « frais de déblocage » ; garde des preuves (captures d'écran, messages, numéros) ; dépose une plainte auprès de la CONDUSEF et, en cas de menaces ou d'extorsion, porte plainte auprès de la police ou du ministère public. Voir [[presentar-una-queja|déposer une réclamation]].",
+            "**Prévenir est le moins cher** : une [[fondo-de-emergencia|épargne de précaution]], même petite, évite de dépendre de prêteurs en cas d'urgence."
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "casa-empeno.jpg",
+          "alt": "Façade bleue d'un prêteur sur gages avec des enseignes rouges annonçant de l'argent liquide immédiat et des prêts.",
+          "pie": "Un prêteur sur gages en Louisiane, aux États-Unis, annonce de « l'argent liquide immédiat ». Le prêt rapide coûte souvent cher : compare son coût total avant d'accepter."
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idée reçue",
+            "Ce qui se passe en réalité"
+          ],
+          "filas": [
+            [
+              "« Si elle est sur la boutique d'applications, elle est légale »",
+              "Être publiée ne signifie pas être autorisée ; vérifie le registre officiel [f1]."
+            ],
+            [
+              "« C'est peu d'argent, l'intérêt n'a pas d'importance »",
+              "Sur des durées courtes, de petits frais équivalent à des taux annuels de plusieurs centaines ou milliers de pour cent [f2]."
+            ],
+            [
+              "« J'ai signé, donc je dois payer ce qu'on me dit »",
+              "Au Mexique, les intérêts manifestement usuraires peuvent être réduits en justice [f3] ; demande conseil avant de payer sous la pression."
+            ],
+            [
+              "« Les banques aussi peuvent me demander l'accès à mes contacts »",
+              "Les établissements réglementés ne te demandent pas de télécharger une autre application ni d'accéder à tes informations confidentielles [f1]."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Voir mes dettes dans l'espace Finances",
+    "texto": "Enregistre dans le plan de dettes de l'espace Finances tout prêt informel avec son coût réel, pour décider lequel solder en premier."
+  },
+  "comprueba": [
+    {
+      "p": "Une application te propose un prêt immédiat si tu lui donnes accès à tes contacts. Que fais-tu ?",
+      "o": [
+        "J'accepte : c'est pour vérifier mon identité",
+        "Je la désinstalle : c'est un signal typique d'arnaque",
+        "Je lui donne accès seulement à la galerie"
+      ],
+      "c": 1,
+      "x": "Demander les contacts, les photos ou les fichiers ouvre la porte à l'extorsion ; les établissements réglementés ne le font pas."
+    },
+    {
+      "p": "Un prêt sur 2 semaines coûte 15 pour 100. À quel taux annuel cela équivaut-il environ ?",
+      "o": [
+        "15 %",
+        "30 %",
+        "Près de 400 %"
+      ],
+      "c": 2,
+      "x": "15 % toutes les deux semaines, multiplié par les quelque 26 quinzaines de l'année, donne près de 400 %."
+    },
+    {
+      "p": "Quelle est la première chose à vérifier avant d'emprunter à un établissement inconnu ?",
+      "o": [
+        "Qu'il a de bons avis",
+        "Qu'il figure au registre officiel (au Mexique, le SIPRES)",
+        "Qu'il verse l'argent rapidement"
+      ],
+      "c": 1,
+      "x": "Le registre confirme qu'il s'agit d'une entité reconnue par l'autorité et que tu peux porter réclamation auprès d'elle."
+    },
+    {
+      "p": "On te facture des pénalités et on menace de publier tes photos si tu ne paies pas. Que faut-il faire ?",
+      "o": [
+        "Payer ce qu'ils demandent pour qu'ils arrêtent",
+        "Garder des preuves, se plaindre auprès de l'autorité financière et porter plainte pour extorsion",
+        "Emprunter à nouveau pour les payer"
+      ],
+      "c": 1,
+      "x": "La menace est un délit distinct de la dette ; payer sous la pression entraîne généralement de nouvelles exigences."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Recevoir 700 et rendre 1 000 en une semaine équivaut à plus de 2 000 % par an."
+    },
+    {
+      "tipo": "mito",
+      "texto": "« Si l'application est sur la boutique, elle est légale » : pas forcément."
+    },
+    {
+      "tipo": "error",
+      "texto": "Donner à une application de prêt l'accès à tes contacts et à tes photos."
+    }
+  ]
+}

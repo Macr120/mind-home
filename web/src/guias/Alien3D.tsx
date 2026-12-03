@@ -23,6 +23,9 @@ const CABEZAS: Record<string, { y: number; boca: [number, number, number]; color
   // El astronauta (Archivo): casco de 0,27 en y = 1,54; la boca va en la cara frontal del visor
   // (caja en z = 0,33 de 0,06 de grueso: frente en 0,36), un poco abajo y clara para leerse sobre él.
   astronauta: { y: 1.54, boca: [0, -0.05, 0.36], color: '#7dd3fc' },
+  // Androide y ninja (shorts de la enciclopedia): cabeza de caja en y = 1,5; la boca en su cara frontal.
+  androide: { y: 1.5, boca: [0, -0.12, 0.21], color: '#7dd3fc' },
+  ninja: { y: 1.5, boca: [0, -0.12, 0.23], color: '#e5e7eb' },
 }
 
 export function Alien3D({ escena, boca, cara, colores, cuerpo: id = 'alien', ropa }: { escena: string; boca: MutableRefObject<BocaHabla>; cara?: ExpresionId; colores?: Record<string, string>; cuerpo?: string; ropa?: Ropa }) {

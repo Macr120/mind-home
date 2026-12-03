@@ -1,0 +1,204 @@
+{
+  "titulo": "Property tax and maintenance fees",
+  "esencial": "**Property tax** (predial) is a local tax the owner of a property pays every year, calculated on its assessed (cadastral) value; **maintenance fees** are what each owner in a condominium contributes for common expenses. Together with repairs to the home itself, they are permanent costs of ownership that should be budgeted for before buying.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**Property tax.** It is a tax on real estate. In Mexico it is collected by the municipalities (in Mexico City, by the local government): the Constitution reserves taxes on real estate to them, and city councils propose to the state legislatures the rates and the **tables of unit values for land and buildings** used as the basis for collecting them [f1]. That money pays for local services such as street lighting, roads and garbage collection. See [[para-que-sirven-los-impuestos|what taxes are for]]."
+        },
+        {
+          "t": "p",
+          "texto": "**Maintenance fees.** When you live in a condominium (an apartment building or a gated community with common areas), each owner owns their unit and co-owns the common areas: elevators, gardens, security, cleaning, water pumps. Each place's condominium law requires everyone to contribute to those expenses, in proportion to their share, with the fees approved by the owners' assembly [f2]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Item",
+            "Who sets it",
+            "How often",
+            "What for"
+          ],
+          "filas": [
+            [
+              "Property tax",
+              "Local law (rates and assessed values)",
+              "Yearly or every two months, depending on the place",
+              "Local public services."
+            ],
+            [
+              "Regular maintenance fee",
+              "The condominium assembly",
+              "Usually monthly",
+              "Everyday common expenses: cleaning, security, lighting in common areas, management."
+            ],
+            [
+              "Reserve fund",
+              "The condominium assembly",
+              "Along with the regular fee",
+              "Major repairs and replacement of common equipment."
+            ],
+            [
+              "Special assessment",
+              "The condominium assembly",
+              "When approved",
+              "Unplanned works or expenses, such as waterproofing or replacing an elevator."
+            ],
+            [
+              "Upkeep of your home",
+              "You",
+              "When it's due or when something breaks",
+              "Paint, plumbing, waterproofing, appliances, garden."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Property tax is calculated by applying a rate to the property's **assessed value**, which the authority determines from the land and building area, the location and the type of construction, using the value tables [f1]. Many rates are tiered: the higher the value, the higher the rate. The exact rules vary **depending on the country** and, in Mexico, by municipality."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Discounts**: many municipalities discount property tax if you pay the whole year in January or February, and some have reductions for older adults, retirees or people with disabilities. Check with your municipality's treasury.",
+            "**Surcharges**: if you don't pay on time, inflation adjustments, surcharges and fines build up, and the debt can be collected against the property itself.",
+            "**When selling or signing the deed**, the notary requires property tax and water to be up to date, so a debt holds up the transaction. See [[avaluo-y-escrituras|appraisal and deeds]].",
+            "**If you rent**, property tax is normally paid by the owner; maintenance fees depend on what the [[contrato-de-arrendamiento|lease]] says."
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "In a condominium, each unit's fee is usually calculated from its ownership percentage of the whole (the **undivided share**, indiviso) or as the bylaws set. Anyone who doesn't pay builds up debts the manager can collect, and in Mexico City the law provides ways to enforce them [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "You buy an apartment: the annual property tax is 3,600, the maintenance fee is 1,200 a month and you want to set aside 6,000 a year for repairs to your unit. How much should you reserve each month?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Property tax per month:",
+          "tex": "3{,}600 / 12 = 300"
+        },
+        {
+          "texto": "Repairs per month:",
+          "tex": "6{,}000 / 12 = 500"
+        },
+        {
+          "texto": "Monthly total:",
+          "tex": "300 + 1{,}200 + 500 = 2{,}000"
+        },
+        {
+          "texto": "That's 24,000 a year on top of the mortgage payment. If you pay property tax in January with a discount, have that money set aside from the year before."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**They are costs people forget when comparing renting with buying**: the owner pays them on top of the mortgage payment [f3]. See [[rentar-o-comprar|rent or buy?]].",
+            "**They belong in your budget**: the fee is a fixed monthly expense and property tax an annual one worth spreading over the months. See [[presupuesto-personal|personal budget]] and [[gastos-fijos-y-variables|fixed and variable expenses]].",
+            "**Before buying in a condominium**, ask for the fee amount, the state of the reserve fund, recent meeting minutes and whether any special assessments have been approved: a building with no reserve may charge you for a big project soon after.",
+            "**Major repairs come without warning**: a savings fund for the home, separate from your [[fondo-de-emergencia|emergency fund]], and [[seguro-de-hogar|home insurance]] keep you out of debt."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "What really happens"
+          ],
+          "filas": [
+            [
+              "\"If I don't get the bill, I don't have to pay property tax.\"",
+              "The obligation exists even if the bill doesn't arrive; check the amount with your local treasury."
+            ],
+            [
+              "\"The maintenance fee is voluntary.\"",
+              "It is mandatory for all condominium owners, even if they don't use certain common areas [f2]."
+            ],
+            [
+              "\"A paid-off house doesn't cost anything anymore.\"",
+              "It keeps costing property tax, maintenance, insurance and repairs for as long as you own it [f3]."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Add them in Finance",
+    "texto": "In Expenses, record the maintenance fee as a fixed monthly expense and property tax as an annual expense so your budget takes them into account."
+  },
+  "comprueba": [
+    {
+      "p": "In Mexico, who collects property tax?",
+      "o": [
+        "The federal government (SAT, the tax authority)",
+        "The municipality (or the local government in Mexico City)",
+        "The bank that gave the mortgage"
+      ],
+      "c": 1,
+      "x": "The Constitution reserves taxes on real estate to the municipalities."
+    },
+    {
+      "p": "What is property tax usually calculated on?",
+      "o": [
+        "On the property's assessed value",
+        "On your annual income",
+        "On the rent you charge"
+      ],
+      "c": 0,
+      "x": "A rate is applied to the assessed value, which comes from the tables of land and building values."
+    },
+    {
+      "p": "You live in a condominium and don't use the shared gym. Can you stop paying the part of the fee that goes to it?",
+      "o": [
+        "Yes, I only pay for what I use",
+        "No, the fee is approved by the assembly and is mandatory for everyone",
+        "Only if I announce it in writing"
+      ],
+      "c": 1,
+      "x": "Common expenses are split among all owners according to their share, whether they use them or not."
+    },
+    {
+      "p": "Property tax of 4,800 a year and a fee of 900 a month. How much should you set aside each month for both?",
+      "o": [
+        "1,300",
+        "900",
+        "5,700"
+      ],
+      "c": 0,
+      "x": "4,800 / 12 = 400; 400 + 900 = 1,300."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "mito",
+      "texto": "\"A paid-off house doesn't cost anything anymore\": property tax and maintenance keep coming every year."
+    },
+    {
+      "tipo": "error",
+      "texto": "Buying in a condominium without asking how much is in the reserve fund."
+    },
+    {
+      "tipo": "dato",
+      "texto": "In Mexico property tax is collected by the municipality, not the SAT, and many give a discount if you pay in January."
+    }
+  ]
+}

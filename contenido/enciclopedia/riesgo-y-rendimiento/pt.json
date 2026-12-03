@@ -1,0 +1,148 @@
+{
+  "titulo": "Risco e retorno",
+  "esencial": "Em investimentos, mais retorno esperado vem quase sempre com mais risco: mais variação nos resultados e mais possibilidade de perder. Ninguém pode oferecer de forma legítima um retorno alto sem risco.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "O **retorno** é o que um investimento ganha (ou perde) num período, em porcentagem: juros, dividendos ou aluguéis mais a variação de preço. O **risco** é a incerteza sobre esse resultado: a possibilidade de que o retorno seja menor que o esperado, até negativo, e de perder parte ou tudo o que foi investido [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "Os dois andam juntos porque os investidores exigem um prêmio por aceitar incerteza. Se dois investimentos prometem o mesmo e um é mais incerto, ninguém compra o incerto até que seu preço caia o suficiente para que o seu retorno esperado suba. Esse prêmio extra se chama **prêmio de risco** [f5]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Tipo de risco", "O que é"],
+          "filas": [
+            ["De mercado", "Que os preços caiam por causa da economia, dos juros ou do ânimo dos investidores; afeta quase tudo ao mesmo tempo."],
+            ["De crédito ou calote", "Que quem lhe deve (uma empresa, um governo) não pague os juros ou o capital."],
+            ["De liquidez", "Não conseguir vender rápido sem aceitar um preço muito menor."],
+            ["De inflação", "Que a [[inflacion|inflação]] devore o retorno [f1]."],
+            ["Cambial", "Que um investimento em outra moeda perca valor ao ser convertido, por causa da [[tipo-de-cambio|taxa de câmbio]]."],
+            ["De concentração", "Ter muito numa única empresa, setor ou país."],
+            ["De fraude ou de contraparte", "Que o intermediário ou a «oportunidade» não sejam o que dizem."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Uma forma comum de medir o risco de mercado é a **volatilidade**: o desvio-padrão dos retornos. Se um investimento rende em média 7 % ao ano com volatilidade de 18 %, num ano típico (cerca de dois em cada três, se os retornos fossem normais) seu resultado fica entre −11 % e 25 % [f5]. A volatilidade não conta tudo: não mede o risco de calote nem de fraude, e as quedas extremas são mais frequentes do que prevê uma curva normal."
+        },
+        {
+          "t": "p",
+          "texto": "Os números históricos mostram o padrão. Em 16 economias avançadas entre 1870 e 2015, o retorno real anual médio foi de cerca de 1 % em instrumentos de curto prazo do governo, 2,5 % em títulos públicos e perto de 7 % em ações e em imóveis residenciais, com as ações muito mais voláteis [f3]. São médias de um século e meio em países ricos: não preveem o que vai acontecer com o seu investimento."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Classe de ativo (1870–2015)", "Retorno real anual médio", "Variação de um ano para outro"],
+          "filas": [
+            ["Curto prazo do governo", "≈ 1 %", "Baixa, mas não nula"],
+            ["Títulos públicos", "≈ 2,5 %", "Média"],
+            ["Ações", "≈ 7 %", "Alta"],
+            ["Imóveis residenciais", "≈ 7 %", "Menor que a das ações"]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "As perdas pesam mais do que parece, porque se recuperam sobre uma base menor. Se você perde uma fração $L$, para voltar ao ponto de partida precisa de uma alta de $L/(1-L)$: perder 20 % exige ganhar 25 %, e perder 50 % exige ganhar 100 %."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": { "var": "L", "nombre": "Perda (%)", "desde": 0, "hasta": 80 },
+          "y": { "nombre": "Alta necessária (%)" },
+          "series": [
+            { "expr": "100*L/(100-L)", "nombre": "Alta para se recuperar" },
+            { "expr": "L", "nombre": "Tamanho da perda" }
+          ],
+          "parametros": [],
+          "pie": "As duas linhas se afastam cada vez mais: uma queda de 80 % exige multiplicar por cinco o que sobrou (subir 400 %)."
+        },
+        {
+          "t": "p",
+          "texto": "Pela mesma razão, a volatilidade reduz o crescimento composto: um ano de +50 % seguido de um de −50 % tem média de 0 %, mas transforma 100 em 75. O retorno que realmente se acumula é a média geométrica, sempre menor ou igual à aritmética."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Escolher quanto risco correr é a decisão central**: depende do seu prazo, da sua situação e da sua tolerância, ou seja, do seu [[perfil-de-inversionista|perfil de investidor]] e do seu [[horizonte-de-inversion|horizonte]].",
+            "**Uma parte do risco pode ser retirada de graça**: o de concentração diminui com a [[diversificacion|diversificação]] sem abrir mão de retorno esperado; o de mercado não desaparece.",
+            "**Antes de assumir risco de mercado, cubra o básico**: uma [[fondo-de-emergencia|reserva de emergência]] evita vender no pior momento.",
+            "**Promessas de retorno alto com pouco ou nenhum risco são o sinal clássico de fraude**, como nos esquemas Ponzi [f4] [f2]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Ideia", "O que acontece na realidade"],
+          "filas": [
+            ["«Mais risco garante mais ganho»", "Garante mais *incerteza*. O retorno extra é esperado em média e no longo prazo, não garantido: num período qualquer pode sair pior."],
+            ["«O seguro não tem risco»", "Um instrumento sem risco de preço ainda tem risco de inflação: seu retorno real pode ser negativo."],
+            ["«Se já caiu muito, não pode cair mais»", "Uma ação que caiu 50 % pode cair outros 50 %. Em [[crisis-financiera-de-2008|2008]] muitas caíram."],
+            ["«Uma perda não conta até eu vender»", "O valor de mercado já caiu; não vender evita *realizar* a perda, não a apaga."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "A relação risco-retorno descreve a média do mercado, não cada investimento: há investimentos muito arriscados com retorno esperado baixo ou negativo (por exemplo, apostar numa única empresa sem informação, ou produtos com taxas altas). Os dados históricos dependem do país e do período [f3]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Revisar minhas metas de investimento",
+    "texto": "Em Metas · Poupança/Investimento teste no simulador a mesma meta com uma taxa baixa e com uma alta, e pense em quão provável é cada uma."
+  },
+  "comprueba": [
+    {
+      "p": "Você perde 50 % de um investimento. Quanto o que sobrou precisa subir para voltar ao início?",
+      "o": ["50 %", "100 %", "75 %"],
+      "c": 1,
+      "x": "Sobram 50; para voltar a 100 eles precisam dobrar: L/(1−L) = 0,5/0,5 = 100 %."
+    },
+    {
+      "p": "Alguém oferece 5 % ao mês garantidos e «sem risco». O que a relação risco-retorno indica?",
+      "o": ["É uma boa oportunidade", "É um sinal típico de fraude", "É normal na bolsa"],
+      "c": 1,
+      "x": "Retornos altos e constantes sem risco são o sinal clássico dos esquemas Ponzi."
+    },
+    {
+      "p": "Qual risco pode ser reduzido sem sacrificar retorno esperado?",
+      "o": ["O de concentração, diversificando", "O de mercado", "O de inflação"],
+      "c": 0,
+      "x": "O risco próprio de uma empresa ou setor se dilui ao distribuir; o do mercado inteiro, não."
+    },
+    {
+      "p": "Num ano você ganha 50 % e no seguinte perde 50 %. Como ficam 100?",
+      "o": ["Em 100", "Em 75", "Em 125"],
+      "c": 1,
+      "x": "100 · 1,5 = 150; 150 · 0,5 = 75. A volatilidade tira crescimento composto."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Se você perde metade do seu dinheiro, precisa ganhar 100 % só para ficar igual." },
+    { "tipo": "mito", "texto": "«Ganhar 50 % e perder 50 % é empatar»: na verdade você perde um quarto." },
+    { "tipo": "pregunta", "texto": "Por que ninguém honesto pode prometer retorno alto sem risco?" }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "titulo": "Investment fees",
+  "esencial": "Fees are what you pay intermediaries and managers to invest: to buy and sell, to manage your money, to hold it in custody or to advise you. They look small because they are stated as annual percentages, but they are charged every year on a growing balance and their effect compounds: over decades they can take a large part of the result.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Every intermediary charges for its service. Some fees are paid separately and show up on your statement; others are deducted within the product, like a fund's expenses, which reduce its value without appearing as a charge [f1] [f2]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Type",
+            "When it is charged",
+            "Example"
+          ],
+          "filas": [
+            [
+              "Trading or brokerage commission",
+              "On every purchase or sale.",
+              "A percentage or a flat amount per order [f3]."
+            ],
+            [
+              "Bid-ask spread",
+              "When trading: you buy slightly more expensively than you could sell.",
+              "Common in currencies, [[criptomonedas|crypto-assets]] and thinly traded securities."
+            ],
+            [
+              "Annual or management expenses",
+              "Every year, on the balance.",
+              "A fund's expense ratio [f2]."
+            ],
+            [
+              "Front-end or back-end load",
+              "When buying or selling a fund's units.",
+              "A percentage of what you invest or withdraw [f1]."
+            ],
+            [
+              "Performance fee",
+              "When the manager beats a target.",
+              "A percentage of the gain above an index."
+            ],
+            [
+              "Advisory or portfolio management fee",
+              "Every year, on the balance, or by the hour.",
+              "A percentage of the assets managed for you [f3]."
+            ],
+            [
+              "Custody or account fee",
+              "Periodically, for keeping the account.",
+              "A monthly or annual charge, sometimes if the balance is low."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "An annual fee $c$ is deducted every year from the balance that has already grown, so the annual growth factor goes from $(1+r)$ to $(1+r)(1-c)$. After $n$ years, what you keep compared with not paying it is $(1-c)^n$: at 1% a year, after 10 years you keep about 90% of the result; after 20, 82%; after 30, 74%. It is the same mechanism as [[interes-compuesto|compound interest]], but working against you [f4]."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "n",
+            "nombre": "Years",
+            "desde": 0,
+            "hasta": 40
+          },
+          "y": {
+            "nombre": "Balance"
+          },
+          "series": [
+            {
+              "expr": "C*(1+r)^n",
+              "nombre": "No fees"
+            },
+            {
+              "expr": "C*((1+r)*(1-c))^n",
+              "nombre": "With annual fee"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "r",
+              "nombre": "Annual return before fees",
+              "min": 0,
+              "max": 0.12,
+              "paso": 0.005,
+              "valor": 0.06,
+              "formato": "%"
+            },
+            {
+              "var": "c",
+              "nombre": "Annual fee",
+              "min": 0,
+              "max": 0.03,
+              "paso": 0.001,
+              "valor": 0.01,
+              "formato": "%"
+            },
+            {
+              "var": "C",
+              "nombre": "Initial investment",
+              "min": 10000,
+              "max": 1000000,
+              "paso": 10000,
+              "valor": 100000
+            }
+          ],
+          "pie": "The gap between the curves widens every year. Move the fee from 0.2% to 2% and see how much the balance changes after 30 years."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "100,000 at 6% a year for 30 years",
+            "Final balance",
+            "Compared with no fee"
+          ],
+          "filas": [
+            [
+              "No fee",
+              "574,349",
+              "—"
+            ],
+            [
+              "0.2% a year",
+              "540,869",
+              "−5.8%"
+            ],
+            [
+              "1% a year",
+              "424,846",
+              "−26%"
+            ],
+            [
+              "2% a year",
+              "313,298",
+              "−45%"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "The calculations assume a constant return, for illustration only. The fee is charged even if the market falls, while the return is not guaranteed: a 2% cost against an expected 6% return is a third of the expected gain."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Two funds invest in the same things and the portfolio returns 7% a year. Fund A charges 0.3% in expenses and fund B, 1.8%. You invest 50,000 for 25 years. How much do you have in each?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Fund A: annual factor 1.07 · 0.997.",
+          "tex": "50{,}000 \\cdot (1.07 \\cdot 0.997)^{25} \\approx 50{,}000 \\cdot 5.035 \\approx 251{,}700"
+        },
+        {
+          "texto": "Fund B: annual factor 1.07 · 0.982.",
+          "tex": "50{,}000 \\cdot (1.07 \\cdot 0.982)^{25} \\approx 50{,}000 \\cdot 3.447 \\approx 172{,}300"
+        },
+        {
+          "texto": "With the same portfolio, the 1.5-point difference in fees leaves about 79,400 less in fund B."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**It is the only certain part of the return**: you don't control the market, but you do control how much you pay. Comparing expense ratios between similar [[fondos-de-inversion|investment funds]] is one of the most useful comparisons [f2].",
+            "**It explains much of the appeal of [[fondos-indexados-y-etf|index funds]]**: they get the market's return at low cost.",
+            "**It weighs more the longer the horizon**, which is why it matters so much in [[ahorro-para-el-retiro|retirement saving]].",
+            "**It adds to other deductions**: after fees come [[impuesto-sobre-la-renta|income tax]] and inflation; what is left is your [[rendimiento-real-e-inflacion|real return]].",
+            "**Always ask**: how much it costs in total per year, what charges there are for getting in or out, and how your adviser makes money [f3]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "What actually happens"
+          ],
+          "filas": [
+            [
+              "“1% is next to nothing”",
+              "Over 30 years it can take a quarter of the final balance."
+            ],
+            [
+              "“If I pay more, the manager will return more”",
+              "A high fee doesn't guarantee a better result; the cost, however, is certain."
+            ],
+            [
+              "“I pay no fees because the platform is free”",
+              "It may charge through the spread or custody, or receive payments from third parties; read the cost document."
+            ],
+            [
+              "“Only the purchase commission matters”",
+              "In long-term investments, recurring annual expenses weigh more."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Simulate it in Finance",
+    "texto": "In Goals · Savings/Investing, use the compound interest simulator twice: with the expected rate and with that rate minus your product's fee. The final difference is what it would cost you."
+  },
+  "comprueba": [
+    {
+      "p": "With a 1% annual fee, what fraction of the no-fee result do you keep after 30 years?",
+      "o": [
+        "About 99%",
+        "About 74%",
+        "About 30%"
+      ],
+      "c": 1,
+      "x": "0.99³⁰ ≈ 0.74: the fee compounds year after year."
+    },
+    {
+      "p": "Where do you see a fund's annual expense ratio?",
+      "o": [
+        "As a separate charge on the statement",
+        "Deducted within the fund's value and disclosed in its prospectus",
+        "It doesn't exist"
+      ],
+      "c": 1,
+      "x": "It is subtracted from the fund's assets, which is why you should read it in its documents."
+    },
+    {
+      "p": "Two funds invest in the same things; one charges 0.3% and the other 1.8%. What do you expect in the long run?",
+      "o": [
+        "The same",
+        "More in the cheap one, because of the cost difference",
+        "More in the expensive one, because it charges more"
+      ],
+      "c": 1,
+      "x": "With the same portfolio, the only difference is the cost, and it compounds."
+    },
+    {
+      "p": "The market falls 10% one year. What happens to the fund's annual fee?",
+      "o": [
+        "It is charged anyway",
+        "It is not charged",
+        "It is refunded"
+      ],
+      "c": 0,
+      "x": "The fee is charged on the balance, whether the market rises or falls."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "A 1% annual fee can take a quarter of your savings in 30 years."
+    },
+    {
+      "tipo": "mito",
+      "texto": "“If I pay a higher fee, my fund will return more.”"
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "How much does your fund's “small” fee really cost you?"
+    }
+  ]
+}

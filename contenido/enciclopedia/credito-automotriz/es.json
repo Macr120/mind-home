@@ -1,0 +1,235 @@
+{
+  "titulo": "Crédito automotriz",
+  "esencial": "Un crédito automotriz financia la compra de un auto con el propio vehículo como garantía: das un enganche, pagas el resto en mensualidades y, si dejas de pagar, el acreedor puede quedarse con el auto. Lo que más cambia su costo es el plazo: cuanto más largo, más intereses y más riesgo de deber más de lo que vale el coche.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Es un [[como-funciona-un-credito|crédito]] de pagos fijos destinado a comprar un vehículo nuevo o usado. Lo otorgan bancos, financieras de las marcas (a través de la agencia), cooperativas y otras entidades [f2]. El auto queda como **garantía**: según el país, el acreedor conserva la factura o un gravamen hasta que terminas de pagar y puede recuperarlo si no pagas."
+        },
+        {
+          "t": "imagen",
+          "archivo": "agencia-autos.jpg",
+          "alt": "Agencia de autos con un edificio circular de vidrio y una fila de autos en el estacionamiento, junto a una glorieta.",
+          "pie": "Una agencia de autos. Ahí suelen ofrecer el crédito en el momento; compáralo con el de tu banco antes de firmar."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Elemento",
+            "Qué es"
+          ],
+          "filas": [
+            [
+              "Precio del auto",
+              "Se negocia aparte del financiamiento: primero el precio, luego el crédito [f1]."
+            ],
+            [
+              "Enganche",
+              "Lo que pagas de contado; reduce el monto financiado y los intereses."
+            ],
+            [
+              "Plazo",
+              "Típicamente de 12 a 72 meses o más; alargarlo baja la cuota y sube el costo."
+            ],
+            [
+              "Tasa y CAT",
+              "El precio del crédito; en México compáralo por el CAT [f3] y el total a pagar."
+            ],
+            [
+              "Seguro del auto",
+              "Mientras debes, el acreedor suele exigir un [[seguro-de-auto|seguro de auto]] con cobertura amplia, que se suma a tu gasto mensual."
+            ],
+            [
+              "Comisiones y extras",
+              "Apertura, garantías extendidas, seguros de vida o accesorios añadidos al financiamiento: cada uno sube el total [f1]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Calcula cuánto puedes pagar** en total por tener el auto: mensualidad, seguro, combustible, mantenimiento, tenencia o impuestos y estacionamiento [f1]."
+            },
+            {
+              "texto": "**Revisa tu [[historial-crediticio|historial crediticio]]** y, si puedes, consigue una preaprobación de un banco o cooperativa antes de ir a la agencia: te da una tasa de referencia para comparar [f2]."
+            },
+            {
+              "texto": "**Negocia el precio del auto** sin hablar todavía de la mensualidad; luego compara la oferta de la agencia con la que ya traes [f1]."
+            },
+            {
+              "texto": "**Compara por CAT y total a pagar**, al mismo enganche y plazo, y revisa qué extras se añadieron al monto financiado."
+            },
+            {
+              "texto": "**Lee el contrato**: tasa fija o variable, penalización por pago anticipado, qué pasa si te atrasas y cuándo te liberan la factura."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Un auto pierde valor con los años mientras el saldo del crédito baja despacio al principio, porque las primeras cuotas son sobre todo interés [f4]. Con poco enganche y plazo largo es común quedar con **saldo mayor que el valor del auto** durante buena parte del crédito: si lo chocas, lo roban o necesitas venderlo, la venta o el seguro pueden no alcanzar para liquidar la deuda [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "Una regla práctica muy citada, la **20/4/10**, propone al menos 20 % de enganche, no más de 4 años de plazo y que los gastos del auto no pasen del 10 % de tu ingreso. No es una ley ni sirve igual para todos, pero ayuda a no comprar más auto del que tu [[presupuesto-personal|presupuesto]] aguanta."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Financias 250 000 de un auto al 14 % anual con cuota fija. ¿Cómo cambian la mensualidad y los intereses según el plazo?",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Plazo",
+            "Mensualidad",
+            "Intereses totales"
+          ],
+          "filas": [
+            [
+              "36 meses",
+              "8 544",
+              "57 599"
+            ],
+            [
+              "48 meses",
+              "6 832",
+              "77 918"
+            ],
+            [
+              "60 meses",
+              "5 817",
+              "99 024"
+            ],
+            [
+              "72 meses",
+              "5 151",
+              "120 903"
+            ]
+          ]
+        }
+      ],
+      "pasos": [
+        {
+          "texto": "Tasa mensual: 14 % / 12 ≈ 1,167 %. Cuota a 48 meses:",
+          "tex": "C = 250\\,000 \\cdot \\frac{0{,}14/12}{1-(1+0{,}14/12)^{-48}} \\approx 6\\,832"
+        },
+        {
+          "texto": "Intereses: 48 · 6 832 − 250 000 ≈ 77 918 (con la cuota sin redondear)."
+        },
+        {
+          "texto": "Pasar de 36 a 72 meses baja la cuota 3 393 al mes pero cuesta 63 304 más en intereses, sin contar el seguro de los años extra."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Un auto rara vez es una inversión**: pierde valor; financiarlo tiene sentido si lo necesitas y su costo total cabe en tu presupuesto.",
+            "**Más enganche y menos plazo** reducen intereses y el riesgo de deber más de lo que vale el auto.",
+            "**Mira la mensualidad completa**: crédito más seguro más uso; la mensualidad del crédito sola engaña [f1].",
+            "**Compara contra alternativas**: un auto más barato o usado, ahorrar unos meses para más enganche, o un [[prestamos-personales|préstamo personal]] si sale más barato, comparando por [[tasa-de-interes-y-costo-total|costo total]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "Lo que pasa en realidad"
+          ],
+          "filas": [
+            [
+              "«Lo importante es que la mensualidad me alcance»",
+              "Una mensualidad baja suele venir de un plazo largo y un costo total mucho mayor [f1]."
+            ],
+            [
+              "«La tasa de la agencia es la única opción»",
+              "Puedes llevar una preaprobación de otra institución y comparar [f2]."
+            ],
+            [
+              "«Los extras se pagan solos dentro del crédito»",
+              "Todo lo que se suma al monto financiado genera intereses durante todo el plazo."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Probar la regla 20/4/10",
+    "texto": "En las calculadoras financieras del Despacho, la de Auto 20/4/10 te propone enganche, plazo y gasto máximo con tus números; ajusta los porcentajes si quieres."
+  },
+  "comprueba": [
+    {
+      "p": "¿Qué conviene negociar primero en la agencia?",
+      "o": [
+        "La mensualidad",
+        "El precio del auto",
+        "El plazo"
+      ],
+      "c": 1,
+      "x": "Negociar por mensualidad permite esconder un precio alto en un plazo más largo."
+    },
+    {
+      "p": "Financias 250 000 al 14 %. ¿Qué plazo paga menos intereses?",
+      "o": [
+        "36 meses",
+        "60 meses",
+        "72 meses"
+      ],
+      "c": 0,
+      "x": "A 36 meses pagas unos 57 599 de intereses; a 72, más del doble."
+    },
+    {
+      "p": "¿Por qué con poco enganche y plazo largo puedes deber más de lo que vale el auto?",
+      "o": [
+        "Porque el auto se deprecia más rápido de lo que baja el saldo al principio",
+        "Porque el seguro se suma a la deuda",
+        "Porque la tasa sube cada año"
+      ],
+      "c": 0,
+      "x": "Las primeras cuotas son sobre todo interés, mientras el auto pierde valor desde que sale de la agencia."
+    },
+    {
+      "p": "¿Qué es lo que la regla 20/4/10 NO es?",
+      "o": [
+        "Una guía para no comprar más auto del que puedes pagar",
+        "Una obligación legal",
+        "Una propuesta de enganche, plazo y gasto máximo"
+      ],
+      "c": 1,
+      "x": "Es una regla práctica orientativa, no una ley."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Financiar 250 000 a 72 meses en vez de 36 te cuesta más de 63 000 extra en intereses."
+    },
+    {
+      "tipo": "error",
+      "texto": "Negociar el auto por la mensualidad y no por el precio."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "¿Puedes deber más por tu auto de lo que vale? Con poco enganche y plazo largo, sí."
+    }
+  ]
+}

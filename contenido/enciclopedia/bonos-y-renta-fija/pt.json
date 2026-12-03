@@ -1,0 +1,248 @@
+{
+  "titulo": "Títulos de dívida e renda fixa",
+  "esencial": "Um título de dívida (*bond*) é um empréstimo que você faz a um governo ou a uma empresa: ele paga juros combinados e devolve o capital numa data fixa. É «renda fixa» porque os pagamentos são definidos desde o início, mas o seu preço muda se as taxas sobem ou descem e existe o risco de o emissor não pagar.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Quem emite um título pede dinheiro emprestado a muitos investidores ao mesmo tempo. Em troca, compromete-se a pagar juros periódicos (o **cupom**) e a devolver o **valor de face** no **vencimento** [f1]. Comprar um título torna você credor, não dono: diferentemente das [[acciones|ações]], você não participa dos lucros do emissor, mas recebe antes dos acionistas se ele quebrar."
+        },
+        {
+          "t": "imagen",
+          "archivo": "cupones-bono.jpg",
+          "alt": "Cupons de papel impressos em 1905, cada um de dois dólares, com número de série e a assinatura do tesoureiro de uma companhia de bondes.",
+          "pie": "Cupons de um título de 1905: o portador recortava um em cada data e o recebia no banco. Daí vem chamar de «cupom» os juros de um título."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Termo",
+            "Significado"
+          ],
+          "filas": [
+            [
+              "Emissor",
+              "Quem pede emprestado: um governo (dívida soberana), um estado ou município, ou uma empresa (dívida corporativa)."
+            ],
+            [
+              "Valor de face",
+              "A quantia devolvida no vencimento; sobre ela se calcula o cupom."
+            ],
+            [
+              "Cupom",
+              "Os juros que o título paga, em porcentagem do valor de face, a cada ano ou semestre."
+            ],
+            [
+              "Vencimento ou prazo",
+              "A data em que o valor de face é devolvido."
+            ],
+            [
+              "Título de cupom zero",
+              "Não paga cupons: é comprado com desconto e no vencimento recebe-se o valor de face completo. Os CETES mexicanos, títulos de curto prazo do Tesouro do México, funcionam assim."
+            ],
+            [
+              "Rendimento até o vencimento",
+              "A taxa que você ganha se comprar pelo preço atual e mantiver o título até o fim recebendo tudo [f4]."
+            ],
+            [
+              "Rating de crédito",
+              "Opinião de uma agência sobre a probabilidade de o emissor pagar [f2]."
+            ],
+            [
+              "Título indexado à inflação",
+              "Seu valor de face é ajustado pela inflação; no México, os UDIBONOS."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "O preço de um título é o valor presente dos pagamentos que ele promete, descontados à taxa que o mercado exige hoje. Por isso **o preço e as taxas se movem em sentidos opostos**: se as taxas sobem, os títulos antigos com cupom menor valem menos; se caem, valem mais [f1] [f2]."
+        },
+        {
+          "t": "p",
+          "texto": "O efeito cresce com o prazo: um título que paga durante 30 anos fica preso muito tempo ao seu cupom, e o seu preço reage mais. Essa sensibilidade é medida pela **duration** (duração) [f4]."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "k",
+            "nombre": "Taxa de mercado (% ao ano)",
+            "desde": 1,
+            "hasta": 15
+          },
+          "y": {
+            "nombre": "Preço por cada 100 de valor de face"
+          },
+          "series": [
+            {
+              "expr": "100*(c*(1-(1+k/100)^-2)/(k/100)+(1+k/100)^-2)",
+              "nombre": "Título de 2 anos"
+            },
+            {
+              "expr": "100*(c*(1-(1+k/100)^-10)/(k/100)+(1+k/100)^-10)",
+              "nombre": "Título de 10 anos"
+            },
+            {
+              "expr": "100*(c*(1-(1+k/100)^-30)/(k/100)+(1+k/100)^-30)",
+              "nombre": "Título de 30 anos"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "c",
+              "nombre": "Cupom anual",
+              "min": 0,
+              "max": 0.12,
+              "paso": 0.005,
+              "valor": 0.05,
+              "formato": "%"
+            }
+          ],
+          "pie": "As três curvas se cruzam em 100 quando a taxa de mercado é igual ao cupom. Quanto mais longo o prazo, mais inclinada a curva: mais o preço ganha ou perde a cada mudança de taxa."
+        },
+        {
+          "t": "p",
+          "texto": "Com um cupom de 5 % ao ano, se a taxa de mercado sobe para 6 %, o título de 2 anos cai de 100 para cerca de 98,2; o de 10 anos, para cerca de 92,6; e o de 30 anos, para cerca de 86,2. Se você mantiver o título até o vencimento e o emissor pagar, recebe o combinado de qualquer forma: a perda de preço só se concretiza se você vender antes."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Risco",
+            "Como afeta você"
+          ],
+          "filas": [
+            [
+              "De taxa de juros",
+              "Se as taxas sobem, o preço cai; tanto mais quanto mais longo o prazo [f2]."
+            ],
+            [
+              "De crédito ou calote",
+              "O emissor pode atrasar ou deixar de pagar; os de pior rating pagam mais juros para compensar [f2]."
+            ],
+            [
+              "De inflação",
+              "Um cupom fixo perde poder de compra se a [[inflacion|inflação]] sobe; veja [[rendimiento-real-e-inflacion|rentabilidade real]]."
+            ],
+            [
+              "De liquidez",
+              "Alguns títulos são pouco negociados e vendê-los antes do prazo pode custar caro."
+            ],
+            [
+              "De reinvestimento",
+              "Quando você recebe cupons ou o título vence, talvez só consiga reinvestir a taxas menores."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "P = \\sum_{t=1}^{T} \\frac{C}{(1+y)^t} + \\frac{VN}{(1+y)^T}",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$P$: preço do título hoje.",
+            "$C$: cupom de cada período (em dinheiro).",
+            "$VN$: valor de face devolvido no vencimento.",
+            "$y$: rendimento que o mercado exige por período.",
+            "$T$: número de períodos até o vencimento.",
+            "Se $y$ é igual à taxa do cupom, $P = VN$; se $y$ é maior, o título é negociado com deságio; se é menor, com ágio [f4]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Dão estabilidade a uma carteira**: seus pagamentos conhecidos amortecem as quedas das ações, embora nem sempre se movam em sentido oposto. É o componente clássico da [[diversificacion|diversificação]] entre classes de ativo.",
+            "**Servem para metas com data**: um título que vence quando você precisa do dinheiro lhe dá uma quantia conhecida nesse momento, se o emissor pagar.",
+            "**Refletem a política do [[banco-central-y-tasas|banco central]]**: quando ele sobe ou baixa sua taxa básica, os rendimentos dos títulos costumam se mover na mesma direção.",
+            "**Financiam os governos**: a [[deuda-publica|dívida pública]] é colocada em boa parte como títulos que bancos, fundos de pensão e pessoas compram.",
+            "**Com pouco dinheiro, chega-se a eles por meio de fundos**: os [[fondos-de-inversion|fundos de investimento]] de renda fixa reúnem muitos títulos, embora aí já não exista data de vencimento fixa."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "«Renda fixa» não significa «sem risco»: o preço varia antes do vencimento e o emissor pode dar calote [f3]. Um título do governo em sua própria moeda costuma ser considerado o de menor risco de calote daquele país, mas não protege da inflação, a não ser que seja indexado. Os rendimentos e a tributação dependem do país."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Anotar no meu patrimônio",
+    "texto": "Em Patrimônio · Ativos registre seus títulos ou seu fundo de renda fixa com a taxa anual para ver como o seu patrimônio muda."
+  },
+  "comprueba": [
+    {
+      "p": "Você tem um título com cupom de 5 % e as taxas do mercado sobem para 7 %. O que acontece com o preço dele?",
+      "o": [
+        "Sobe",
+        "Cai",
+        "Não muda"
+      ],
+      "c": 1,
+      "x": "Ninguém pagaria 100 por um título que rende 5 % se os novos rendem 7 %: seu preço cai até igualar o rendimento."
+    },
+    {
+      "p": "Qual título perde mais preço se as taxas sobem um ponto?",
+      "o": [
+        "O de 2 anos",
+        "O de 30 anos",
+        "Perdem o mesmo"
+      ],
+      "c": 1,
+      "x": "Quanto maior o prazo, maior a duration: o preço é mais sensível às mudanças de taxa."
+    },
+    {
+      "p": "Você comprou um título a 100 e o preço dele caiu para 92. Você o mantém até o vencimento e o emissor paga. O que recebe no final?",
+      "o": [
+        "92",
+        "O valor de face, 100, mais os cupons",
+        "Nada"
+      ],
+      "c": 1,
+      "x": "A perda de preço só se concretiza se você vender antes; no vencimento o emissor devolve o valor de face."
+    },
+    {
+      "p": "Por que um título de uma empresa com rating baixo paga mais juros?",
+      "o": [
+        "Porque ela é maior",
+        "Para compensar um risco maior de calote",
+        "Porque a lei exige"
+      ],
+      "c": 1,
+      "x": "Os investidores pedem um prêmio pelo risco de não receber."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Se as taxas sobem de 5 % para 6 %, um título de 30 anos pode perder cerca de 14 % do seu preço."
+    },
+    {
+      "tipo": "mito",
+      "texto": "«Renda fixa é o mesmo que sem risco»: o preço dela também cai."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Por que, quando as taxas sobem, os títulos caem?"
+    }
+  ]
+}

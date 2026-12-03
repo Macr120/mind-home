@@ -1,0 +1,252 @@
+{
+  "titulo": "Gastos formiga",
+  "esencial": "São compras pequenas e frequentes (o café, o refrigerante, o salgadinho, a taxa de entrega, o app que você não usa) que, uma a uma, parecem insignificantes, mas somadas num ano podem virar uma quantia grande. Combate-se tornando-as visíveis, não proibindo-as.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "No México chama-se **gasto formiga** (*gasto hormiga*) o pequeno consumo do dia a dia, feito quase sem pensar, que no conjunto corrói as finanças [f3]. O nome vem da imagem: uma formiga carrega pouco, mas muitas esvaziam a despensa. Muitas pessoas só os descobrem ao [[registrar-los-gastos|registrar seus gastos]] por um mês inteiro: gastos pequenos que se somam e não batem com as suas prioridades [f1]."
+        },
+        {
+          "t": "imagen",
+          "archivo": "hormigas.jpg",
+          "alt": "Muitas formigas vermelhas carregando juntas um galhinho sobre um tronco.",
+          "pie": "Uma formiga sozinha carrega pouco; muitas juntas movem muito. O mesmo acontece com os gastos pequenos e repetidos."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Tipo",
+            "Exemplos"
+          ],
+          "filas": [
+            [
+              "De vontade",
+              "Café para viagem, refrigerantes, salgadinhos, doces, cigarros."
+            ],
+            [
+              "De comodidade",
+              "Comida por delivery e sua taxa de entrega, corridas curtas de app que você poderia fazer a pé, estacionamento por falta de planejamento."
+            ],
+            [
+              "Financeiros",
+              "Tarifas por sacar em caixas eletrônicos de outro banco, multas por pagamento atrasado, juros de compras pequenas no cartão."
+            ],
+            [
+              "Digitais («vampiros»)",
+              "Assinaturas que você não usa, compras dentro de apps e jogos, testes grátis que se renovaram sozinhos."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "O problema não é o valor, mas **a frequência multiplicada pelo tempo**: $G_{\\text{ano}} = g \\times f$, onde $g$ é quanto custa cada vez e $f$ as vezes por ano. Além disso, o cérebro avalia cada compra separadamente: um custo expresso «por dia» parece trivial mesmo que no ano seja grande, e por isso os anúncios dizem «menos do que custa um café por dia» [f2]. É um viés estudado pela [[economia-del-comportamiento|economia comportamental]]."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "t",
+            "nombre": "Anos",
+            "desde": 0,
+            "hasta": 10
+          },
+          "y": {
+            "nombre": "Pesos"
+          },
+          "series": [
+            {
+              "expr": "d*365*t",
+              "nombre": "O total gasto"
+            },
+            {
+              "expr": "d*365*((1+r)^t-1)/r",
+              "nombre": "Se você tivesse investido"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "d",
+              "nombre": "Gasto formiga por dia",
+              "min": 10,
+              "max": 300,
+              "paso": 5,
+              "valor": 60
+            },
+            {
+              "var": "r",
+              "nombre": "Rendimento anual",
+              "min": 0.01,
+              "max": 0.12,
+              "paso": 0.005,
+              "valor": 0.07,
+              "formato": "%"
+            }
+          ],
+          "pie": "A reta é o que sai do seu bolso; a curva, o que você teria se esse dinheiro tivesse sido investido a cada ano à taxa escolhida. A distância entre as duas é o custo de oportunidade."
+        },
+        {
+          "t": "p",
+          "texto": "Esse dinheiro tem um [[escasez-y-costo-de-oportunidad|custo de oportunidade]]: o que você deixou de fazer com ele. Se, em vez de gastá-lo, ele é poupado, somam-se ainda os [[interes-compuesto|juros compostos]]. A curva supõe uma taxa constante e aportes anuais; é uma ilustração, não uma promessa de rendimento."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Você compra um café de 55 em cada dia útil (260 por ano) e um refrigerante com salgadinho de 25 todos os dias. Quanto isso soma em um ano e em cinco?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Café.",
+          "tex": "55 \\times 260 = 14.300"
+        },
+        {
+          "texto": "Refrigerante e salgadinho.",
+          "tex": "25 \\times 365 = 9.125"
+        },
+        {
+          "texto": "Total anual.",
+          "tex": "14.300 + 9.125 = 23.425"
+        },
+        {
+          "texto": "Em cinco anos, sem contar aumentos de preço.",
+          "tex": "23.425 \\times 5 = 117.125"
+        },
+        {
+          "texto": "Reduzir o café a duas vezes por semana (104 por ano) libera 55 × 156 = 8.580 por ano sem eliminá-lo."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**São invisíveis até serem medidos**: não aparecem no [[presupuesto-personal|orçamento]] porque ninguém os planeja, e em dinheiro vivo nem sequer deixam rastro no extrato.",
+            "**Estão entre os mais fáceis de mexer**: diferentemente do aluguel ou do empréstimo, mudá-los não exige decisões grandes; são [[gastos-fijos-y-variables|gastos variáveis]] dispensáveis.",
+            "**Liberam dinheiro para metas**: o que foi cortado pode ir direto para uma [[metas-de-ahorro|meta de poupança]], para que não se dilua em outro gasto.",
+            "**Os digitais se acumulam sozinhos**: uma assinatura esquecida cobra todo mês sem que você faça nada."
+          ]
+        },
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "Registre tudo durante duas a quatro semanas, incluindo o pequeno e o pago em dinheiro vivo [f1]."
+            },
+            {
+              "texto": "Marque os gastos que se repetem várias vezes por semana e some-os por mês e por ano."
+            },
+            {
+              "texto": "Revise suas assinaturas e cobranças automáticas nos extratos; cancele o que você não usou no último mês."
+            },
+            {
+              "texto": "Decida quais você quer manter porque importam para você, e ponha um teto semanal no resto."
+            },
+            {
+              "texto": "Transfira o que foi liberado para a sua poupança no mesmo dia, para que não vá embora em outra coisa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Ideia",
+            "O que acontece na realidade"
+          ],
+          "filas": [
+            [
+              "«Cortar o café vai me deixar rico»",
+              "Ajuda, mas os gastos grandes (moradia, carro, dívidas) costumam pesar muito mais. Revise os dois."
+            ],
+            [
+              "«É preciso eliminar todos os prazeres»",
+              "A meta é que seus gastos batam com as suas prioridades [f1], não viver sem prazeres; um plano impossível é abandonado."
+            ],
+            [
+              "«É pouco dinheiro, não vale a pena anotar»",
+              "Justamente por ser pouco e frequente ele escapa; anotar é a única forma de vê-lo."
+            ],
+            [
+              "«No cartão não há gastos formiga»",
+              "No cartão ou no celular eles são ainda menos notados e podem gerar juros se você não paga a fatura inteira."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Procurá-los em Finanças",
+    "texto": "Registre em Fluxo › Gastos cada compra pequena durante um mês com sua categoria, e veja em Balanço quanto somam «comida fora» e «outros»."
+  },
+  "comprueba": [
+    {
+      "p": "Você gasta 40 num lanche 5 dias por semana. Quanto dá por ano (52 semanas)?",
+      "o": [
+        "2.080",
+        "10.400",
+        "14.600"
+      ],
+      "c": 1,
+      "x": "40 × 5 × 52 = 10.400."
+    },
+    {
+      "p": "Por que «menos do que custa um café por dia» convence nos anúncios?",
+      "o": [
+        "Porque o café é barato em todo lugar",
+        "Porque um custo expresso por dia parece trivial mesmo que no ano seja grande",
+        "Porque a lei obriga a compará-lo"
+      ],
+      "c": 1,
+      "x": "Dividir um custo em quantias diárias o faz parecer insignificante: esse é o efeito que Gourville estudou."
+    },
+    {
+      "p": "Qual é o primeiro passo para combater os gastos formiga?",
+      "o": [
+        "Proibir-se todas as vontades",
+        "Registrar todos os gastos, mesmo os pequenos",
+        "Pagar tudo com cartão"
+      ],
+      "c": 1,
+      "x": "O que não se vê não se pode decidir; o registro os torna visíveis."
+    },
+    {
+      "p": "Você cortou 800 por mês em gastos formiga. O que evita que esse dinheiro vá embora em outra coisa?",
+      "o": [
+        "Deixá-lo na conta do dia a dia",
+        "Transferi-lo para uma meta de poupança no mesmo dia",
+        "Sacá-lo em dinheiro vivo"
+      ],
+      "c": 1,
+      "x": "Se o dinheiro liberado fica onde você gasta, costuma encontrar outro destino."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Um café de 55 em cada dia útil dá 14.300 por ano."
+    },
+    {
+      "tipo": "mito",
+      "texto": "«Largar o café vai te deixar rico»: ajuda, mas olhe primeiro o aluguel, o carro e as dívidas."
+    },
+    {
+      "tipo": "error",
+      "texto": "O teste grátis que se renovou sozinho há seis meses e continua cobrando."
+    }
+  ]
+}

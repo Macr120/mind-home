@@ -1,0 +1,252 @@
+{
+  "titulo": "Gastos hormiga",
+  "esencial": "Son compras pequeñas y frecuentes (el café, el refresco, la botana, el envío, la app que no usas) que una por una parecen insignificantes pero sumadas en un año pueden ser una cantidad grande. Se combaten haciéndolas visibles, no prohibiéndolas.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "En México se llama **gasto hormiga** a los pequeños consumos del día a día que se hacen casi sin pensar y que, juntos, merman las finanzas [f3]. El nombre viene de la imagen: una hormiga carga poco, pero muchas vacían la despensa. Muchas personas solo los descubren al [[registrar-los-gastos|registrar sus gastos]] un mes entero: gastos pequeños que suman y que no coinciden con sus prioridades [f1]."
+        },
+        {
+          "t": "imagen",
+          "archivo": "hormigas.jpg",
+          "alt": "Muchas hormigas rojas cargando juntas una ramita sobre un tronco.",
+          "pie": "Una hormiga sola carga poco; muchas juntas mueven mucho. Lo mismo pasa con los gastos pequeños y repetidos."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Tipo",
+            "Ejemplos"
+          ],
+          "filas": [
+            [
+              "De antojo",
+              "Café para llevar, refrescos, botanas, dulces, cigarros."
+            ],
+            [
+              "De comodidad",
+              "Comida a domicilio y su costo de envío, viajes cortos en app que podrías caminar, estacionamiento por no planear."
+            ],
+            [
+              "Financieros",
+              "Comisiones por retirar en cajeros de otro banco, cargos por pago tardío, intereses de compras pequeñas con tarjeta."
+            ],
+            [
+              "Digitales («vampiro»)",
+              "Suscripciones que no usas, compras dentro de apps y juegos, pruebas gratis que se renovaron solas."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "El problema no es el monto, sino **la frecuencia multiplicada por el tiempo**: $G_{\\text{año}} = g \\times f$, donde $g$ es lo que cuesta cada vez y $f$ las veces al año. Además, el cerebro evalúa cada compra por separado: un costo expresado «por día» parece trivial aunque al año sea grande, y por eso los anuncios dicen «menos de lo que cuesta un café al día» [f2]. Es un sesgo estudiado por la [[economia-del-comportamiento|economía del comportamiento]]."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "t",
+            "nombre": "Años",
+            "desde": 0,
+            "hasta": 10
+          },
+          "y": {
+            "nombre": "Pesos"
+          },
+          "series": [
+            {
+              "expr": "d*365*t",
+              "nombre": "Lo gastado en total"
+            },
+            {
+              "expr": "d*365*((1+r)^t-1)/r",
+              "nombre": "Si lo hubieras invertido"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "d",
+              "nombre": "Gasto hormiga al día",
+              "min": 10,
+              "max": 300,
+              "paso": 5,
+              "valor": 60
+            },
+            {
+              "var": "r",
+              "nombre": "Rendimiento anual",
+              "min": 0.01,
+              "max": 0.12,
+              "paso": 0.005,
+              "valor": 0.07,
+              "formato": "%"
+            }
+          ],
+          "pie": "La recta es lo que sale de tu bolsillo; la curva, lo que tendrías si ese dinero se hubiera invertido cada año a la tasa elegida. La distancia entre ambas es el costo de oportunidad."
+        },
+        {
+          "t": "p",
+          "texto": "Ese dinero tiene un [[escasez-y-costo-de-oportunidad|costo de oportunidad]]: lo que dejaste de hacer con él. Si en lugar de gastarlo se ahorra, además se suma el [[interes-compuesto|interés compuesto]]. La curva supone una tasa constante y aportaciones anuales; es una ilustración, no una promesa de rendimiento."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Compras un café de 55 cada día laboral (260 al año) y un refresco con botana de 25 todos los días. ¿Cuánto suman en un año y en cinco?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Café.",
+          "tex": "55 \\times 260 = 14\\,300"
+        },
+        {
+          "texto": "Refresco y botana.",
+          "tex": "25 \\times 365 = 9\\,125"
+        },
+        {
+          "texto": "Total anual.",
+          "tex": "14\\,300 + 9\\,125 = 23\\,425"
+        },
+        {
+          "texto": "En cinco años, sin contar aumentos de precio.",
+          "tex": "23\\,425 \\times 5 = 117\\,125"
+        },
+        {
+          "texto": "Reducir el café a dos veces por semana (104 al año) libera 55 × 156 = 8 580 al año sin eliminarlo."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Son invisibles hasta que se miden**: no aparecen en el [[presupuesto-personal|presupuesto]] porque nadie los planea, y en efectivo ni siquiera dejan rastro en el estado de cuenta.",
+            "**Son de lo más fácil de mover**: a diferencia de la renta o el crédito, cambiarlos no exige decisiones grandes; son [[gastos-fijos-y-variables|gastos variables]] prescindibles.",
+            "**Liberan dinero para metas**: lo recortado se puede mandar directo a una [[metas-de-ahorro|meta de ahorro]] para que no se diluya en otro gasto.",
+            "**Los digitales se acumulan solos**: una suscripción olvidada cobra cada mes sin que hagas nada."
+          ]
+        },
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "Registra todo durante dos a cuatro semanas, incluido lo pequeño y en efectivo [f1]."
+            },
+            {
+              "texto": "Marca los gastos que se repiten varias veces por semana y súmalos por mes y por año."
+            },
+            {
+              "texto": "Revisa tus suscripciones y cargos automáticos en los estados de cuenta; cancela lo que no usaste el último mes."
+            },
+            {
+              "texto": "Decide cuáles quieres conservar porque te importan, y pon un tope semanal al resto."
+            },
+            {
+              "texto": "Lo liberado, transfiérelo a tu ahorro el mismo día para que no se vaya en otra cosa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "Lo que pasa en realidad"
+          ],
+          "filas": [
+            [
+              "«Recortar el café me hará rico»",
+              "Ayuda, pero los gastos grandes (vivienda, auto, deudas) suelen pesar mucho más. Revisa ambos."
+            ],
+            [
+              "«Hay que eliminar todos los gustos»",
+              "La meta es que tus gastos coincidan con tus prioridades [f1], no vivir sin gustos; un plan imposible se abandona."
+            ],
+            [
+              "«Es poco dinero, no vale la pena anotarlo»",
+              "Precisamente por ser poco y frecuente se escapa; anotarlo es la única forma de verlo."
+            ],
+            [
+              "«Con tarjeta no hay gastos hormiga»",
+              "Con tarjeta o celular se notan aún menos y pueden sumar intereses si no pagas el total."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Buscarlos en el Despacho",
+    "texto": "Registra en Flujo › Gastos cada compra pequeña durante un mes con su categoría, y mira en Balance cuánto suman «comida fuera» y «otros»."
+  },
+  "comprueba": [
+    {
+      "p": "Gastas 40 en un snack 5 días a la semana. ¿Cuánto es al año (52 semanas)?",
+      "o": [
+        "2 080",
+        "10 400",
+        "14 600"
+      ],
+      "c": 1,
+      "x": "40 × 5 × 52 = 10 400."
+    },
+    {
+      "p": "¿Por qué «menos de lo que cuesta un café al día» convence en los anuncios?",
+      "o": [
+        "Porque el café es barato en todos lados",
+        "Porque un costo expresado por día parece trivial aunque al año sea grande",
+        "Porque la ley obliga a compararlo"
+      ],
+      "c": 1,
+      "x": "Partir un costo en cantidades diarias lo hace parecer insignificante: ese es el efecto que estudió Gourville."
+    },
+    {
+      "p": "¿Cuál es el primer paso para combatir los gastos hormiga?",
+      "o": [
+        "Prohibirte todos los antojos",
+        "Registrar todos los gastos, incluso los pequeños",
+        "Pagar todo con tarjeta"
+      ],
+      "c": 1,
+      "x": "Lo que no se ve no se puede decidir; el registro los hace visibles."
+    },
+    {
+      "p": "Recortaste 800 al mes en gastos hormiga. ¿Qué evita que ese dinero se vaya en otra cosa?",
+      "o": [
+        "Dejarlo en la cuenta de gastos",
+        "Transferirlo a una meta de ahorro el mismo día",
+        "Retirarlo en efectivo"
+      ],
+      "c": 1,
+      "x": "Si el dinero liberado se queda donde gastas, suele encontrar otro destino."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Un café de 55 cada día laboral son 14 300 al año."
+    },
+    {
+      "tipo": "mito",
+      "texto": "«Dejar el café te hará rico»: ayuda, pero mira primero la renta, el auto y las deudas."
+    },
+    {
+      "tipo": "error",
+      "texto": "La prueba gratis que se renovó sola hace seis meses y sigue cobrando."
+    }
+  ]
+}

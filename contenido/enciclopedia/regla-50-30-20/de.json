@@ -1,0 +1,231 @@
+{
+  "titulo": "Die 50/30/20-Regel",
+  "esencial": "Eine Richtschnur zur Aufteilung des Nettoeinkommens: etwa 50 % für Bedürfnisse, 30 % für Wünsche und 20 % für Sparen und zusätzliche Schuldentilgung. Sie ist ein Ausgangspunkt, kein Gesetz: Bei niedrigem Einkommen liegen die Bedürfnisse oft über 50 %.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Elizabeth Warren und ihre Tochter Amelia Warren Tyagi schlugen sie im Buch *All Your Worth* (2005) als einfache Methode vor, das [[presupuesto-personal|persönliche Budget]] auszugleichen, ohne Dutzende Kategorien zu führen [f1]. Sie wird auf das **Nettoeinkommen** angewendet, also auf das, was nach Steuern und Lohnabzügen ankommt."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Block",
+            "Was dazugehört",
+            "Prüffrage zur Einordnung"
+          ],
+          "filas": [
+            [
+              "50 % Bedürfnisse",
+              "Wohnen, Grundversorgung, Lebensmitteleinkauf, Weg zur Arbeit, Pflichtversicherungen, Kinderbetreuung und die [[pago-minimo|Mindestzahlung]] auf Schulden.",
+              "Müsstest du es auch bezahlen, wenn du morgen deinen Job verlierst? [f1]"
+            ],
+            [
+              "30 % Wünsche",
+              "Auswärts essen, Unterhaltung, Abos, Kleidung über das Nötige hinaus, Reisen, Anschaffungen, die du aufschieben könntest.",
+              "Könntest du einen Monat ohne ernste Folgen darauf verzichten?"
+            ],
+            [
+              "20 % Sparen und Schulden",
+              "[[fondo-de-emergencia|Notgroschen]], [[ahorro-para-el-retiro|Altersvorsorge]], Ziele und Geldanlage; außerdem, was du **über** die Mindestzahlung hinaus auf deine Schulden zahlst.",
+              "Verbessert es deine künftige Lage?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "Berechne dein monatliches Nettoeinkommen (wirst du halbmonatlich bezahlt, addiere beide Zahlungen; schwankt dein Einkommen, nimm einen schwachen Monat)."
+            },
+            {
+              "texto": "Multipliziere mit 0,5, 0,3 und 0,2, um die drei Obergrenzen zu erhalten."
+            },
+            {
+              "texto": "Ordne jede Ausgabe mit der Prüffrage aus der Tabelle ein. Ein Posten kann geteilt werden: Der Lebensmitteleinkauf ist ein Bedürfnis, das Essen vom Lieferdienst ein Wunsch."
+            },
+            {
+              "texto": "Vergleiche deine tatsächliche Aufteilung mit der idealen und entscheide, welchen Block du anpasst."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Die Regel sagt nicht, was du innerhalb jedes Blocks ausgibst: Sie setzt nur den drei großen Blöcken Grenzen. Deshalb ist sie leicht durchzuhalten, und genau deshalb ersetzt sie nicht die genaue Erfassung, wenn man herausfinden muss, wohin das Geld geht."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "I",
+            "nombre": "Monatliches Nettoeinkommen",
+            "desde": 5000,
+            "hasta": 60000
+          },
+          "y": {
+            "nombre": "% des Einkommens"
+          },
+          "series": [
+            {
+              "expr": "100*N/I",
+              "nombre": "Anteil deiner Bedürfnisse"
+            },
+            {
+              "expr": "50",
+              "nombre": "Obergrenze der Regel (50 %)"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "N",
+              "nombre": "Monatliche Kosten deiner Bedürfnisse",
+              "min": 3000,
+              "max": 20000,
+              "paso": 500,
+              "valor": 8000
+            }
+          ],
+          "pie": "Bedürfnisse, die gleich viel kosten, wiegen bei einem kleinen Einkommen viel schwerer: Links vom Schnittpunkt mit der 50-%-Linie lässt sich die Regel nicht unverändert einhalten."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "N = 0{,}5\\,I \\qquad D = 0{,}3\\,I \\qquad A = 0{,}2\\,I",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$I$: Nettoeinkommen des Monats.",
+            "$N$: Obergrenze für Bedürfnisse.",
+            "$D$: Obergrenze für Wünsche.",
+            "$A$: Mindestbetrag für Sparen und zusätzliche Schuldentilgung."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Dein Nettoeinkommen beträgt 20.000 im Monat. Heute gibst du 11.500 für Bedürfnisse und 6.500 für Wünsche aus und sparst 2.000. Wie schneidest du nach der Regel ab?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Obergrenzen der Regel.",
+          "tex": "N = 10\\,000 \\quad D = 6\\,000 \\quad A = 4\\,000"
+        },
+        {
+          "texto": "Bedürfnisse: Du liegst 1.500 darüber (57,5 % des Einkommens)."
+        },
+        {
+          "texto": "Wünsche: Du liegst 500 darüber (32,5 %). Sparen: Dir fehlen 2.000 (10 %)."
+        },
+        {
+          "texto": "Am schnellsten lässt sich meist der Block der Wünsche bewegen; die Bedürfnisse sinken langsamer (Umzug, anderer Handytarif, einen Kredit neu verhandeln)."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Sie gibt eine klare Rangfolge vor**: zuerst das Unverzichtbare, dann die Zukunft und der Rest mit dem, was bleibt.",
+            "**Sie schützt das Sparen**: Mit festen 20 % ist das Sparen nicht mehr „das, was übrig bleibt“.",
+            "**Sie weist den Schulden ihren Platz zu**: Die Mindestzahlung ist eine Pflicht (Bedürfnis); was du darüber hinaus zahlst, beschleunigt den Ausstieg und zählt als Fortschritt, zum Beispiel mit der [[metodo-avalancha|Lawinenmethode]].",
+            "**Sie dient als schnelle Diagnose**: Liegen die Bedürfnisse über 50 %, ist das Problem strukturell (Wohnung, Auto, Schulden) und lässt sich nicht durch weniger Kaffee lösen."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Die Prozentsätze stammen aus der Lebenswirklichkeit der US-Mittelschicht. In Mexiko entfielen 2024 auf Lebensmittel, Getränke und Tabak 37,7 % der monetären Ausgaben der Haushalte und auf Verkehr und Kommunikation 19,5 %: Diese beiden Posten machen schon mehr als die Hälfte der durchschnittlichen Ausgaben aus [f2]. Bei niedrigem Einkommen können die Bedürfnisse leicht über 50 % liegen."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Passe die Anteile an deine Lage an**: 60/20/20 oder 70/20/10 sind gängige Abwandlungen; wichtig ist, dass überhaupt gespart wird und die Wünsche nicht die Zukunft auffressen.",
+            "**Bei teuren Schulden oder ohne Notgroschen** lohnt es sich, einen Teil der 30 % zu den 20 % zu verschieben, bis du da raus bist.",
+            "**Bei schwankendem Einkommen** wird die Regel auf ein vorsichtig angesetztes Grundeinkommen angewendet, nicht auf den guten Monat (siehe [[presupuesto-con-ingresos-variables|Budget bei schwankendem Einkommen]]).",
+            "**Die Grenze zwischen Bedürfnis und Wunsch ist persönlich**: Die Regel funktioniert, wenn du ehrlich einordnest, nicht wenn am Ende alles unter „Bedürfnisse“ landet."
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Es ist eine Faustregel der Finanzbildung, kein offizieller Standard; öffentliche Stellen empfehlen in der Regel, Ausgaben zu erfassen und Ziele zu setzen, mit der Aufteilung, die jeder Haushalt durchhalten kann [f3]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Meine Aufteilung in Finanzen prüfen",
+    "texto": "Sieh dir unter Cashflow › Saldo deine Ausgaben nach Kategorien an und vergleiche die Summe mit 50 % und 30 % deines Monatseinkommens."
+  },
+  "comprueba": [
+    {
+      "p": "Wie viel sollte bei einem Nettoeinkommen von 15.000 laut Regel ins Sparen und in Schulden fließen?",
+      "o": [
+        "1.500",
+        "3.000",
+        "4.500"
+      ],
+      "c": 1,
+      "x": "20 % von 15.000 sind 3.000."
+    },
+    {
+      "p": "In welchen Block gehört die Mindestzahlung deiner Kreditkarte?",
+      "o": [
+        "Bedürfnisse",
+        "Wünsche",
+        "Sparen und Schulden"
+      ],
+      "c": 0,
+      "x": "Die Mindestzahlung ist eine Pflicht; nur was du darüber hinaus zahlst, zählt zu den 20 %."
+    },
+    {
+      "p": "Deine festen Bedürfnisse kosten 9.000 und dein Nettoeinkommen beträgt 12.000. Was bedeutet das?",
+      "o": [
+        "Dass du zu viel für Wünsche ausgibst",
+        "Dass die Regel so nicht passt und die Anpassung strukturell sein muss",
+        "Dass du schon 25 % sparst"
+      ],
+      "c": 1,
+      "x": "9.000 / 12.000 = 75 % für Bedürfnisse: Bei den Wünschen zu kürzen reicht nicht; Wohnen, Verkehr, Schulden oder Einkommen müssen sich ändern."
+    },
+    {
+      "p": "Auf welches Einkommen wird die Regel angewendet?",
+      "o": [
+        "Das Bruttoeinkommen, vor Steuern",
+        "Das Nettoeinkommen, das tatsächlich ankommt",
+        "Das des besten Monats im Jahr"
+      ],
+      "c": 1,
+      "x": "Warren und Tyagi beziehen sie auf das Einkommen nach Steuern."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "In Mexiko verschlingen Essen und Verkehr schon mehr als die Hälfte der Ausgaben eines Durchschnittshaushalts."
+    },
+    {
+      "tipo": "error",
+      "texto": "Netflix und Essengehen unter „Bedürfnisse“ verbuchen, damit die Regel aufgeht."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Müsstest du es auch bezahlen, wenn du morgen deinen Job verlierst? So unterscheidet man Bedürfnis und Wunsch."
+    }
+  ]
+}

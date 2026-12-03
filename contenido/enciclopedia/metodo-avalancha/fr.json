@@ -1,0 +1,168 @@
+{
+  "titulo": "Sortir des dettes : la méthode avalanche",
+  "esencial": "Tu paies le minimum de toutes tes dettes et tout l'argent en plus va à celle qui a le taux d'intérêt le plus élevé ; une fois qu'elle est soldée, tu ajoutes ce que tu lui versais à la suivante la plus chère. Avec le même argent chaque mois, c'est l'ordre qui coûte le moins d'intérêts et, en général, celui qui se termine le plus tôt.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Sortir de plusieurs dettes en payant le moins d'intérêts possible. Chaque peso en plus va contre la dette qui génère le plus d'intérêts par peso dû : tu réduis donc d'abord ce qui grossit le plus vite [f1]. C'est le pendant de la [[metodo-bola-de-nieve|méthode boule de neige]], qui donne la priorité à la plus petite dette pour gagner en motivation."
+        },
+        {
+          "t": "p",
+          "texto": "Sa difficulté est psychologique : si la dette la plus chère est aussi grosse, tu peux passer de nombreux mois sans clôturer aucun compte. Dans des expériences, beaucoup de gens ont tendance à solder d'abord les petites dettes, même si cela leur coûte plus [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "La liste de tes dettes avec le solde, le **taux d'intérêt** et le paiement minimum de chacune (sur tes relevés ou tes contrats).",
+            "Un moyen de comparer les taux sur la même échelle : le taux annuel de chaque dette ou, au Mexique, son CAT (Coût annuel total) [f3]. Voir [[tasa-de-interes-y-costo-total|taux d'intérêt et coût total]].",
+            "Ton [[presupuesto-personal|budget]], pour fixer le total mensuel que tu consacreras aux dettes.",
+            "Un suivi des soldes et des paiements : le plan de dettes de l'espace Finances ou un tableur."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Paie toujours tous les minimums** : un retard coûte des intérêts de retard et nuit à ton [[historial-crediticio|historique de crédit]].",
+            "**Garde un coussin minimum** avant d'accélérer, pour ne pas revenir à la carte face à un imprévu ; voir [[fondo-de-emergencia|épargne de précaution]].",
+            "**Maintiens à jour ce qui est critique** (dettes garanties, pension alimentaire, impôts), même si leur taux est bas.",
+            "**Si tu n'arrives pas à payer les minimums**, négocie avec tes créanciers ou envisage de [[consolidar-deudas|regrouper]] ; évite les prêteurs de [[creditos-abusivos|crédits abusifs]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "**Cesse d'utiliser du nouveau crédit** sur les dettes que tu rembourses." },
+            { "texto": "**Dresse la liste** de toutes tes dettes et classe-les **du taux le plus élevé au plus bas**. Compare des taux annuels de même nature ; si une dette applique une TVA sur les intérêts, son coût réel est plus élevé." },
+            { "texto": "**Fixe le total mensuel** consacré aux dettes ; ce qui reste après les minimums est ton paiement supplémentaire." },
+            { "texto": "**Paie le minimum de toutes** et l'intégralité du supplément à la dette au taux le plus élevé [f1]." },
+            { "texto": "**Quand elle est soldée**, ajoute tout ce que tu lui versais à la suivante la plus chère." },
+            { "texto": "**Recommence** jusqu'à la fin, en maintenant le total mensuel même si les minimums baissent." },
+            { "texto": "**Revois l'ordre** si un taux change (fin d'une promotion, taux variable) ou si une nouvelle dette apparaît." }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Exemple** (le même que pour la boule de neige). Tu paies 3 500 par mois ; les minimums totalisent 2 300 et le supplément est de 1 200. Minimums fixes, sans TVA ni nouveaux achats ; intérêt mensuel = taux annuel / 12 appliqué au solde."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Dette", "Solde", "Taux annuel", "Minimum"],
+          "filas": [
+            ["A · prêt", "4 000", "30 %", "300"],
+            ["B · carte", "18 000", "65 %", "900"],
+            ["C · prêt sur salaire", "30 000", "25 %", "1 100"]
+          ]
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Méthode", "Ordre", "Dettes soldées (mois)", "Mois au total", "Intérêts payés"],
+          "filas": [
+            ["Avalanche", "B → A → C", "B : 12 · A : 13 · C : 20", "20", "16 764"],
+            ["Boule de neige", "A → B → C", "A : 3 · B : 13 · C : 21", "21", "18 023"]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "L'avalanche fait économiser 1 259 d'intérêts et un mois, car elle attaque d'abord la carte à 65 %, qui génère 975 d'intérêts le premier mois. En contrepartie, la première dette ne tombe qu'au mois 12. L'écart grandit à mesure que les taux s'éloignent les uns des autres et que la dette chère est grosse ; si les taux se ressemblent, les deux méthodes donnent presque le même résultat."
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Erreur", "Ce qui se passe", "Comment l'éviter"],
+          "filas": [
+            ["Classer selon la mensualité ou le solde", "Ce n'est plus l'avalanche et tu paies plus d'intérêts.", "Classe uniquement par taux (ou par CAT)."],
+            ["Comparer un taux mensuel avec un taux annuel", "L'ordre est faux.", "Convertis-les tous en taux annuels de même nature."],
+            ["Oublier les promotions qui expirent", "Une dette à 0 % passe soudain à un taux élevé.", "Note la date de fin et refais le classement ce mois-là."],
+            ["Te décourager parce que tu ne clôtures pas de comptes rapidement", "Tu abandonnes le plan.", "Mesure le solde total et les intérêts que tu as déjà évités ; si besoin, utilise la variante hybride."],
+            ["Continuer à acheter avec la carte chère", "La dette prioritaire ne baisse jamais.", "Cesse de l'utiliser pendant que tu la rembourses."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Boule de neige** : la même procédure en classant par solde ; elle coûte un peu plus, mais donne des victoires rapides. Voir [[metodo-bola-de-nieve|méthode boule de neige]].",
+            "**Hybride** : s'il y a une dette très petite, solde-la d'abord pour te débarrasser d'un paiement, puis poursuis avec l'avalanche.",
+            "**Baisser le taux de la première de la liste** : négocier avec le créancier, transférer le solde ou [[consolidar-deudas|regrouper]] à un taux plus bas attaque le même problème sous un autre angle.",
+            "La logique est celle des [[interes-compuesto|intérêts composés]] : la dette au taux le plus élevé est celle qui grossit le plus si tu la laisses."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Le solde de la dette la plus chère baisse chaque mois, et le solde total aussi.",
+            "Les intérêts que tu paies chaque mois diminuent (vérifie-les sur tes relevés).",
+            "Aucun minimum n'est payé en retard.",
+            "Tu soldes chaque dette à la date que tu avais calculée, ou avant."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Classer mes dettes par taux",
+    "texto": "Enregistre tes dettes avec leur taux dans le plan de dettes de l'espace Finances, mets la plus chère en premier et note chaque paiement."
+  },
+  "comprueba": [
+    {
+      "p": "Dans l'avalanche, à quelle dette va le paiement supplémentaire ?",
+      "o": ["À celle qui a le plus petit solde", "À celle qui a le taux le plus élevé", "À celle qui a la plus grosse mensualité"],
+      "c": 1,
+      "x": "On attaque d'abord celle qui génère le plus d'intérêts par peso dû."
+    },
+    {
+      "p": "Tu as une carte à 60 % avec 20 000 et un prêt à 20 % avec 2 000. Laquelle passe en premier dans l'avalanche ?",
+      "o": ["Le prêt, parce qu'il est plus petit", "La carte, parce que son taux est plus élevé", "Peu importe"],
+      "c": 1,
+      "x": "L'avalanche ignore le solde et classe par taux ; le prêt passerait en premier dans la boule de neige."
+    },
+    {
+      "p": "Quand l'avalanche et la boule de neige donnent-elles presque le même résultat ?",
+      "o": ["Quand les taux des dettes se ressemblent", "Quand les dettes sont très grosses", "Jamais"],
+      "c": 0,
+      "x": "Si toutes coûtent à peu près pareil, l'ordre change à peine les intérêts."
+    },
+    {
+      "p": "Une carte est à 0 % en promotion jusqu'à dans 3 mois, puis à 55 %. Que fais-tu ?",
+      "o": ["Je l'ignore pour toujours puisqu'elle est à 0 % aujourd'hui", "Je note la date et je refais le classement quand le taux monte", "Je la paie en premier même si elle est à 0 % aujourd'hui"],
+      "c": 1,
+      "x": "L'ordre dépend du taux en vigueur ; quand la promotion prendra fin, elle passera en haut de la liste."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Avec le même argent chaque mois, attaquer d'abord la dette la plus chère a fait économiser 1 259 dans notre exemple." },
+    { "tipo": "pregunta", "texto": "Tu paies d'abord la plus petite dette ou la plus chère ? Les mathématiques et la psychologie ne sont pas d'accord." },
+    { "tipo": "error", "texto": "Classer tes dettes selon la mensualité plutôt que selon le taux." }
+  ]
+}

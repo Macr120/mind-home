@@ -1,0 +1,209 @@
+{
+  "titulo": "Assurance automobile",
+  "esencial": "L'assurance automobile paie les dommages que tu causes à d'autres personnes et à leurs biens avec ton véhicule (responsabilité civile) et, selon la garantie que tu choisis, aussi les dommages à ta propre voiture, son vol et les frais médicaux de ses occupants. La responsabilité civile est la partie la plus importante et, selon le pays, celle que la loi exige.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "C'est une [[que-es-un-seguro|assurance de dommages]] qui se souscrit par véhicule et pour une période (en général un an). Elle regroupe plusieurs garanties que l'on peut combiner en formules [f1][f4] :"
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Garantie",
+            "Ce qu'elle paie"
+          ],
+          "filas": [
+            [
+              "**Responsabilité civile (RC)**",
+              "Les dommages que tu causes à des tiers : à leurs biens (une autre voiture, un mur) et à leur personne (blessures, décès). Elle inclut ta défense si tu es poursuivi."
+            ],
+            [
+              "**Frais médicaux des occupants**",
+              "Les soins médicaux du conducteur et des passagers de ta voiture après un accident."
+            ],
+            [
+              "**Dommages matériels**",
+              "La réparation de ta voiture en cas de collision, de tonneau, d'incendie, de phénomènes naturels, de bris de glace."
+            ],
+            [
+              "**Vol total**",
+              "La valeur de ta voiture si elle est volée et n'est pas retrouvée."
+            ],
+            [
+              "**Protection juridique et assistance**",
+              "Avocat et cautions après un accident ; dépannage, démarrage de batterie, changement de pneu, essence."
+            ]
+          ]
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Formule type",
+            "Comprend"
+          ],
+          "filas": [
+            [
+              "RC seule",
+              "Responsabilité civile (parfois avec frais médicaux et assistance)."
+            ],
+            [
+              "Limitée",
+              "RC + vol total + frais médicaux et assistances."
+            ],
+            [
+              "Tous risques",
+              "Limitée + dommages matériels à ta voiture."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**Selon le pays, une partie est obligatoire.** Dans de nombreux pays, la loi exige au moins la responsabilité civile pour circuler. Au Mexique, l'article 63 Bis de la Ley de Caminos, Puentes y Autotransporte Federal (loi fédérale sur les routes, les ponts et le transport routier) exige une assurance couvrant les dommages aux tiers pour circuler sur les routes fédérales, et l'article 74 Bis prévoit des amendes pour qui circule sans elle [f2][f1] ; en outre, plusieurs États l'exigent dans leurs rues."
+        },
+        {
+          "t": "p",
+          "texto": "**La valeur sur laquelle on t'indemnise** en cas de vol ou de perte totale dépend de ce que dit la police [f1] :"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Valeur vénale** : ce que vaut ta voiture sur le marché le jour du sinistre, selon des guides de prix ; elle baisse chaque année.",
+            "**Valeur à neuf** (valeur facture) : ce que tu as payé, en général seulement pendant la première ou les premières années ; elle coûte plus cher.",
+            "**Valeur agréée** : un montant convenu à la souscription, courant pour les voitures anciennes ou de collection."
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Pour les dommages matériels et le vol, tu paies une **franchise**, presque toujours exprimée en pourcentage de la valeur de la voiture ; pour la RC envers les tiers, il n'y a normalement pas de franchise. Voir [[deducible-y-coaseguro|Franchise et coassurance]]."
+        },
+        {
+          "t": "p",
+          "texto": "**La prime** dépend du modèle et de sa valeur, de l'usage (privé, VTC, transport de marchandises), du code postal (vols et accidents dans la zone), de l'âge et de l'historique du conducteur, et de la franchise choisie [f4]."
+        },
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "Après un accident, mets-toi en sécurité, allume les feux de détresse et ne déplace pas la voiture s'il y a des blessés, sauf si les autorités le demandent."
+            },
+            {
+              "texto": "Appelle l'assureur avec ton numéro de police et attends l'expert ; ne signe aucun accord et ne reconnais aucune faute avant."
+            },
+            {
+              "texto": "L'expert établit le rapport et détermine qui est responsable ; il te remet un bon pour le garage ou le médecin."
+            },
+            {
+              "texto": "Tu paies la franchise applicable au garage ou chez le concessionnaire."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**La responsabilité civile est la garantie essentielle** : renverser quelqu'un en causant des blessures graves ou la mort peut coûter bien plus que la voiture entière, et sans assurance, cette dette est la tienne.",
+            "Assurer les dommages à ta propre voiture dépend de ce que tu pourrais remplacer : pour une voiture vieille et bon marché, cela peut ne pas valoir la peine ; pour une neuve ou financée, si.",
+            "Si tu achètes avec un [[credito-automotriz|crédit automobile]], le prêteur exige généralement une garantie tous risques pendant toute la durée du crédit.",
+            "Comparer les devis avec **les mêmes garanties, montants et franchises** évite de choisir uniquement sur le prix [f1].",
+            "La prime est une [[gastos-fijos-y-variables|dépense fixe]] de plus pour la voiture, avec l'essence, les taxes ou droits sur les véhicules (selon le pays) et l'entretien : additionne-les avant de décider quelle voiture tu peux te permettre."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "« La garantie tous risques couvre tout. » Elle a des exclusions : conduire en état d'ivresse, sans permis valide ou pour des usages non déclarés (par exemple comme VTC) peut te laisser sans couverture [f1].",
+            "« Si on me vole ma voiture, on me rend ce que j'ai payé. » Avec la valeur vénale, on te paie ce qu'elle vaut aujourd'hui, moins la franchise.",
+            "« Avec l'assurance obligatoire, je suis couvert. » Le minimum légal couvre les tiers jusqu'à un certain montant, pas ta voiture ni forcément tout le dommage que tu causes.",
+            "« On s'arrange dans la rue et c'est réglé. » Sans déclaration à l'assureur, tu peux perdre la couverture de ce qui apparaîtra ensuite."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "nota",
+          "texto": "Les garanties obligatoires, les montants minimaux et les amendes dépendent du pays et, au Mexique, aussi de l'État et des mises à jour de l'UMA, l'unité de référence utilisée pour les amendes [f2]. L'AMIS, l'association des assureurs mexicains, publie des informations sur le marché de l'assurance [f3] et la CONDUSEF, l'organisme de protection des usagers des services financiers, traite les réclamations [f1]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Noter l'assurance auto",
+    "texto": "Enregistre la prime de l'assurance de ta voiture dans les Dépenses de l'espace Finances comme dépense fixe annuelle ou mensuelle, pour l'avoir dans ton budget avant le renouvellement."
+  },
+  "comprueba": [
+    {
+      "p": "Quelle garantie paie si tu renverses quelqu'un ?",
+      "o": [
+        "Dommages matériels",
+        "Responsabilité civile",
+        "Vol total"
+      ],
+      "c": 1,
+      "x": "La RC couvre les dommages aux tiers, à leurs biens et à leur personne."
+    },
+    {
+      "p": "Qu'est-ce qui distingue la formule tous risques de la formule limitée ?",
+      "o": [
+        "La tous risques ajoute les dommages matériels à ta propre voiture",
+        "La tous risques n'inclut pas la RC",
+        "Elles sont identiques"
+      ],
+      "c": 0,
+      "x": "La limitée couvre la RC et le vol total ; la tous risques ajoute les dommages à ton véhicule."
+    },
+    {
+      "p": "On te vole une voiture assurée en valeur vénale que tu as achetée il y a 4 ans. Que te paie-t-on ?",
+      "o": [
+        "Le prix de la facture",
+        "Sa valeur de marché aujourd'hui, moins la franchise",
+        "Une voiture neuve"
+      ],
+      "c": 1,
+      "x": "La valeur vénale est celle du jour du sinistre, et en cas de vol on déduit la franchise."
+    },
+    {
+      "p": "Ta vieille voiture vaut très peu. Quelle garantie reste essentielle ?",
+      "o": [
+        "Dommages matériels",
+        "Responsabilité civile",
+        "Aucune"
+      ],
+      "c": 1,
+      "x": "Le dommage que tu peux causer aux autres ne dépend pas de la valeur de ta voiture."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Au Mexique, circuler sur une route fédérale sans assurance responsabilité civile peut te valoir une amende."
+    },
+    {
+      "tipo": "mito",
+      "texto": "« Avec une tous risques, je suis couvert pour tout » : certaines exclusions te laissent seul."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Vaut-il la peine d'assurer contre les collisions une voiture qui vaut peu ?"
+    }
+  ]
+}

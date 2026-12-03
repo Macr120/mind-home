@@ -1,0 +1,44 @@
+{
+  "id": "gastos-hormiga",
+  "codigo": "8.1.07",
+  "temaId": "eco-presupuesto",
+  "plantilla": "concepto",
+  "cuartos": [
+    {
+      "plantillaId": "despacho",
+      "seccion": "gastos"
+    }
+  ],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    {
+      "id": "f1",
+      "titulo": "Spending tracker (Your Money, Your Goals)",
+      "autor": "Consumer Financial Protection Bureau (CFPB)",
+      "url": "https://files.consumerfinance.gov/f/documents/cfpb_spending-tracker_tool_2021-08.pdf"
+    },
+    {
+      "id": "f2",
+      "titulo": "Pennies-a-Day: The Effect of Temporal Reframing on Transaction Evaluation, Journal of Consumer Research 24 (4): 395–408",
+      "autor": "John T. Gourville",
+      "anio": 1998
+    },
+    {
+      "id": "f3",
+      "titulo": "Consejos para tu bolsillo: «Cuida tu bolsillo de los gastos hormiga»",
+      "autor": "CONDUSEF",
+      "anio": 2022
+    }
+  ],
+  "imagenes": [
+    {
+      "archivo": "hormigas.jpg",
+      "autor": "DKDEVS",
+      "licencia": "CC0 1.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Ants_carrying_food.jpg"
+    }
+  ],
+  "revisada": "2026-12-02",
+  "version": 1
+}

@@ -1,0 +1,163 @@
+{
+  "titulo": "Presupuesto con ingresos variables",
+  "esencial": "Haz el presupuesto sobre un ingreso base prudente (el de tus meses bajos, no el promedio), mete todo lo que cobres en una cuenta colchón y págate desde ella un «sueldo» fijo cada mes; lo que sobre en los meses buenos rellena el colchón, el fondo de emergencia y tus metas.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Vivir con un gasto estable aunque lo que cobras suba y baje: comisiones, propinas, trabajo por proyecto, temporadas, [[trabajo-independiente|trabajo independiente]] o negocio propio. Un [[presupuesto-personal|presupuesto]] mensual normal supone un ingreso que se repite; aquí hay que separar **cuándo llega el dinero** de **cuándo se gasta**."
+        },
+        {
+          "t": "p",
+          "texto": "No es un problema raro: el seguimiento de los ingresos y gastos de cientos de hogares estadounidenses durante un año mostró que los altibajos de mes a mes, y no solo el nivel de ingreso, son una fuente central de inseguridad financiera [f3]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Tus ingresos netos de los últimos 12 meses (estados de cuenta, facturas, recibos).",
+            "Tu lista de [[gastos-fijos-y-variables|gastos fijos y variables]], separando necesidades de prescindibles.",
+            "Dos cuentas: una **colchón** donde entra todo lo que cobras y otra de **gastos** de la que vives.",
+            "Si trabajas por tu cuenta, saber qué impuestos te tocan y cada cuándo se pagan."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Aparta los impuestos al cobrar**, no al declarar: el dinero de un mes bueno parece tuyo, pero una parte es del fisco. El porcentaje depende de tu régimen y país; ver [[impuestos-del-trabajo-independiente|impuestos del trabajo independiente]].",
+            "**No uses crédito para emparejar los meses malos**: la [[tarjeta-de-credito|tarjeta]] o los préstamos rápidos convierten un bache temporal en deuda con intereses; los préstamos informales o «gota a gota» pueden ser [[creditos-abusivos|abusivos]] y peligrosos.",
+            "**Tu fondo de emergencia debe ser mayor** que el de alguien con sueldo fijo: con ingreso variable se necesita más reserva [f2]. Guárdalo en una cuenta regulada y disponible.",
+            "Nunca compartas tus claves bancarias con clientes o plataformas para «agilizar pagos»; cobra por medios oficiales y conserva los comprobantes."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "**Mapea tus ingresos de 12 meses** y clasifícalos: regulares, irregulares, de temporada y únicos [f1]. Así ves qué parte puedes dar por segura y cuáles son tus meses flojos." },
+            { "texto": "**Calcula tu ingreso base**: el promedio de tus tres meses más bajos del año, o el mes más bajo si quieres más margen. No uses el promedio general: te deja corto la mitad de los meses." },
+            { "texto": "**Arma un presupuesto base** que quepa en ese ingreso: necesidades, mínimos de deudas y un ahorro pequeño. Ese total será tu «sueldo» mensual." },
+            { "texto": "**Haz una lista de recortes por niveles**, escrita de antemano: qué quitas primero si un mes no alcanza (salidas, suscripciones), qué después." },
+            { "texto": "**Todo cobro entra a la cuenta colchón.** De cada cobro, aparta primero el porcentaje de impuestos a una subcuenta." },
+            { "texto": "**Págate el sueldo** el mismo día cada mes: una transferencia fija de la cuenta colchón a la de gastos. Puedes automatizarla (ver [[ahorro-automatico|ahorro automático]])." },
+            { "texto": "**Decide un tope para el colchón**, por ejemplo dos o tres sueldos. Lo que pase de ahí va, en este orden, a completar tu [[fondo-de-emergencia|fondo de emergencia]], a pagar deudas caras y a tus metas." },
+            { "texto": "**En un mes malo**, el colchón paga el sueldo completo. Si el colchón baja de un sueldo, aplica tu lista de recortes hasta que se recupere." },
+            { "texto": "**Recalcula cada tres meses** el ingreso base con los datos nuevos; si tus meses bajos mejoran, sube el sueldo con calma." }
+          ]
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Mes", "Cobrado", "Sueldo que te pagas", "Colchón al cierre"],
+          "filas": [
+            ["Inicio", "—", "—", "12 000"],
+            ["1", "9 000", "12 000", "9 000"],
+            ["2", "22 000", "12 000", "19 000"],
+            ["3", "15 000", "12 000", "22 000"],
+            ["4", "8 000", "12 000", "18 000"],
+            ["5", "26 000", "12 000", "32 000 → 8 000 a metas → 24 000"],
+            ["6", "12 000", "12 000", "24 000"]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Ejemplo con un tope de colchón de 24 000 (dos sueldos) e impuestos ya apartados. Lo cobrado promedia unos 15 300 al mes, pero el sueldo de 12 000 se paga completo incluso en el mes 4, cuando entraron solo 8 000."
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Error", "Qué pasa", "Cómo evitarlo"],
+          "filas": [
+            ["Presupuestar con el mes bueno o el promedio", "Gastas al nivel alto y los meses bajos terminan en deuda.", "Usa el ingreso base de tus meses bajos."],
+            ["Gastar cada mes lo que entró ese mes", "Tu nivel de vida sube y baja con el ingreso, y cada bache es una crisis.", "Cuenta colchón y sueldo fijo."],
+            ["Olvidar los impuestos", "Llega la declaración y no hay con qué pagar.", "Apártalos al cobrar, en subcuenta propia."],
+            ["Subir el sueldo tras un buen mes", "Un buen mes aislado no cambia tu ingreso base.", "Revisa el sueldo cada trimestre con datos de todo el año."],
+            ["Sin lista de recortes", "En el mes malo decides con prisa y recortas lo que no debías.", "Escríbela cuando estés tranquilo."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Situación", "Ajuste"],
+          "filas": [
+            ["Sueldo base más comisiones o propinas", "Presupuesta con el sueldo base; las comisiones van directo al colchón y a las metas."],
+            ["Ingreso por temporadas (turismo, cosechas, fin de año)", "Planea el año completo: lo de la temporada alta debe cubrir los meses de la baja."],
+            ["Pagos grandes y espaciados (proyectos)", "Divide cada pago entre los meses que debe durar antes de gastarlo."],
+            ["Hogar con un ingreso fijo y otro variable", "Gastos fijos con el ingreso estable; el variable a colchón, ahorro y gastos flexibles."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Cada mes te pagas el mismo sueldo, aunque hayas cobrado menos.",
+            "En los últimos 12 meses no usaste la tarjeta ni préstamos para cubrir un mes bajo.",
+            "Tu colchón está entre uno y tres sueldos y tu fondo de emergencia crece con los excedentes.",
+            "Cuando llega la declaración de impuestos, el dinero ya está apartado."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Ver mis ingresos en el Despacho",
+    "texto": "En Flujo › Ingresos registra cada cobro con su fecha; compara los meses en Balance para encontrar tu ingreso base y fija con él tu presupuesto mensual."
+  },
+  "comprueba": [
+    {
+      "p": "Tus ingresos del año van de 8 000 a 30 000 y el promedio es 16 000. ¿Sobre qué cifra armas el presupuesto base?",
+      "o": ["30 000, el mejor mes", "16 000, el promedio", "Cerca de lo que cobras en tus meses bajos"],
+      "c": 2,
+      "x": "Con el promedio te faltaría dinero en la mitad de los meses; el ingreso base protege los meses flojos."
+    },
+    {
+      "p": "¿Para qué sirve la cuenta colchón?",
+      "o": ["Para invertir en acciones", "Para recibir todo lo que cobras y pagarte un sueldo estable", "Para pagar la tarjeta"],
+      "c": 1,
+      "x": "Separa cuándo llega el dinero de cuándo se gasta."
+    },
+    {
+      "p": "Cobraste un proyecto de 40 000 que te tomará cuatro meses. ¿Qué haces?",
+      "o": ["Lo gasto este mes", "Aparto impuestos y lo reparto como sueldo de los cuatro meses", "Subo mi sueldo a 40 000"],
+      "c": 1,
+      "x": "Un pago grande debe sostenerte durante todo el tiempo que cubre, y una parte es de impuestos."
+    },
+    {
+      "p": "Con ingreso variable, ¿cómo debe ser tu fondo de emergencia respecto a alguien con sueldo fijo?",
+      "o": ["Más pequeño", "Igual", "Más grande"],
+      "c": 2,
+      "x": "Con ingreso variable se necesita más reserva, porque los baches son más probables y difíciles de prever."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "error", "texto": "Hacer tu presupuesto con el mes bueno: así se endeudan los freelancers." },
+    { "tipo": "dato", "texto": "Con 12 000 de sueldo fijo y un colchón, el mes en que solo cobraste 8 000 deja de ser crisis." },
+    { "tipo": "pregunta", "texto": "¿Y si te pagaras un sueldo a ti mismo, aunque no tengas jefe?" }
+  ]
+}

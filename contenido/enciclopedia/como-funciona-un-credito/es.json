@@ -1,0 +1,155 @@
+{
+  "titulo": "Cómo funciona un crédito",
+  "esencial": "Un crédito es dinero que alguien te presta hoy a cambio de que lo devuelvas en el futuro, en un plazo pactado y con un costo: los intereses y las comisiones. Cada pago cubre primero los intereses del periodo y el resto reduce lo que debes (el capital).",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Un crédito es un contrato entre un **acreedor** (banco, financiera, cooperativa, tienda o persona) y un **deudor**. El acreedor entrega dinero o un bien y el deudor se obliga a devolverlo con su costo en las fechas pactadas. Te permite adelantar una compra o cubrir una necesidad, pero compromete tus ingresos futuros: lo que pagas de crédito mañana ya no lo podrás gastar ni ahorrar."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Término", "Significado"],
+          "filas": [
+            ["Capital o principal", "La cantidad prestada; lo que todavía debes de ella se llama **saldo insoluto**."],
+            ["Tasa de interés", "El precio del préstamo, en porcentaje por periodo. Ver [[tasa-de-interes-y-costo-total|tasa de interés y costo total]]."],
+            ["Plazo", "El tiempo para devolverlo, normalmente en meses."],
+            ["Mensualidad o cuota", "Lo que pagas cada periodo: una parte es interés y otra abono a capital."],
+            ["Comisiones y seguros", "Cargos aparte del interés (apertura, anualidad, seguro de vida o de daños) que suben el costo real [f2]."],
+            ["Garantía", "Un bien o una persona que respalda el pago: la casa en una hipoteca, el auto en un crédito automotriz, un aval."],
+            ["CAT", "En México, el Costo Anual Total: un porcentaje anual que suma intereses, comisiones y seguros para comparar créditos [f2]."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Hay dos grandes familias. En el crédito **de pagos fijos** (o a plazos) recibes todo el dinero al principio y lo devuelves en cuotas iguales durante un plazo cerrado: préstamos personales, automotrices, hipotecas [f1]. En el crédito **revolvente** tienes una línea de crédito que usas, pagas y vuelves a usar; pagas intereses solo sobre lo que debes al corte si no lo liquidas: es el caso de la [[tarjeta-de-credito|tarjeta de crédito]]."
+        },
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "**Solicitud**: das tus datos, tus ingresos y autorizas que consulten tu [[historial-crediticio|historial crediticio]] [f4]." },
+            { "texto": "**Evaluación**: el acreedor estima tu capacidad de pago (cuánto te queda tras tus gastos y otras deudas) y tu riesgo; con eso decide si presta, cuánto y a qué tasa." },
+            { "texto": "**Contrato**: fija monto, tasa, plazo, comisiones, seguros, fechas de pago, penalizaciones y qué pasa si pagas antes. Léelo [[antes-de-firmar|antes de firmar]]." },
+            { "texto": "**Disposición**: recibes el dinero o el bien." },
+            { "texto": "**Pagos**: cada periodo se calculan los intereses sobre el saldo, tu pago los cubre y el resto reduce el capital." },
+            { "texto": "**Liquidación**: al pagar el último peso, pide tu carta finiquito o constancia de no adeudo y comprueba que tu historial lo refleje." }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "En los créditos de pagos fijos la cuota suele calcularse con el **sistema francés**: la misma mensualidad todo el plazo. Al principio el saldo es grande, así que casi toda la cuota se va en intereses; conforme el saldo baja, los intereses bajan y el abono a capital sube [f3]. Por eso los pagos anticipados a capital ahorran más al inicio del plazo."
+        },
+        {
+          "t": "p",
+          "texto": "Si no pagas a tiempo se generan **intereses moratorios** y comisiones por atraso, y los intereses no pagados pueden sumarse al saldo y generar a su vez intereses: es el [[interes-compuesto|interés compuesto]] trabajando en tu contra."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "C = P\\,\\dfrac{i}{1-(1+i)^{-n}}",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$C$: cuota fija por periodo.",
+            "$P$: monto prestado.",
+            "$i$: tasa por periodo en decimal (la anual nominal entre 12 si pagas cada mes).",
+            "$n$: número de pagos.",
+            "Interés de un periodo: $\\text{saldo} \\times i$; abono a capital: $C - \\text{saldo} \\times i$ [f3]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Pides 100 000 a 24 meses con una tasa del 24 % anual (2 % mensual), sin comisiones. ¿Cuánto pagas cada mes, cuánto en total y cómo se reparten los primeros pagos?",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Mes", "Interés", "Abono a capital", "Saldo final"],
+          "filas": [
+            ["1", "2 000,00", "3 287,11", "96 712,89"],
+            ["2", "1 934,26", "3 352,85", "93 360,04"],
+            ["3", "1 867,20", "3 419,91", "89 940,13"]
+          ]
+        }
+      ],
+      "pasos": [
+        { "texto": "Cuota con la fórmula del sistema francés.", "tex": "C = 100\\,000 \\cdot \\frac{0{,}02}{1-1{,}02^{-24}} \\approx 5\\,287{,}11" },
+        { "texto": "Total pagado e intereses.", "tex": "24 \\cdot 5\\,287{,}11 = 126\\,890{,}63 \\;\\Rightarrow\\; \\text{intereses} = 26\\,890{,}63" },
+        { "texto": "Mes 1: el interés es el 2 % de 100 000 = 2 000; el resto de la cuota, 3 287,11, reduce el saldo. Cada mes el interés baja y el abono sube (tabla)." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Un crédito sano** financia algo que dura más que la deuda o que genera ingreso (una casa, estudios, una herramienta de trabajo) y cuya cuota cabe en tu [[presupuesto-personal|presupuesto]].",
+            "**Un crédito caro para consumo diario** te hace pagar más por lo mismo y reduce tu margen para imprevistos; tener un [[fondo-de-emergencia|fondo de emergencia]] evita pedir prestado en una urgencia.",
+            "**Compara por el costo total**, no por la mensualidad: alargar el plazo baja la cuota pero sube los intereses [f2].",
+            "**Pagar puntual construye historial**, y un buen historial abarata los créditos futuros [f4]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Idea", "Lo que pasa en realidad"],
+          "filas": [
+            ["«Si la mensualidad me alcanza, el crédito es bueno»", "Una cuota baja puede esconder un plazo largo y un costo total muy alto."],
+            ["«La tasa es todo el costo»", "Comisiones y seguros también cuentan; por eso existe el CAT [f2]."],
+            ["«Pagar antes no sirve: los intereses ya están calculados»", "En el sistema francés el interés se calcula sobre el saldo; si abonas a capital, los intereses futuros bajan. Revisa en tu contrato si hay penalización por pago anticipado."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Anotar mi deuda en el Despacho",
+    "texto": "Registra cada crédito con su saldo y ve anotando los pagos en el plan de deudas del Despacho para ver cómo baja el capital."
+  },
+  "comprueba": [
+    {
+      "p": "En un crédito con cuota fija, ¿cuándo se paga más interés dentro de la cuota?",
+      "o": ["Al principio del plazo", "A la mitad", "Al final"],
+      "c": 0,
+      "x": "El interés se calcula sobre el saldo, que es mayor al inicio; por eso las primeras cuotas son casi todo interés."
+    },
+    {
+      "p": "Debes 50 000 al 2 % mensual. ¿Cuánto interés se genera este mes?",
+      "o": ["100", "1 000", "2 000"],
+      "c": 1,
+      "x": "50 000 × 0,02 = 1 000; lo que pagues por encima de eso reduce el capital."
+    },
+    {
+      "p": "¿Qué distingue a un crédito revolvente?",
+      "o": ["Se paga en una sola exhibición", "Puedes usar, pagar y volver a usar la línea", "No cobra intereses"],
+      "c": 1,
+      "x": "Como en una tarjeta de crédito: la línea se libera a medida que pagas."
+    },
+    {
+      "p": "Dos créditos tienen la misma tasa, pero uno cobra comisión de apertura y seguro. ¿Cuál sale más caro?",
+      "o": ["Son iguales", "El que cobra comisión y seguro", "Depende solo del plazo"],
+      "c": 1,
+      "x": "Los cargos extra suben el costo total; el CAT los incluye para que puedas compararlos."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "En un préstamo de 100 000 al 24 % anual, el primer mes 2 000 de tu pago son puro interés." },
+    { "tipo": "error", "texto": "Elegir un crédito solo porque la mensualidad «sí te alcanza»." },
+    { "tipo": "pregunta", "texto": "¿Por qué abonar a capital al principio ahorra más que hacerlo al final?" }
+  ]
+}

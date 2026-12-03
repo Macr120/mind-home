@@ -1,0 +1,177 @@
+{
+  "titulo": "Dépôt de garantie, caution et aval",
+  "esencial": "Ce sont des garanties permettant au bailleur d'être payé si le locataire ne respecte pas ses obligations : le **dépôt de garantie** est de l'argent du locataire qui est conservé puis restitué à la fin s'il n'y a ni impayés ni dégâts ; la **caution** est une personne qui s'engage à payer si le locataire ne paie pas ; et l'**aval**, au sens strict, garantit un billet à ordre ou une lettre de change, même si dans les locations on appelle ainsi la caution.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Celui qui loue un logement court le risque que le locataire cesse de payer ou le rende abîmé. C'est pourquoi le [[contrato-de-arrendamiento|bail]] exige généralement une ou plusieurs garanties. Dans la vie courante, on emploie les termes à la légère, mais juridiquement ce sont des mécanismes distincts, aux effets différents pour celui qui les fournit. Les exemples juridiques sont mexicains ; ces mécanismes existent avec des variantes **selon le pays**."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Garantie",
+            "Ce que c'est",
+            "Qui répond et comment"
+          ],
+          "filas": [
+            [
+              "Dépôt de garantie",
+              "Argent que le locataire remet à la signature ; le montant est fixé par le contrat (souvent, un mois de loyer).",
+              "Le bailleur le conserve et, à la fin, ne déduit que les impayés justifiés et les dégâts ; le reste est restitué."
+            ],
+            [
+              "Caution (cautionnement civil)",
+              "Contrat par lequel une personne s'engage envers le créancier à payer pour le débiteur si celui-ci ne le fait pas [f1].",
+              "En principe, seulement après avoir réclamé au locataire et s'être payé sur ses biens (bénéfices d'ordre et de discussion), sauf si la caution y renonce [f1]."
+            ],
+            [
+              "Codébiteur solidaire",
+              "Personne qui s'oblige avec le locataire, comme débiteur au même rang.",
+              "Le bailleur peut lui réclamer directement la totalité, sans s'adresser d'abord au locataire."
+            ],
+            [
+              "Aval",
+              "Garantie d'un titre de crédit, comme la lettre de change ou le billet à ordre, qui se signe sur le document lui-même [f2].",
+              "L'avaliste est tenu solidairement avec celui qu'il garantit, et son engagement vaut même si l'obligation garantie est nulle [f2]."
+            ],
+            [
+              "Caution d'une société de cautionnement",
+              "Entreprise agréée qui, en échange d'une prime, garantit le paiement ; au Mexique, elle est régie par la Ley de Instituciones de Seguros y de Fianzas (loi sur les sociétés d'assurance et de cautionnement) [f3].",
+              "La société paie, puis réclame au locataire ce qu'elle a payé."
+            ],
+            [
+              "Police juridique",
+              "Service privé généralement proposé par des agences immobilières ou des cabinets : enquête sur le locataire et conseil juridique.",
+              "Sa portée dépend du contrat de service : lis ce qu'elle couvre et ce qu'elle ne couvre pas avant de l'accepter à la place d'une caution."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**Le dépôt de garantie.** Ce n'est pas un paiement de loyer : c'est ton argent, remis en garantie. À la fin du contrat, le bailleur inspecte le logement et ne déduit que ce qui doit être réparé pour dégâts ou impayés (loyer, électricité, eau, charges). L'usure normale due à l'usage et au temps ne se facture pas : le locataire doit rendre le logement tel qu'il l'a reçu, sauf ce qui s'est détérioré avec le temps ou pour une cause inévitable [f1]. S'il n'y a pas eu de description de l'état à l'entrée, la loi présume que tu l'as reçu en bon état [f1] ; un état des lieux avec photos signé par les deux parties évite les discussions."
+        },
+        {
+          "t": "p",
+          "texto": "**La caution.** Son engagement est accessoire : il n'existe pas sans une obligation valable du locataire [f1]. Elle bénéficie de deux protections auxquelles le contrat lui demande souvent de **renoncer** : le bénéfice d'**ordre** (qu'on réclame d'abord au locataire) et le bénéfice de **discussion** (qu'on se paie d'abord sur les biens du locataire et qu'on ne lui demande que ce qui manque) [f1]. Si la caution paie, elle peut ensuite réclamer au locataire tout ce qu'elle a payé [f1]. Dans le Code civil fédéral, les garanties fournies par des tiers dans un bail prennent fin à l'échéance de la durée déterminée, sauf convention contraire [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "En pratique, beaucoup de bailleurs exigent une caution qui possède un bien immobilier à son nom, libre de dettes et dans la même ville, car ils peuvent ainsi le saisir en cas de procès. Cette exigence est un usage du marché, pas une règle légale générale."
+        },
+        {
+          "t": "p",
+          "texto": "**L'aval.** C'est un mécanisme du droit des titres de crédit : il se signe sur le billet à ordre ou la lettre de change, avec la formule « bon pour aval » ou par la seule signature lorsqu'on ne peut lui donner un autre sens [f2]. Quand un bail exige en plus des billets à ordre signés par le locataire et avalisés par un tiers, ce tiers peut être poursuivi par la procédure rapide propre aux titres de crédit. Dans les [[como-funciona-un-credito|crédits]] et les prêts, l'aval est fréquent."
+        },
+        {
+          "t": "nota",
+          "texto": "Selon le pays, la loi peut plafonner le dépôt de garantie (par exemple à un ou deux mois de loyer), obliger à le placer sur un compte public ou fixer des délais pour le restituer. Consulte la loi sur le logement de ton pays ou de ton État."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Être caution ou codébiteur solidaire est un risque réel** : tu peux être poursuivi et tes biens peuvent être saisis pour la dette de quelqu'un d'autre. Ne signe que si tu pourrais payer cette dette.",
+            "**Lis ce à quoi tu renonces** : une clause qui te fait renoncer aux bénéfices d'ordre et de discussion fait de toi, en pratique, un débiteur direct. Voir [[antes-de-firmar|avant de signer un contrat]].",
+            "**Demande un reçu pour le dépôt** et que le contrat précise quand et comment il est restitué et ce qui peut en être déduit. Si l'on retient ton dépôt sans justification, c'est une [[incumplimiento-de-contrato|inexécution du contrat]].",
+            "**Les exigences disproportionnées** (plusieurs dépôts, billets à ordre pour toute la durée, renonciation à des droits d'ordre public) peuvent être des [[clausulas-abusivas|clauses abusives]] ou nulles selon la loi locale.",
+            "Une caution délivrée par une société de cautionnement n'est pas une [[que-es-un-seguro|assurance]] pour le locataire : si la société paie, c'est à toi qu'elle réclamera."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idée",
+            "Ce qui se passe en réalité"
+          ],
+          "filas": [
+            [
+              "« Aval et caution, c'est pareil. »",
+              "La caution garantit un contrat et dispose des bénéfices d'ordre et de discussion ; l'aval garantit un titre de crédit et engage solidairement [f1][f2]."
+            ],
+            [
+              "« Le dépôt sert à payer le dernier mois. »",
+              "Seulement si le contrat le permet ; sinon, le dernier mois se paie et le dépôt est restitué après inspection du logement."
+            ],
+            [
+              "« Être caution, c'est juste signer. »",
+              "C'est engager ton patrimoine : si le locataire ne paie pas, on peut te le réclamer à toi."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "comprueba": [
+    {
+      "p": "Tu rends l'appartement avec des murs un peu usés par des années d'usage normal. Le bailleur peut-il le déduire du dépôt ?",
+      "o": [
+        "Oui, toute usure se facture",
+        "Non, la détérioration due au temps ne se facture pas",
+        "Seulement si plus d'un an s'est écoulé"
+      ],
+      "c": 1,
+      "x": "Tu dois rendre le logement tel que tu l'as reçu, sauf ce qui se détériore avec le temps ou pour une cause inévitable."
+    },
+    {
+      "p": "La caution n'a PAS renoncé au bénéfice de discussion. Si le locataire cesse de payer, que doit faire d'abord le bailleur ?",
+      "o": [
+        "Réclamer directement à la caution",
+        "Se payer sur les biens du locataire et ne demander à la caution que ce qui manque",
+        "Résilier et oublier la dette"
+      ],
+      "c": 1,
+      "x": "La discussion consiste à affecter d'abord au paiement les biens libres du débiteur ; la caution répond de ce qui n'est pas couvert."
+    },
+    {
+      "p": "En quoi un codébiteur solidaire diffère-t-il d'une caution ordinaire ?",
+      "o": [
+        "On peut réclamer directement la totalité au codébiteur solidaire",
+        "Le codébiteur solidaire ne paie que la moitié",
+        "Il n'y a aucune différence"
+      ],
+      "c": 0,
+      "x": "Comme il s'oblige au même rang que le débiteur, le créancier peut tout lui réclamer sans s'adresser d'abord au locataire."
+    },
+    {
+      "p": "Où donne-t-on un aval au sens strict ?",
+      "o": [
+        "Dans le bail",
+        "Sur le titre de crédit, comme un billet à ordre ou une lettre de change",
+        "Devant le registre public de la propriété"
+      ],
+      "c": 1,
+      "x": "L'aval doit figurer sur le titre lui-même ou sur une feuille qui y est jointe, avec la formule « bon pour aval » ou la signature."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "mito",
+      "texto": "« Aval et caution, c'est pareil » : non, et la différence peut te coûter ta maison."
+    },
+    {
+      "tipo": "error",
+      "texto": "Signer comme caution sans lire que tu renonces aux bénéfices d'ordre et de discussion."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Peut-on te retenir sur le dépôt l'usure normale de l'appartement ?"
+    }
+  ]
+}

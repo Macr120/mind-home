@@ -1,0 +1,237 @@
+{
+  "titulo": "Couple and family finances",
+  "esencial": "Put each person's income, debts and goals on the table; choose how to pool your money (everything together, everything separate, or a joint account with proportional contributions), make a shared budget and review it together every month. Every adult should keep their own access to their money and information.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Clear rules on who pays for what, how much is saved and who decides each expense, so that money becomes a shared plan and not a recurring fight. In a diary study of 100 married couples, conflicts about money were not the most frequent, but they were more persistent, more problematic, more recurrent and more likely to remain unresolved than conflicts about other topics [f1]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Each adult's net income (and whether it is fixed or variable).",
+            "A list of each person's debts: balance, rate and monthly payment, and their payment history.",
+            "The household's expenses for the last month, ideally tracked.",
+            "Each person's goals and the ones you want to share.",
+            "A calm hour, with no rush and no pending arguments."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Economic abuse**: controlling or withholding the other person's income, preventing them from working, hiding the family's money from them or leaving them without the basics is not \"organization\", it is abuse. In Mexico the law defines it as any act or omission that affects the victim's economic survival [f2]. If you are experiencing it, seek guidance from the support services in your country.",
+            "**Every adult keeps what is theirs**: an account in their own name, online banking access to the joint accounts and copies of important documents (deeds, policies, contracts).",
+            "**Joint debts belong to both of you**: if you sign as co-holder, guarantor or jointly liable party, you are responsible for the whole debt even if you didn't use it. Read [[deposito-fiador-y-aval|deposit, co-signer and guarantor]] before signing.",
+            "**Never share passwords or PINs**, not even with your partner: additional account holders and view-only permissions exist for giving access.",
+            "**If you have dependents, protect them**: [[seguro-de-vida|life insurance]] and a [[testamento|will]] keep the death of the earner from leaving the family without income or legal certainty."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Talk about money before there is a problem.** Tell each other how money was handled in your families, what worries you and what you want: clashes usually come from different habits, not from numbers."
+            },
+            {
+              "texto": "**Full transparency**: income, debts, credit history and commitments (child support, help for parents). A hidden debt is the most expensive surprise."
+            },
+            {
+              "texto": "**Choose a money-management model** (see variants). The most common and flexible is a joint account for household expenses plus a personal account for each of you."
+            },
+            {
+              "texto": "**If your incomes differ, contribute in proportion.** With incomes of 20,000 and 10,000 and shared expenses of 18,000, one contributes 2/3 (12,000) and the other 1/3 (6,000); each is left with 8,000 and 4,000, 40% of their income."
+            },
+            {
+              "texto": "**Make a household [[presupuesto-personal|budget]]**: shared expenses by category, shared savings, and what each person manages freely without having to explain."
+            },
+            {
+              "texto": "**Set a check-in amount**: any purchase above it gets talked over first. It prevents most fights."
+            },
+            {
+              "texto": "**Define shared goals** with an amount and a date, starting with the household's [[fondo-de-emergencia|emergency fund]]; see [[metas-de-ahorro|savings goals]]."
+            },
+            {
+              "texto": "**Review together once a month** (20–30 minutes): what was spent, how the goals are going, what's coming next month."
+            },
+            {
+              "texto": "**Formalize what matters**: if you marry, the [[matrimonio-y-regimen-de-bienes|marital property regime]] decides who owns what you buy; depending on the country, inheritance and pension rights also change."
+            },
+            {
+              "texto": "**Include the children according to their age**: a fixed allowance (in Mexico, the *domingo*) so they learn to decide and to wait; involving them in family goals (the vacation) teaches them to save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Mistake",
+            "What happens",
+            "How to avoid it"
+          ],
+          "filas": [
+            [
+              "Splitting everything 50/50 with very different incomes",
+              "The lower earner is left with no margin and the arrangement feels unfair.",
+              "Contributions proportional to income."
+            ],
+            [
+              "Only one person knows about the money",
+              "If that person dies or the couple splits, the other doesn't know what there is or what is owed.",
+              "A monthly review together and access to the information for both."
+            ],
+            [
+              "Hiding debts or purchases",
+              "Trust breaks down and the budget stops working.",
+              "Transparency from the start and a check-in amount."
+            ],
+            [
+              "Signing for your partner's loans \"to help\"",
+              "You are responsible for the whole debt.",
+              "Sign only what you could pay on your own."
+            ],
+            [
+              "Talking about money only in a crisis",
+              "The conversation starts out already sounding like a fight.",
+              "A fixed date each month, calmly."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Model",
+            "How it works",
+            "Advantage",
+            "Risk"
+          ],
+          "filas": [
+            [
+              "Everything together",
+              "All income goes into a joint account; everything is paid from there.",
+              "Simple; strengthens the shared project.",
+              "With no money of their own, every expense is debated; the partner without an income may be left with no autonomy."
+            ],
+            [
+              "Everything separate",
+              "Each person pays certain bills with their own money.",
+              "Full autonomy.",
+              "It's hard to see the whole picture and to save together."
+            ],
+            [
+              "Mixed",
+              "A joint account for the household and goals, plus personal accounts.",
+              "Balances the shared project and autonomy.",
+              "You need to agree on how much each person puts in."
+            ]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "When one person takes care of the children or the home without pay, their work also sustains the household: they should have money of their own, and the family's retirement savings should include them."
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Both of you can say how much comes in, how much is spent and how much the household owes.",
+            "You have a shared budget and a monthly review that actually happens.",
+            "Every adult has access to the joint accounts and money of their own they don't have to account for.",
+            "Arguments about money are fewer and end in concrete agreements."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Build the household budget",
+    "texto": "In Finance, record both incomes in Cash flow › Income and shared expenses in Cash flow › Expenses; in Balance, set the monthly budget together."
+  },
+  "comprueba": [
+    {
+      "p": "You earn 30,000 and 15,000 and shared expenses are 27,000. With proportional contributions, how much does the person earning 30,000 put in?",
+      "o": [
+        "13,500",
+        "18,000",
+        "20,000"
+      ],
+      "c": 1,
+      "x": "30,000 is 2/3 of total income (45,000): 2/3 × 27,000 = 18,000."
+    },
+    {
+      "p": "Your partner asks you to sign as guarantor on their loan. What does that mean?",
+      "o": [
+        "Nothing if you don't use the money",
+        "You are responsible for the whole debt if they don't pay",
+        "You are only responsible for half"
+      ],
+      "c": 1,
+      "x": "A guarantor or jointly liable party can be made to pay the full amount."
+    },
+    {
+      "p": "Which of these is a sign of economic abuse?",
+      "o": [
+        "Agreeing on a check-in amount for big purchases",
+        "One partner preventing the other from working or withholding their income",
+        "Having personal accounts in addition to the joint one"
+      ],
+      "c": 1,
+      "x": "Controlling or withholding the other person's income affects their economic survival."
+    },
+    {
+      "p": "What did Papp and her colleagues find about couples' fights over money?",
+      "o": [
+        "That they are the most frequent of all",
+        "That they recur more and are more often left unresolved",
+        "That they hardly ever happen"
+      ],
+      "c": 1,
+      "x": "They were not the most frequent, but they were more persistent, more problematic and harder to resolve."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Fights about money aren't the most frequent in couples, but they're the ones that keep coming back unresolved."
+    },
+    {
+      "tipo": "error",
+      "texto": "Splitting everything down the middle when one partner earns twice as much as the other."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Do you know how much your partner owes? And do they know how much you owe?"
+    }
+  ]
+}

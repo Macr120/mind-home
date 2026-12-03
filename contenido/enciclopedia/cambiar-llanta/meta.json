@@ -1,0 +1,48 @@
+{
+  "id": "cambiar-llanta",
+  "temaId": "tec-vehiculos",
+  "plantilla": "procedimiento",
+  "cuartos": [
+    {
+      "plantillaId": "garage",
+      "seccion": "vehiculos",
+      "dato": "cambiar-llanta"
+    }
+  ],
+  "relacionadas": [],
+  "fuentes": [
+    {
+      "id": "f1",
+      "titulo": "Tires — Tire safety",
+      "autor": "National Highway Traffic Safety Administration (NHTSA)",
+      "url": "https://www.nhtsa.gov/equipment/tires"
+    },
+    {
+      "id": "f2",
+      "titulo": "Manual del propietario del vehículo (sección «Llanta ponchada» o «Cambio de rueda»)",
+      "autor": "Fabricante del vehículo"
+    }
+  ],
+  "imagenes": [
+    {
+      "archivo": "kit-refaccion.jpg",
+      "autor": "Steve Rainwater from Irving, US",
+      "licencia": "CC BY-SA 2.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Spare_Tire_Changing_Kit_(40359111403).jpg"
+    },
+    {
+      "archivo": "cambio-rueda.jpg",
+      "autor": "Santeri Viinamäki",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Changing_car_tire_20170513_02.jpg"
+    },
+    {
+      "archivo": "galleta.jpg",
+      "autor": "Tony Webster from Minneapolis, Minnesota, United States",
+      "licencia": "CC BY-SA 2.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Donut_Tire_-_Temporary_Use_Spare_Tire_-_Flat_Tire_(51242747531).jpg"
+    }
+  ],
+  "revisada": "2026-12-01",
+  "version": 1
+}

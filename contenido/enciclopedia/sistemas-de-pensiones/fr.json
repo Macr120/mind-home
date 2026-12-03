@@ -1,0 +1,211 @@
+{
+  "titulo": "Systèmes de retraite",
+  "esencial": "Un système de retraite est l'ensemble des règles par lesquelles un pays garantit un revenu aux personnes qui cessent de travailler pour cause de vieillesse, d'invalidité ou de décès du soutien de famille. Il existe deux grands modèles : la répartition, où les travailleurs d'aujourd'hui paient les pensions d'aujourd'hui, et la capitalisation individuelle, où chacun accumule sur son propre compte ; presque tous les pays combinent plusieurs piliers.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Une pension de retraite est un revenu périodique qui remplace le salaire. Elle est en général organisée par l'État dans le cadre de la [[seguridad-social|sécurité sociale]], financée par les cotisations des travailleurs, des employeurs et de l'État, et complétée par des régimes d'entreprise et l'épargne personnelle [f2]. La première loi instaurant des retraites obligatoires pour les ouvriers fut celle de l'Allemagne en 1889, sous Bismarck."
+        },
+        {
+          "t": "imagen",
+          "archivo": "bismarck.jpg",
+          "alt": "Portrait à l'huile d'un homme âgé à moustache blanche, coiffé d'un chapeau noir et vêtu d'un manteau sombre, appuyé sur une canne.",
+          "pie": "Otto von Bismarck, peint par Franz von Lenbach vers 1890. Son gouvernement créa en Allemagne, en 1889, l'une des premières assurances vieillesse publiques."
+        },
+        {
+          "t": "p",
+          "texto": "La Banque mondiale classe les systèmes en **piliers** [f2] :"
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Pilier",
+            "Ce que c'est",
+            "Exemple au Mexique"
+          ],
+          "filas": [
+            [
+              "**0 · Non contributif**",
+              "Pension de base financée par l'impôt, sans avoir cotisé, pour éviter la pauvreté dans la vieillesse.",
+              "Pensión para el Bienestar de las Personas Adultas Mayores (pension sociale des personnes âgées), dès 65 ans."
+            ],
+            [
+              "**1 · Public obligatoire**",
+              "Pension du régime de sécurité sociale, presque toujours par répartition.",
+              "Régime de la loi sur la sécurité sociale (Ley del Seguro Social) de 1973 (pour qui a cotisé avant juillet 1997) [f4]."
+            ],
+            [
+              "**2 · Obligatoire par comptes individuels**",
+              "Cotisations obligatoires sur un compte à ton nom, qui est investi.",
+              "Afore, avec la loi sur la sécurité sociale de 1997 [f3][f4]."
+            ],
+            [
+              "**3 · Volontaire**",
+              "Épargne supplémentaire, souvent avec des avantages fiscaux.",
+              "Versements volontaires à l'Afore, plans d'épargne retraite personnels."
+            ],
+            [
+              "**4 · Soutiens informels**",
+              "Famille, logement en propriété, santé publique.",
+              "Le réseau familial, très important en Amérique latine."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "",
+            "Répartition (prestations définies)",
+            "Capitalisation individuelle (cotisations définies)"
+          ],
+          "filas": [
+            [
+              "Qui paie ta pension",
+              "Ceux qui travaillent quand tu es à la retraite.",
+              "Ton propre solde accumulé."
+            ],
+            [
+              "Comment elle se calcule",
+              "Avec une formule : salaire moyen, années de cotisation, âge.",
+              "Selon ce qui a été versé, les rendements et les frais."
+            ],
+            [
+              "Risque principal",
+              "Démographique et budgétaire : s'il y a moins de travailleurs par retraité, il faut augmenter les cotisations, baisser les pensions ou repousser l'âge.",
+              "De marché et de cotisations faibles : si tu as peu cotisé ou si l'épargne a peu rapporté, la pension est faible."
+            ],
+            [
+              "Avantage",
+              "Partage les risques entre les générations ; la pension est prévisible.",
+              "Chaque peso t'appartient et se transmet en héritage ; le lien entre cotisation et pension est clair."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Le problème démographique.** Avec l'allongement de l'espérance de vie et la baisse de la natalité, il y a de moins en moins de personnes en âge de travailler pour chaque personne âgée. L'OCDE suit cet indicateur ainsi que le **taux de remplacement**, le pourcentage du dernier revenu que représente la pension, pour comparer les systèmes [f1]. Beaucoup de réformes récentes relèvent l'âge de la retraite ou l'indexent sur l'espérance de vie."
+        },
+        {
+          "t": "p",
+          "texto": "**Le Mexique comme exemple (selon le pays).** Depuis le 1er juillet 1997, les salariés du secteur privé affiliés à l'IMSS, l'institut mexicain de sécurité sociale, épargnent dans une **Afore**, un compte individuel réglementé par la CONSAR, l'autorité de contrôle de l'épargne retraite [f3][f4]. Les principales règles du régime de 1997, après la réforme de 2020 [f3][f4] :"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Cotisation** : partagée entre travailleur, employeur et État ; le total augmente progressivement de 6,5 % du salaire de base de cotisation à environ 15 % en 2030, et la plus grande partie de la hausse est à la charge de l'employeur [f3].",
+            "**Semaines de cotisation** nécessaires pour la pension : elles sont descendues à 750 en 2021 et augmentent de 25 par an jusqu'à 1 000 en 2031 (875 en 2026) [f3][f4].",
+            "**Âge** : 60 ans pour la cessation d'activité à un âge avancé (cesantía) et 65 ans pour la vieillesse [f4].",
+            "**Pension garantie** : un plancher payé par l'État à qui remplit les conditions sans atteindre ce montant avec son solde ; il dépend de l'âge, des semaines et du salaire [f4].",
+            "**Si tu n'as pas assez de semaines**, tu peux retirer ton solde en une seule fois, mais tu n'auras pas de pension mensuelle.",
+            "**Fondo de Pensiones para el Bienestar** (2024) : il complète la pension de vieillesse de ceux qui partent à 65 ans ou plus sous la loi de 1997, pour la rapprocher de leur dernier salaire, avec un plafond lié au salaire moyen de l'IMSS [f5].",
+            "Les agents de l'État ont leur propre régime (ISSSTE, avec PENSIONISSSTE comme gestionnaire) et les [[trabajo-independiente|travailleurs indépendants]] peuvent ouvrir une Afore et y verser volontairement [f3]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Savoir de quel système tu relèves te dit **combien tu peux espérer** et combien il te reste à épargner par toi-même : voir [[cuanto-ahorrar-para-el-retiro|combien épargner pour la retraite]].",
+            "Dans un système de comptes individuels, **tes décisions comptent** : les années de cotisation, le salaire déclaré, le gestionnaire et ses [[comisiones-de-inversion|frais]] ainsi que les versements volontaires changent ta pension. Les [[interes-compuesto|intérêts composés]] travaillent pendant des décennies sur ton compte.",
+            "Le travail informel ou non déclaré ne génère ni semaines ni solde : dans les pays où l'informalité est forte, comme le Mexique, beaucoup de personnes arrivent à la vieillesse avec la seule pension non contributive [f1].",
+            "Vérifie régulièrement ton relevé et que tes données et bénéficiaires sont à jour ; au Mexique, on le consulte auprès de son Afore ou dans l'application AforeMóvil [f3]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "« Ma pension sera égale à mon salaire. » Dans la plupart des systèmes, le taux de remplacement est inférieur à 100 % du dernier salaire ; l'OCDE le compare entre pays [f1].",
+            "« Mon Afore appartient à l'État. » Le solde est à toi ; il est géré par une entreprise agréée et contrôlé par la CONSAR [f3].",
+            "« Les comptes individuels garantissent une bonne pension. » Ils garantissent que ton solde t'appartient, pas son montant : celui-ci dépend de combien on a cotisé et pendant combien de temps."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "nota",
+          "texto": "Les règles de retraite changent au gré des réformes et diffèrent d'un pays à l'autre ; les chiffres de cette entrée sont ceux du Mexique à la date de révision. Pour ton cas, consulte l'autorité de ton pays : au Mexique, la CONSAR, l'IMSS ou l'ISSSTE [f3][f5]. Pour comparer les systèmes, l'OCDE publie tous les deux ans *Panorama des pensions* (*Pensions at a Glance*) [f1]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Enregistrer mon Afore",
+    "texto": "Note dans le Patrimoine de l'espace Finances le solde de ton compte retraite comme actif et mets-le à jour à chaque relevé."
+  },
+  "comprueba": [
+    {
+      "p": "Dans un système par répartition, d'où vient l'argent des pensions actuelles ?",
+      "o": [
+        "Du compte individuel de chaque retraité",
+        "Des cotisations de ceux qui travaillent aujourd'hui",
+        "De la vente des obligations du retraité"
+      ],
+      "c": 1,
+      "x": "Dans la répartition, les cotisations d'aujourd'hui paient les pensions d'aujourd'hui ; c'est pourquoi la démographie l'affecte autant."
+    },
+    {
+      "p": "Quel risque pèse le plus dans un système de capitalisation individuelle ?",
+      "o": [
+        "Qu'il y ait moins de jeunes que de retraités",
+        "Avoir peu cotisé ou que l'épargne rapporte peu",
+        "Que l'État change la formule"
+      ],
+      "c": 1,
+      "x": "Ta pension dépend de ton solde : cotisations, années, rendements et frais."
+    },
+    {
+      "p": "Qu'est-ce que le taux de remplacement ?",
+      "o": [
+        "Les frais de l'Afore",
+        "Le pourcentage du dernier revenu que représente la pension",
+        "L'âge de la retraite"
+      ],
+      "c": 1,
+      "x": "Il mesure quelle part du revenu du travail la pension remplace ; l'OCDE l'utilise pour comparer les pays."
+    },
+    {
+      "p": "Une personne n'a jamais cotisé parce qu'elle a travaillé dans l'informel. Quel pilier peut la protéger dans sa vieillesse ?",
+      "o": [
+        "Le pilier non contributif",
+        "Celui des comptes individuels",
+        "Aucun"
+      ],
+      "c": 0,
+      "x": "Le pilier 0 est financé par l'impôt et n'exige pas d'avoir cotisé."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "La première retraite obligatoire pour les ouvriers a été créée par Bismarck en Allemagne en 1889."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Qui paiera ta retraite : toi-même ou les jeunes de demain ?"
+    },
+    {
+      "tipo": "mito",
+      "texto": "« Ma pension sera égale à mon dernier salaire » : ce n'est presque jamais le cas."
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "titulo": "Seguro de auto",
+  "esencial": "El seguro de auto paga los daños que causas a otras personas y a sus bienes con tu vehículo (responsabilidad civil) y, según la cobertura que elijas, también los daños a tu propio auto, su robo y los gastos médicos de sus ocupantes. La responsabilidad civil es la parte que más importa y, según el país, la que la ley exige.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Es un [[que-es-un-seguro|seguro de daños]] que se contrata por vehículo y por un periodo (normalmente un año). Agrupa varias coberturas que se pueden combinar en paquetes [f1][f4]:"
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Cobertura", "Qué paga"],
+          "filas": [
+            ["**Responsabilidad civil (RC)**", "Daños que causas a terceros: sus bienes (otro auto, una barda) y sus personas (lesiones, muerte). Incluye la defensa si te demandan."],
+            ["**Gastos médicos a ocupantes**", "Atención médica del conductor y los pasajeros de tu auto tras un accidente."],
+            ["**Daños materiales**", "La reparación de tu auto por choque, volcadura, incendio, fenómenos naturales, cristales."],
+            ["**Robo total**", "El valor de tu auto si lo roban y no aparece."],
+            ["**Asistencia legal y vial**", "Abogado y fianzas tras un accidente; grúa, paso de corriente, cambio de llanta, gasolina."]
+          ]
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Paquete típico", "Incluye"],
+          "filas": [
+            ["Solo RC", "Responsabilidad civil (a veces con gastos médicos y asistencia)."],
+            ["Limitada", "RC + robo total + gastos médicos y asistencias."],
+            ["Amplia", "Limitada + daños materiales a tu auto."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**Según el país, una parte es obligatoria.** En muchos países la ley exige al menos la responsabilidad civil para circular. En México, el artículo 63 Bis de la Ley de Caminos, Puentes y Autotransporte Federal exige un seguro que cubra los daños a terceros para transitar por carreteras federales, y el 74 Bis prevé multas a quien circule sin él [f2][f1]; además, varios estados lo exigen en sus calles."
+        },
+        {
+          "t": "p",
+          "texto": "**El valor con el que te pagan** en robo o pérdida total depende de lo que diga la póliza [f1]:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Valor comercial**: lo que vale tu auto en el mercado el día del siniestro, según guías de precios; baja cada año.",
+            "**Valor factura**: lo que pagaste, normalmente solo durante el primer año o los primeros años; cuesta más.",
+            "**Valor convenido**: una cantidad pactada al contratar, común en autos antiguos o de colección."
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "En daños materiales y robo pagas un **deducible**, casi siempre expresado como porcentaje del valor del auto; en RC frente a terceros normalmente no hay deducible. Ve [[deducible-y-coaseguro|Deducible y coaseguro]]."
+        },
+        {
+          "t": "p",
+          "texto": "**La prima** depende del modelo y su valor, el uso (particular, por aplicación, de carga), el código postal (robos y choques de la zona), la edad y el historial del conductor, y el deducible elegido [f4]."
+        },
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "Tras un accidente, ponte a salvo, enciende intermitentes y no muevas el auto si hay lesionados, salvo que la autoridad lo pida." },
+            { "texto": "Llama a la aseguradora con tu número de póliza y espera al ajustador; no firmes acuerdos ni aceptes culpas antes." },
+            { "texto": "El ajustador levanta el reporte y define quién responde; te da un pase al taller o al médico." },
+            { "texto": "Pagas el deducible que corresponda en el taller o la agencia." }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**La responsabilidad civil es la cobertura crítica**: un atropellamiento con lesiones graves o muerte puede costar mucho más que el auto entero, y sin seguro esa deuda es tuya.",
+            "Asegurar los daños a tu propio auto es una decisión de cuánto podrías reponer: en un auto barato y viejo puede no compensar; en uno nuevo o financiado, sí.",
+            "Si compras con [[credito-automotriz|crédito automotriz]], el financiador suele exigir cobertura amplia durante todo el crédito.",
+            "Comparar cotizaciones con **las mismas coberturas, sumas y deducibles** evita elegir solo por precio [f1].",
+            "La prima es un [[gastos-fijos-y-variables|gasto fijo]] más del auto, junto con gasolina, impuestos o derechos vehiculares (según el país) y mantenimiento: súmalos antes de decidir qué auto puedes sostener."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "«La cobertura amplia lo cubre todo.» Tiene exclusiones: manejar en estado de ebriedad, sin licencia vigente o en usos no declarados (por ejemplo, como taxi por aplicación) puede dejarte sin cobertura [f1].",
+            "«Si me roban el auto me dan lo que pagué.» Con valor comercial te pagan lo que vale hoy, menos el deducible.",
+            "«Con el seguro obligatorio estoy cubierto.» El mínimo legal cubre a terceros hasta cierta suma, no tu auto ni necesariamente todo el daño que causes.",
+            "«Llego a un arreglo en la calle y ya.» Sin reporte a la aseguradora puedes perder la cobertura de lo que aparezca después."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "nota",
+          "texto": "Coberturas obligatorias, sumas mínimas y multas dependen del país y, en México, también del estado y de las actualizaciones de la UMA [f2]. La AMIS publica información del mercado asegurador [f3] y la CONDUSEF atiende quejas [f1]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Anotar el seguro del auto",
+    "texto": "Registra la prima del seguro de tu auto en Gastos del Despacho como gasto fijo anual o mensual, para tenerla en el presupuesto antes de renovar."
+  },
+  "comprueba": [
+    {
+      "p": "¿Qué cobertura paga si atropellas a alguien?",
+      "o": ["Daños materiales", "Responsabilidad civil", "Robo total"],
+      "c": 1,
+      "x": "La RC cubre los daños a terceros, en sus bienes y en sus personas."
+    },
+    {
+      "p": "¿Qué diferencia a la cobertura amplia de la limitada?",
+      "o": ["La amplia añade daños materiales a tu propio auto", "La amplia no incluye RC", "Son iguales"],
+      "c": 0,
+      "x": "La limitada cubre RC y robo total; la amplia suma los daños a tu vehículo."
+    },
+    {
+      "p": "Te roban un auto asegurado a valor comercial que compraste hace 4 años. ¿Qué te pagan?",
+      "o": ["El precio de factura", "Su valor de mercado hoy, menos el deducible", "Un auto nuevo"],
+      "c": 1,
+      "x": "El valor comercial es el del día del siniestro, y en robo se descuenta el deducible."
+    },
+    {
+      "p": "Tu auto viejo vale muy poco. ¿Qué cobertura sigue siendo clave?",
+      "o": ["Daños materiales", "Responsabilidad civil", "Ninguna"],
+      "c": 1,
+      "x": "El daño que puedes causar a otros no depende del valor de tu auto."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "En México, circular por carretera federal sin seguro de responsabilidad civil puede costarte una multa." },
+    { "tipo": "mito", "texto": "«Con cobertura amplia estoy cubierto en todo»: hay exclusiones que te dejan solo." },
+    { "tipo": "pregunta", "texto": "¿Vale la pena asegurar contra choque un auto que vale poco?" }
+  ]
+}

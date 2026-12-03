@@ -735,6 +735,8 @@ export interface EntradaBiblio {
   imagen?: Blob
   /** Charla origen (ausente = entrada manual o charla borrada). */
   conversacionId?: number
+  /** «Mis notas» de una entrada de la enciclopedia de fábrica (su id). Sin índice. */
+  deFabrica?: string
   creadoEn: string
   actualizadoEn: string
   /** Sección del ejemplo de fábrica al que pertenece (ver core/data/ejemplos.ts). */
@@ -3352,6 +3354,10 @@ export interface ProgresoLeccion {
   mejorPuntaje: number
   /** yyyy-mm-dd de la primera vez que se aprobó. */
   completadaEn?: string
+  /** Enciclopedia de fábrica (`ambito: 'enciclopedia'`): primera vez que se leyó. Sin índice. */
+  vistaEn?: string
+  /** Enciclopedia de fábrica: primera vez que se usó «Hazlo aquí». Sin índice. */
+  practicadaEn?: string
 }
 
 /** Una ronda de práctica (una lección o el repaso del día). */
@@ -3587,6 +3593,14 @@ export interface ObraColeccion {
   id?: number
   clave: string
   pieza: unknown
+  creadoEn: string
+}
+
+/** Entrada de la enciclopedia de fábrica marcada con «Guardar en mi enciclopedia». */
+export interface GuardadaEnciclopedia {
+  id?: number
+  /** Id de la entrada de fábrica (`contenido/enciclopedia/<id>`). */
+  entradaId: string
   creadoEn: string
 }
 
@@ -5050,6 +5064,7 @@ class MindHomeDB extends Dexie {
   maquinasTaller!: Table<MaquinaTaller, number>
   retosTaller!: Table<RetoTaller, number>
   coleccionMuseo!: Table<ObraColeccion, number>
+  guardadasEnciclopedia!: Table<GuardadaEnciclopedia, number>
   caminos!: Table<CaminoCelda, number>
   cultivos!: Table<CultivoCelda, number>
   animales!: Table<AnimalGranja, number>
@@ -6887,6 +6902,11 @@ class MindHomeDB extends Dexie {
         if (admin?.id == null || filas.some((g) => g.miembros.includes('mantenimiento'))) return
         await tabla.update(admin.id, { miembros: [...admin.miembros, 'mantenimiento'] })
       })
+    // v158: «Guardar en mi enciclopedia» de las entradas de fábrica (una fila
+    // por entrada; viaja por el sync con `entradaId` como clave única).
+    this.version(158).stores({
+      guardadasEnciclopedia: '++id, &entradaId, creadoEn, &uid',
+    })
     // v157: reforma de los 12 pilares de la Biblioteca (1 dic 2026). Los ids no
     // cambian, pero tres ramas mudan de pilar y el pilar «idiomas» desaparece
     // dentro de «lengua»: las charlas, entradas, sesiones y nodos propios que

@@ -14,6 +14,8 @@ const tema = m?.[2] ?? 'ejercicio'
 const consulta = new URLSearchParams(location.search)
 const idioma = consulta.get('lang') ?? m?.[1] ?? 'es'
 const pose = consulta.get('pose')
+// `&personaje=<pilar>`: el personaje de ese pilar de la enciclopedia (los shorts), en vez del narrador de la guía.
+const personaje = consulta.get('personaje')
 
 const raiz = document.getElementById('root')!
 cargarGuia(tema, idioma).then(({ guion, textos, idioma: id }) => {
@@ -22,7 +24,7 @@ cargarGuia(tema, idioma).then(({ guion, textos, idioma: id }) => {
   raiz.replaceChildren()
   createRoot(raiz).render(
     pose !== null ? (
-      <Pose tema={tema} id={pose} />
+      <Pose tema={personaje ? 'pilar-' + personaje : tema} id={pose} boca={consulta.has('boca')} />
     ) : (
       <GuiaApp tema={tema} guion={guion} textos={textos} idioma={id} />
     ),

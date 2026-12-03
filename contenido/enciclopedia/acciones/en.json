@@ -1,0 +1,193 @@
+{
+  "titulo": "Stocks",
+  "esencial": "A share of stock is a small part of the ownership of a company. You gain if the company pays dividends or if the share price rises, and you lose if it falls; in the worst case, if the company goes bankrupt, you can lose everything you invested in it.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "When a company divides its capital into shares and sells them, each share represents a fraction of the company: its profits, its assets and, with common shares, part of the vote at the shareholders' meeting [f1]. Unlike a loan, there is no promised amount: the shareholder is an owner and shares in the success or failure."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Term",
+            "Meaning"
+          ],
+          "filas": [
+            [
+              "Common or ordinary share",
+              "Carries voting rights and dividends if the company decides to pay them [f1]."
+            ],
+            [
+              "Preferred share",
+              "Usually receives dividends before common shares and has priority in a liquidation, but normally carries no vote [f1] [f3]."
+            ],
+            [
+              "Dividend",
+              "Part of the profits the company distributes to its shareholders. It isn't mandatory."
+            ],
+            [
+              "Capital gain",
+              "The difference between the selling price and the purchase price."
+            ],
+            [
+              "Stock exchange",
+              "An organized market where shares are bought and sold; in Mexico, the BMV (Mexican Stock Exchange) and BIVA operate."
+            ],
+            [
+              "Stock index",
+              "An average of the prices of a group of stocks that serves as a gauge of the market."
+            ],
+            [
+              "Brokerage firm or broker",
+              "An authorized intermediary through which you buy and sell."
+            ]
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "bmv.jpg",
+          "alt": "Glass skyscrapers on a tree-lined avenue; at their foot, a low building with a glass dome.",
+          "pie": "The Mexican Stock Exchange, the glass dome at the foot of the skyscrapers on Paseo de la Reforma, in Mexico City."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "A company sells new shares in the **primary market**, for example in an initial public offering, to raise money without borrowing. Afterward, those shares change hands among investors in the **secondary market**, the stock exchange, without the money going to the company [f2]."
+        },
+        {
+          "t": "p",
+          "texto": "The price is set by supply and demand: it rises when there are more buyers than sellers at the current price and falls in the opposite case [f2]. Behind it lie what investors expect of the company's future profits, interest rates and the general mood of the market; that's why the price can move a lot even when the company hasn't changed."
+        },
+        {
+          "t": "p",
+          "texto": "A stock's total return over a period adds up both sources of gain: $R = (P_1 - P_0 + D)/P_0$, where $P_0$ is the purchase price, $P_1$ the price at the end and $D$ the dividends received. Example: you buy at 200, receive a dividend of 6 and after a year it's worth 214: $R = (214 - 200 + 6)/200 = 10$%."
+        },
+        {
+          "t": "p",
+          "texto": "If the company goes bankrupt, creditors (banks, bondholders) are paid first, then preferred shareholders and finally common shareholders, who are usually left with nothing [f1]. In exchange, a shareholder's liability is limited to what they invested: they are not responsible for the company's debts."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**They have been the source of long-term growth**: in 16 advanced economies between 1870 and 2015, stocks returned around 7% a year in real terms on average, well above bonds, but with sharp and frequent drops [f4]. See [[riesgo-y-rendimiento|risk and return]].",
+            "**A single stock is a concentrated bet**: a company's specific risk is reduced through [[diversificacion|diversification]], and the simplest way to diversify in stocks is through [[fondos-indexados-y-etf|index funds and ETFs]].",
+            "**The short-term price depends on the cycle**: stocks suffer in the recessions of [[ciclos-economicos|business cycles]]; in the [[gran-depresion|Great Depression]] the US market took decades to regain its peak. That's why they are reserved for money with a long [[horizonte-de-inversion|horizon]].",
+            "**Gains are taxed according to the country**: dividends and capital gains usually have their own [[impuesto-sobre-la-renta|income tax]] rules.",
+            "**Stocks from other countries add [[tipo-de-cambio|exchange-rate]] risk**."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "What actually happens"
+          ],
+          "filas": [
+            [
+              "\"A good company is a good investment\"",
+              "It depends on the price you pay: an excellent company bought very expensively can return little for years."
+            ],
+            [
+              "\"If it has fallen, it's cheap\"",
+              "That the price has fallen says nothing about its value; it can keep falling."
+            ],
+            [
+              "\"High-dividend stocks are safe\"",
+              "The dividend can be cut, and a high dividend yield sometimes reflects that the price fell because of problems."
+            ],
+            [
+              "\"I can guess when to get in and out\"",
+              "Short-term moves are very hard to predict; missing just a few good days changes the result a lot."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "The historical figures come from countries that mostly prospered; some markets disappeared or took generations to recover. Be wary of tips about \"stocks that are going to go up\" on social media or in messages: manipulating the prices of small stocks is a well-known fraud."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "See stocks in Finance",
+    "texto": "In Markets · Stocks, follow the price of the stocks or indices that interest you and notice how much they move in a month."
+  },
+  "comprueba": [
+    {
+      "p": "You buy a share at 100, receive a dividend of 3 and after a year sell it at 97. What was your total return?",
+      "o": [
+        "−3%",
+        "0%",
+        "3%"
+      ],
+      "c": 1,
+      "x": "(97 − 100 + 3) / 100 = 0: the dividend offset the price drop."
+    },
+    {
+      "p": "When you buy a share on the stock exchange from another investor, who receives your money?",
+      "o": [
+        "The company",
+        "The investor selling it to you",
+        "The stock exchange"
+      ],
+      "c": 1,
+      "x": "In the secondary market the money goes to the seller; the company only receives it when it issues new shares."
+    },
+    {
+      "p": "If the company goes bankrupt, in what order are people paid?",
+      "o": [
+        "Common shareholders first",
+        "Creditors, then preferred shareholders and finally common shareholders",
+        "Everyone equally"
+      ],
+      "c": 1,
+      "x": "Common shareholders are paid last and are usually left with nothing, but they don't lose more than they invested."
+    },
+    {
+      "p": "Why are stocks usually reserved for long-term goals?",
+      "o": [
+        "Because they can't be sold sooner",
+        "Because they can fall a lot and take years to recover",
+        "Because they pay more tax in the short term"
+      ],
+      "c": 1,
+      "x": "Their average return is high, but over short periods the result can be very negative."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "When you buy a share on the stock exchange, your money doesn't go to the company but to another investor."
+    },
+    {
+      "tipo": "mito",
+      "texto": "\"If it has fallen, it's cheap\": yesterday's price doesn't tell you what it's worth today."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "If a company goes bankrupt, who gets paid first and who last?"
+    }
+  ]
+}

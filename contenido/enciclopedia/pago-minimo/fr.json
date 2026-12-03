@@ -1,0 +1,145 @@
+{
+  "titulo": "Le paiement minimum",
+  "esencial": "Le paiement minimum est le montant le plus bas que ta carte accepte pour te considérer à jour ; ce n'est pas ce qu'il convient de payer. Il couvre les intérêts du mois et à peine une petite partie du solde : ne payer que le minimum peut donc prolonger une dette pendant des années et multiplier ce que tu paies.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Chaque relevé d'une [[tarjeta-de-credito|carte de crédit]] affiche au moins deux montants : le **paiement pour éviter les intérêts** et le **paiement minimum**. Le minimum est ce que tu dois couvrir pour que ton crédit soit considéré comme à jour, c'est-à-dire pour ne pas tomber en retard ni payer d'intérêts de retard [f1]. Tout ce qui reste impayé continue de générer des intérêts ordinaires."
+        },
+        {
+          "t": "p",
+          "texto": "Beaucoup de pays encadrent son calcul pour que chaque paiement réduise un peu le solde. Au **Mexique**, la Banque du Mexique (Banco de México) fixe la formule depuis 2011 : le paiement minimum est le **plus élevé** de deux montants [f1] :"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**a)** 1,5 % du solde renouvelable à la date d'arrêté (sans compter les intérêts ni la TVA de la période) **plus** les intérêts de la période avec leur TVA ;",
+            "**b)** 1,25 % de la limite de la ligne de crédit.",
+            "Si le résultat dépasse le solde, c'est le solde qui est facturé. La banque peut demander un minimum plus élevé, jamais plus bas [f1]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Avec la partie a) de la formule, le paiement couvre exactement les intérêts du mois (avec leur TVA) et rembourse 1,5 % du solde. Si tu ne fais pas de nouveaux achats, chaque mois ta dette tombe à 98,5 % de la précédente : $S_n = S_0 \\cdot 0{,}985^n$, quel que soit le taux. Le taux ne change pas la vitesse à laquelle le solde baisse, mais il change ce que tu paies en intérêts entre-temps."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": { "var": "n", "nombre": "Mois", "desde": 0, "hasta": 120 },
+          "y": { "nombre": "Solde de la carte" },
+          "series": [
+            { "expr": "20000*0.985^n", "nombre": "Seulement le paiement minimum (1,5 % + intérêts)" },
+            { "expr": "max(0, 20000*(1+1.16*r/12)^n - F*((1+1.16*r/12)^n - 1)/(1.16*r/12))", "nombre": "Paiement fixe chaque mois" }
+          ],
+          "parametros": [
+            { "var": "F", "nombre": "Paiement mensuel fixe", "min": 1200, "max": 4000, "paso": 100, "valor": 1500 },
+            { "var": "r", "nombre": "Taux annuel (plus 16 % de TVA)", "min": 0.2, "max": 0.6, "paso": 0.01, "valor": 0.42, "formato": "%" }
+          ],
+          "pie": "Solde initial de 20 000 sans nouveaux achats. La courbe du minimum n'inclut pas le plancher de 1,25 % de la limite, qui en pratique raccourcit sa fin. Le paiement fixe doit être au moins égal au minimum du premier mois ; sinon, la banque exige le minimum."
+        },
+        {
+          "t": "p",
+          "texto": "La partie b) sert de plancher : quand le solde est déjà faible, 1,25 % de la limite dépasse la partie a) et le paiement cesse de baisser, ce qui solde la dette plus tôt que ne le donnerait la courbe ci-dessus. Malgré tout, le processus est lent, car pendant des années presque tout le paiement part en intérêts : ce sont les [[interes-compuesto|intérêts composés]] qui travaillent contre toi."
+        },
+        {
+          "t": "nota",
+          "texto": "Aux États-Unis, la loi CARD de 2009 oblige le relevé à indiquer combien de temps il te faudrait pour solder le montant actuel si tu ne couvres que le minimum, et combien tu devrais payer par mois pour le solder en 3 ans [f2]. Au Mexique, le relevé présente aussi le paiement minimum à côté du paiement pour éviter les intérêts. Compare-les chaque mois."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Tu dois 20 000 sur une carte dont la limite est de 30 000, au taux de 42 % par an (3,5 % par mois) plus 16 % de TVA sur les intérêts, et tu arrêtes de l'utiliser. Combien de temps mets-tu et combien paies-tu d'intérêts selon ta façon de payer ?",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Façon de payer", "Premier paiement", "Mois jusqu'au solde", "Intérêts et TVA payés"],
+          "filas": [
+            ["Seulement le minimum", "1 112", "105 (presque 9 ans)", "41 479"],
+            ["Fixe de 1 200", "1 200", "29", "14 050"],
+            ["Fixe de 1 500", "1 500", "20", "9 385"],
+            ["Fixe de 2 000", "2 000", "14", "6 180"]
+          ]
+        }
+      ],
+      "pasos": [
+        { "texto": "Premier paiement minimum, partie a) : 1,5 % du solde plus les intérêts avec la TVA.", "tex": "0{,}015 \\cdot 20\\,000 + 20\\,000 \\cdot 0{,}035 \\cdot 1{,}16 = 300 + 812 = 1\\,112" },
+        { "texto": "Partie b) : 1,25 % de 30 000 = 375. Comme 1 112 est plus élevé, le minimum est de 1 112." },
+        { "texto": "Mois après mois, le solde baisse de 1,5 % et le minimum baisse avec lui ; vers le mois 73, avec un solde d'environ 6 737, le plancher de 375 prend le relais et la dette s'éteint au mois 105. Les paiements fixes ont été calculés avec le même taux et la même TVA." },
+        { "texto": "En ne payant que le minimum, tu finis par payer plus du double de ce que tu devais : 20 000 de capital et 41 479 d'intérêts et de TVA." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Ne paie le minimum qu'en dernier recours** et pour peu de temps : cela évite le retard, qui est pire (intérêts de retard et dommages à ton [[historial-crediticio|historique de crédit]]).",
+            "**Fixe un paiement mensuel plus élevé et constant** : même si le minimum baisse chaque mois, maintenir ton paiement accélère beaucoup la sortie.",
+            "**Arrête de faire de nouveaux achats** avec la carte que tu rembourses ; sinon, le solde ne baisse jamais.",
+            "**Si tu as plusieurs cartes**, paie le minimum sur toutes et le reste sur une seule, selon la [[metodo-avalancha|méthode avalanche]] ou la [[metodo-bola-de-nieve|méthode boule de neige]].",
+            "**Compare le coût** avec le CAT de la carte [f3] et le [[tasa-de-interes-y-costo-total|taux et coût total]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Idée reçue", "Ce qui se passe en réalité"],
+          "filas": [
+            ["« Si je paie le minimum, on ne me facture pas d'intérêts »", "On te facture des intérêts sur tout le solde restant ; le minimum évite seulement le retard."],
+            ["« Le minimum est conçu pour que je rembourse dans un délai raisonnable »", "Il garantit qu'une partie du solde baisse chaque mois, mais à 1,5 % par mois le solde met des années à s'éteindre [f1]."],
+            ["« Si le minimum a baissé, c'est que je dois peu »", "Il baisse parce que le solde a un peu baissé ; la dette est toujours là."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Planifier mes paiements dans l'espace Finances",
+    "texto": "Enregistre le solde de ta carte dans le plan de dettes de l'espace Finances, fixe un paiement mensuel supérieur au minimum et note-le au fur et à mesure."
+  },
+  "comprueba": [
+    {
+      "p": "Selon la formule de la Banque du Mexique, quel est le paiement minimum ?",
+      "o": ["Toujours 1,25 % de la limite", "Le plus élevé entre (1,5 % du solde + intérêts avec TVA) et 1,25 % de la limite", "Ce que décide le client"],
+      "c": 1,
+      "x": "On calcule les deux parties et on facture la plus élevée ; la banque peut demander plus, jamais moins."
+    },
+    {
+      "p": "En ne payant que la partie a) du minimum et sans nouveaux achats, de combien baisse ton solde chaque mois ?",
+      "o": ["De 1,5 % du solde", "De ce que fixe le taux", "De la moitié du paiement"],
+      "c": 0,
+      "x": "Le paiement couvre les intérêts avec la TVA et 1,5 % du solde ; seul ce 1,5 % réduit la dette."
+    },
+    {
+      "p": "Tu dois 20 000 à 42 % par an. Qu'est-ce qui te fait économiser le plus d'intérêts ?",
+      "o": ["Payer le minimum, qui diminue", "Payer 1 500 fixes chaque mois", "Payer le minimum et rembourser le reste à la fin"],
+      "c": 1,
+      "x": "Avec 1 500 fixes, tu termines en 20 mois et paies environ 9 385 d'intérêts, contre plus de 41 000 avec le minimum."
+    },
+    {
+      "p": "Ton paiement minimum est passé de 1 112 à 900. Qu'est-ce que cela signifie ?",
+      "o": ["Que la banque a baissé ton taux", "Que le solde a un peu baissé et que le minimum s'est ajusté", "Que tu as presque fini"],
+      "c": 1,
+      "x": "Le minimum est recalculé sur le solde de chaque arrêté ; si tu maintiens ton paiement, tu t'en sors plus vite."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Une dette de 20 000 remboursée uniquement au minimum peut prendre près de 9 ans et te coûter plus de 41 000 d'intérêts." },
+    { "tipo": "error", "texto": "Payer le minimum et continuer à acheter avec la même carte." },
+    { "tipo": "mito", "texto": "« Si je paie le minimum, on ne me facture pas d'intérêts »." }
+  ]
+}

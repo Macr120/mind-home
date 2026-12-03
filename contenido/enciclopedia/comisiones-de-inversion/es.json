@@ -1,0 +1,142 @@
+{
+  "titulo": "Comisiones de inversión",
+  "esencial": "Las comisiones son lo que pagas a intermediarios y gestores por invertir: por comprar y vender, por administrar tu dinero, por custodiarlo o por asesorarte. Parecen pequeñas porque se expresan en porcentajes anuales, pero se cobran cada año sobre un saldo que crece y su efecto se compone: en décadas pueden llevarse una parte grande del resultado.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Todo intermediario cobra por su servicio. Algunas comisiones se pagan aparte y se ven en tu estado de cuenta; otras se descuentan dentro del producto, como los gastos de un fondo, que reducen su valor sin aparecer como un cargo [f1] [f2]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Tipo", "Cuándo se cobra", "Ejemplo"],
+          "filas": [
+            ["Por operación o corretaje", "Cada compra o venta.", "Un porcentaje o un monto fijo por orden [f3]."],
+            ["Diferencial de compra y venta", "Al operar: compras un poco más caro de lo que podrías vender.", "Común en divisas, [[criptomonedas|criptoactivos]] y valores poco negociados."],
+            ["Gastos anuales o de administración", "Cada año, sobre el saldo.", "El porcentaje de gastos de un fondo [f2]."],
+            ["De entrada o de salida", "Al comprar o al vender participaciones de un fondo.", "Un porcentaje de lo que inviertes o retiras [f1]."],
+            ["Por desempeño", "Cuando el gestor supera una meta.", "Un porcentaje de la ganancia por encima de un índice."],
+            ["De asesoría o gestión de cartera", "Cada año, sobre el saldo, o por hora.", "Un porcentaje de los activos que te administran [f3]."],
+            ["De custodia o de cuenta", "Periódica, por mantener la cuenta.", "Cuota mensual o anual, a veces si el saldo es bajo."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Una comisión anual $c$ se descuenta cada año del saldo que ya creció, así que el factor de crecimiento anual pasa de $(1+r)$ a $(1+r)(1-c)$. Tras $n$ años, lo que te queda frente a no pagarla es $(1-c)^n$: con 1 % anual, a 10 años conservas cerca de 90 % del resultado; a 20, 82 %; a 30, 74 %. Es el mismo mecanismo del [[interes-compuesto|interés compuesto]], pero en tu contra [f4]."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": { "var": "n", "nombre": "Años", "desde": 0, "hasta": 40 },
+          "y": { "nombre": "Saldo" },
+          "series": [
+            { "expr": "C*(1+r)^n", "nombre": "Sin comisiones" },
+            { "expr": "C*((1+r)*(1-c))^n", "nombre": "Con comisión anual" }
+          ],
+          "parametros": [
+            { "var": "r", "nombre": "Rendimiento anual antes de comisiones", "min": 0, "max": 0.12, "paso": 0.005, "valor": 0.06, "formato": "%" },
+            { "var": "c", "nombre": "Comisión anual", "min": 0, "max": 0.03, "paso": 0.001, "valor": 0.01, "formato": "%" },
+            { "var": "C", "nombre": "Inversión inicial", "min": 10000, "max": 1000000, "paso": 10000, "valor": 100000 }
+          ],
+          "pie": "La distancia entre las curvas se abre cada año. Mueve la comisión de 0,2 % a 2 % y mira cuánto cambia el saldo a 30 años."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["100 000 al 6 % anual durante 30 años", "Saldo final", "Frente a sin comisión"],
+          "filas": [
+            ["Sin comisión", "574 349", "—"],
+            ["0,2 % anual", "540 869", "−5,8 %"],
+            ["1 % anual", "424 846", "−26 %"],
+            ["2 % anual", "313 298", "−45 %"]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Los cálculos suponen un rendimiento constante, solo para ilustrar. La comisión se cobra aunque el mercado baje, mientras que el rendimiento no está garantizado: un costo de 2 % frente a un rendimiento esperado de 6 % es un tercio de la ganancia esperada."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Dos fondos invierten en lo mismo y la cartera rinde 7 % anual. El fondo A cobra 0,3 % de gastos y el B, 1,8 %. Inviertes 50 000 durante 25 años. ¿Cuánto tienes en cada uno?",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Fondo A: factor anual 1,07 · 0,997.", "tex": "50\\,000 \\cdot (1{,}07 \\cdot 0{,}997)^{25} \\approx 50\\,000 \\cdot 5{,}035 \\approx 251\\,700" },
+        { "texto": "Fondo B: factor anual 1,07 · 0,982.", "tex": "50\\,000 \\cdot (1{,}07 \\cdot 0{,}982)^{25} \\approx 50\\,000 \\cdot 3{,}447 \\approx 172\\,300" },
+        { "texto": "Con la misma cartera, la diferencia de 1,5 puntos de comisión deja unos 79 400 menos en el fondo B." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Es lo único seguro del rendimiento**: no controlas el mercado, pero sí cuánto pagas. Comparar el porcentaje de gastos entre [[fondos-de-inversion|fondos de inversión]] similares es de las comparaciones más útiles [f2].",
+            "**Explica buena parte del atractivo de los [[fondos-indexados-y-etf|fondos indexados]]**: obtienen el rendimiento del mercado con costos bajos.",
+            "**Pesa más cuanto más largo el plazo**, por eso importa tanto en el [[ahorro-para-el-retiro|ahorro para el retiro]].",
+            "**Se suma a otros descuentos**: después de comisiones vienen el [[impuesto-sobre-la-renta|impuesto sobre la renta]] y la inflación; lo que queda es tu [[rendimiento-real-e-inflacion|rendimiento real]].",
+            "**Pregunta siempre**: cuánto cuesta en total al año, qué cobros hay por entrar o salir, y cómo gana dinero quien te asesora [f3]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Idea", "Lo que pasa en realidad"],
+          "filas": [
+            ["«1 % es casi nada»", "Sobre 30 años puede llevarse una cuarta parte del saldo final."],
+            ["«Si pago más, el gestor rendirá más»", "Una comisión alta no garantiza mejor resultado; el costo sí es seguro."],
+            ["«No pago comisiones porque la plataforma es gratis»", "Puede cobrar por diferencial, por custodia o recibir pagos de terceros; lee el documento de costos."],
+            ["«Solo importa la comisión de compra»", "En inversiones de largo plazo pesan más los gastos anuales recurrentes."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Simularlo en el Despacho",
+    "texto": "En Metas · Ahorro/Inversión usa el simulador de interés compuesto dos veces: con la tasa esperada y con esa tasa menos la comisión de tu producto. La diferencia final es lo que te costaría."
+  },
+  "comprueba": [
+    {
+      "p": "Con una comisión de 1 % anual, ¿qué fracción del resultado sin comisión conservas a 30 años?",
+      "o": ["Alrededor de 99 %", "Alrededor de 74 %", "Alrededor de 30 %"],
+      "c": 1,
+      "x": "0,99³⁰ ≈ 0,74: la comisión se compone año tras año."
+    },
+    {
+      "p": "¿Dónde se ve el porcentaje de gastos anuales de un fondo?",
+      "o": ["Como cargo aparte en el estado de cuenta", "Descontado dentro del valor del fondo y declarado en su prospecto", "No existe"],
+      "c": 1,
+      "x": "Se resta del patrimonio del fondo, por eso conviene leerlo en sus documentos."
+    },
+    {
+      "p": "Dos fondos invierten en lo mismo; uno cobra 0,3 % y otro 1,8 %. ¿Qué esperas a largo plazo?",
+      "o": ["Lo mismo", "Más en el barato, por la diferencia de costos", "Más en el caro, porque cobra más"],
+      "c": 1,
+      "x": "Con la misma cartera, la única diferencia es el costo, y se compone."
+    },
+    {
+      "p": "El mercado cae 10 % un año. ¿Qué pasa con la comisión anual del fondo?",
+      "o": ["Se cobra igual", "No se cobra", "Se devuelve"],
+      "c": 0,
+      "x": "La comisión se cobra sobre el saldo, suba o baje el mercado."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Una comisión de 1 % anual puede llevarse una cuarta parte de tu ahorro en 30 años." },
+    { "tipo": "mito", "texto": "«Si pago más comisión, mi fondo rendirá más»." },
+    { "tipo": "pregunta", "texto": "¿Cuánto te cuesta de verdad la «pequeña» comisión de tu fondo?" }
+  ]
+}

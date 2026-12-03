@@ -1,0 +1,255 @@
+{
+  "titulo": "Orçamento pessoal",
+  "esencial": "É um plano que distribui de antemão a renda de um período (quase sempre o mês) entre gastos, poupança e pagamento de dívidas; ao final do período, ele é comparado com o que realmente foi gasto e corrigido.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Um orçamento olha **para a frente**: decide quanto vai para cada destino antes de gastar. O [[registrar-los-gastos|registro de gastos]] olha **para trás**: anota o que já aconteceu. Os dois são necessários: sem registro, o orçamento é um palpite, e sem orçamento o registro só conta o que já foi embora [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Componente",
+            "O que inclui"
+          ],
+          "filas": [
+            [
+              "Renda líquida",
+              "O que você realmente recebe: salário depois de impostos e descontos, mais outras rendas (aluguéis, auxílios, trabalhos extras)."
+            ],
+            [
+              "Gastos fixos",
+              "Os que se repetem com o mesmo valor: aluguel ou financiamento imobiliário, mensalidades escolares, assinaturas, parcelas. Veja [[gastos-fijos-y-variables|gastos fixos e variáveis]]."
+            ],
+            [
+              "Gastos variáveis",
+              "Os que mudam de um mês para outro: comida, transporte, saídas, roupa."
+            ],
+            [
+              "Poupança",
+              "O que você separa para a [[fondo-de-emergencia|reserva de emergência]] e para as suas metas."
+            ],
+            [
+              "Pagamento de dívidas",
+              "O que você paga de empréstimos e cartões, além do mínimo, se puder."
+            ],
+            [
+              "Saldo",
+              "O que sobra: renda menos tudo o que foi listado acima. No plano, deve ser zero ou positivo."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Todo orçamento parte de uma identidade contábil: $\\text{Saldo} = \\text{Renda líquida} - \\text{Gastos} - \\text{Poupança} - \\text{Pagamentos de dívida}$. Se o saldo planejado der negativo, o plano já está furado antes de começar: é preciso aumentar a renda ou cortar alguma linha."
+        },
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Estime a renda líquida do período.** Se ela varia, use um mês fraco, e não a média (veja [[presupuesto-con-ingresos-variables|orçamento com renda variável]])."
+            },
+            {
+              "texto": "**Defina cada destino.** Primeiro o obrigatório (fixos essenciais e mínimos das dívidas), depois a poupança e por último o discricionário."
+            },
+            {
+              "texto": "**Registre o que você gasta** por categoria durante o período [f4]."
+            },
+            {
+              "texto": "**Compare e ajuste.** Ao fechar o mês, veja em quais categorias você passou do limite e por quê, e corrija o plano do mês seguinte."
+            }
+          ]
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Método",
+            "Como distribui",
+            "Para quem funciona bem"
+          ],
+          "filas": [
+            [
+              "Por categorias",
+              "Um teto para cada item (comida, transporte, lazer…).",
+              "Quem quer detalhe e já registra os gastos."
+            ],
+            [
+              "Base zero",
+              "Destina cada real da renda até que o saldo planejado seja exatamente 0.",
+              "Quem quer controle total; exige mais tempo."
+            ],
+            [
+              "[[regla-50-30-20|Regra 50/30/20]]",
+              "50 % necessidades, 30 % desejos, 20 % poupança e dívidas.",
+              "Quem está começando e quer um guia simples."
+            ],
+            [
+              "Envelopes ou subcontas",
+              "Separa fisicamente o dinheiro de cada item (dinheiro vivo ou subcontas).",
+              "Quem gasta demais no cartão."
+            ],
+            [
+              "Pague-se primeiro",
+              "Separa a poupança no dia do pagamento e vive com o resto. Veja [[ahorro-automatico|poupança automática]].",
+              "Quem não poupa porque «nunca sobra»."
+            ]
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "sobres.jpg",
+          "alt": "Mãos colocando notas em envelopes plásticos de um fichário de argolas; um dos envelopes tem a etiqueta «Vacation».",
+          "pie": "O método dos envelopes: o dinheiro de cada categoria vai no seu próprio envelope (aqui, o das férias) e, quando ele esvazia, acaba o gasto daquele item."
+        },
+        {
+          "t": "p",
+          "texto": "Funciona em boa parte pela forma como pensamos o dinheiro: as pessoas dividem seus gastos em «contas mentais» por categoria, e um teto por categoria freia o gasto nela, mesmo que a renda total não mude [f3]. É a economia comportamental a seu favor."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Você ganha 18.000 líquidos por mês. Planeja: fixos 9.000 (aluguel, contas, transporte, celular), variáveis 5.400, poupança 2.000 e pagamento de dívida 1.000. Ao fechar o mês, os variáveis foram 6.300. Que saldo você planejou e qual obteve?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Saldo planejado.",
+          "tex": "18.000 - 9.000 - 5.400 - 2.000 - 1.000 = 600"
+        },
+        {
+          "texto": "Saldo real: os variáveis subiram 900.",
+          "tex": "18.000 - 9.000 - 6.300 - 2.000 - 1.000 = -300"
+        },
+        {
+          "texto": "Faltam 300. Se não houver correção, eles vão sair do cartão ou da poupança. É hora de ver qual categoria variável estourou e ajustar seu teto ou o gasto do mês seguinte."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Poucos têm controle.** No México, 53,2 % dos adultos faziam algum registro de suas receitas e despesas em 2023, e só 32,8 % disseram cumpri-lo [f2].",
+            "**Evita que o que falta vire dívida cara**: o que não fecha costuma acabar no [[tarjeta-de-credito|cartão de crédito]], que cobra juros sobre juros.",
+            "**Transforma metas em parcelas**: você sabe quanto pode separar por mês e em quanto tempo chega lá.",
+            "**Revela os vazamentos**: muitas pessoas descobrem, ao registrar, que gastam com pequenas coisas que se somam e não batem com as suas prioridades [f4]. Veja [[gastos-hormiga|gastos formiga]].",
+            "**Reduz a incerteza**: saber o que vem no mês diminui o estresse dos imprevistos e permite ver com antecedência se um mês vai ser apertado."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Ideia",
+            "O que acontece na realidade"
+          ],
+          "filas": [
+            [
+              "«Orçamento é para quem ganha muito»",
+              "Com pouca margem o orçamento importa mais: um erro de 500 pesos pesa mais sobre uma renda pequena."
+            ],
+            [
+              "«Se não sobra, não consigo poupar»",
+              "Se a poupança é o que sobra, quase nunca sobra. Ela é definida no começo, como um gasto fixo."
+            ],
+            [
+              "«Um orçamento é para sempre»",
+              "Ele é revisado todo mês e muda quando mudam a renda, [[finanzas-en-pareja-y-familia|a família]] ou as metas."
+            ],
+            [
+              "«Se num mês eu estouro, não serve mais»",
+              "Desviar é normal; o valor está em ver onde e corrigir no mês seguinte."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Um orçamento é uma estimativa: não prevê o imprevisto, por isso precisa de uma reserva de emergência por trás. Os gastos que chegam uma vez por ano (seguro, imposto predial, matrículas) desequilibram o mês em que caem se não forem divididos: divida o valor por 12 e separe-o todo mês."
+        },
+        {
+          "t": "nota",
+          "texto": "O orçamento organiza o dinheiro que você tem; não substitui aumentar a renda quando os gastos essenciais já não cabem nela."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Abrir o Fluxo de Finanças",
+    "texto": "Escreva seu orçamento mensal em Fluxo › Balanço e compare-o com seus gastos por categoria no período."
+  },
+  "comprueba": [
+    {
+      "p": "Qual é a diferença entre orçamento e registro de gastos?",
+      "o": [
+        "São a mesma coisa com outro nome",
+        "O orçamento planeja antes; o registro anota depois",
+        "O registro só serve para empresas"
+      ],
+      "c": 1,
+      "x": "O orçamento destina o dinheiro antes de gastá-lo; o registro anota o que já foi gasto e serve para corrigir o plano."
+    },
+    {
+      "p": "Renda líquida 12.000; gastos 9.500; poupança 1.500; dívidas 1.500. O que o saldo planejado indica?",
+      "o": [
+        "Que sobram 500",
+        "Que o plano fecha certinho",
+        "Que faltam 500 antes de começar"
+      ],
+      "c": 2,
+      "x": "12.000 − 9.500 − 1.500 − 1.500 = −500: é preciso cortar alguma linha ou aumentar a renda."
+    },
+    {
+      "p": "Num orçamento base zero, quanto vale o saldo planejado?",
+      "o": [
+        "Zero, porque cada real tem destino",
+        "O que sobrar no fim do mês",
+        "20 % da renda"
+      ],
+      "c": 0,
+      "x": "Base zero significa destinar toda a renda (incluindo a poupança) até que não reste dinheiro sem destino."
+    },
+    {
+      "p": "O seguro do carro é pago uma vez por ano. Como ele entra num orçamento mensal?",
+      "o": [
+        "Só no mês em que é pago",
+        "É dividido por 12 e separado todo mês",
+        "Não entra: é um imprevisto"
+      ],
+      "c": 1,
+      "x": "Ratear os gastos anuais evita que o mês do pagamento estoure."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "No México, só 32,8 % dos adultos dizem cumprir o seu registro de gastos."
+    },
+    {
+      "tipo": "mito",
+      "texto": "«Eu poupo o que sobra»: por isso nunca sobra."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Você sabe quanto gastou no mês passado comendo fora de casa, sem olhar o banco?"
+    }
+  ]
+}

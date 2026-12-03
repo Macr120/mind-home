@@ -1,0 +1,269 @@
+{
+  "titulo": "Saving for retirement",
+  "esencial": "Saving for retirement means setting aside part of your income every month, on top of what the mandatory system contributes, and investing it for the long term so you can live when you stop working. What matters most is starting early: each decade of delay forces you to save much more to reach the same amount.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Building up capital that, together with your public pension, gives you enough income in old age. In many systems the mandatory pension covers only part of your last salary [f4], so voluntary savings fill the gap (see [[sistemas-de-pensiones|pension systems]])."
+        },
+        {
+          "t": "p",
+          "texto": "The engine is [[interes-compuesto|compound interest]]: what you contribute at 25 works for 40 years; what you contribute at 55, only 10 [f3]. The chart shows the balance at 65 depending on the age you start, with the same monthly contribution."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "e",
+            "nombre": "Age you start",
+            "desde": 20,
+            "hasta": 60
+          },
+          "y": {
+            "nombre": "Balance at 65 (in today's money)"
+          },
+          "series": [
+            {
+              "expr": "A * 12 * ((1 + r)^(65 - e) - 1) / r",
+              "nombre": "Balance with returns"
+            },
+            {
+              "expr": "A * 12 * (65 - e)",
+              "nombre": "Only what you contributed"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "A",
+              "nombre": "Monthly contribution",
+              "min": 500,
+              "max": 10000,
+              "paso": 500,
+              "valor": 2000
+            },
+            {
+              "var": "r",
+              "nombre": "Annual real return",
+              "min": 0.01,
+              "max": 0.08,
+              "paso": 0.005,
+              "valor": 0.04,
+              "formato": "%"
+            }
+          ],
+          "pie": "Assumes equal annual contributions and a constant real return (already net of inflation). The gap between the curves is what you earned from returns: it almost disappears if you start late."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "You start at",
+            "Years contributing",
+            "You contributed",
+            "Balance at 65 (4% real)"
+          ],
+          "filas": [
+            [
+              "25",
+              "40",
+              "960,000",
+              "≈ 2,280,600"
+            ],
+            [
+              "35",
+              "30",
+              "720,000",
+              "≈ 1,346,000"
+            ],
+            [
+              "45",
+              "20",
+              "480,000",
+              "≈ 714,700"
+            ]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "With 2,000 a month. Real investment returns are neither constant nor guaranteed; the figure illustrates the effect of time, it doesn't promise a result."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "A [[presupuesto-personal|budget]] that leaves a monthly margin for saving.",
+            "A separate [[fondo-de-emergencia|emergency fund]], so you don't have to take money out of your retirement savings for every unexpected expense.",
+            "Your expensive debts under control: paying off a debt that charges more than you expect to earn by investing is equivalent to a risk-free investment with that return.",
+            "Your statement from the mandatory system (in Mexico, from your Afore, your retirement fund administrator) to know how much you have [f1].",
+            "An idea of your goal: see [[cuanto-ahorrar-para-el-retiro|how much to save for retirement]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Be wary of any product that promises high, safe returns: the higher the expected return, the higher the risk (see [[riesgo-y-rendimiento|risk and return]]).",
+            "Use only institutions authorized and supervised in your country; in Mexico, Afores are supervised by CONSAR, the national pension savings commission [f1].",
+            "No legitimate party will ask for your password or PIN to \"transfer\" or \"recover\" your Afore; procedures are done at the Afore itself or through its official channels [f1].",
+            "Withdrawing savings early usually has a cost: taxes, loss of benefits or, with the Afore, fewer recognized weeks of contributions if you make an unemployment withdrawal [f1][f2]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Find what you already have.** Locate your mandatory account, check the balance and make sure your details and beneficiaries are up to date. In Mexico: identify your Afore through CONSAR or in AforeMóvil [f1]."
+            },
+            {
+              "texto": "**Set a percentage, not a loose amount.** Decide what share of your income you save (for example, 10%) and raise it every time your income goes up."
+            },
+            {
+              "texto": "**Automate it.** Schedule the contribution for payday, as [[ahorro-automatico|automatic saving]], so it doesn't depend on your willpower."
+            },
+            {
+              "texto": "**Choose the vehicle.** Depending on the country: voluntary contributions to the mandatory account, personal retirement plans with tax benefits, or long-term investment funds. In Mexico, supplementary retirement contributions and personal plans can be deducted on the annual tax return within limits (Income Tax Law, LISR, art. 151 sec. V), and there are special savings accounts (art. 185) [f2]."
+            },
+            {
+              "texto": "**Invest according to your horizon.** With decades ahead you can tolerate more equities; as you approach retirement it makes sense to reduce risk. The Afores' generational SIEFOREs (their investment funds) make that adjustment automatically based on your birth year [f1]. See [[horizonte-de-inversion|investment horizon]]."
+            },
+            {
+              "texto": "**Watch the fees.** A difference of 1 point a year, compounded over 30 or 40 years, eats a large part of the final balance. Compare your administrator's fee and net return [f1]."
+            },
+            {
+              "texto": "**Don't touch it, and review once a year.** Compare your balance with your goal, adjust the percentage and rebalance if your investment mix has drifted."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Mistake",
+            "What happens",
+            "How to avoid it"
+          ],
+          "filas": [
+            [
+              "Waiting to \"earn more\" before starting",
+              "You lose the years in which compound interest pays off most.",
+              "Start small and raise the percentage with each raise."
+            ],
+            [
+              "Relying only on the mandatory pension",
+              "The pension may be a fraction of your income [f4].",
+              "Work out your gap and save it on your own."
+            ],
+            [
+              "Being too conservative at 30",
+              "An investment that barely matches inflation hardly grows in real terms.",
+              "Match the risk to your horizon, not to the fear of the moment."
+            ],
+            [
+              "Withdrawing savings when changing jobs or in an emergency",
+              "You interrupt the growth and pay costs.",
+              "Keep a separate emergency fund."
+            ],
+            [
+              "Ignoring fees",
+              "They erode the balance year after year.",
+              "Compare them before choosing and review them every year."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Your contributions go out automatically every month and you haven't interrupted them this year.",
+            "Your balance, measured in today's money, is advancing at the pace your retirement goal requires.",
+            "Your details and beneficiaries are up to date in your retirement account [f1].",
+            "You know what fee you pay and what your money is invested in."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Create a retirement goal",
+    "texto": "In Finance's Savings & investing, create a retirement goal with your monthly contribution and track how your balance grows."
+  },
+  "comprueba": [
+    {
+      "p": "Ana starts saving 2,000 a month at 25 and Beto at 45, with the same return. Why does Ana end up with much more than the extra she contributed?",
+      "o": [
+        "Because she contributed twice as much",
+        "Because her money compounded for 20 more years",
+        "Because she chose a better Afore"
+      ],
+      "c": 1,
+      "x": "She contributed twice as much, but her balance is more than three times larger: the extra years of compound interest make the difference."
+    },
+    {
+      "p": "What should you have in place before contributing to retirement?",
+      "o": [
+        "A new car",
+        "An emergency fund and expensive debts under control",
+        "Nothing, you should start without conditions"
+      ],
+      "c": 1,
+      "x": "Without a fund, any unexpected expense forces you to withdraw your savings; and expensive debts cost more than the investment earns."
+    },
+    {
+      "p": "Why is it recommended to save a percentage of income rather than a fixed amount?",
+      "o": [
+        "Because the percentage grows when your income grows",
+        "Because it's easier to calculate",
+        "There's no difference"
+      ],
+      "c": 0,
+      "x": "That way your savings keep pace with your standard of living and don't fall behind inflation."
+    },
+    {
+      "p": "What do the Afores' generational SIEFOREs do?",
+      "o": [
+        "Guarantee a fixed return",
+        "Reduce investment risk as you approach retirement",
+        "Refund your fees"
+      ],
+      "c": 1,
+      "x": "They invest according to your birth year and lower the risk as you age."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "With 2,000 a month, starting at 25 instead of 45 can triple your savings at 65."
+    },
+    {
+      "tipo": "error",
+      "texto": "Waiting to earn more before starting to save for retirement."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Do you know which Afore holds your money and how much you have?"
+    }
+  ]
+}

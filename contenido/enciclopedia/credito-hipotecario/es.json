@@ -1,0 +1,165 @@
+{
+  "titulo": "Crédito hipotecario",
+  "esencial": "Es un préstamo a largo plazo (normalmente de 10 a 30 años) para comprar, construir o mejorar una vivienda, garantizado con la propia vivienda: si dejas de pagar, el acreedor puede cobrarse con ella. Se paga en mensualidades que al principio son casi todo interés, y su costo real se compara con el CAT, no solo con la tasa.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Es un [[como-funciona-un-credito|crédito]] con **garantía hipotecaria**: la vivienda queda gravada a favor del banco o instituto hasta que termines de pagar, y esa hipoteca se inscribe en el registro público de la propiedad junto con tu escritura (ver [[avaluo-y-escrituras|avalúo y escrituras]]). Gracias a esa garantía, los plazos son más largos y las tasas más bajas que en un préstamo personal."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Término", "Significado"],
+          "filas": [
+            ["Valor de la vivienda", "El menor entre el precio y el valor del avalúo; sobre él se calcula cuánto te prestan."],
+            ["Aforo", "Porcentaje del valor que financia el crédito; el resto es tu [[enganche-y-gastos-de-compra|enganche]]."],
+            ["Plazo", "Años para pagar. Más plazo baja la mensualidad pero sube mucho los intereses totales."],
+            ["Tasa fija", "La tasa no cambia en todo el crédito: la mensualidad es previsible."],
+            ["Tasa variable", "Sigue a una tasa de referencia: la mensualidad puede subir o bajar."],
+            ["CAT (Costo Anual Total)", "En México, el indicador que suma tasa, comisiones y otros costos en un solo porcentaje anual para comparar ofertas. Ver [[tasa-de-interes-y-costo-total|tasa de interés y costo total]]."],
+            ["Seguros", "Suelen exigirse uno de vida (salda la deuda si falleces) y uno de daños a la vivienda; su prima va en la mensualidad. Ver [[seguro-de-vida|seguro de vida]]."],
+            ["Crédito en unidades indexadas", "Algunos créditos se denominan en unidades que suben con la inflación (en México, UDIS); el saldo en pesos puede crecer aunque pagues."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Casi todos los créditos a tasa fija se pagan con **mensualidades iguales** (sistema francés). Cada mes se calcula el interés sobre lo que aún debes; el resto de la mensualidad abona a capital. Como al principio la deuda es grande, la mayor parte del pago se va en intereses y el saldo baja despacio; al final ocurre lo contrario [f5]."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": { "var": "t", "nombre": "Años transcurridos", "desde": 0, "hasta": 30 },
+          "y": { "nombre": "Pesos (préstamo de 1 000 000)" },
+          "series": [
+            { "expr": "1000000*((1+a/12)^(12*N) - (1+a/12)^(12*min(t,N)))/((1+a/12)^(12*N) - 1)", "nombre": "Saldo que aún debes" },
+            { "expr": "1000000*(a/12)/(1-(1+a/12)^(-12*N))*12*min(t,N) - 1000000*((1+a/12)^(12*min(t,N)) - 1)/((1+a/12)^(12*N) - 1)", "nombre": "Intereses pagados acumulados" }
+          ],
+          "parametros": [
+            { "var": "a", "nombre": "Tasa anual", "min": 0.06, "max": 0.16, "paso": 0.005, "valor": 0.105, "formato": "%" },
+            { "var": "N", "nombre": "Plazo (años)", "min": 5, "max": 30, "paso": 5, "valor": 20 }
+          ],
+          "pie": "El saldo baja despacio al principio y rápido al final. Alarga el plazo: la curva de intereses termina mucho más arriba. Al 10,5 % y 20 años pagas en intereses más de lo que te prestaron."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Plazo (tasa 10,5 %)", "Mensualidad por cada 1 000 000", "Intereses totales"],
+          "filas": [
+            ["10 años", "13 493,50", "619 220"],
+            ["15 años", "11 053,99", "989 718"],
+            ["20 años", "9 983,80", "1 396 112"],
+            ["25 años", "9 441,82", "1 832 545"],
+            ["30 años", "9 147,39", "2 293 061"]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Pasar de 20 a 30 años baja la mensualidad solo un 8 %, pero sube los intereses un 64 %. La tasa pesa igual: a 20 años, cada 1 000 000 cuesta 8 997,26 al mes al 9 % y 11 010,86 al 12 %. Por eso el banco no te presta según el precio de la casa, sino según tu ingreso comprobable, tu [[historial-crediticio|historial crediticio]] y tu edad; los simuladores oficiales muestran también el ingreso que te pedirán comprobar [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "**Pagos anticipados.** Abonar a capital antes de tiempo reduce el saldo sobre el que se calculan los intereses; puedes pedir que se reduzca el plazo (ahorra más intereses) o la mensualidad. Las condiciones de pago anticipado deben constar en el contrato [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "M = \\frac{P\\,j}{1-(1+j)^{-n}}",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$M$: mensualidad (sin seguros ni comisiones).",
+            "$P$: monto prestado.",
+            "$j$: tasa mensual, la anual entre 12 ($j = a/12$).",
+            "$n$: número de mensualidades (años × 12).",
+            "Saldo tras $m$ pagos: $S_m = P\\,\\dfrac{(1+j)^n-(1+j)^m}{(1+j)^n-1}$."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Pides 1 600 000 a 20 años, a tasa fija del 10,5 % anual. ¿Cuál es la mensualidad, cuánto del primer pago es interés y cuánto pagas en total?",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Tasa mensual y número de pagos:", "tex": "j = 0{,}105/12 = 0{,}00875,\\quad n = 240" },
+        { "texto": "Mensualidad:", "tex": "M = \\frac{1\\,600\\,000 \\cdot 0{,}00875}{1-1{,}00875^{-240}} \\approx 15\\,974{,}08" },
+        { "texto": "Primer mes: el interés es 1 600 000 × 0,00875 = 14 000; solo 1 974,08 abonan a capital." },
+        { "texto": "Total pagado: 15 974,08 × 240 ≈ 3 833 779, de los que 2 233 779 son intereses (más seguros y comisiones aparte)." },
+        { "texto": "A los 10 años, con la mitad del plazo cumplido, aún debes unos 1 183 835: el 74 % de lo prestado." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Comparar ofertas ahorra mucho dinero**: medio punto de tasa en 20 años son decenas de miles. En México, el simulador de CONDUSEF compara bancos por mensualidad, desembolso inicial, pago total, tasa y CAT [f1].",
+            "**Oferta vinculante**: en México, el banco debe darte sin costo una oferta por escrito con las condiciones del crédito, que lo obliga durante 20 días naturales; sirve para comparar entre instituciones [f2].",
+            "**Puedes cambiarte de banco**: la ley mexicana prevé la subrogación de acreedor, es decir, que otra institución pague tu crédito y se quede con él en mejores condiciones; en créditos a tasa variable, la comisión por ese pago anticipado no puede pasar del 1 % del saldo [f2].",
+            "**Beneficio fiscal según el país**: en México, los intereses reales pagados por un crédito hipotecario de casa habitación son deducibles en la declaración anual si el crédito no supera 750 000 UDIS [f3]. Ver [[deducciones-personales|deducciones personales]].",
+            "**Créditos para trabajadores**: en México, el Infonavit (con la subcuenta de vivienda que forma el patrón con el 5 % del salario) y el Fovissste otorgan créditos propios o combinados con bancos [f4].",
+            "**Si no puedes pagar**, habla con la institución antes de atrasarte: una reestructura es mejor que perder la vivienda. El [[seguro-de-hogar|seguro de daños]] y el de vida protegen la garantía y a tu familia."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Idea", "Lo que pasa en realidad"],
+          "filas": [
+            ["«El plazo más largo es mejor porque pago menos al mes.»", "Pagas un poco menos al mes y mucho más en total: de 20 a 30 años, los intereses suben un 64 % al 10,5 %."],
+            ["«La tasa es todo lo que cuesta.»", "Comisiones, seguros y gastos suben el costo; compara el CAT y el desembolso inicial."],
+            ["«Abonar extra al principio no sirve.»", "Al principio es cuando más ahorra: reduce el saldo sobre el que se cobran casi todos los intereses."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Registrarlo en el Despacho",
+    "texto": "Anota tu hipoteca en Patrimonio · Pasivos con su saldo, tasa y mensualidad para ver cómo baja tu deuda en la simulación."
+  },
+  "comprueba": [
+    {
+      "p": "En los primeros años de una hipoteca con mensualidades iguales, ¿a qué se va la mayor parte de cada pago?",
+      "o": ["A capital", "A intereses", "Mitad y mitad siempre"],
+      "c": 1,
+      "x": "El interés se calcula sobre el saldo, que al principio es casi todo el préstamo."
+    },
+    {
+      "p": "Alargas el plazo de 20 a 30 años con la misma tasa. ¿Qué pasa?",
+      "o": ["Baja la mensualidad y bajan los intereses totales", "Baja un poco la mensualidad y suben mucho los intereses totales", "Todo queda igual"],
+      "c": 1,
+      "x": "Pagas intereses durante 10 años más sobre un saldo que baja más despacio."
+    },
+    {
+      "p": "Dos bancos ofrecen la misma tasa, pero uno tiene comisión por apertura y seguros más caros. ¿Qué indicador los distingue?",
+      "o": ["La tasa nominal", "El CAT", "El plazo"],
+      "c": 1,
+      "x": "El CAT incorpora comisiones y otros costos además de la tasa."
+    },
+    {
+      "p": "Recibes un dinero extra y lo abonas a capital pidiendo reducir el plazo. ¿Qué logras?",
+      "o": ["Nada, solo adelantas pagos", "Pagas menos intereses en total", "Subes la mensualidad"],
+      "c": 1,
+      "x": "Baja el saldo sobre el que se calculan los intereses de todos los meses que quedan."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Con una hipoteca al 10,5 % a 20 años pagas en intereses más de lo que te prestaron." },
+    { "tipo": "error", "texto": "Elegir el plazo más largo solo para bajar la mensualidad: de 20 a 30 años los intereses suben un 64 %." },
+    { "tipo": "pregunta", "texto": "¿Sabías que puedes cambiar tu hipoteca a otro banco que te dé mejor tasa?" }
+  ]
+}

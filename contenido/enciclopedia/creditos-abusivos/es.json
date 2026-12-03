@@ -1,0 +1,204 @@
+{
+  "titulo": "Créditos abusivos y préstamos informales",
+  "esencial": "Un crédito es abusivo cuando su costo es desproporcionado, sus condiciones se esconden o se cobra con amenazas; los préstamos informales (prestamistas particulares, «gota a gota», apps no registradas) suelen reunir las tres cosas. Antes de pedir, verifica que el acreedor esté registrado, exige el costo anual por escrito y nunca pagues por adelantado ni des acceso a tus contactos.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Llamamos **crédito abusivo** al que se aprovecha de la necesidad o la desinformación de quien pide: cobra intereses y cargos muy por encima de lo usual, oculta el costo real, impone [[clausulas-abusivas|cláusulas abusivas]] o cobra con intimidación. Un **préstamo informal** es el que da alguien fuera del sistema financiero regulado: no está supervisado, no da contrato claro ni costo anual, y si hay abuso es más difícil defenderte."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Forma",
+            "Cómo opera"
+          ],
+          "filas": [
+            [
+              "Prestamista particular («agiotista», «usurero»)",
+              "Presta en efectivo con intereses semanales o mensuales altísimos; a veces exige firmar pagarés en blanco o dejar documentos o bienes."
+            ],
+            [
+              "«Gota a gota»",
+              "Préstamo informal con cobro diario en persona; el atraso se castiga con recargos y amenazas."
+            ],
+            [
+              "Apps «montadeudas»",
+              "Prometen crédito exprés sin requisitos, piden acceso a contactos, fotos y archivos, y luego extorsionan exhibiendo o amenazando a la víctima y a sus conocidos; no están registradas ante la CONDUSEF [f1]."
+            ],
+            [
+              "Préstamos de día de pago (payday)",
+              "Legales en algunos lugares: pocos días de plazo y un cargo fijo que, anualizado, da tasas de cientos por ciento [f2]."
+            ],
+            [
+              "Fraude de anticipo",
+              "Te «aprueban» un préstamo que nunca llega después de cobrarte comisión, seguro o «gastos de investigación» [f1]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**El costo se esconde en el plazo corto.** Un cargo que parece pequeño se vuelve enorme al anualizarlo: en EE. UU., un cargo de 15 por cada 100 en un préstamo de dos semanas equivale a una APR de casi 400 % [f2]. Ver [[tasa-de-interes-y-costo-total|tasa de interés y costo total]]."
+        },
+        {
+          "t": "p",
+          "texto": "**El ciclo de renovación.** Como el plazo es tan corto, muchas personas no pueden devolverlo y piden otro préstamo para pagar el primero, sumando cargos sobre cargos. Los cobros con amenazas presionan a pagar primero al prestamista abusivo y desatender otras deudas y gastos básicos."
+        },
+        {
+          "t": "p",
+          "texto": "**Señales de alerta** [f1] [f5]:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "No aparece en el registro oficial de instituciones financieras (en México, el SIPRES de la CONDUSEF).",
+            "Te pide dinero por adelantado para «liberar» el préstamo.",
+            "La app pide acceso a tus contactos, galería, archivos o micrófono. Ver [[proteccion-de-datos-personales|protección de datos personales]].",
+            "No hay contrato, ni tasa, ni costo anual (CAT) por escrito, o te presionan para decidir ya.",
+            "No le importa tu capacidad de pago ni tu historial: «sin buró, sin requisitos».",
+            "Plazos de días o cobros diarios, y recargos por cualquier atraso."
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Qué dice la ley (México como ejemplo).** La Suprema Corte resolvió en 2014 que la libertad de pactar intereses tiene como límite la usura y que el juez puede reducir de oficio, de manera prudente, unos intereses notoriamente usurarios [f3]. Además, el Código Penal Federal sanciona como fraude obtener ventajas usurarias aprovechando la ignorancia o las malas condiciones económicas de una persona [f4]. En otros países hay topes legales de tasa o leyes contra la usura; las reglas cambian según el país."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Una app te «presta» 1 000 a 7 días, pero te deposita solo 700 porque descuenta 300 de comisión, y a los 7 días te cobra 1 000. ¿Cuánto cuesta en términos anuales?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Costo por semana sobre lo que de verdad recibiste.",
+          "tex": "\\frac{300}{700} \\approx 42{,}86\\,\\% \\text{ en 7 días}"
+        },
+        {
+          "texto": "Anualizado de forma simple, como se calcula una APR.",
+          "tex": "42{,}86\\,\\% \\cdot \\frac{365}{7} \\approx 2\\,235\\,\\% \\text{ anual}"
+        },
+        {
+          "texto": "Si al vencer pides otro préstamo igual para pagarlo, cada semana se repite el cargo: en un mes habrías pagado más de lo que recibiste."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Verifica antes de pedir**: consulta el registro de la CONDUSEF (SIPRES) u organismo equivalente y compara la tasa y el CAT [f1] [f5].",
+            "**Busca alternativas reguladas**: un [[prestamos-personales|préstamo personal]] o de nómina, una cooperativa registrada, el empeño en una institución supervisada, o negociar con tus acreedores.",
+            "**Si ya caíste**: no pagues «comisiones para liberar»; guarda pruebas (capturas, mensajes, números); presenta tu queja ante la CONDUSEF y, si hay amenazas o extorsión, denuncia ante la policía o el Ministerio Público. Ver [[presentar-una-queja|presentar una queja]].",
+            "**Prevenir es lo más barato**: un [[fondo-de-emergencia|fondo de emergencia]], aunque sea pequeño, evita depender de prestamistas en una urgencia."
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "casa-empeno.jpg",
+          "alt": "Fachada azul de una casa de empeño con letreros rojos que anuncian efectivo inmediato y préstamos.",
+          "pie": "Una casa de empeño en Luisiana, Estados Unidos, anuncia «efectivo inmediato». El préstamo rápido suele salir caro: compara su costo total antes de aceptar."
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "Lo que pasa en realidad"
+          ],
+          "filas": [
+            [
+              "«Si está en la tienda de apps, es legal»",
+              "Estar publicada no significa estar autorizada; verifica el registro oficial [f1]."
+            ],
+            [
+              "«Es poco dinero, el interés no importa»",
+              "En plazos cortos, cargos pequeños equivalen a tasas anuales de cientos o miles por ciento [f2]."
+            ],
+            [
+              "«Firmé, así que tengo que pagar lo que digan»",
+              "En México los intereses notoriamente usurarios pueden reducirse en juicio [f3]; busca orientación antes de pagar bajo presión."
+            ],
+            [
+              "«Los bancos también me pueden pedir acceso a mis contactos»",
+              "Las instituciones reguladas no te piden descargar otra app ni acceso a tu información confidencial [f1]."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Ver mis deudas en el Despacho",
+    "texto": "Registra en el plan de deudas del Despacho cualquier préstamo informal con su costo real, para decidir cuál liquidar primero."
+  },
+  "comprueba": [
+    {
+      "p": "Una app te ofrece un préstamo inmediato si le das acceso a tus contactos. ¿Qué haces?",
+      "o": [
+        "Acepto: así verifican mi identidad",
+        "La desinstalo: es una señal típica de fraude",
+        "Le doy acceso solo a la galería"
+      ],
+      "c": 1,
+      "x": "Pedir contactos, fotos o archivos es la puerta para extorsionar; las instituciones reguladas no lo hacen."
+    },
+    {
+      "p": "Un préstamo de 2 semanas cobra 15 por cada 100. ¿A qué tasa anual equivale aproximadamente?",
+      "o": [
+        "15 %",
+        "30 %",
+        "Casi 400 %"
+      ],
+      "c": 2,
+      "x": "15 % cada dos semanas, multiplicado por unas 26 quincenas del año, da casi 400 %."
+    },
+    {
+      "p": "¿Qué es lo primero que conviene comprobar antes de pedir un préstamo a una institución desconocida?",
+      "o": [
+        "Que tenga buenas reseñas",
+        "Que esté en el registro oficial (en México, el SIPRES)",
+        "Que deposite rápido"
+      ],
+      "c": 1,
+      "x": "El registro confirma que es una entidad reconocida ante la autoridad y que puedes reclamar ante ella."
+    },
+    {
+      "p": "Te cobran recargos y te amenazan con publicar tus fotos si no pagas. ¿Qué corresponde?",
+      "o": [
+        "Pagar lo que pidan para que paren",
+        "Guardar pruebas, quejarte ante la autoridad financiera y denunciar la extorsión",
+        "Pedir otro préstamo para pagarles"
+      ],
+      "c": 1,
+      "x": "La amenaza es un delito aparte de la deuda; pagar bajo presión suele traer nuevas exigencias."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Recibir 700 y devolver 1 000 en una semana equivale a más de 2 000 % anual."
+    },
+    {
+      "tipo": "mito",
+      "texto": "«Si la app está en la tienda, es legal»: no necesariamente."
+    },
+    {
+      "tipo": "error",
+      "texto": "Darle a una app de préstamos acceso a tus contactos y fotos."
+    }
+  ]
+}

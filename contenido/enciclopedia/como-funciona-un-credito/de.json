@@ -1,0 +1,155 @@
+{
+  "titulo": "Wie ein Kredit funktioniert",
+  "esencial": "Ein Kredit ist Geld, das dir jemand heute leiht, damit du es in Zukunft zurückzahlst, innerhalb einer vereinbarten Frist und mit Kosten: den Zinsen und Gebühren. Jede Zahlung deckt zuerst die Zinsen des Zeitraums, und der Rest verringert das, was du schuldest (das Kapital).",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Ein Kredit ist ein Vertrag zwischen einem **Gläubiger** (Bank, Finanzierungsgesellschaft, Genossenschaft, Geschäft oder Privatperson) und einem **Schuldner**. Der Gläubiger übergibt Geld oder eine Sache, und der Schuldner verpflichtet sich, beides samt Kosten zu den vereinbarten Terminen zurückzuzahlen. So kannst du einen Kauf vorziehen oder einen Bedarf decken, aber du bindest dein künftiges Einkommen: Was du morgen für den Kredit zahlst, kannst du weder ausgeben noch sparen."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Begriff", "Bedeutung"],
+          "filas": [
+            ["Kapital oder Darlehensbetrag", "Die geliehene Summe; was du davon noch schuldest, heißt **Restschuld**."],
+            ["Zinssatz", "Der Preis des Darlehens, in Prozent pro Zeitraum. Siehe [[tasa-de-interes-y-costo-total|Zinssatz und Gesamtkosten]]."],
+            ["Laufzeit", "Die Zeit zur Rückzahlung, meist in Monaten."],
+            ["Monatsrate oder Rate", "Was du pro Zeitraum zahlst: Ein Teil ist Zins, ein Teil Tilgung."],
+            ["Gebühren und Versicherungen", "Kosten neben dem Zins (Bearbeitungsgebühr, Jahresgebühr, Lebens- oder Sachversicherung), die die tatsächlichen Kosten erhöhen [f2]."],
+            ["Sicherheit", "Eine Sache oder Person, die die Zahlung absichert: das Haus bei einer Hypothek, das Auto bei einem Autokredit, ein Bürge."],
+            ["CAT", "In Mexiko die Costo Anual Total (jährliche Gesamtkosten): ein jährlicher Prozentsatz, der Zinsen, Gebühren und Versicherungen zusammenfasst, um Kredite zu vergleichen, ähnlich dem effektiven Jahreszins [f2]."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Es gibt zwei große Familien. Beim **Ratenkredit** erhältst du das ganze Geld am Anfang und zahlst es in gleichen Raten über eine feste Laufzeit zurück: Privatkredite, Autokredite, Hypotheken [f1]. Beim **revolvierenden** Kredit hast du einen Kreditrahmen, den du nutzt, zurückzahlst und erneut nutzt; Zinsen zahlst du nur auf das, was du zum Abrechnungsstichtag schuldest, wenn du es nicht vollständig begleichst: So funktioniert die [[tarjeta-de-credito|Kreditkarte]]."
+        },
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "**Antrag**: Du gibst deine Daten und dein Einkommen an und erlaubst die Abfrage deiner [[historial-crediticio|Kreditgeschichte]] [f4]." },
+            { "texto": "**Prüfung**: Der Gläubiger schätzt deine Zahlungsfähigkeit (wie viel dir nach Ausgaben und anderen Schulden bleibt) und dein Risiko ein; danach entscheidet er, ob, wie viel und zu welchem Zinssatz er leiht." },
+            { "texto": "**Vertrag**: Er legt Betrag, Zinssatz, Laufzeit, Gebühren, Versicherungen, Zahlungstermine, Vertragsstrafen fest und was passiert, wenn du vorzeitig zahlst. Lies ihn [[antes-de-firmar|vor dem Unterschreiben]]." },
+            { "texto": "**Auszahlung**: Du erhältst das Geld oder die Sache." },
+            { "texto": "**Zahlungen**: In jedem Zeitraum werden die Zinsen auf die Restschuld berechnet; deine Zahlung deckt sie, und der Rest verringert das Kapital." },
+            { "texto": "**Tilgung**: Wenn du den letzten Peso gezahlt hast, verlange eine Abschlussbestätigung oder Schuldenfreiheitsbescheinigung und prüfe, ob deine Kreditgeschichte das widerspiegelt." }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Bei Ratenkrediten wird die Rate meist als **Annuität** berechnet: dieselbe Monatsrate über die gesamte Laufzeit. Am Anfang ist die Restschuld groß, also geht fast die ganze Rate für Zinsen drauf; während die Restschuld sinkt, sinken die Zinsen und die Tilgung steigt [f3]. Deshalb sparen Sondertilgungen am Anfang der Laufzeit am meisten."
+        },
+        {
+          "t": "p",
+          "texto": "Zahlst du nicht pünktlich, fallen **Verzugszinsen** und Mahngebühren an, und nicht gezahlte Zinsen können der Restschuld zugeschlagen werden und ihrerseits Zinsen erzeugen: Das ist der [[interes-compuesto|Zinseszins]], der gegen dich arbeitet."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "C = P\\,\\dfrac{i}{1-(1+i)^{-n}}",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$C$: feste Rate pro Zeitraum.",
+            "$P$: geliehener Betrag.",
+            "$i$: Zinssatz pro Zeitraum als Dezimalzahl (der nominale Jahreszins geteilt durch 12, wenn du monatlich zahlst).",
+            "$n$: Anzahl der Zahlungen.",
+            "Zins eines Zeitraums: $\\text{Restschuld} \\times i$; Tilgung: $C - \\text{Restschuld} \\times i$ [f3]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Du leihst dir 100.000 für 24 Monate zu einem Zinssatz von 24 % pro Jahr (2 % pro Monat), ohne Gebühren. Wie viel zahlst du jeden Monat, wie viel insgesamt, und wie verteilen sich die ersten Zahlungen?",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Monat", "Zins", "Tilgung", "Restschuld am Ende"],
+          "filas": [
+            ["1", "2.000,00", "3.287,11", "96.712,89"],
+            ["2", "1.934,26", "3.352,85", "93.360,04"],
+            ["3", "1.867,20", "3.419,91", "89.940,13"]
+          ]
+        }
+      ],
+      "pasos": [
+        { "texto": "Rate mit der Annuitätenformel.", "tex": "C = 100\\,000 \\cdot \\frac{0{,}02}{1-1{,}02^{-24}} \\approx 5\\,287{,}11" },
+        { "texto": "Gesamtzahlung und Zinsen.", "tex": "24 \\cdot 5\\,287{,}11 = 126\\,890{,}63 \\;\\Rightarrow\\; \\text{Zinsen} = 26\\,890{,}63" },
+        { "texto": "Monat 1: Der Zins beträgt 2 % von 100.000 = 2.000; der Rest der Rate, 3.287,11, verringert die Restschuld. Jeden Monat sinkt der Zins und die Tilgung steigt (Tabelle)." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Ein gesunder Kredit** finanziert etwas, das länger hält als die Schuld oder Einkommen erzeugt (ein Haus, ein Studium, ein Arbeitswerkzeug), und dessen Rate in dein [[presupuesto-personal|Budget]] passt.",
+            "**Ein teurer Kredit für den täglichen Konsum** lässt dich mehr für dasselbe zahlen und verringert deinen Spielraum für Unvorhergesehenes; ein [[fondo-de-emergencia|Notgroschen]] erspart dir, dir in einem Notfall Geld zu leihen.",
+            "**Vergleiche nach den Gesamtkosten**, nicht nach der Monatsrate: Eine längere Laufzeit senkt die Rate, erhöht aber die Zinsen [f2].",
+            "**Pünktliches Zahlen baut eine Kreditgeschichte auf**, und eine gute Kreditgeschichte verbilligt künftige Kredite [f4]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Annahme", "Was tatsächlich passiert"],
+          "filas": [
+            ["„Wenn ich mir die Monatsrate leisten kann, ist der Kredit gut“", "Eine niedrige Rate kann eine lange Laufzeit und sehr hohe Gesamtkosten verbergen."],
+            ["„Der Zinssatz sind die gesamten Kosten“", "Gebühren und Versicherungen zählen ebenfalls; deshalb gibt es die CAT [f2]."],
+            ["„Vorzeitig zu zahlen bringt nichts: Die Zinsen sind schon berechnet“", "Bei der Annuität wird der Zins auf die Restschuld berechnet; tilgst du Kapital, sinken die künftigen Zinsen. Prüfe in deinem Vertrag, ob eine Vorfälligkeitsentschädigung anfällt."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Meine Schulden im Bereich Finanzen eintragen",
+    "texto": "Erfasse jeden Kredit mit seiner Restschuld und trage die Zahlungen im Schuldenplan des Bereichs Finanzen ein, um zu sehen, wie das Kapital sinkt."
+  },
+  "comprueba": [
+    {
+      "p": "Wann zahlst du bei einem Kredit mit fester Rate den größten Zinsanteil?",
+      "o": ["Am Anfang der Laufzeit", "In der Mitte", "Am Ende"],
+      "c": 0,
+      "x": "Der Zins wird auf die Restschuld berechnet, die am Anfang am größten ist; deshalb bestehen die ersten Raten fast nur aus Zinsen."
+    },
+    {
+      "p": "Du schuldest 50.000 zu 2 % pro Monat. Wie viel Zins fällt diesen Monat an?",
+      "o": ["100", "1.000", "2.000"],
+      "c": 1,
+      "x": "50.000 × 0,02 = 1.000; was du darüber hinaus zahlst, verringert das Kapital."
+    },
+    {
+      "p": "Was zeichnet einen revolvierenden Kredit aus?",
+      "o": ["Er wird in einer einzigen Zahlung beglichen", "Du kannst den Rahmen nutzen, zurückzahlen und erneut nutzen", "Er kostet keine Zinsen"],
+      "c": 1,
+      "x": "Wie bei einer Kreditkarte: Der Rahmen wird frei, während du zurückzahlst."
+    },
+    {
+      "p": "Zwei Kredite haben denselben Zinssatz, aber einer verlangt eine Bearbeitungsgebühr und eine Versicherung. Welcher ist teurer?",
+      "o": ["Sie sind gleich", "Der mit Gebühr und Versicherung", "Das hängt nur von der Laufzeit ab"],
+      "c": 1,
+      "x": "Zusätzliche Kosten erhöhen die Gesamtkosten; die CAT schließt sie ein, damit du vergleichen kannst."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Bei einem Darlehen über 100.000 zu 24 % pro Jahr sind im ersten Monat 2.000 deiner Zahlung reine Zinsen." },
+    { "tipo": "error", "texto": "Einen Kredit nur wählen, weil man sich die Monatsrate „leisten kann“." },
+    { "tipo": "pregunta", "texto": "Warum spart eine Sondertilgung am Anfang mehr als am Ende?" }
+  ]
+}

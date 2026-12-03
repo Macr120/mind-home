@@ -1,0 +1,168 @@
+{
+  "titulo": "Sair das dívidas: método avalanche",
+  "esencial": "Você paga o mínimo de todas as suas dívidas e todo o dinheiro extra na de taxa de juros mais alta; ao quitá-la, soma o que pagava nela à próxima mais cara. Com o mesmo dinheiro por mês, é a ordem que paga menos juros e, em geral, a que termina antes.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Sair de várias dívidas pagando a menor quantia possível de juros. Cada centavo extra vai contra a dívida que gera mais juros por unidade devida, então você reduz primeiro o que cresce mais rápido [f1]. É a contrapartida do [[metodo-bola-de-nieve|método bola de neve]], que prioriza a dívida menor para ganhar motivação."
+        },
+        {
+          "t": "p",
+          "texto": "Sua dificuldade é psicológica: se a dívida mais cara também for grande, você pode passar muitos meses sem fechar nenhuma conta. Em experimentos, muitas pessoas tendem a quitar primeiro as dívidas pequenas, mesmo que isso lhes custe mais [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "A lista das suas dívidas com saldo, **taxa de juros** e pagamento mínimo de cada uma (nos seus extratos, faturas ou contratos).",
+            "Uma forma de comparar taxas na mesma escala: a taxa anual de cada dívida ou, no México, o seu CAT [f3]. Ver [[tasa-de-interes-y-costo-total|taxa de juros e custo total]].",
+            "O seu [[presupuesto-personal|orçamento]], para definir o total mensal que você vai destinar às dívidas.",
+            "Um registro de saldos e pagamentos: o plano de dívidas de Finanças ou uma planilha."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Pague sempre todos os mínimos**: um atraso custa juros de mora e prejudica o seu [[historial-crediticio|histórico de crédito]].",
+            "**Tenha uma reserva mínima** antes de acelerar, para não voltar ao cartão diante de um imprevisto; ver [[fondo-de-emergencia|reserva de emergência]].",
+            "**Mantenha em dia o que é crítico** (dívidas com garantia, pensão alimentícia, impostos), mesmo que a taxa seja baixa.",
+            "**Se você não consegue pagar os mínimos**, negocie com seus credores ou avalie [[consolidar-deudas|consolidar]]; evite credores de [[creditos-abusivos|créditos abusivos]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "**Pare de usar crédito novo** nas dívidas que você está pagando." },
+            { "texto": "**Faça a lista** de todas as suas dívidas e ordene-as da **maior para a menor taxa**. Compare taxas anuais do mesmo tipo; se uma dívida cobra IVA sobre os juros, o seu custo real é maior." },
+            { "texto": "**Defina o total mensal** para dívidas; o que sobrar depois dos mínimos é o seu pagamento extra." },
+            { "texto": "**Pague o mínimo de todas** e o extra inteiro na dívida de taxa mais alta [f1]." },
+            { "texto": "**Ao quitá-la**, some tudo o que você pagava nela à próxima mais cara." },
+            { "texto": "**Repita** até terminar, mantendo o total mensal mesmo que os mínimos caiam." },
+            { "texto": "**Revise a ordem** se uma taxa mudar (fim de uma promoção, taxa variável) ou se aparecer uma dívida nova." }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Exemplo** (o mesmo da bola de neve). Você paga 3.500 por mês; os mínimos somam 2.300 e o extra é 1.200. Mínimos fixos, sem IVA nem compras novas; juros mensais = taxa anual / 12 sobre o saldo."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Dívida", "Saldo", "Taxa anual", "Mínimo"],
+          "filas": [
+            ["A · empréstimo", "4.000", "30 %", "300"],
+            ["B · cartão", "18.000", "65 %", "900"],
+            ["C · consignado em folha", "30.000", "25 %", "1.100"]
+          ]
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Método", "Ordem", "Dívidas quitadas (mês)", "Meses no total", "Juros pagos"],
+          "filas": [
+            ["Avalanche", "B → A → C", "B: 12 · A: 13 · C: 20", "20", "16.764"],
+            ["Bola de neve", "A → B → C", "A: 3 · B: 13 · C: 21", "21", "18.023"]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "A avalanche economiza 1.259 de juros e um mês, porque ataca primeiro o cartão a 65 %, que gera 975 de juros no primeiro mês. Em troca, a primeira dívida só cai no mês 12. A diferença cresce quanto mais distantes forem as taxas e maior for a dívida cara; se as taxas forem parecidas, os dois métodos dão quase o mesmo resultado."
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Erro", "O que acontece", "Como evitar"],
+          "filas": [
+            ["Ordenar pela parcela ou pelo saldo", "Já não é avalanche e você paga mais juros.", "Ordene apenas pela taxa (ou pelo CAT)."],
+            ["Comparar uma taxa mensal com uma anual", "A ordem sai errada.", "Converta todas para taxa anual do mesmo tipo."],
+            ["Esquecer as promoções que vencem", "Uma dívida a 0 % passa de repente para uma taxa alta.", "Anote a data de término e reordene nesse mês."],
+            ["Desanimar por não fechar contas logo", "Você abandona o plano.", "Meça o saldo total e os juros que já evitou; se necessário, use a variante híbrida."],
+            ["Continuar comprando com o cartão caro", "A dívida prioritária nunca cai.", "Pare de usá-lo enquanto o paga."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Bola de neve**: o mesmo procedimento ordenando pelo saldo; custa um pouco mais, mas dá vitórias rápidas. Ver [[metodo-bola-de-nieve|método bola de neve]].",
+            "**Híbrida**: se houver uma dívida muito pequena, quite-a primeiro para se livrar de um pagamento e depois siga a avalanche.",
+            "**Reduzir a taxa da primeira da lista**: negociar com o credor, transferir o saldo ou [[consolidar-deudas|consolidar]] a uma taxa menor ataca o mesmo problema por outro lado.",
+            "A lógica é a dos [[interes-compuesto|juros compostos]]: a dívida de maior taxa é a que mais cresce se você a deixar."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "O saldo da dívida mais cara cai todos os meses, e o saldo total também.",
+            "Os juros que você paga a cada mês vão diminuindo (confira nos seus extratos e faturas).",
+            "Não há atrasos em nenhum mínimo.",
+            "Você quita cada dívida na data que calculou ou antes."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Ordenar minhas dívidas pela taxa",
+    "texto": "Registre suas dívidas com a respectiva taxa no plano de dívidas de Finanças, coloque primeiro a mais cara e anote cada pagamento."
+  },
+  "comprueba": [
+    {
+      "p": "Na avalanche, para qual dívida vai o pagamento extra?",
+      "o": ["Para a de menor saldo", "Para a de maior taxa", "Para a de maior parcela"],
+      "c": 1,
+      "x": "Ataca-se primeiro a que gera mais juros por unidade devida."
+    },
+    {
+      "p": "Você tem um cartão a 60 % com 20.000 e um empréstimo a 20 % com 2.000. Qual vem primeiro na avalanche?",
+      "o": ["O empréstimo, porque é menor", "O cartão, porque a taxa é maior", "Tanto faz"],
+      "c": 1,
+      "x": "A avalanche ignora o saldo e ordena pela taxa; o empréstimo viria primeiro na bola de neve."
+    },
+    {
+      "p": "Quando a avalanche e a bola de neve dão quase o mesmo resultado?",
+      "o": ["Quando as taxas das dívidas são parecidas", "Quando as dívidas são muito grandes", "Nunca"],
+      "c": 0,
+      "x": "Se todas custam parecido, a ordem quase não muda os juros."
+    },
+    {
+      "p": "Um cartão tem 0 % de promoção que termina em 3 meses e depois cobra 55 %. O que você faz?",
+      "o": ["Ignoro para sempre porque hoje é 0 %", "Anoto a data e o reordeno quando a taxa subir", "Pago primeiro, mesmo que hoje seja 0 %"],
+      "c": 1,
+      "x": "A ordem depende da taxa vigente; quando a promoção terminar, ele vai para o topo da lista."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Com o mesmo dinheiro por mês, atacar primeiro a dívida mais cara economizou 1.259 no nosso exemplo." },
+    { "tipo": "pregunta", "texto": "Você paga primeiro a dívida menor ou a mais cara? A matemática e a psicologia não concordam." },
+    { "tipo": "error", "texto": "Ordenar suas dívidas pela parcela em vez de pela taxa." }
+  ]
+}

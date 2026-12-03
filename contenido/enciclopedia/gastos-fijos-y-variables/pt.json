@@ -1,0 +1,131 @@
+{
+  "titulo": "Gastos fixos e variáveis",
+  "esencial": "Os gastos fixos se repetem a cada período com o mesmo valor (aluguel, mensalidade escolar, parcela de um empréstimo); os variáveis mudam conforme o que você consome (comida, transporte, lazer). Distingui-los diz qual parte do seu gasto está comprometida e qual você pode mexer neste mês.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "É uma forma de classificar os gastos de uma casa segundo **como se comportam no tempo**. Um gasto fixo chega com data e valor conhecidos; um variável depende das suas decisões e das circunstâncias do mês. Entre os dois há uma terceira classe que convém não esquecer: os **periódicos**, fixos, mas não mensais."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Tipo", "Como se comporta", "Exemplos"],
+          "filas": [
+            ["Fixo", "Mesmo valor, mesma data, todo mês.", "Aluguel ou financiamento imobiliário, mensalidade escolar, plano de celular, internet, parcela do carro, assinaturas."],
+            ["Variável", "O valor muda com o uso ou a decisão.", "Supermercado, comida fora, gasolina, táxis e apps de transporte, roupa, saídas."],
+            ["Semivariável", "Uma parte fixa e outra conforme o consumo.", "Luz, água e gás: tarifa básica mais o que você consome."],
+            ["Periódico", "Fixo e previsível, mas a cada 2, 6 ou 12 meses.", "[[predial-y-mantenimiento|Imposto predial]], [[seguro-de-auto|seguro do carro]], matrículas, impostos do veículo (no México, *tenencia* ou *refrendo*), contas bimestrais."]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Numa empresa se fala em [[costos-fijos-y-variables|custos fixos e variáveis]] conforme mudem ou não com a produção; numa casa o critério é mais simples: se o valor e a data se repetem ou não."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**Fixo não é o mesmo que necessário.** São duas perguntas diferentes: isso se repete igual? e eu preciso disso? Cruzá-las dá quatro casas que dizem quão fácil é cortar cada gasto."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["", "Necessário", "Dispensável"],
+          "filas": [
+            ["**Fixo**", "Aluguel, mensalidade escolar, mínimo do empréstimo. Reduzi-lo exige uma decisão grande (mudar de casa, renegociar).", "Assinaturas, academia que você não usa, plano de dados a mais. Corta-se com uma ligação ou um clique."],
+            ["**Variável**", "Supermercado básico, transporte para o trabalho, remédios. Otimiza-se (comparar preços, rotas), não se elimina.", "Comida fora, vontades, compras por impulso. É a primeira coisa que você pode mexer neste mês."]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Ao registrar um mês, circule o que se repete igual todo mês: costumam ser necessidades ou obrigações, e servem de base para o orçamento; o que você poderia eliminar ou reduzir costuma ser desejo [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "Para que os periódicos não desequilibrem o mês em que caem, eles são convertidos numa cota mensal e separados todo mês: $\\text{cota mensal} = \\text{valor} / \\text{meses entre pagamentos}$. Um calendário de pagamentos com as datas de cada gasto fixo ajuda a que a renda chegue antes das cobranças [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Você paga 7.200 por ano de seguro do carro, 2.400 de imposto predial por ano e 900 de luz a cada dois meses. Quanto deve separar por mês para esses três gastos?",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Seguro anual.", "tex": "7.200 / 12 = 600" },
+        { "texto": "Imposto predial anual.", "tex": "2.400 / 12 = 200" },
+        { "texto": "Luz bimestral.", "tex": "900 / 2 = 450" },
+        { "texto": "Total a separar todo mês.", "tex": "600 + 200 + 450 = 1.250" },
+        { "texto": "Com 1.250 por mês numa subconta, o mês do seguro deixa de ser um «imprevisto»." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Diz quanta margem você realmente tem.** Se os fixos consomem a maior parte da renda, qualquer imprevisto vira dívida; aí o ajuste é estrutural, e não de cortar cafezinhos.",
+            "**Mostra onde agir primeiro.** Os variáveis dispensáveis se mexem neste mês; os fixos dispensáveis, com uma ligação; os fixos necessários, com decisões de longo prazo.",
+            "**Define o tamanho da [[fondo-de-emergencia|reserva de emergência]]**: ela é calculada sobre o que você teria que pagar mesmo se deixasse de ganhar, que são sobretudo os fixos necessários.",
+            "**Cada fixo novo é uma decisão de muitos meses.** Uma parcela de 1.500 em 36 meses compromete 54.000 da sua renda futura.",
+            "**Organiza a distribuição da [[regla-50-30-20|regra 50/30/20]]**: os fixos necessários são o núcleo dos 50 % de necessidades."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Ideia", "O que acontece na realidade"],
+          "filas": [
+            ["«Os fixos não dá para baixar»", "Muitos dá: planos de celular e internet, seguros, assinaturas e até taxas de empréstimo se renegociam ou se trocam."],
+            ["«O variável é o que sobra»", "Supermercado e transporte são variáveis e necessários; não dá para orçá-los em zero."],
+            ["«Os periódicos são imprevistos»", "Sabe-se quando chegam; o problema é não separá-los com antecedência."],
+            ["«Os gastos com comida são poucos»", "No México, alimentos, bebidas e tabaco foram 37,7 % do gasto monetário dos domicílios em 2024 [f3]: é a maior categoria variável."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Classificar em Finanças",
+    "texto": "Em Fluxo › Gastos, ao adicionar um lançamento escolha «fixo» ou «variável»; os fixos pedem a frequência com que se repetem e são anotados sozinhos."
+  },
+  "comprueba": [
+    {
+      "p": "A conta de luz traz uma tarifa básica e depois cobra conforme o que você consome. Que tipo de gasto é?",
+      "o": ["Fixo", "Semivariável", "Periódico dispensável"],
+      "c": 1,
+      "x": "Tem uma parte que não muda e outra que depende do consumo."
+    },
+    {
+      "p": "Uma assinatura de streaming que você quase não usa é um gasto…",
+      "o": ["Fixo e dispensável", "Variável e necessário", "Fixo e necessário"],
+      "c": 0,
+      "x": "Repete-se com o mesmo valor (fixo), mas você pode cancelá-la sem consequências graves (dispensável)."
+    },
+    {
+      "p": "A matrícula escolar de 6.000 é paga uma vez por ano. Quanto convém separar por mês?",
+      "o": ["500", "600", "6.000 em agosto"],
+      "c": 0,
+      "x": "6.000 / 12 = 500 por mês, para que o pagamento não estoure o mês em que cai."
+    },
+    {
+      "p": "Você precisa liberar dinheiro ainda neste mês. Onde é mais rápido cortar?",
+      "o": ["Fixos necessários, como o aluguel", "Variáveis dispensáveis, como comida fora", "Periódicos, como o seguro"],
+      "c": 1,
+      "x": "Os variáveis dispensáveis dependem de decisões do dia a dia; os fixos necessários exigem mudanças grandes."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "mito", "texto": "«Fixo» não quer dizer «necessário»: sua academia sem uso é fixa e dispensável." },
+    { "tipo": "error", "texto": "Tratar o seguro anual como imprevisto: separa-se um pouco todo mês." },
+    { "tipo": "dato", "texto": "A comida consome mais de um terço do gasto dos domicílios no México." }
+  ]
+}

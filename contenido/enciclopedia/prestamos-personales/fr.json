@@ -1,0 +1,116 @@
+{
+  "titulo": "Prêts personnels",
+  "esencial": "Un prêt personnel te verse une somme d'argent en une seule fois, que tu rembourses par mensualités fixes sur une durée fermée, presque toujours sans garantie. Il est moins cher que la dette renouvelable d'une carte, mais plus cher qu'un crédit garanti ; compare-le selon son coût total et ne le demande qu'à des établissements enregistrés.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "C'est un [[como-funciona-un-credito|crédit]] à échéances fixes : tu demandes un montant, tu le reçois en entier au départ et tu le rembourses par mensualités (en général mensuelles) qui sont le plus souvent égales pendant toute la durée [f1]. Il n'est pas lié à un achat précis : tu l'utilises pour ce dont tu as besoin. Comme il n'a généralement pas de garantie, le créancier applique un taux plus élevé que pour un prêt immobilier ou un crédit auto."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Type", "Ce que c'est"],
+          "filas": [
+            ["Prêt personnel bancaire", "Accordé par une banque selon tes revenus et ton historique."],
+            ["Sur salaire", "Accordé par la banque où tu perçois ton salaire, qui prélève la mensualité directement sur ta paie ; son taux est souvent plus bas grâce à ce risque réduit."],
+            ["De sociétés financières et coopératives", "Établissements non bancaires réglementés ; les conditions varient beaucoup de l'un à l'autre."],
+            ["Sur gage (prêt sur gage)", "Tu laisses un objet en garantie ; si tu ne paies pas, tu le perds."],
+            ["Par application ou en ligne", "Rapides et avec peu de conditions ; beaucoup sont légaux, mais c'est là que pullulent les arnaques et les coûts excessifs. Voir [[creditos-abusivos|crédits abusifs]]."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Le créancier examine tes revenus, tes dettes et ton [[historial-crediticio|historique de crédit]], puis fixe le montant, le taux et la durée. La mensualité se calcule avec la formule d'une annuité : $C = P\\,i/(1-(1+i)^{-n})$ [f4]. En plus des intérêts, il peut y avoir des **frais de dossier** (parfois déduits de l'argent que tu reçois), une **assurance** décès ou chômage et des pénalités de retard ; tout cela entre dans le CAT, l'indicateur de comparaison au Mexique (Coût annuel total) [f2]."
+        },
+        {
+          "t": "p",
+          "texto": "Avant de signer, vérifie : taux fixe ou variable, CAT, total à payer, frais, si l'assurance est obligatoire et si tu peux choisir l'assureur, ce qui se passe en cas de retard et si tu peux faire des **remboursements anticipés** sans pénalité et les imputer au capital. Voir [[tasa-de-interes-y-costo-total|taux d'intérêt et coût total]]."
+        },
+        {
+          "t": "nota",
+          "texto": "Au Mexique, tu peux vérifier qu'un établissement est inscrit au SIPRES de la CONDUSEF (l'organisme de protection des usagers des services financiers) avant de lui donner tes données ou de lui demander de l'argent [f3]."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "On te propose 30 000 sur 24 mois à 36 % par an (3 % par mois) avec des frais de dossier de 3 % déduits au moment de te verser l'argent. Combien paies-tu et combien reçois-tu ?",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Mensualité.", "tex": "C = 30\\,000 \\cdot \\frac{0{,}03}{1-1{,}03^{-24}} \\approx 1\\,771{,}42" },
+        { "texto": "Total payé et intérêts.", "tex": "24 \\cdot 1\\,771{,}42 = 42\\,514{,}14 \\;\\Rightarrow\\; \\text{intérêts} \\approx 12\\,514{,}14" },
+        { "texto": "Frais : 3 % de 30 000 = 900, donc tu ne reçois que 29 100. Le coût total est de 42 514,14 − 29 100 = 13 414,14 : c'est pourquoi le taux seul sous-estime le coût réel, et le CAT, qui inclut les frais, ressort au-dessus de 36 %." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Il peut rendre une dette chère moins coûteuse** : remplacer un solde de carte par un prêt à taux plus bas et à durée fermée, c'est l'idée du [[consolidar-deudas|regroupement de dettes]].",
+            "**Ce n'est pas une épargne de précaution** : emprunter pour les imprévus renchérit chaque urgence ; une [[fondo-de-emergencia|épargne de précaution]] l'évite.",
+            "**La mensualité doit passer largement** : si, ajoutée à tes autres dettes, elle ne te laisse plus de marge pour tes dépenses et ton épargne, le prêt est trop gros.",
+            "**Mieux vaut une durée courte** : à taux égal, chaque mois supplémentaire ajoute des intérêts."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Idée reçue", "Ce qui se passe en réalité"],
+          "filas": [
+            ["« Prêt sans consultation du bureau de crédit = prêt facile et avantageux »", "L'absence de vérification de ton historique est généralement compensée par des taux et des frais bien plus élevés, ou c'est un signe d'arnaque."],
+            ["« Si on me fait payer d'avance pour l'accorder, c'est normal »", "Exiger un dépôt préalable pour débloquer un prêt est un signal typique d'arnaque."],
+            ["« L'assurance du prêt est un cadeau »", "C'est un coût de plus inclus dans le CAT ; demande si elle est obligatoire et combien elle coûte [f2]."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Enregistrer le prêt dans l'espace Finances",
+    "texto": "Note le prêt avec son solde, son taux et sa mensualité dans le plan de dettes de l'espace Finances et enregistre chaque paiement."
+  },
+  "comprueba": [
+    {
+      "p": "Qu'est-ce qui distingue un prêt personnel d'une carte de crédit ?",
+      "o": ["Tu reçois tout au départ et tu rembourses par mensualités fixes sur une durée fermée", "Il ne coûte pas d'intérêts", "Tu peux réutiliser ce que tu rembourses"],
+      "c": 0,
+      "x": "C'est un crédit à échéances fixes ; la carte est renouvelable."
+    },
+    {
+      "p": "Deux prêts ont le même taux, mais l'un déduit des frais de dossier. Qu'en est-il de leur CAT ?",
+      "o": ["Il est identique", "Celui avec frais a un CAT plus élevé", "Celui avec frais a un CAT plus bas"],
+      "c": 1,
+      "x": "Tu reçois moins d'argent et tu paies autant : le coût réel augmente et le CAT le reflète."
+    },
+    {
+      "p": "Une application te demande un dépôt pour débloquer ton prêt. Que fais-tu ?",
+      "o": ["Je paie : c'est la procédure", "Je me méfie : c'est un signal typique d'arnaque", "Je demande qu'on le déduise du prêt"],
+      "c": 1,
+      "x": "Les établissements légitimes ne demandent pas d'argent d'avance pour te prêter ; vérifie qu'ils sont enregistrés."
+    },
+    {
+      "p": "Pourquoi un prêt sur salaire a-t-il généralement un taux plus bas ?",
+      "o": ["Parce qu'il est plus long", "Parce que la banque prélève la mensualité sur ton salaire et que son risque est moindre", "Parce qu'il n'a pas de frais"],
+      "c": 1,
+      "x": "Prélever directement sur la paie réduit le risque d'impayé."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Des frais de dossier de 3 % font qu'un prêt coûte plus que ce qu'indique son taux." },
+    { "tipo": "error", "texto": "Payer un « dépôt pour débloquer le prêt » : c'est ainsi que commencent beaucoup d'arnaques." },
+    { "tipo": "pregunta", "texto": "Prêt personnel ou carte de crédit : lequel convient pour un gros achat ?" }
+  ]
+}

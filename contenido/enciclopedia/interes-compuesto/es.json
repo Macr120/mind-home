@@ -1,0 +1,258 @@
+{
+  "titulo": "Interés compuesto",
+  "esencial": "Es el interés que se calcula sobre el capital inicial más los intereses ya acumulados: cada periodo gana sobre una base mayor, por eso el saldo crece de forma exponencial y no en línea recta.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "El interés es el precio del dinero en el tiempo: lo que cobra quien presta y lo que paga quien pide prestado. En el interés **simple** solo el capital inicial genera intereses. En el interés **compuesto** los intereses de cada periodo se suman al capital (se *capitalizan*) y, desde ese momento, también generan intereses [f2]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Término",
+            "Significado"
+          ],
+          "filas": [
+            [
+              "Capital inicial ($C_0$)",
+              "La cantidad con la que empiezas."
+            ],
+            [
+              "Tasa ($r$)",
+              "El porcentaje que se paga por periodo, en decimal (7 % = 0,07)."
+            ],
+            [
+              "Periodo ($n$)",
+              "Cuántas veces se capitaliza: años, meses, días."
+            ],
+            [
+              "Capitalización",
+              "El momento en que el interés se suma al capital."
+            ],
+            [
+              "Tasa efectiva anual (TAE)",
+              "La tasa anual equivalente que resulta de capitalizar varias veces al año; sirve para comparar productos."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Cada periodo el saldo se multiplica por $(1 + r)$. Tras $n$ periodos el capital vale $C_n = C_0(1+r)^n$ [f2]. Como el exponente es el tiempo, el crecimiento se acelera: los últimos años aportan mucho más que los primeros."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "n",
+            "nombre": "Años",
+            "desde": 0,
+            "hasta": 40
+          },
+          "y": {
+            "nombre": "Capital"
+          },
+          "series": [
+            {
+              "expr": "C*(1+r)^n",
+              "nombre": "Interés compuesto"
+            },
+            {
+              "expr": "C*(1+r*n)",
+              "nombre": "Interés simple"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "r",
+              "nombre": "Tasa anual",
+              "min": 0,
+              "max": 0.15,
+              "paso": 0.005,
+              "valor": 0.07,
+              "formato": "%"
+            },
+            {
+              "var": "C",
+              "nombre": "Capital inicial",
+              "min": 1000,
+              "max": 100000,
+              "paso": 1000,
+              "valor": 10000
+            }
+          ],
+          "pie": "Mueve la tasa: con interés simple la recta solo se inclina; con el compuesto la curva se dispara y la distancia entre ambas se abre cada año."
+        },
+        {
+          "t": "p",
+          "texto": "Si el banco capitaliza $m$ veces al año con una tasa nominal anual $r$, la fórmula es $C_t = C_0(1+r/m)^{mt}$. Cuanto más frecuente es la capitalización, mayor es el resultado, con un tope: la capitalización continua, $C_t = C_0 e^{rt}$ [f2]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Capitalización de 10 % nominal",
+            "Tasa efectiva anual"
+          ],
+          "filas": [
+            [
+              "Anual",
+              "10,00 %"
+            ],
+            [
+              "Mensual",
+              "10,47 %"
+            ],
+            [
+              "Diaria",
+              "10,52 %"
+            ],
+            [
+              "Continua",
+              "10,52 %"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Regla del 72**: el dinero se duplica en unos $72 / (\\text{tasa en \\%})$ periodos. Al 7 % anual, $72/7 \\approx 10{,}3$ años; el valor exacto es $\\ln 2 / \\ln 1{,}07 \\approx 10{,}24$ años. La aproximación es buena entre el 4 % y el 12 %."
+        },
+        {
+          "t": "p",
+          "texto": "Funciona igual en contra: en una deuda los intereses no pagados se suman al saldo y generan nuevos intereses. Por eso una [[tarjeta-de-credito|tarjeta de crédito]] que solo recibe el [[pago-minimo|pago mínimo]] puede tardar años en saldarse."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "C_n = C_0\\,(1+r)^n",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$C_n$: capital al final del periodo $n$.",
+            "$C_0$: capital inicial.",
+            "$r$: tasa por periodo, en decimal.",
+            "$n$: número de periodos.",
+            "Para despejar el tiempo: $n = \\ln(C_n/C_0) / \\ln(1+r)$."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Inviertes 10 000 al 7 % anual durante 10 años, sin retirar los intereses. ¿Cuánto tienes al final, y cuánto tendrías con interés simple?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Interés compuesto: aplica la fórmula.",
+          "tex": "C_{10} = 10\\,000 \\cdot 1{,}07^{10} = 10\\,000 \\cdot 1{,}96715 \\approx 19\\,671{,}51"
+        },
+        {
+          "texto": "Interés simple: el interés de cada año es siempre 700.",
+          "tex": "10\\,000 + 10 \\cdot 700 = 17\\,000"
+        },
+        {
+          "texto": "La diferencia, 2 671,51, son intereses generados por intereses anteriores."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**El tiempo pesa más que la cantidad**: empezar a ahorrar antes suele importar más que aportar más tarde, porque da más periodos al exponente [f1].",
+            "**Las comisiones también se componen**: una [[comisiones-de-inversion|comisión anual]] del 1 % se descuenta cada año del saldo que ya creció, y su efecto acumulado en décadas es grande.",
+            "**Las deudas caras se vuelven bola de nieve**: [[metodo-avalancha|pagar primero las de mayor tasa]] reduce el monto que se compone en tu contra.",
+            "**Comparar productos exige mirar la TAE**, no la tasa nominal, porque la frecuencia de capitalización cambia el resultado."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "La fórmula supone una tasa constante y que todo se reinvierte. En inversiones reales la rentabilidad varía de un año a otro y puede ser negativa: el interés compuesto describe el promedio geométrico, no garantiza un resultado."
+        },
+        {
+          "t": "p",
+          "texto": "Lo que importa para tu poder de compra es la tasa **real**, descontada la [[inflacion|inflación]]: $(1+i)/(1+\\pi) - 1$, donde $i$ es la tasa nominal y $\\pi$ la inflación [f3]. Con un 5 % de interés y un 6 % de inflación pierdes poder adquisitivo aunque el saldo suba."
+        },
+        {
+          "t": "nota",
+          "texto": "Los impuestos sobre los rendimientos reducen la tasa efectiva; se calculan según la ley de cada país."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Calcularlo en el Despacho",
+    "texto": "Prueba con tu propio ahorro y tasa en las calculadoras financieras del Despacho."
+  },
+  "comprueba": [
+    {
+      "p": "Inviertes 1 000 al 10 % anual compuesto. ¿Cuánto tienes al cabo de 2 años?",
+      "o": [
+        "1 200",
+        "1 210",
+        "1 100"
+      ],
+      "c": 1,
+      "x": "El primer año ganas 100; el segundo, el 10 % de 1 100, es decir 110: 1 000 · 1,1² = 1 210."
+    },
+    {
+      "p": "Según la regla del 72, ¿en cuánto tiempo se duplica el dinero al 6 % anual?",
+      "o": [
+        "6 años",
+        "12 años",
+        "72 años"
+      ],
+      "c": 1,
+      "x": "72 / 6 = 12 años; el valor exacto es ln 2 / ln 1,06 ≈ 11,9."
+    },
+    {
+      "p": "Con la misma tasa nominal, ¿qué capitalización da más al final del año?",
+      "o": [
+        "Anual",
+        "Mensual",
+        "Diaria"
+      ],
+      "c": 2,
+      "x": "Cuantas más veces se suma el interés al capital, mayor es la tasa efectiva."
+    },
+    {
+      "p": "Tu ahorro rinde 5 % y la inflación es 6 %. ¿Qué le pasa a tu poder de compra?",
+      "o": [
+        "Sube un 5 %",
+        "Se mantiene",
+        "Baja"
+      ],
+      "c": 2,
+      "x": "La tasa real es (1,05 / 1,06) − 1 ≈ −0,94 %: el saldo crece, pero compra menos."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Al 7 % anual tu dinero se duplica en unos 10 años sin que hagas nada."
+    },
+    {
+      "tipo": "error",
+      "texto": "Pagar solo el mínimo de la tarjeta: el interés compuesto trabaja en tu contra."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "¿Qué vale más: ahorrar 10 años desde los 25 o 30 años desde los 35?"
+    }
+  ]
+}

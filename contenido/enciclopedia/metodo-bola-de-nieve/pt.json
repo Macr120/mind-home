@@ -1,0 +1,282 @@
+{
+  "titulo": "Sair das dívidas: método bola de neve",
+  "esencial": "Você paga o mínimo de todas as suas dívidas e todo o dinheiro extra na de menor saldo; ao quitá-la, soma o que pagava nela à próxima menor, e assim por diante. Não é a ordem que mais economiza juros, mas as vitórias rápidas ajudam muitas pessoas a não abandonar o plano.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Uma ordem clara para pagar várias dívidas ao mesmo tempo que dá resultados visíveis logo: cada dívida que você fecha libera o seu pagamento, que se soma ao ataque contra a próxima e faz a «bola» crescer [f1]. Um estudo com cerca de 6.000 pessoas em um programa de pagamento de dívidas de cartão constatou que o número de contas fechadas, mais do que o seu valor, previa que elas concluíssem o programa [f2]."
+        },
+        {
+          "t": "p",
+          "texto": "O preço dessa motivação é que você pode pagar mais juros do que com o [[metodo-avalancha|método avalanche]], que começa pela dívida mais cara [f1]. O exemplo abaixo mede isso."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "A lista completa das suas dívidas: credor, saldo atual, taxa de juros e pagamento mínimo ou parcela (você encontra isso nos seus extratos e faturas).",
+            "O seu [[presupuesto-personal|orçamento]] mensal, para saber quanto pode destinar no total às dívidas a cada mês.",
+            "Um lugar para registrar saldos e pagamentos: uma planilha, um caderno ou o plano de dívidas de Finanças.",
+            "Lembretes ou débito automático dos pagamentos mínimos para não atrasar nenhum."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Nunca deixe de pagar os mínimos** das outras dívidas para acelerar uma: o atraso traz juros de mora, tarifas e dano ao seu [[historial-crediticio|histórico de crédito]].",
+            "**Primeiro uma pequena reserva**: se você não tem poupança, junte um mínimo de emergência antes de acelerar; caso contrário, o primeiro imprevisto volta para o cartão. Ver [[fondo-de-emergencia|reserva de emergência]].",
+            "**Prioridades à parte**: as dívidas com garantia (casa, carro), as pensões alimentícias e os impostos têm consequências graves se você falhar; mantenha-as em dia independentemente da ordem do método.",
+            "**Se você não consegue pagar nem os mínimos**, o método não basta: converse com seus credores para renegociar, procure orientação gratuita e avalie [[consolidar-deudas|consolidar]]; não recorra a credores que agravem o problema ([[creditos-abusivos|créditos abusivos]])."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Pare de se endividar**: não lance compras novas nos cartões que você está pagando."
+            },
+            {
+              "texto": "**Faça a lista** de todas as suas dívidas e ordene-as do **menor para o maior saldo**, sem olhar a taxa (se duas têm saldo parecido, coloque primeiro a de taxa mais alta)."
+            },
+            {
+              "texto": "**Defina o seu pagamento total mensal** para dívidas de acordo com o seu orçamento. A diferença entre esse total e a soma dos mínimos é o seu **pagamento extra**."
+            },
+            {
+              "texto": "**Todo mês, pague o mínimo de todas** e destine o pagamento extra inteiro à primeira da lista [f1]."
+            },
+            {
+              "texto": "**Ao quitar uma dívida**, pegue tudo o que você pagava nela (o mínimo mais o extra) e some ao mínimo da próxima da lista."
+            },
+            {
+              "texto": "**Repita** até quitar a última. Mantenha o mesmo pagamento total mesmo que os mínimos caiam: é isso que acelera a bola."
+            },
+            {
+              "texto": "**Registre os saldos todo mês** e atualize a ordem se algo mudar (um saldo novo, uma taxa diferente)."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Exemplo.** Você tem três dívidas e pode pagar 3.500 por mês; os mínimos somam 2.300, então o seu extra é 1.200. Para simplificar, os mínimos são fixos e não há IVA nem compras novas; os juros de cada mês são a taxa anual dividida por 12 sobre o saldo."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Dívida",
+            "Saldo",
+            "Taxa anual",
+            "Mínimo"
+          ],
+          "filas": [
+            [
+              "A · empréstimo",
+              "4.000",
+              "30 %",
+              "300"
+            ],
+            [
+              "B · cartão",
+              "18.000",
+              "65 %",
+              "900"
+            ],
+            [
+              "C · consignado em folha",
+              "30.000",
+              "25 %",
+              "1.100"
+            ]
+          ]
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Método",
+            "Ordem",
+            "Dívidas quitadas (mês)",
+            "Meses no total",
+            "Juros pagos"
+          ],
+          "filas": [
+            [
+              "Bola de neve",
+              "A → B → C",
+              "A: 3 · B: 13 · C: 21",
+              "21",
+              "18.023"
+            ],
+            [
+              "Avalanche",
+              "B → A → C",
+              "B: 12 · A: 13 · C: 20",
+              "20",
+              "16.764"
+            ],
+            [
+              "Só os mínimos",
+              "—",
+              "B nunca cai",
+              "Você nunca termina",
+              "Sem limite"
+            ]
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "bola-de-nieve.jpg",
+          "alt": "Fotografia em preto e branco de 1914: mulheres com vestidos longos inclinadas para rolar bolas de neve em uma encosta.",
+          "pie": "Uma bola de neve começa pequena e cresce ao rolar. O método tira daí o seu nome: cada dívida quitada libera dinheiro que se soma ao pagamento da seguinte."
+        },
+        {
+          "t": "p",
+          "texto": "A bola de neve dá a você a primeira vitória no mês 3, contra o mês 12 da avalanche, em troca de 1.259 a mais de juros e um mês a mais. Pagando só os mínimos, o cartão B nunca cai: seus primeiros juros, 18.000 × 0,65 / 12 = 975, já superam o mínimo de 900. É assim que os [[interes-compuesto|juros compostos]] trabalham contra você."
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Erro",
+            "O que acontece",
+            "Como evitar"
+          ],
+          "filas": [
+            [
+              "Continuar usando o cartão que você está pagando",
+              "O saldo volta a subir e a bola não avança.",
+              "Guarde o cartão ou deixe-o só para pagamentos."
+            ],
+            [
+              "Reduzir o pagamento total quando os mínimos caem",
+              "Você perde o efeito acumulativo e o plano se alonga.",
+              "Mantenha fixo o total mensal até o fim."
+            ],
+            [
+              "Ignorar uma dívida caríssima porque é grande",
+              "Os juros dela podem crescer mais rápido do que você paga.",
+              "Se um mínimo não cobre os juros, aumente-o ou antecipe essa dívida (variante híbrida)."
+            ],
+            [
+              "Atrasar um mínimo para pagar mais à pequena",
+              "Juros de mora e dano ao histórico apagam o que você ganhou.",
+              "Primeiro todos os mínimos, depois o extra."
+            ],
+            [
+              "Não ter reserva",
+              "Um imprevisto faz você voltar ao cartão.",
+              "Junte uma pequena reserva de emergência antes de acelerar."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Avalanche**: o mesmo procedimento ordenando pela taxa, da maior para a menor; economiza mais juros. Ver [[metodo-avalancha|método avalanche]].",
+            "**Híbrida**: quite primeiro uma ou duas dívidas muito pequenas para ganhar impulso e depois siga pela taxa.",
+            "**Com consolidação**: se você conseguir um empréstimo com taxa menor para juntar várias dívidas, ficam menos pagamentos para ordenar. Ver [[consolidar-deudas|consolidar dívidas]].",
+            "A tendência de pagar primeiro as dívidas pequenas, mesmo que não sejam as mais caras, está documentada em experimentos de economia comportamental [f3]: conhecê-la ajuda você a decidir com consciência."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "O seu saldo total de dívidas cai todo mês; se em algum mês subir, verifique compras novas ou juros de mora.",
+            "O número de dívidas ativas cai de acordo com o calendário que você calculou.",
+            "Todos os mínimos são pagos em dia; o seu histórico não mostra atrasos.",
+            "Ao terminar, o dinheiro que você pagava em dívidas vai para a poupança em vez de para novas compras a crédito."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Montar minha bola de neve",
+    "texto": "Registre suas dívidas no plano de dívidas de Finanças, ordene-as do menor para o maior saldo e anote cada pagamento para ver como elas vão sendo fechadas."
+  },
+  "comprueba": [
+    {
+      "p": "Na bola de neve, para qual dívida vai o dinheiro extra?",
+      "o": [
+        "Para a de maior taxa",
+        "Para a de menor saldo",
+        "Para a mais antiga"
+      ],
+      "c": 1,
+      "x": "Ordena-se pelo saldo, do menor para o maior; é a avalanche que ordena pela taxa."
+    },
+    {
+      "p": "Você quitou a dívida menor, na qual pagava 1.500 por mês. O que faz com esse dinheiro?",
+      "o": [
+        "Gasto: já terminei uma",
+        "Somo ao pagamento da próxima dívida da lista",
+        "Divido entre todas"
+      ],
+      "c": 1,
+      "x": "Esse pagamento liberado é o que faz a bola crescer."
+    },
+    {
+      "p": "No exemplo, quanto custa escolher a bola de neve em vez da avalanche?",
+      "o": [
+        "Nada: dá no mesmo",
+        "Cerca de 1.259 a mais de juros e um mês a mais",
+        "O dobro de juros"
+      ],
+      "c": 1,
+      "x": "18.023 contra 16.764 de juros e 21 meses contra 20; em troca, a primeira dívida cai no mês 3."
+    },
+    {
+      "p": "Um cartão cobra 975 de juros por mês e o mínimo é 900. Se você pagar só o mínimo, o que acontece?",
+      "o": [
+        "Cai devagar",
+        "Nunca cai: cresce",
+        "É quitado em um ano"
+      ],
+      "c": 1,
+      "x": "Se o pagamento não cobre os juros, a diferença se soma ao saldo e a dívida cresce."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Com a bola de neve você fecha a primeira dívida no mês 3; com a avalanche, no mês 12. Qual você escolhe?"
+    },
+    {
+      "tipo": "error",
+      "texto": "Reduzir o que você paga quando os mínimos caem: assim a bola de neve derrete."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Vale a pena pagar um pouco mais de juros em troca de ver vitórias logo?"
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "titulo": "Horizonte de inversión",
+  "esencial": "El horizonte de inversión es el tiempo que falta para que necesites el dinero. Es el factor que más decide cuánto riesgo puedes asumir: lo que usarás pronto debe estar en inversiones estables, y solo el dinero que puede esperar años debería exponerse a las caídas de la bolsa.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Es el número de meses o años que esperas mantener una inversión antes de usar el dinero para una meta concreta [f1]. Cada meta tiene el suyo: el [[fondo-de-emergencia|fondo de emergencia]] tiene horizonte cero (puede necesitarse mañana), el enganche de una casa quizá tres años y el [[ahorro-para-el-retiro|retiro]], treinta o más."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Horizonte",
+            "Prioridad",
+            "Inversiones que suelen encajar"
+          ],
+          "filas": [
+            [
+              "Corto (menos de 3 años)",
+              "Que el dinero esté completo y disponible.",
+              "Depósitos, instrumentos de deuda de corto plazo, fondos del mercado de dinero."
+            ],
+            [
+              "Medio (3 a 10 años)",
+              "Equilibrio entre estabilidad y crecimiento.",
+              "Mezcla de [[bonos-y-renta-fija|renta fija]] y algo de renta variable."
+            ],
+            [
+              "Largo (más de 10 años)",
+              "Crecimiento por encima de la inflación.",
+              "Mayor proporción de acciones, diversificadas."
+            ]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Los cortes de 3 y 10 años son orientativos y comunes en educación financiera; lo importante es la lógica, no la cifra exacta."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Un plazo largo permite asumir más riesgo por dos razones: hay tiempo para que el mercado se recupere de una caída sin tener que vender en el peor momento, y los años buenos y malos tienden a compensarse en el promedio [f1] [f2]."
+        },
+        {
+          "t": "p",
+          "texto": "En un modelo sencillo en que cada año es independiente, con rendimiento medio $\\mu$ y volatilidad $\\sigma$, el rendimiento **anual promedio** de $T$ años tiene una dispersión de $\\sigma/\\sqrt{T}$: se estrecha con el plazo [f3]. Con $\\mu = 7$ % y $\\sigma = 18$ %, el rango aproximado de dos desviaciones va de −29 % a 43 % en un año, pero de −1 % a 15 % anual promedio en 20 años."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "T",
+            "nombre": "Años invertido",
+            "desde": 1,
+            "hasta": 30
+          },
+          "y": {
+            "nombre": "Rendimiento anual promedio (%)"
+          },
+          "series": [
+            {
+              "expr": "100*(m+2*s/sqrt(T))",
+              "nombre": "Escenario alto"
+            },
+            {
+              "expr": "100*m",
+              "nombre": "Rendimiento medio"
+            },
+            {
+              "expr": "100*(m-2*s/sqrt(T))",
+              "nombre": "Escenario bajo"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "m",
+              "nombre": "Rendimiento medio anual",
+              "min": 0,
+              "max": 0.12,
+              "paso": 0.005,
+              "valor": 0.07,
+              "formato": "%"
+            },
+            {
+              "var": "s",
+              "nombre": "Volatilidad anual",
+              "min": 0.02,
+              "max": 0.35,
+              "paso": 0.01,
+              "valor": 0.18,
+              "formato": "%"
+            }
+          ],
+          "pie": "El abanico se cierra con los años: a un año el resultado puede ser muy negativo; a 20, el promedio anual casi siempre queda en positivo en este modelo. Sube la volatilidad y verás cuántos años hacen falta para que el escenario bajo pase de cero."
+        },
+        {
+          "t": "p",
+          "texto": "Ojo con lo que se estrecha: es el **promedio anual**, no la cantidad final. En dinero, la diferencia entre un buen y un mal escenario a 30 años es enorme, porque se compone sobre muchos años [f3]. Por eso, a medida que la meta se acerca, se suele pasar poco a poco a inversiones más estables: así un mal año al final no arruina lo acumulado [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Ahorras 200 000 para el enganche de una casa que comprarás en 18 meses. Un amigo te sugiere ponerlo en acciones «porque rinden más». ¿Qué pasa si el mercado cae 30 % justo antes de la compra?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Valor tras la caída.",
+          "tex": "200\\,000 \\cdot 0{,}70 = 140\\,000"
+        },
+        {
+          "texto": "Para recuperar los 200 000 necesitas una subida de 43 %, y no tienes tiempo de esperarla.",
+          "tex": "200\\,000 / 140\\,000 - 1 \\approx 42{,}9\\,\\%"
+        },
+        {
+          "texto": "Con 18 meses de horizonte, el riesgo de no llegar a la meta pesa más que el rendimiento extra esperado: encaja mejor un instrumento estable."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Ordena tus decisiones**: asignar un horizonte a cada una de tus [[metas-de-ahorro|metas de ahorro]] define qué parte del dinero puede asumir [[riesgo-y-rendimiento|riesgo]].",
+            "**Es la base del [[perfil-de-inversionista|perfil de inversionista]]**, junto con tu tolerancia y tu situación [f2].",
+            "**Da tiempo al [[interes-compuesto|interés compuesto]]**: más años de inversión multiplican el efecto de cada aportación.",
+            "**Cambia con la vida**: un horizonte largo se vuelve corto con los años; la [[diversificacion|asignación de activos]] debe revisarse en consecuencia."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "El modelo de años independientes es una simplificación: en la realidad hay periodos largos de malos resultados. El índice japonés Nikkei, por ejemplo, tardó más de tres décadas en recuperar el máximo que alcanzó en 1989. Las cifras históricas de largo plazo son favorables a las acciones en promedio [f4], pero un plazo largo reduce el riesgo, no lo elimina."
+        },
+        {
+          "t": "imagen",
+          "archivo": "nikkei.png",
+          "alt": "Gráfica de línea roja del índice Nikkei 225 de 1970 a 2025: sube hasta casi 39 000 en 1989, cae y no supera ese nivel sino hasta mediados de la década de 2020.",
+          "pie": "El índice Nikkei 225 de la bolsa de Tokio. Quien compró en el máximo de 1989 esperó más de tres décadas para recuperar ese nivel."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Ponerle fecha a mis metas",
+    "texto": "En Metas · Ahorro/Inversión crea cada meta con su fecha; el plazo hasta esa fecha es su horizonte de inversión."
+  },
+  "comprueba": [
+    {
+      "p": "¿Cuál es el horizonte de inversión del fondo de emergencia?",
+      "o": [
+        "Largo",
+        "Prácticamente cero: puede necesitarse mañana",
+        "Medio"
+      ],
+      "c": 1,
+      "x": "Su función es estar disponible en cualquier momento, así que no debe depender de la bolsa."
+    },
+    {
+      "p": "En el modelo de años independientes, ¿qué se estrecha al aumentar el plazo?",
+      "o": [
+        "La diferencia en dinero entre escenarios",
+        "La dispersión del rendimiento anual promedio",
+        "El rendimiento medio"
+      ],
+      "c": 1,
+      "x": "La dispersión del promedio anual cae como σ/√T; la del saldo final, en dinero, no."
+    },
+    {
+      "p": "Te faltan 18 meses para usar tu ahorro. ¿Qué tipo de inversión encaja mejor?",
+      "o": [
+        "Acciones de una sola empresa",
+        "Instrumentos estables de corto plazo",
+        "Criptomonedas"
+      ],
+      "c": 1,
+      "x": "Con poco tiempo no hay margen para recuperarse de una caída."
+    },
+    {
+      "p": "¿Por qué se suele reducir el riesgo al acercarse la meta?",
+      "o": [
+        "Porque las acciones dejan de rendir",
+        "Para que un mal año al final no arruine lo acumulado",
+        "Por impuestos"
+      ],
+      "c": 1,
+      "x": "Al final ya no hay tiempo para recuperarse, y el saldo en juego es el mayor."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "error",
+      "texto": "Poner en la bolsa el dinero del enganche que usarás el próximo año."
+    },
+    {
+      "tipo": "dato",
+      "texto": "Si el mercado cae 30 %, necesitas que suba 43 % solo para volver a donde estabas."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "¿Cuándo vas a necesitar tu dinero? Esa respuesta decide cómo invertirlo."
+    }
+  ]
+}

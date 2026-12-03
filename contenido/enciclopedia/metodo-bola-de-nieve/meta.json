@@ -1,0 +1,44 @@
+{
+  "id": "metodo-bola-de-nieve",
+  "codigo": "8.1.31",
+  "temaId": "eco-credito",
+  "plantilla": "procedimiento",
+  "cuartos": [
+    {
+      "plantillaId": "despacho",
+      "seccion": "deuda"
+    }
+  ],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    {
+      "id": "f1",
+      "titulo": "How to reduce your debt",
+      "autor": "Consumer Financial Protection Bureau (CFPB), blog (2019)",
+      "url": "https://www.consumerfinance.gov/about-us/blog/how-reduce-your-debt/"
+    },
+    {
+      "id": "f2",
+      "titulo": "Can Fighting Small Battles Help Win the War? Evidence from Consumer Debt Management (Journal of Marketing Research, 2012, pp. 487-501)",
+      "autor": "David Gal y Blakeley B. McShane",
+      "url": "https://www.kellogg.northwestern.edu/academics-research/research/detail/2012/can-fighting-small-battles-help-win-the-war-evidence"
+    },
+    {
+      "id": "f3",
+      "titulo": "Winning the Battle but Losing the War: The Psychology of Debt Management (Journal of Marketing Research)",
+      "autor": "Moty Amar, Dan Ariely, Shahar Ayal, Cynthia E. Cryder y Scott I. Rick",
+      "anio": 2011
+    }
+  ],
+  "imagenes": [
+    {
+      "archivo": "bola-de-nieve.jpg",
+      "autor": "Autor desconocido",
+      "licencia": "PD",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Women_rolling_snowballs_on_Mount_Rainier,_August_2,_1914_(WASTATE_3401).jpeg"
+    }
+  ],
+  "revisada": "2026-12-02",
+  "version": 1
+}

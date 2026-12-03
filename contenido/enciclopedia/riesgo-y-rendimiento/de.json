@@ -1,0 +1,245 @@
+{
+  "titulo": "Risiko und Rendite",
+  "esencial": "Bei Geldanlagen geht eine höhere erwartete Rendite fast immer mit mehr Risiko einher: größeren Schwankungen der Ergebnisse und einer höheren Verlustwahrscheinlichkeit. Niemand kann auf seriöse Weise eine hohe Rendite ohne Risiko anbieten.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Die **Rendite** ist das, was eine Anlage in einem Zeitraum gewinnt (oder verliert), in Prozent: Zinsen, Dividenden oder Mieten plus die Kursveränderung. Das **Risiko** ist die Unsicherheit über dieses Ergebnis: die Möglichkeit, dass die Rendite niedriger ausfällt als erwartet, sogar negativ, und dass ein Teil oder alles Angelegte verloren geht [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "Beide hängen zusammen, weil Anleger eine Prämie dafür verlangen, Unsicherheit in Kauf zu nehmen. Versprechen zwei Anlagen dasselbe und ist eine davon unsicherer, kauft niemand die unsichere, bis ihr Preis so weit fällt, dass ihre erwartete Rendite steigt. Dieser Aufschlag heißt **Risikoprämie** [f5]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Risikoart",
+            "Was es ist"
+          ],
+          "filas": [
+            [
+              "Marktrisiko",
+              "Dass die Kurse wegen der Konjunktur, der Zinsen oder der Stimmung der Anleger fallen; betrifft fast alles gleichzeitig."
+            ],
+            [
+              "Kredit- oder Ausfallrisiko",
+              "Dass der Schuldner (ein Unternehmen, ein Staat) die Zinsen oder das Kapital nicht zahlt."
+            ],
+            [
+              "Liquiditätsrisiko",
+              "Nicht schnell verkaufen zu können, ohne einen deutlich niedrigeren Preis zu akzeptieren."
+            ],
+            [
+              "Inflationsrisiko",
+              "Dass die [[inflacion|Inflation]] die Rendite auffrisst [f1]."
+            ],
+            [
+              "Währungsrisiko",
+              "Dass eine Anlage in einer anderen Währung beim Umtausch wegen des [[tipo-de-cambio|Wechselkurses]] an Wert verliert."
+            ],
+            [
+              "Klumpenrisiko",
+              "Viel in einem einzigen Unternehmen, einer Branche oder einem Land zu haben."
+            ],
+            [
+              "Betrugs- oder Gegenparteirisiko",
+              "Dass der Vermittler oder die „Gelegenheit“ nicht das sind, was sie vorgeben."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Eine verbreitete Art, das Marktrisiko zu messen, ist die **Volatilität**: die Standardabweichung der Renditen. Bringt eine Anlage im Schnitt 7 % im Jahr bei einer Volatilität von 18 %, liegt ihr Ergebnis in einem typischen Jahr (etwa zwei von drei, wenn die Renditen normalverteilt wären) zwischen −11 % und 25 % [f5]. Die Volatilität erfasst nicht alles: Sie misst weder Ausfall- noch Betrugsrisiko, und extreme Einbrüche sind häufiger, als eine Normalverteilung vorhersagt."
+        },
+        {
+          "t": "p",
+          "texto": "Die historischen Zahlen zeigen das Muster. In 16 Industrieländern betrug die durchschnittliche reale Jahresrendite zwischen 1870 und 2015 etwa 1 % bei kurzfristigen Staatspapieren, 2,5 % bei Anleihen und knapp 7 % bei Aktien und Wohnimmobilien, wobei Aktien deutlich volatiler waren [f3]. Das sind Durchschnitte aus anderthalb Jahrhunderten in reichen Ländern: Sie sagen nicht voraus, was mit deiner Anlage passiert."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Anlageklasse (1870–2015)",
+            "Durchschnittliche reale Jahresrendite",
+            "Schwankung von Jahr zu Jahr"
+          ],
+          "filas": [
+            [
+              "Kurzfristige Staatspapiere",
+              "≈ 1 %",
+              "Gering, aber nicht null"
+            ],
+            [
+              "Staatsanleihen",
+              "≈ 2,5 %",
+              "Mittel"
+            ],
+            [
+              "Aktien",
+              "≈ 7 %",
+              "Hoch"
+            ],
+            [
+              "Wohnimmobilien",
+              "≈ 7 %",
+              "Geringer als bei Aktien"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Verluste wiegen schwerer, als es scheint, weil sie von einer kleineren Basis aus aufgeholt werden. Verlierst du einen Anteil $L$, brauchst du einen Anstieg von $L/(1-L)$, um wieder am Ausgangspunkt zu sein: 20 % Verlust erfordern 25 % Gewinn, und 50 % Verlust erfordern 100 % Gewinn."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "L",
+            "nombre": "Verlust (%)",
+            "desde": 0,
+            "hasta": 80
+          },
+          "y": {
+            "nombre": "Nötiger Anstieg (%)"
+          },
+          "series": [
+            {
+              "expr": "100*L/(100-L)",
+              "nombre": "Anstieg, um den Verlust aufzuholen"
+            },
+            {
+              "expr": "L",
+              "nombre": "Höhe des Verlusts"
+            }
+          ],
+          "parametros": [],
+          "pie": "Die beiden Linien entfernen sich immer weiter voneinander: Ein Einbruch um 80 % erfordert, das Verbliebene zu verfünffachen (ein Anstieg um 400 %)."
+        },
+        {
+          "t": "p",
+          "texto": "Aus demselben Grund verringert die Volatilität das Wachstum durch Zinseszins: Ein Jahr mit +50 % gefolgt von einem mit −50 % ergibt im Schnitt 0 %, macht aber aus 100 nur 75. Die Rendite, die sich tatsächlich ansammelt, ist das geometrische Mittel, das immer kleiner oder gleich dem arithmetischen ist."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Zu wählen, wie viel Risiko man eingeht, ist die zentrale Entscheidung**: Sie hängt von deinem Zeitrahmen, deiner Lage und deiner Toleranz ab, also von deinem [[perfil-de-inversionista|Anlegerprofil]] und deinem [[horizonte-de-inversion|Anlagehorizont]].",
+            "**Einen Teil des Risikos wird man kostenlos los**: Das Klumpenrisiko lässt sich durch [[diversificacion|Diversifikation]] verringern, ohne auf erwartete Rendite zu verzichten; das Marktrisiko verschwindet nicht.",
+            "**Bevor du Marktrisiko eingehst, sichere das Grundlegende ab**: Ein [[fondo-de-emergencia|Notgroschen]] verhindert, dass du im schlechtesten Moment verkaufen musst.",
+            "**Versprechen hoher Rendite bei wenig oder keinem Risiko sind das klassische Zeichen für Betrug**, wie bei Ponzi-Systemen [f4] [f2]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Annahme",
+            "Was tatsächlich passiert"
+          ],
+          "filas": [
+            [
+              "„Mehr Risiko garantiert mehr Gewinn“",
+              "Es garantiert mehr *Unsicherheit*. Die Zusatzrendite ist im Durchschnitt und auf lange Sicht zu erwarten, nicht sicher: In einem bestimmten Zeitraum kann es schlechter ausgehen."
+            ],
+            [
+              "„Das Sichere hat kein Risiko“",
+              "Ein Instrument ohne Kursrisiko hat immer noch Inflationsrisiko: Seine Realrendite kann negativ sein."
+            ],
+            [
+              "„Wenn es schon stark gefallen ist, kann es nicht weiter fallen“",
+              "Eine Aktie, die um 50 % gefallen ist, kann um weitere 50 % fallen. In der [[crisis-financiera-de-2008|Krise von 2008]] taten das viele."
+            ],
+            [
+              "„Ein Verlust zählt erst, wenn ich verkaufe“",
+              "Der Marktwert ist schon gesunken; nicht zu verkaufen verhindert, den Verlust zu *realisieren*, löscht ihn aber nicht."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Der Zusammenhang zwischen Risiko und Rendite beschreibt den Marktdurchschnitt, nicht jede einzelne Anlage: Es gibt sehr riskante Anlagen mit niedriger oder negativer erwarteter Rendite (zum Beispiel ohne Informationen auf ein einziges Unternehmen zu setzen oder Produkte mit hohen Gebühren). Die historischen Daten hängen vom Land und vom Zeitraum ab [f3]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Meine Anlageziele überprüfen",
+    "texto": "Probiere unter Ziele · Sparen/Investieren im Simulator dasselbe Ziel mit einem niedrigen und einem hohen Zinssatz aus und überlege, wie wahrscheinlich jedes ist."
+  },
+  "comprueba": [
+    {
+      "p": "Du verlierst 50 % einer Anlage. Um wie viel muss das Verbliebene steigen, damit du wieder am Anfang bist?",
+      "o": [
+        "50 %",
+        "100 %",
+        "75 %"
+      ],
+      "c": 1,
+      "x": "Dir bleiben 50; um wieder auf 100 zu kommen, müssen sie sich verdoppeln: L/(1−L) = 0,5/0,5 = 100 %."
+    },
+    {
+      "p": "Jemand bietet dir 5 % im Monat, garantiert und „ohne Risiko“. Was sagt der Zusammenhang zwischen Risiko und Rendite?",
+      "o": [
+        "Das ist eine gute Gelegenheit",
+        "Das ist ein typisches Zeichen für Betrug",
+        "Das ist an der Börse normal"
+      ],
+      "c": 1,
+      "x": "Hohe, gleichbleibende Renditen ohne Risiko sind das klassische Zeichen von Ponzi-Systemen."
+    },
+    {
+      "p": "Welches Risiko lässt sich verringern, ohne erwartete Rendite zu opfern?",
+      "o": [
+        "Das Klumpenrisiko, durch Diversifikation",
+        "Das Marktrisiko",
+        "Das Inflationsrisiko"
+      ],
+      "c": 0,
+      "x": "Das spezifische Risiko eines Unternehmens oder einer Branche verdünnt sich durch Streuung; das des ganzen Marktes nicht."
+    },
+    {
+      "p": "In einem Jahr gewinnst du 50 % und im nächsten verlierst du 50 %. Was wird aus 100?",
+      "o": [
+        "100",
+        "75",
+        "125"
+      ],
+      "c": 1,
+      "x": "100 · 1,5 = 150; 150 · 0,5 = 75. Die Volatilität kostet Wachstum durch Zinseszins."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Verlierst du die Hälfte deines Geldes, musst du 100 % gewinnen, nur um wieder gleichzustehen."
+    },
+    {
+      "tipo": "mito",
+      "texto": "„50 % gewinnen und 50 % verlieren ist plus minus null“: In Wirklichkeit verlierst du ein Viertel."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Warum kann dir niemand, der ehrlich ist, hohe Rendite ohne Risiko versprechen?"
+    }
+  ]
+}

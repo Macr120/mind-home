@@ -1,0 +1,1191 @@
+{
+  "version": 1,
+  "pilares": {
+    "filosofia": 1,
+    "psicologia": 2,
+    "matematicas": 3,
+    "naturales": 4,
+    "tierra": 5,
+    "salud": 6,
+    "tecnologia": 7,
+    "economia": 8,
+    "sociales": 9,
+    "humanidades": 10,
+    "lengua": 11,
+    "artes": 12
+  },
+  "ramas": {
+    "fil-historia": {
+      "pilar": "filosofia",
+      "n": 1
+    },
+    "fil-metafisica": {
+      "pilar": "filosofia",
+      "n": 2
+    },
+    "fil-epistemologia": {
+      "pilar": "filosofia",
+      "n": 3
+    },
+    "fil-etica": {
+      "pilar": "filosofia",
+      "n": 4
+    },
+    "hum-religion": {
+      "pilar": "filosofia",
+      "n": 5
+    },
+    "psi-practica": {
+      "pilar": "psicologia",
+      "n": 1
+    },
+    "psi-cognitiva": {
+      "pilar": "psicologia",
+      "n": 2
+    },
+    "psi-desarrollo": {
+      "pilar": "psicologia",
+      "n": 3
+    },
+    "psi-clinica": {
+      "pilar": "psicologia",
+      "n": 4
+    },
+    "mat-basicas": {
+      "pilar": "matematicas",
+      "n": 1
+    },
+    "mat-puras": {
+      "pilar": "matematicas",
+      "n": 2
+    },
+    "mat-aplicadas": {
+      "pilar": "matematicas",
+      "n": 3
+    },
+    "mat-logica": {
+      "pilar": "matematicas",
+      "n": 4
+    },
+    "nat-fisica": {
+      "pilar": "naturales",
+      "n": 1
+    },
+    "nat-quimica": {
+      "pilar": "naturales",
+      "n": 2
+    },
+    "nat-biologia": {
+      "pilar": "naturales",
+      "n": 3
+    },
+    "nat-vivos": {
+      "pilar": "naturales",
+      "n": 4
+    },
+    "tie-geologia": {
+      "pilar": "tierra",
+      "n": 1
+    },
+    "tie-clima": {
+      "pilar": "tierra",
+      "n": 2
+    },
+    "tie-espacial": {
+      "pilar": "tierra",
+      "n": 3
+    },
+    "tie-universo": {
+      "pilar": "tierra",
+      "n": 4
+    },
+    "tie-ambiente": {
+      "pilar": "tierra",
+      "n": 5
+    },
+    "sal-anatomia": {
+      "pilar": "salud",
+      "n": 1
+    },
+    "sal-clinica": {
+      "pilar": "salud",
+      "n": 2
+    },
+    "sal-bienestar": {
+      "pilar": "salud",
+      "n": 3
+    },
+    "sal-alimentacion": {
+      "pilar": "salud",
+      "n": 4
+    },
+    "sal-deporte": {
+      "pilar": "salud",
+      "n": 5
+    },
+    "tec-informatica": {
+      "pilar": "tecnologia",
+      "n": 1
+    },
+    "tec-ingenieria": {
+      "pilar": "tecnologia",
+      "n": 2
+    },
+    "tec-energia": {
+      "pilar": "tecnologia",
+      "n": 3
+    },
+    "tec-oficios": {
+      "pilar": "tecnologia",
+      "n": 4
+    },
+    "tec-campo": {
+      "pilar": "tecnologia",
+      "n": 5
+    },
+    "eco-personales": {
+      "pilar": "economia",
+      "n": 1
+    },
+    "soc-economia": {
+      "pilar": "economia",
+      "n": 2
+    },
+    "eco-empresa": {
+      "pilar": "economia",
+      "n": 3
+    },
+    "eco-derecho": {
+      "pilar": "economia",
+      "n": 4
+    },
+    "soc-sociologia": {
+      "pilar": "sociales",
+      "n": 1
+    },
+    "soc-politica": {
+      "pilar": "sociales",
+      "n": 2
+    },
+    "soc-educacion": {
+      "pilar": "sociales",
+      "n": 3
+    },
+    "hum-historia": {
+      "pilar": "humanidades",
+      "n": 1
+    },
+    "hum-patrimonio": {
+      "pilar": "humanidades",
+      "n": 2
+    },
+    "hum-geografia": {
+      "pilar": "humanidades",
+      "n": 3
+    },
+    "hum-viajes": {
+      "pilar": "humanidades",
+      "n": 4
+    },
+    "len-linguistica": {
+      "pilar": "lengua",
+      "n": 1
+    },
+    "len-literatura": {
+      "pilar": "lengua",
+      "n": 2
+    },
+    "len-comunicacion": {
+      "pilar": "lengua",
+      "n": 3
+    },
+    "idi-aprendizaje": {
+      "pilar": "lengua",
+      "n": 4
+    },
+    "idi-lenguas": {
+      "pilar": "lengua",
+      "n": 5
+    },
+    "idi-practica": {
+      "pilar": "lengua",
+      "n": 6
+    },
+    "art-visuales": {
+      "pilar": "artes",
+      "n": 1
+    },
+    "art-musica": {
+      "pilar": "artes",
+      "n": 2
+    },
+    "art-escenicas": {
+      "pilar": "artes",
+      "n": 3
+    },
+    "art-diseno": {
+      "pilar": "artes",
+      "n": 4
+    },
+    "art-ocio": {
+      "pilar": "artes",
+      "n": 5
+    }
+  },
+  "entradas": [
+    {
+      "codigo": "8.1.01",
+      "id": "presupuesto-personal",
+      "tema": "eco-presupuesto",
+      "titulo": "Presupuesto personal"
+    },
+    {
+      "codigo": "8.1.02",
+      "id": "regla-50-30-20",
+      "tema": "eco-presupuesto",
+      "titulo": "La regla 50/30/20"
+    },
+    {
+      "codigo": "8.1.03",
+      "id": "registrar-los-gastos",
+      "tema": "eco-presupuesto",
+      "titulo": "Registrar los gastos"
+    },
+    {
+      "codigo": "8.1.04",
+      "id": "gastos-fijos-y-variables",
+      "tema": "eco-presupuesto",
+      "titulo": "Gastos fijos y variables"
+    },
+    {
+      "codigo": "8.1.05",
+      "id": "fondo-de-emergencia",
+      "tema": "eco-presupuesto",
+      "titulo": "Fondo de emergencia"
+    },
+    {
+      "codigo": "8.1.06",
+      "id": "metas-de-ahorro",
+      "tema": "eco-presupuesto",
+      "titulo": "Metas de ahorro"
+    },
+    {
+      "codigo": "8.1.07",
+      "id": "gastos-hormiga",
+      "tema": "eco-presupuesto",
+      "titulo": "Gastos hormiga"
+    },
+    {
+      "codigo": "8.1.08",
+      "id": "ahorro-automatico",
+      "tema": "eco-presupuesto",
+      "titulo": "Ahorro automático"
+    },
+    {
+      "codigo": "8.1.09",
+      "id": "finanzas-en-pareja-y-familia",
+      "tema": "eco-presupuesto",
+      "titulo": "Finanzas en pareja y en familia"
+    },
+    {
+      "codigo": "8.1.10",
+      "id": "presupuesto-con-ingresos-variables",
+      "tema": "eco-presupuesto",
+      "titulo": "Presupuesto con ingresos variables"
+    },
+    {
+      "codigo": "8.1.11",
+      "id": "interes-compuesto",
+      "tema": "eco-inversion",
+      "titulo": "Interés compuesto"
+    },
+    {
+      "codigo": "8.1.12",
+      "id": "rendimiento-real-e-inflacion",
+      "tema": "eco-inversion",
+      "titulo": "Rendimiento real e inflación"
+    },
+    {
+      "codigo": "8.1.13",
+      "id": "riesgo-y-rendimiento",
+      "tema": "eco-inversion",
+      "titulo": "Riesgo y rendimiento"
+    },
+    {
+      "codigo": "8.1.14",
+      "id": "diversificacion",
+      "tema": "eco-inversion",
+      "titulo": "Diversificación"
+    },
+    {
+      "codigo": "8.1.15",
+      "id": "perfil-de-inversionista",
+      "tema": "eco-inversion",
+      "titulo": "Perfil de inversionista"
+    },
+    {
+      "codigo": "8.1.16",
+      "id": "acciones",
+      "tema": "eco-inversion",
+      "titulo": "Acciones"
+    },
+    {
+      "codigo": "8.1.17",
+      "id": "bonos-y-renta-fija",
+      "tema": "eco-inversion",
+      "titulo": "Bonos y renta fija"
+    },
+    {
+      "codigo": "8.1.18",
+      "id": "fondos-de-inversion",
+      "tema": "eco-inversion",
+      "titulo": "Fondos de inversión"
+    },
+    {
+      "codigo": "8.1.19",
+      "id": "fondos-indexados-y-etf",
+      "tema": "eco-inversion",
+      "titulo": "Fondos indexados y ETF"
+    },
+    {
+      "codigo": "8.1.20",
+      "id": "bienes-raices-como-inversion",
+      "tema": "eco-inversion",
+      "titulo": "Bienes raíces como inversión"
+    },
+    {
+      "codigo": "8.1.21",
+      "id": "criptomonedas",
+      "tema": "eco-inversion",
+      "titulo": "Criptomonedas"
+    },
+    {
+      "codigo": "8.1.22",
+      "id": "comisiones-de-inversion",
+      "tema": "eco-inversion",
+      "titulo": "Comisiones de inversión"
+    },
+    {
+      "codigo": "8.1.23",
+      "id": "horizonte-de-inversion",
+      "tema": "eco-inversion",
+      "titulo": "Horizonte de inversión"
+    },
+    {
+      "codigo": "8.1.24",
+      "id": "como-funciona-un-credito",
+      "tema": "eco-credito",
+      "titulo": "Cómo funciona un crédito"
+    },
+    {
+      "codigo": "8.1.25",
+      "id": "tasa-de-interes-y-costo-total",
+      "tema": "eco-credito",
+      "titulo": "Tasa de interés y costo total del crédito"
+    },
+    {
+      "codigo": "8.1.26",
+      "id": "tarjeta-de-credito",
+      "tema": "eco-credito",
+      "titulo": "Tarjeta de crédito"
+    },
+    {
+      "codigo": "8.1.27",
+      "id": "pago-minimo",
+      "tema": "eco-credito",
+      "titulo": "El pago mínimo"
+    },
+    {
+      "codigo": "8.1.28",
+      "id": "historial-crediticio",
+      "tema": "eco-credito",
+      "titulo": "Historial crediticio"
+    },
+    {
+      "codigo": "8.1.29",
+      "id": "prestamos-personales",
+      "tema": "eco-credito",
+      "titulo": "Préstamos personales"
+    },
+    {
+      "codigo": "8.1.30",
+      "id": "credito-automotriz",
+      "tema": "eco-credito",
+      "titulo": "Crédito automotriz"
+    },
+    {
+      "codigo": "8.1.31",
+      "id": "metodo-bola-de-nieve",
+      "tema": "eco-credito",
+      "titulo": "Salir de deudas: método bola de nieve"
+    },
+    {
+      "codigo": "8.1.32",
+      "id": "metodo-avalancha",
+      "tema": "eco-credito",
+      "titulo": "Salir de deudas: método avalancha"
+    },
+    {
+      "codigo": "8.1.33",
+      "id": "consolidar-deudas",
+      "tema": "eco-credito",
+      "titulo": "Consolidar deudas"
+    },
+    {
+      "codigo": "8.1.34",
+      "id": "creditos-abusivos",
+      "tema": "eco-credito",
+      "titulo": "Créditos abusivos y préstamos informales"
+    },
+    {
+      "codigo": "8.1.35",
+      "id": "que-es-un-seguro",
+      "tema": "eco-seguros",
+      "titulo": "Qué es un seguro"
+    },
+    {
+      "codigo": "8.1.36",
+      "id": "seguro-de-gastos-medicos",
+      "tema": "eco-seguros",
+      "titulo": "Seguro de gastos médicos"
+    },
+    {
+      "codigo": "8.1.37",
+      "id": "seguro-de-vida",
+      "tema": "eco-seguros",
+      "titulo": "Seguro de vida"
+    },
+    {
+      "codigo": "8.1.38",
+      "id": "seguro-de-auto",
+      "tema": "eco-seguros",
+      "titulo": "Seguro de auto"
+    },
+    {
+      "codigo": "8.1.39",
+      "id": "seguro-de-hogar",
+      "tema": "eco-seguros",
+      "titulo": "Seguro de hogar"
+    },
+    {
+      "codigo": "8.1.40",
+      "id": "deducible-y-coaseguro",
+      "tema": "eco-seguros",
+      "titulo": "Deducible y coaseguro"
+    },
+    {
+      "codigo": "8.1.41",
+      "id": "sistemas-de-pensiones",
+      "tema": "eco-seguros",
+      "titulo": "Sistemas de pensiones"
+    },
+    {
+      "codigo": "8.1.42",
+      "id": "ahorro-para-el-retiro",
+      "tema": "eco-seguros",
+      "titulo": "Ahorro para el retiro"
+    },
+    {
+      "codigo": "8.1.43",
+      "id": "cuanto-ahorrar-para-el-retiro",
+      "tema": "eco-seguros",
+      "titulo": "Cuánto ahorrar para el retiro"
+    },
+    {
+      "codigo": "8.1.44",
+      "id": "rentar-o-comprar",
+      "tema": "eco-vivienda",
+      "titulo": "¿Rentar o comprar?"
+    },
+    {
+      "codigo": "8.1.45",
+      "id": "contrato-de-arrendamiento",
+      "tema": "eco-vivienda",
+      "titulo": "Contrato de arrendamiento"
+    },
+    {
+      "codigo": "8.1.46",
+      "id": "deposito-fiador-y-aval",
+      "tema": "eco-vivienda",
+      "titulo": "Depósito, fiador y aval"
+    },
+    {
+      "codigo": "8.1.47",
+      "id": "credito-hipotecario",
+      "tema": "eco-vivienda",
+      "titulo": "Crédito hipotecario"
+    },
+    {
+      "codigo": "8.1.48",
+      "id": "enganche-y-gastos-de-compra",
+      "tema": "eco-vivienda",
+      "titulo": "Enganche y gastos de compra"
+    },
+    {
+      "codigo": "8.1.49",
+      "id": "avaluo-y-escrituras",
+      "tema": "eco-vivienda",
+      "titulo": "Avalúo y escrituras"
+    },
+    {
+      "codigo": "8.1.50",
+      "id": "predial-y-mantenimiento",
+      "tema": "eco-vivienda",
+      "titulo": "Impuesto predial y cuotas de mantenimiento"
+    },
+    {
+      "codigo": "8.2.01",
+      "id": "que-es-la-economia",
+      "tema": "soc-micro",
+      "titulo": "Qué es la economía"
+    },
+    {
+      "codigo": "8.2.02",
+      "id": "escasez-y-costo-de-oportunidad",
+      "tema": "soc-micro",
+      "titulo": "Escasez y costo de oportunidad"
+    },
+    {
+      "codigo": "8.2.03",
+      "id": "oferta-y-demanda",
+      "tema": "soc-micro",
+      "titulo": "Oferta y demanda"
+    },
+    {
+      "codigo": "8.2.04",
+      "id": "precio-de-equilibrio",
+      "tema": "soc-micro",
+      "titulo": "Precio de equilibrio"
+    },
+    {
+      "codigo": "8.2.05",
+      "id": "elasticidad",
+      "tema": "soc-micro",
+      "titulo": "Elasticidad"
+    },
+    {
+      "codigo": "8.2.06",
+      "id": "competencia-y-monopolio",
+      "tema": "soc-micro",
+      "titulo": "Competencia y monopolio"
+    },
+    {
+      "codigo": "8.2.07",
+      "id": "incentivos",
+      "tema": "soc-micro",
+      "titulo": "Incentivos"
+    },
+    {
+      "codigo": "8.2.08",
+      "id": "fallas-de-mercado",
+      "tema": "soc-micro",
+      "titulo": "Fallas de mercado"
+    },
+    {
+      "codigo": "8.2.09",
+      "id": "economia-del-comportamiento",
+      "tema": "soc-micro",
+      "titulo": "Economía del comportamiento"
+    },
+    {
+      "codigo": "8.2.10",
+      "id": "pib",
+      "tema": "soc-macro",
+      "titulo": "El producto interno bruto (PIB)"
+    },
+    {
+      "codigo": "8.2.11",
+      "id": "inflacion",
+      "tema": "soc-macro",
+      "titulo": "Inflación"
+    },
+    {
+      "codigo": "8.2.12",
+      "id": "desempleo",
+      "tema": "soc-macro",
+      "titulo": "Desempleo"
+    },
+    {
+      "codigo": "8.2.13",
+      "id": "banco-central-y-tasas",
+      "tema": "soc-macro",
+      "titulo": "El banco central y las tasas de interés"
+    },
+    {
+      "codigo": "8.2.14",
+      "id": "politica-fiscal",
+      "tema": "soc-macro",
+      "titulo": "Política fiscal"
+    },
+    {
+      "codigo": "8.2.15",
+      "id": "deuda-publica",
+      "tema": "soc-macro",
+      "titulo": "Deuda pública"
+    },
+    {
+      "codigo": "8.2.16",
+      "id": "ciclos-economicos",
+      "tema": "soc-macro",
+      "titulo": "Ciclos económicos"
+    },
+    {
+      "codigo": "8.2.17",
+      "id": "tipo-de-cambio",
+      "tema": "soc-macro",
+      "titulo": "Tipo de cambio"
+    },
+    {
+      "codigo": "8.2.18",
+      "id": "desigualdad-del-ingreso",
+      "tema": "soc-macro",
+      "titulo": "Desigualdad del ingreso"
+    },
+    {
+      "codigo": "8.2.19",
+      "id": "por-que-comercian-los-paises",
+      "tema": "soc-comercio",
+      "titulo": "Por qué comercian los países"
+    },
+    {
+      "codigo": "8.2.20",
+      "id": "ventaja-comparativa",
+      "tema": "soc-comercio",
+      "titulo": "Ventaja comparativa"
+    },
+    {
+      "codigo": "8.2.21",
+      "id": "aranceles-y-proteccionismo",
+      "tema": "soc-comercio",
+      "titulo": "Aranceles y proteccionismo"
+    },
+    {
+      "codigo": "8.2.22",
+      "id": "tratados-de-libre-comercio",
+      "tema": "soc-comercio",
+      "titulo": "Tratados de libre comercio"
+    },
+    {
+      "codigo": "8.2.23",
+      "id": "cadenas-globales-de-valor",
+      "tema": "soc-comercio",
+      "titulo": "Cadenas globales de valor"
+    },
+    {
+      "codigo": "8.2.24",
+      "id": "balanza-comercial",
+      "tema": "soc-comercio",
+      "titulo": "Balanza comercial"
+    },
+    {
+      "codigo": "8.2.25",
+      "id": "globalizacion",
+      "tema": "soc-comercio",
+      "titulo": "Globalización"
+    },
+    {
+      "codigo": "8.2.26",
+      "id": "del-trueque-al-dinero",
+      "tema": "eco-historia-eco",
+      "titulo": "Del trueque al dinero"
+    },
+    {
+      "codigo": "8.2.27",
+      "id": "capitalismo",
+      "tema": "eco-historia-eco",
+      "titulo": "Capitalismo"
+    },
+    {
+      "codigo": "8.2.28",
+      "id": "socialismo-y-economia-planificada",
+      "tema": "eco-historia-eco",
+      "titulo": "Socialismo y economía planificada"
+    },
+    {
+      "codigo": "8.2.29",
+      "id": "economia-de-la-revolucion-industrial",
+      "tema": "eco-historia-eco",
+      "titulo": "La economía de la Revolución industrial"
+    },
+    {
+      "codigo": "8.2.30",
+      "id": "gran-depresion",
+      "tema": "eco-historia-eco",
+      "titulo": "La Gran Depresión"
+    },
+    {
+      "codigo": "8.2.31",
+      "id": "crisis-financiera-de-2008",
+      "tema": "eco-historia-eco",
+      "titulo": "La crisis financiera de 2008"
+    },
+    {
+      "codigo": "8.2.32",
+      "id": "hiperinflacion",
+      "tema": "eco-historia-eco",
+      "titulo": "Hiperinflación"
+    },
+    {
+      "codigo": "8.3.01",
+      "id": "idea-de-negocio",
+      "tema": "eco-emprender",
+      "titulo": "Encontrar una idea de negocio"
+    },
+    {
+      "codigo": "8.3.02",
+      "id": "validar-una-idea",
+      "tema": "eco-emprender",
+      "titulo": "Validar una idea"
+    },
+    {
+      "codigo": "8.3.03",
+      "id": "modelo-de-negocio",
+      "tema": "eco-emprender",
+      "titulo": "Modelo de negocio"
+    },
+    {
+      "codigo": "8.3.04",
+      "id": "plan-de-negocio",
+      "tema": "eco-emprender",
+      "titulo": "Plan de negocio"
+    },
+    {
+      "codigo": "8.3.05",
+      "id": "primeros-clientes",
+      "tema": "eco-emprender",
+      "titulo": "Conseguir los primeros clientes"
+    },
+    {
+      "codigo": "8.3.06",
+      "id": "punto-de-equilibrio",
+      "tema": "eco-emprender",
+      "titulo": "Punto de equilibrio"
+    },
+    {
+      "codigo": "8.3.07",
+      "id": "formas-legales-de-empresa",
+      "tema": "eco-emprender",
+      "titulo": "Formas legales de una empresa"
+    },
+    {
+      "codigo": "8.3.08",
+      "id": "financiamiento-para-emprender",
+      "tema": "eco-emprender",
+      "titulo": "Financiamiento para emprender"
+    },
+    {
+      "codigo": "8.3.09",
+      "id": "contabilidad-basica",
+      "tema": "eco-contabilidad",
+      "titulo": "Contabilidad básica"
+    },
+    {
+      "codigo": "8.3.10",
+      "id": "balance-general",
+      "tema": "eco-contabilidad",
+      "titulo": "Balance general"
+    },
+    {
+      "codigo": "8.3.11",
+      "id": "estado-de-resultados",
+      "tema": "eco-contabilidad",
+      "titulo": "Estado de resultados"
+    },
+    {
+      "codigo": "8.3.12",
+      "id": "flujo-de-efectivo",
+      "tema": "eco-contabilidad",
+      "titulo": "Flujo de efectivo"
+    },
+    {
+      "codigo": "8.3.13",
+      "id": "costos-fijos-y-variables",
+      "tema": "eco-contabilidad",
+      "titulo": "Costos fijos y variables"
+    },
+    {
+      "codigo": "8.3.14",
+      "id": "margen-de-ganancia",
+      "tema": "eco-contabilidad",
+      "titulo": "Margen de ganancia"
+    },
+    {
+      "codigo": "8.3.15",
+      "id": "facturacion",
+      "tema": "eco-contabilidad",
+      "titulo": "Facturación"
+    },
+    {
+      "codigo": "8.3.16",
+      "id": "publico-objetivo",
+      "tema": "eco-marketing",
+      "titulo": "Público objetivo"
+    },
+    {
+      "codigo": "8.3.17",
+      "id": "propuesta-de-valor",
+      "tema": "eco-marketing",
+      "titulo": "Propuesta de valor"
+    },
+    {
+      "codigo": "8.3.18",
+      "id": "marca",
+      "tema": "eco-marketing",
+      "titulo": "Construir una marca"
+    },
+    {
+      "codigo": "8.3.19",
+      "id": "fijar-precios",
+      "tema": "eco-marketing",
+      "titulo": "Fijar precios"
+    },
+    {
+      "codigo": "8.3.20",
+      "id": "canales-de-venta",
+      "tema": "eco-marketing",
+      "titulo": "Canales de venta"
+    },
+    {
+      "codigo": "8.3.21",
+      "id": "marketing-digital",
+      "tema": "eco-marketing",
+      "titulo": "Marketing digital"
+    },
+    {
+      "codigo": "8.3.22",
+      "id": "redes-sociales-para-negocios",
+      "tema": "eco-marketing",
+      "titulo": "Redes sociales para negocios"
+    },
+    {
+      "codigo": "8.3.23",
+      "id": "tecnicas-de-venta",
+      "tema": "eco-marketing",
+      "titulo": "Técnicas de venta"
+    },
+    {
+      "codigo": "8.3.24",
+      "id": "servicio-al-cliente",
+      "tema": "eco-marketing",
+      "titulo": "Servicio al cliente"
+    },
+    {
+      "codigo": "8.3.25",
+      "id": "elegir-una-carrera",
+      "tema": "eco-carrera",
+      "titulo": "Elegir una carrera"
+    },
+    {
+      "codigo": "8.3.26",
+      "id": "curriculum",
+      "tema": "eco-carrera",
+      "titulo": "El currículum"
+    },
+    {
+      "codigo": "8.3.27",
+      "id": "carta-de-presentacion",
+      "tema": "eco-carrera",
+      "titulo": "Carta de presentación"
+    },
+    {
+      "codigo": "8.3.28",
+      "id": "entrevista-de-trabajo",
+      "tema": "eco-carrera",
+      "titulo": "La entrevista de trabajo"
+    },
+    {
+      "codigo": "8.3.29",
+      "id": "negociar-el-salario",
+      "tema": "eco-carrera",
+      "titulo": "Negociar el salario"
+    },
+    {
+      "codigo": "8.3.30",
+      "id": "trabajo-remoto",
+      "tema": "eco-carrera",
+      "titulo": "Trabajo remoto"
+    },
+    {
+      "codigo": "8.3.31",
+      "id": "trabajo-independiente",
+      "tema": "eco-carrera",
+      "titulo": "Trabajo independiente y freelance"
+    },
+    {
+      "codigo": "8.3.32",
+      "id": "habilidades-blandas",
+      "tema": "eco-carrera",
+      "titulo": "Habilidades blandas"
+    },
+    {
+      "codigo": "8.3.33",
+      "id": "liderazgo",
+      "tema": "eco-carrera",
+      "titulo": "Liderazgo"
+    },
+    {
+      "codigo": "8.3.34",
+      "id": "cambiar-de-trabajo",
+      "tema": "eco-carrera",
+      "titulo": "Cambiar de trabajo"
+    },
+    {
+      "codigo": "8.4.01",
+      "id": "que-es-un-contrato",
+      "tema": "eco-contratos",
+      "titulo": "Qué es un contrato"
+    },
+    {
+      "codigo": "8.4.02",
+      "id": "elementos-de-un-contrato",
+      "tema": "eco-contratos",
+      "titulo": "Elementos de un contrato"
+    },
+    {
+      "codigo": "8.4.03",
+      "id": "clausulas-abusivas",
+      "tema": "eco-contratos",
+      "titulo": "Cláusulas abusivas"
+    },
+    {
+      "codigo": "8.4.04",
+      "id": "antes-de-firmar",
+      "tema": "eco-contratos",
+      "titulo": "Antes de firmar un contrato"
+    },
+    {
+      "codigo": "8.4.05",
+      "id": "incumplimiento-de-contrato",
+      "tema": "eco-contratos",
+      "titulo": "Incumplimiento de contrato"
+    },
+    {
+      "codigo": "8.4.06",
+      "id": "contratos-digitales",
+      "tema": "eco-contratos",
+      "titulo": "Contratos digitales"
+    },
+    {
+      "codigo": "8.4.07",
+      "id": "derechos-del-consumidor",
+      "tema": "eco-consumidor",
+      "titulo": "Los derechos del consumidor"
+    },
+    {
+      "codigo": "8.4.08",
+      "id": "garantias",
+      "tema": "eco-consumidor",
+      "titulo": "Garantías"
+    },
+    {
+      "codigo": "8.4.09",
+      "id": "devoluciones",
+      "tema": "eco-consumidor",
+      "titulo": "Devoluciones y cambios"
+    },
+    {
+      "codigo": "8.4.10",
+      "id": "presentar-una-queja",
+      "tema": "eco-consumidor",
+      "titulo": "Presentar una queja"
+    },
+    {
+      "codigo": "8.4.11",
+      "id": "compras-en-linea",
+      "tema": "eco-consumidor",
+      "titulo": "Compras en línea"
+    },
+    {
+      "codigo": "8.4.12",
+      "id": "publicidad-enganosa",
+      "tema": "eco-consumidor",
+      "titulo": "Publicidad engañosa"
+    },
+    {
+      "codigo": "8.4.13",
+      "id": "proteccion-de-datos-personales",
+      "tema": "eco-consumidor",
+      "titulo": "Protección de datos personales"
+    },
+    {
+      "codigo": "8.4.14",
+      "id": "contrato-de-trabajo",
+      "tema": "eco-laboral",
+      "titulo": "El contrato de trabajo"
+    },
+    {
+      "codigo": "8.4.15",
+      "id": "jornada-laboral",
+      "tema": "eco-laboral",
+      "titulo": "Jornada laboral y horas extra"
+    },
+    {
+      "codigo": "8.4.16",
+      "id": "salario-minimo",
+      "tema": "eco-laboral",
+      "titulo": "Salario mínimo"
+    },
+    {
+      "codigo": "8.4.17",
+      "id": "prestaciones-laborales",
+      "tema": "eco-laboral",
+      "titulo": "Prestaciones laborales"
+    },
+    {
+      "codigo": "8.4.18",
+      "id": "vacaciones-y-descansos",
+      "tema": "eco-laboral",
+      "titulo": "Vacaciones y días de descanso"
+    },
+    {
+      "codigo": "8.4.19",
+      "id": "despido-e-indemnizacion",
+      "tema": "eco-laboral",
+      "titulo": "Despido e indemnización"
+    },
+    {
+      "codigo": "8.4.20",
+      "id": "acoso-laboral",
+      "tema": "eco-laboral",
+      "titulo": "Acoso laboral"
+    },
+    {
+      "codigo": "8.4.21",
+      "id": "seguridad-social",
+      "tema": "eco-laboral",
+      "titulo": "Seguridad social"
+    },
+    {
+      "codigo": "8.4.22",
+      "id": "sindicatos",
+      "tema": "eco-laboral",
+      "titulo": "Sindicatos"
+    },
+    {
+      "codigo": "8.4.23",
+      "id": "matrimonio-y-regimen-de-bienes",
+      "tema": "eco-familia",
+      "titulo": "Matrimonio y régimen de bienes"
+    },
+    {
+      "codigo": "8.4.24",
+      "id": "divorcio",
+      "tema": "eco-familia",
+      "titulo": "Divorcio"
+    },
+    {
+      "codigo": "8.4.25",
+      "id": "pension-alimenticia",
+      "tema": "eco-familia",
+      "titulo": "Pensión alimenticia"
+    },
+    {
+      "codigo": "8.4.26",
+      "id": "custodia",
+      "tema": "eco-familia",
+      "titulo": "Custodia de los hijos"
+    },
+    {
+      "codigo": "8.4.27",
+      "id": "testamento",
+      "tema": "eco-familia",
+      "titulo": "El testamento"
+    },
+    {
+      "codigo": "8.4.28",
+      "id": "herencia-sin-testamento",
+      "tema": "eco-familia",
+      "titulo": "Herencia sin testamento"
+    },
+    {
+      "codigo": "8.4.29",
+      "id": "adopcion",
+      "tema": "eco-familia",
+      "titulo": "Adopción"
+    },
+    {
+      "codigo": "8.4.30",
+      "id": "para-que-sirven-los-impuestos",
+      "tema": "eco-impuestos",
+      "titulo": "Para qué sirven los impuestos"
+    },
+    {
+      "codigo": "8.4.31",
+      "id": "impuesto-sobre-la-renta",
+      "tema": "eco-impuestos",
+      "titulo": "Impuesto sobre la renta"
+    },
+    {
+      "codigo": "8.4.32",
+      "id": "impuesto-al-valor-agregado",
+      "tema": "eco-impuestos",
+      "titulo": "Impuesto al valor agregado (IVA)"
+    },
+    {
+      "codigo": "8.4.33",
+      "id": "declaracion-anual",
+      "tema": "eco-impuestos",
+      "titulo": "La declaración anual"
+    },
+    {
+      "codigo": "8.4.34",
+      "id": "deducciones-personales",
+      "tema": "eco-impuestos",
+      "titulo": "Deducciones personales"
+    },
+    {
+      "codigo": "8.4.35",
+      "id": "impuestos-del-trabajo-independiente",
+      "tema": "eco-impuestos",
+      "titulo": "Impuestos del trabajo independiente"
+    },
+    {
+      "codigo": "8.4.36",
+      "id": "evasion-y-elusion",
+      "tema": "eco-impuestos",
+      "titulo": "Evasión y elusión fiscal"
+    },
+    {
+      "codigo": "8.4.37",
+      "id": "identificacion-oficial",
+      "tema": "eco-tramites",
+      "titulo": "Identificación oficial"
+    },
+    {
+      "codigo": "8.4.38",
+      "id": "acta-de-nacimiento",
+      "tema": "eco-tramites",
+      "titulo": "Acta de nacimiento"
+    },
+    {
+      "codigo": "8.4.39",
+      "id": "pasaporte",
+      "tema": "eco-tramites",
+      "titulo": "Sacar el pasaporte"
+    },
+    {
+      "codigo": "8.4.40",
+      "id": "licencia-de-conducir",
+      "tema": "eco-tramites",
+      "titulo": "Licencia de conducir"
+    },
+    {
+      "codigo": "8.4.41",
+      "id": "poder-notarial",
+      "tema": "eco-tramites",
+      "titulo": "Poder notarial"
+    },
+    {
+      "codigo": "8.4.42",
+      "id": "que-hace-un-notario",
+      "tema": "eco-tramites",
+      "titulo": "Qué hace un notario"
+    },
+    {
+      "codigo": "8.4.43",
+      "id": "tramites-en-linea",
+      "tema": "eco-tramites",
+      "titulo": "Trámites en línea"
+    }
+  ]
+}

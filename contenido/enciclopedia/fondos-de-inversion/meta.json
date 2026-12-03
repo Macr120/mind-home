@@ -1,0 +1,18 @@
+{
+  "id": "fondos-de-inversion",
+  "codigo": "8.1.18",
+  "temaId": "eco-inversion",
+  "plantilla": "concepto",
+  "cuartos": [{ "plantillaId": "despacho", "seccion": "patrimonio" }],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    { "id": "f1", "titulo": "Mutual Funds", "autor": "U.S. Securities and Exchange Commission (Investor.gov)", "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-funds-etfs/mutual-funds" },
+    { "id": "f2", "titulo": "Mutual Funds", "autor": "FINRA", "url": "https://www.finra.org/investors/investing/investment-products/mutual-funds" },
+    { "id": "f3", "titulo": "Instituto para la Protección al Ahorro Bancario (IPAB)", "autor": "Gobierno de México", "url": "https://www.ipab.org.mx/" },
+    { "id": "f4", "titulo": "Expense Ratio", "autor": "U.S. Securities and Exchange Commission (Investor.gov)", "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/expense-ratio" }
+  ],
+  "imagenes": [],
+  "revisada": "2026-12-02",
+  "version": 1
+}

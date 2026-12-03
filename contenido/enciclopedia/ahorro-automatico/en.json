@@ -1,0 +1,237 @@
+{
+  "titulo": "Automatic saving",
+  "esencial": "Schedule a recurring transfer, on the same day you're paid, from your payroll account to a separate savings account. That way savings leave before you can spend them (\"pay yourself first\") and don't depend on your willpower each month.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Making saving what happens **if you do nothing**, instead of something you have to decide every payday. Inertia, which usually works against you, works in your favor: when a US company enrolled its new employees in its retirement plan by default, participation reached 86%, compared with 37% among those who had to sign up on their own, and many stuck with the default contribution [f2]."
+        },
+        {
+          "t": "p",
+          "texto": "It is a direct application of [[economia-del-comportamiento|behavioral economics]]: deciding once, when you're calm, protects your savings from day-to-day decisions. The CFPB (the US Consumer Financial Protection Bureau) recommends automating transfers as one way to build an [[fondo-de-emergencia|emergency fund]] [f1]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "The account you're paid into, with access to the bank's official app or online banking.",
+            "A separate savings account or savings pot at a regulated institution. Better if it has no linked debit card, so it isn't so easy to spend.",
+            "Your payday and an amount or percentage that fits in your [[presupuesto-personal|budget]].",
+            "If your employer allows it, the option to split your direct deposit between two accounts [f1]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Schedule the transfer **after** your pay arrives and keep an eye on the source account's balance: if it isn't enough, you may trigger fees or overdrafts [f1].",
+            "Set it up yourself in your bank's official app or website; no legitimate party will ask for your passwords or codes to do it for you.",
+            "Keep your savings in regulated institutions: in Mexico, IPAB (the bank deposit insurance agency) protects bank deposits up to 400,000 UDIS (inflation-indexed investment units) per person per bank [f4].",
+            "Before signing up for a scheduled savings product, check whether it charges a fee or penalizes early withdrawals; your emergency fund must be withdrawable without penalty.",
+            "Always keep the option to pause or cancel the transfer if your situation changes."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Decide how much.** A percentage of net income is easier to scale up than a fixed amount. If you're starting from zero, a small amount you won't notice beats a large one you cancel in the second month; the [[regla-50-30-20|50/30/20 rule]] suggests reaching 20% between savings and debt."
+            },
+            {
+              "texto": "**Decide where.** One account per objective: first the emergency fund, then your [[metas-de-ahorro|goals]]. Name each savings pot after its purpose."
+            },
+            {
+              "texto": "**Choose the date**: payday itself or the next business day. If you're paid twice a month, schedule a transfer for each paycheck."
+            },
+            {
+              "texto": "**Schedule it** in online banking as a recurring transfer, or ask your employer to split your direct deposit [f1]."
+            },
+            {
+              "texto": "**Adjust your budget**: what's left in your payroll account is what you have for the month. Don't count on your savings for spending."
+            },
+            {
+              "texto": "**Make it rise on its own.** Commit today to raising the percentage every time you get a raise. With that scheme (\"Save More Tomorrow\"), participants in a study went from saving an average of 3.5% of their salary to 13.6% in 40 months [f3]."
+            },
+            {
+              "texto": "**Review it every six months** or when your income changes: amount, destination, and whether you've reached a goal so you can redirect the transfer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Mistake",
+            "What happens",
+            "How to avoid it"
+          ],
+          "filas": [
+            [
+              "Scheduling it before payday",
+              "Insufficient funds, a rejected transfer or a fee.",
+              "Set it for payday or the next business day."
+            ],
+            [
+              "Starting with an amount that doesn't fit",
+              "Two months in, you take the money out or cancel.",
+              "Start low and raise it with each pay increase."
+            ],
+            [
+              "Savings and spending in the same account",
+              "The \"savings\" get spent without you noticing.",
+              "A separate account, ideally with no card."
+            ],
+            [
+              "Automating and forgetting about it forever",
+              "Goals already met keep receiving money, or amounts become too small.",
+              "Review every six months."
+            ],
+            [
+              "Withdrawing from savings for everyday expenses",
+              "The habit breaks and the fund never grows.",
+              "If you take money out every month, the amount is too high: lower it, don't withdraw it."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Form",
+            "How it works",
+            "Note"
+          ],
+          "filas": [
+            [
+              "Recurring transfer",
+              "Your bank moves a fixed amount on the date you choose.",
+              "The most common; you can change it from the app."
+            ],
+            [
+              "Split direct deposit",
+              "Your employer deposits part of your pay straight into the savings account [f1].",
+              "Not every employer offers it."
+            ],
+            [
+              "Round-ups",
+              "Each debit purchase is rounded up and the difference goes to savings.",
+              "Useful for getting started; usually yields small amounts."
+            ],
+            [
+              "Voluntary retirement contributions",
+              "Setting up a periodic direct debit to your retirement account, as your country's system allows.",
+              "See [[ahorro-para-el-retiro|retirement savings]]; check the rules on early withdrawal."
+            ],
+            [
+              "Employer automatic enrollment",
+              "The company plan enrolls you by default and you can opt out [f2].",
+              "Common in some countries; check the percentage you're assigned."
+            ]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "If your income changes a lot from month to month, automate a low, safe amount and top it up by hand in good months; see [[presupuesto-con-ingresos-variables|budgeting on a variable income]]."
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "The transfer shows up in your transactions every period without you having to do anything.",
+            "You've gone three months or more without withdrawing savings for everyday expenses.",
+            "Your savings account balance grows at the expected pace (contribution × periods, plus returns).",
+            "You know the date of your next percentage increase."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Record my deposits in Finance",
+    "texto": "In Goals › Savings/Investing, create the goal your transfer goes to and record each deposit to see how much is left and when you'll get there."
+  },
+  "comprueba": [
+    {
+      "p": "On what day is it best to schedule the automatic transfer?",
+      "o": [
+        "Five days before payday",
+        "Payday or the next business day",
+        "The last day of the month, with whatever is left over"
+      ],
+      "c": 1,
+      "x": "That way the money has already arrived and savings leave before you spend it."
+    },
+    {
+      "p": "In Madrian and Shea's study, what raised participation in the retirement plan?",
+      "o": [
+        "A cash bonus",
+        "Enrolling employees by default, with the option to opt out",
+        "A financial education talk"
+      ],
+      "c": 1,
+      "x": "With automatic enrollment 86% participated, compared with 37% when people had to sign up on their own."
+    },
+    {
+      "p": "Every month you end up taking money out of savings to make it to the end of the month. What do you adjust?",
+      "o": [
+        "I lower the automatic amount to one that actually fits",
+        "I cancel my savings",
+        "I keep going as is: it's normal"
+      ],
+      "c": 0,
+      "x": "A smaller amount that you stick to builds more than a large one that gets undone every month."
+    },
+    {
+      "p": "What idea does the \"Save More Tomorrow\" scheme use?",
+      "o": [
+        "Saving the entire raise all at once",
+        "Committing today to raising the percentage with each future raise",
+        "Saving only in December"
+      ],
+      "c": 1,
+      "x": "Raising savings when your salary rises avoids feeling that your disposable income is going down."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Enrolling people by default raised participation in a savings plan from 37% to 86%."
+    },
+    {
+      "tipo": "mito",
+      "texto": "\"Saving takes willpower\": it takes a scheduled transfer."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "What if your savings went up on their own every time you got a raise?"
+    }
+  ]
+}

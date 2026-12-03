@@ -1,0 +1,255 @@
+{
+  "titulo": "Budget personnel",
+  "esencial": "C'est un plan qui répartit à l'avance le revenu d'une période (presque toujours le mois) entre dépenses, épargne et remboursement des dettes ; à la fin de la période, on le compare à ce qui a vraiment été dépensé et on le corrige.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Un budget regarde **vers l'avant** : il décide combien ira à chaque poste avant de le dépenser. Le [[registrar-los-gastos|suivi des dépenses]] regarde **vers l'arrière** : il note ce qui s'est déjà passé. Il faut les deux : sans suivi, le budget est une devinette, et sans budget, le suivi ne fait que constater ce qui est parti [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Composante",
+            "Ce qu'elle comprend"
+          ],
+          "filas": [
+            [
+              "Revenu net",
+              "Ce que tu reçois vraiment : salaire après impôts et retenues, plus les autres revenus (loyers perçus, aides, travaux en plus)."
+            ],
+            [
+              "Dépenses fixes",
+              "Celles qui reviennent avec le même montant : loyer ou crédit immobilier, frais de scolarité, abonnements, paiements échelonnés. Voir [[gastos-fijos-y-variables|dépenses fixes et variables]]."
+            ],
+            [
+              "Dépenses variables",
+              "Celles qui changent d'un mois à l'autre : nourriture, transport, sorties, vêtements."
+            ],
+            [
+              "Épargne",
+              "Ce que tu mets de côté pour le [[fondo-de-emergencia|fonds d'urgence]] et pour tes objectifs."
+            ],
+            [
+              "Remboursement des dettes",
+              "Ce que tu verses sur tes crédits et cartes, en plus du minimum si tu peux."
+            ],
+            [
+              "Solde",
+              "Ce qui reste : le revenu moins tout ce qui précède. Prévu, il doit être nul ou positif."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Tout budget part d'une identité comptable : $\\text{Solde} = \\text{Revenu net} - \\text{Dépenses} - \\text{Épargne} - \\text{Remboursements}$. Si le solde prévu est négatif, le plan est déjà cassé avant de commencer : il faut augmenter le revenu ou réduire un poste."
+        },
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Estime le revenu net de la période.** S'il varie, prends un mois faible et non la moyenne (voir [[presupuesto-con-ingresos-variables|budget avec des revenus variables]])."
+            },
+            {
+              "texto": "**Attribue chaque poste.** D'abord l'obligatoire (dépenses fixes essentielles et minimums des dettes), puis l'épargne et enfin le discrétionnaire."
+            },
+            {
+              "texto": "**Note ce que tu dépenses** par catégorie pendant la période [f4]."
+            },
+            {
+              "texto": "**Compare et ajuste.** À la clôture du mois, regarde dans quelles catégories tu as dépassé et pourquoi, et corrige le plan du mois suivant."
+            }
+          ]
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Méthode",
+            "Comment elle répartit",
+            "Pour qui elle convient"
+          ],
+          "filas": [
+            [
+              "Par catégories",
+              "Un plafond pour chaque poste (nourriture, transport, loisirs…).",
+              "Qui veut du détail et suit déjà ses dépenses."
+            ],
+            [
+              "Budget base zéro",
+              "Attribue chaque peso du revenu jusqu'à ce que le solde prévu soit exactement 0.",
+              "Qui veut un contrôle total ; cela demande plus de temps."
+            ],
+            [
+              "[[regla-50-30-20|Règle 50/30/20]]",
+              "50 % besoins, 30 % envies, 20 % épargne et dettes.",
+              "Qui débute et veut un repère simple."
+            ],
+            [
+              "Enveloppes ou sous-comptes",
+              "Sépare physiquement l'argent de chaque poste (espèces ou sous-comptes).",
+              "Qui dépense trop avec la carte."
+            ],
+            [
+              "Se payer en premier",
+              "Met l'épargne de côté le jour de la paie et vit avec le reste. Voir [[ahorro-automatico|épargne automatique]].",
+              "Qui n'épargne pas parce qu'« il ne reste jamais rien »."
+            ]
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "sobres.jpg",
+          "alt": "Des mains glissent des billets dans des pochettes en plastique d'un classeur à anneaux ; l'une des pochettes porte l'étiquette « Vacation ».",
+          "pie": "La méthode des enveloppes : l'argent liquide de chaque catégorie va dans sa propre enveloppe (ici, celle des vacances), et quand elle est vide, les dépenses de ce poste s'arrêtent."
+        },
+        {
+          "t": "p",
+          "texto": "Cela fonctionne en grande partie à cause de notre façon de penser l'argent : les gens répartissent leurs dépenses en « comptes mentaux » par catégorie, et un plafond par catégorie freine les dépenses dans celle-ci même si le revenu total ne change pas [f3]. C'est l'économie comportementale qui joue en ta faveur."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Tu gagnes 18 000 nets par mois. Tu prévois : dépenses fixes 9 000 (loyer, factures, transport, téléphone), variables 5 400, épargne 2 000 et remboursement de dette 1 000. À la clôture du mois, les variables ont été de 6 300. Quel solde avais-tu prévu et lequel as-tu obtenu ?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Solde prévu.",
+          "tex": "18\\,000 - 9\\,000 - 5\\,400 - 2\\,000 - 1\\,000 = 600"
+        },
+        {
+          "texto": "Solde réel : les variables ont augmenté de 900.",
+          "tex": "18\\,000 - 9\\,000 - 6\\,300 - 2\\,000 - 1\\,000 = -300"
+        },
+        {
+          "texto": "Il manque 300. Sans correction, ils sortiront de la carte ou de l'épargne. Il faut voir quelle catégorie variable a débordé et ajuster son plafond ou les dépenses du mois suivant."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Peu de gens tiennent leurs comptes.** Au Mexique, 53,2 % des adultes tenaient une forme de suivi de leurs revenus et dépenses en 2023, et seuls 32,8 % disaient le respecter [f2].",
+            "**Évite que le manque finisse en dette chère** : ce qui ne tombe pas juste finit souvent sur la [[tarjeta-de-credito|carte de crédit]], qui facture des intérêts sur les intérêts.",
+            "**Transforme les objectifs en versements** : tu sais combien tu peux mettre de côté chaque mois et en combien de temps tu y arrives.",
+            "**Met au jour les fuites** : beaucoup de personnes découvrent en notant leurs dépenses qu'elles dépensent en petites choses qui s'additionnent et ne correspondent pas à leurs priorités [f4]. Voir [[gastos-hormiga|petites dépenses]].",
+            "**Réduit l'incertitude** : savoir ce qui arrive dans le mois diminue le stress des imprévus et permet de voir à temps si un mois s'annonce serré."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idée",
+            "Ce qui se passe en réalité"
+          ],
+          "filas": [
+            [
+              "« Faire un budget, c'est pour ceux qui gagnent beaucoup »",
+              "Avec peu de marge, le budget compte davantage : une erreur de 500 pesos pèse plus lourd sur un petit revenu."
+            ],
+            [
+              "« S'il ne me reste rien, je ne peux pas épargner »",
+              "Si l'épargne est ce qui reste, il ne reste presque jamais rien. Elle s'attribue au début, comme une dépense fixe."
+            ],
+            [
+              "« Un budget, c'est pour toujours »",
+              "Il se revoit chaque mois et change quand changent le revenu, [[finanzas-en-pareja-y-familia|la famille]] ou les objectifs."
+            ],
+            [
+              "« Si je dépasse un mois, il ne sert plus à rien »",
+              "S'écarter du plan est normal ; sa valeur est de voir où et de corriger le mois suivant."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Un budget est une estimation : il ne prévoit pas l'imprévu, c'est pourquoi il lui faut un fonds d'urgence derrière. Les dépenses qui arrivent une fois par an (assurance, taxe foncière, inscriptions) font exploser le mois où elles tombent si on ne les étale pas : divise leur montant par 12 et mets-le de côté chaque mois."
+        },
+        {
+          "t": "nota",
+          "texto": "Le budget organise l'argent que tu as ; il ne remplace pas une hausse du revenu quand les dépenses essentielles n'y tiennent plus."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Ouvrir la Trésorerie dans Finances",
+    "texto": "Saisis ton budget mensuel dans Trésorerie › Solde et compare-le à tes dépenses par catégorie sur la période."
+  },
+  "comprueba": [
+    {
+      "p": "Quelle différence y a-t-il entre budget et suivi des dépenses ?",
+      "o": [
+        "C'est la même chose sous un autre nom",
+        "Le budget planifie avant ; le suivi note après",
+        "Le suivi ne sert qu'aux entreprises"
+      ],
+      "c": 1,
+      "x": "Le budget attribue l'argent avant de le dépenser ; le suivi note ce qui a déjà été dépensé et sert à corriger le plan."
+    },
+    {
+      "p": "Revenu net 12 000 ; dépenses 9 500 ; épargne 1 500 ; dettes 1 500. Qu'indique le solde prévu ?",
+      "o": [
+        "Qu'il reste 500",
+        "Que le plan tombe juste",
+        "Qu'il manque 500 avant même de commencer"
+      ],
+      "c": 2,
+      "x": "12 000 − 9 500 − 1 500 − 1 500 = −500 : il faut réduire un poste ou augmenter le revenu."
+    },
+    {
+      "p": "Dans un budget base zéro, combien vaut le solde prévu ?",
+      "o": [
+        "Zéro, car chaque peso a une destination",
+        "Ce qui reste à la fin du mois",
+        "20 % du revenu"
+      ],
+      "c": 0,
+      "x": "Base zéro signifie attribuer tout le revenu (épargne comprise) jusqu'à ce qu'il ne reste plus d'argent sans destination."
+    },
+    {
+      "p": "L'assurance auto se paie une fois par an. Comment entre-t-elle dans un budget mensuel ?",
+      "o": [
+        "Seulement le mois où on la paie",
+        "On la divise par 12 et on la met de côté chaque mois",
+        "Elle n'y entre pas : c'est un imprévu"
+      ],
+      "c": 1,
+      "x": "Étaler les dépenses annuelles évite que le mois du paiement déborde."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Au Mexique, seuls 32,8 % des adultes disent respecter leur suivi des dépenses."
+    },
+    {
+      "tipo": "mito",
+      "texto": "« J'épargne ce qui me reste » : voilà pourquoi il ne reste jamais rien."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Sais-tu combien tu as dépensé le mois dernier en repas hors de chez toi, sans regarder ta banque ?"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "titulo": "Poupança para a aposentadoria",
+  "esencial": "Poupar para a aposentadoria é separar todo mês uma parte da sua renda, além do que o sistema obrigatório aporta, e investi-la a longo prazo para viver quando você parar de trabalhar. O que mais pesa é começar cedo: cada década de atraso obriga a poupar muito mais para chegar ao mesmo lugar.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Construir um capital que, junto com a sua aposentadoria pública, lhe dê uma renda suficiente na velhice. Em muitos sistemas a aposentadoria obrigatória cobre só uma parte do último salário [f4], então a poupança voluntária preenche a diferença (veja [[sistemas-de-pensiones|sistemas previdenciários]])."
+        },
+        {
+          "t": "p",
+          "texto": "O motor são os [[interes-compuesto|juros compostos]]: o que você aporta aos 25 anos trabalha por 40 anos; o que aporta aos 55, só por 10 [f3]. O gráfico mostra o saldo aos 65 anos segundo a idade em que você começa, com o mesmo aporte mensal."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": { "var": "e", "nombre": "Idade em que você começa", "desde": 20, "hasta": 60 },
+          "y": { "nombre": "Saldo aos 65 anos (em dinheiro de hoje)" },
+          "series": [
+            { "expr": "A * 12 * ((1 + r)^(65 - e) - 1) / r", "nombre": "Saldo com rendimento" },
+            { "expr": "A * 12 * (65 - e)", "nombre": "Só o que você aportou" }
+          ],
+          "parametros": [
+            { "var": "A", "nombre": "Aporte mensal", "min": 500, "max": 10000, "paso": 500, "valor": 2000 },
+            { "var": "r", "nombre": "Rendimento real anual", "min": 0.01, "max": 0.08, "paso": 0.005, "valor": 0.04, "formato": "%" }
+          ],
+          "pie": "Supõe aportes anuais iguais e um rendimento real (já descontada a inflação) constante. A distância entre as curvas é o que você ganhou com rendimentos: quase desaparece se você começa tarde."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Começa aos", "Anos aportando", "Aportou", "Saldo aos 65 (4 % real)"],
+          "filas": [
+            ["25", "40", "960.000", "≈ 2.280.600"],
+            ["35", "30", "720.000", "≈ 1.346.000"],
+            ["45", "20", "480.000", "≈ 714.700"]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Com 2.000 por mês. Os rendimentos reais de um investimento não são constantes nem garantidos; o número ilustra o efeito do tempo, não promete um resultado."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Um [[presupuesto-personal|orçamento]] que deixe uma margem mensal para poupar.",
+            "Uma [[fondo-de-emergencia|reserva de emergência]] separada, para não ter que tirar dinheiro da aposentadoria diante de qualquer imprevisto.",
+            "Suas dívidas caras sob controle: quitar uma dívida que cobra mais do que você espera ganhar investindo equivale a um investimento sem risco com esse rendimento.",
+            "O extrato do sistema obrigatório (no México, o da sua Afore, a administradora da conta individual de aposentadoria) para saber quanto você já tem [f1].",
+            "Uma ideia da sua meta: veja [[cuanto-ahorrar-para-el-retiro|quanto poupar para a aposentadoria]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Desconfie de qualquer produto que prometa rendimentos altos e seguros: quanto maior o rendimento esperado, maior o risco (veja [[riesgo-y-rendimiento|risco e retorno]]).",
+            "Use só instituições autorizadas e supervisionadas no seu país; no México, as Afores são supervisionadas pela CONSAR, a comissão reguladora do sistema de aposentadoria [f1].",
+            "Ninguém legítimo pede a sua senha ou o seu PIN para «transferir» ou «recuperar» a sua Afore; os trâmites são feitos na própria Afore ou nos canais oficiais dela [f1].",
+            "Sacar a poupança antes da hora costuma ter custo: impostos, perda de benefícios ou, na Afore, menos semanas de contribuição reconhecidas se você fizer um saque por desemprego [f1][f2]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "**Localize o que você já tem.** Encontre a sua conta obrigatória, confira o saldo e veja se os seus dados e beneficiários estão em dia. No México: identifique a sua Afore na CONSAR ou no AforeMóvil [f1]." },
+            { "texto": "**Defina uma porcentagem, não uma quantia solta.** Decida que parte da sua renda você poupa (por exemplo, 10 %) e aumente-a sempre que a sua renda subir." },
+            { "texto": "**Automatize.** Programe o aporte para o dia do pagamento, como [[ahorro-automatico|poupança automática]], para que ele não dependa da sua força de vontade." },
+            { "texto": "**Escolha o veículo.** Conforme o país: contribuições voluntárias à conta obrigatória, planos pessoais de aposentadoria com benefício fiscal ou fundos de investimento de longo prazo. No México, as contribuições complementares de aposentadoria e os planos pessoais podem ser deduzidos na declaração anual, com limites (LISR, art. 151, fr. V), e existem contas especiais de poupança (art. 185) [f2]." },
+            { "texto": "**Invista conforme o seu horizonte.** Com décadas pela frente, você pode tolerar mais renda variável; ao se aproximar da aposentadoria, convém reduzir o risco. As SIEFORES generacionales das Afores fazem esse ajuste sozinhas conforme o seu ano de nascimento [f1]. Veja [[horizonte-de-inversion|horizonte de investimento]]." },
+            { "texto": "**Cuide das taxas.** Uma diferença de 1 ponto ao ano, composta por 30 ou 40 anos, come uma parte grande do saldo final. Compare a taxa e o rendimento líquido da sua administradora [f1]." },
+            { "texto": "**Não mexa e revise uma vez por ano.** Compare o seu saldo com a sua meta, ajuste a porcentagem e rebalanceie se a sua combinação de investimentos se desviou." }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Erro", "O que acontece", "Como evitar"],
+          "filas": [
+            ["Esperar «ganhar mais» para começar", "Você perde os anos em que os juros compostos mais rendem.", "Comece com pouco e aumente a porcentagem a cada aumento."],
+            ["Confiar só na aposentadoria obrigatória", "A aposentadoria pode ser uma fração da sua renda [f4].", "Calcule a sua lacuna e poupe-a por conta própria."],
+            ["Ser conservador demais aos 30", "Um investimento que mal empata com a inflação quase não cresce em termos reais.", "Ajuste o risco ao seu horizonte, não ao medo do momento."],
+            ["Sacar a poupança ao mudar de emprego ou numa emergência", "Você interrompe o crescimento e paga custos.", "Tenha uma reserva de emergência separada."],
+            ["Ignorar as taxas", "Elas corroem o saldo ano após ano.", "Compare-as antes de escolher e revise todo ano."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Os seus aportes saem sozinhos todo mês e você não os interrompeu no ano.",
+            "O seu saldo, medido em dinheiro de hoje, avança no ritmo que a sua meta de aposentadoria pede.",
+            "Os seus dados e beneficiários estão atualizados na sua conta de aposentadoria [f1].",
+            "Você sabe que taxa paga e em que o seu dinheiro está investido."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Criar meta de aposentadoria",
+    "texto": "Em Finanças, nas abas Poupança e Investimento, crie uma meta de aposentadoria com o seu aporte mensal e acompanhe como o seu saldo avança."
+  },
+  "comprueba": [
+    {
+      "p": "Ana começa a poupar 2.000 por mês aos 25 e Beto aos 45, com o mesmo rendimento. Por que Ana termina com muito mais do que o que aportou a mais?",
+      "o": ["Porque aportou o dobro", "Porque o dinheiro dela rendeu juros compostos por 20 anos a mais", "Porque escolheu uma Afore melhor"],
+      "c": 1,
+      "x": "Ela aportou o dobro, mas o saldo dela é mais que o triplo: os anos extras de juros compostos fazem a diferença."
+    },
+    {
+      "p": "O que convém ter antes de aportar para a aposentadoria?",
+      "o": ["Um carro novo", "Uma reserva de emergência e as dívidas caras sob controle", "Nada, é preciso começar sem condições"],
+      "c": 1,
+      "x": "Sem reserva, qualquer imprevisto obriga você a sacar a poupança; e as dívidas caras custam mais do que o investimento rende."
+    },
+    {
+      "p": "Por que se recomenda poupar uma porcentagem da renda e não uma quantia fixa?",
+      "o": ["Porque a porcentagem cresce quando a sua renda cresce", "Porque é mais fácil de calcular", "Não há diferença"],
+      "c": 0,
+      "x": "Assim a sua poupança acompanha o seu padrão de vida e não fica para trás com a inflação."
+    },
+    {
+      "p": "O que fazem as SIEFORES generacionales das Afores?",
+      "o": ["Garantem um rendimento fixo", "Reduzem o risco do investimento à medida que você se aproxima da aposentadoria", "Devolvem as taxas a você"],
+      "c": 1,
+      "x": "Investem conforme o seu ano de nascimento e vão baixando o risco com a idade."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Com 2.000 por mês, começar aos 25 em vez de aos 45 pode triplicar a sua poupança aos 65." },
+    { "tipo": "error", "texto": "Esperar ganhar mais para começar a poupar para a aposentadoria." },
+    { "tipo": "pregunta", "texto": "Você sabe em que Afore está o seu dinheiro e quanto já acumulou?" }
+  ]
+}

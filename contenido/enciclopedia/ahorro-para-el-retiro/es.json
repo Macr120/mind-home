@@ -1,0 +1,158 @@
+{
+  "titulo": "Ahorro para el retiro",
+  "esencial": "Ahorrar para el retiro es apartar cada mes una parte de tu ingreso, además de lo que aporta el sistema obligatorio, e invertirla a largo plazo para vivir cuando dejes de trabajar. Lo que más pesa es empezar pronto: cada década de retraso obliga a ahorrar mucho más para llegar a lo mismo.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Construir un capital que, junto con tu pensión pública, te dé un ingreso suficiente en la vejez. En muchos sistemas la pensión obligatoria cubre solo una parte del último salario [f4], así que el ahorro voluntario llena la diferencia (ve [[sistemas-de-pensiones|sistemas de pensiones]])."
+        },
+        {
+          "t": "p",
+          "texto": "El motor es el [[interes-compuesto|interés compuesto]]: lo que aportas a los 25 años trabaja 40 años; lo que aportas a los 55, solo 10 [f3]. La gráfica muestra el saldo a los 65 años según la edad a la que empiezas, con la misma aportación mensual."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": { "var": "e", "nombre": "Edad a la que empiezas", "desde": 20, "hasta": 60 },
+          "y": { "nombre": "Saldo a los 65 años (en dinero de hoy)" },
+          "series": [
+            { "expr": "A * 12 * ((1 + r)^(65 - e) - 1) / r", "nombre": "Saldo con rendimiento" },
+            { "expr": "A * 12 * (65 - e)", "nombre": "Solo lo que aportaste" }
+          ],
+          "parametros": [
+            { "var": "A", "nombre": "Aportación mensual", "min": 500, "max": 10000, "paso": 500, "valor": 2000 },
+            { "var": "r", "nombre": "Rendimiento real anual", "min": 0.01, "max": 0.08, "paso": 0.005, "valor": 0.04, "formato": "%" }
+          ],
+          "pie": "Supone aportaciones anuales iguales y un rendimiento real (ya descontada la inflación) constante. La distancia entre las curvas es lo que ganaste por rendimientos: casi desaparece si empiezas tarde."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Empiezas a los", "Años aportando", "Aportaste", "Saldo a los 65 (4 % real)"],
+          "filas": [
+            ["25", "40", "960 000", "≈ 2 280 600"],
+            ["35", "30", "720 000", "≈ 1 346 000"],
+            ["45", "20", "480 000", "≈ 714 700"]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Con 2 000 al mes. Los rendimientos reales de una inversión no son constantes ni están garantizados; la cifra ilustra el efecto del tiempo, no promete un resultado."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Un [[presupuesto-personal|presupuesto]] que deje un margen mensual para ahorrar.",
+            "Un [[fondo-de-emergencia|fondo de emergencia]] aparte, para no tener que sacar dinero del retiro ante cualquier imprevisto.",
+            "Tus deudas caras bajo control: liquidar una deuda que cobra más de lo que esperas ganar invirtiendo equivale a una inversión sin riesgo con ese rendimiento.",
+            "Tu estado de cuenta del sistema obligatorio (en México, el de tu Afore) para saber cuánto llevas [f1].",
+            "Una idea de tu meta: ve [[cuanto-ahorrar-para-el-retiro|cuánto ahorrar para el retiro]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Desconfía de cualquier producto que prometa rendimientos altos y seguros: a más rendimiento esperado, más riesgo (ve [[riesgo-y-rendimiento|riesgo y rendimiento]]).",
+            "Usa solo instituciones autorizadas y supervisadas en tu país; en México, las Afores las supervisa la CONSAR [f1].",
+            "Nadie legítimo te pide tu contraseña o tu NIP para «traspasar» o «recuperar» tu Afore; los trámites se hacen en la propia Afore o en sus canales oficiales [f1].",
+            "Retirar el ahorro antes de tiempo suele tener costo: impuestos, pérdida de beneficios o, en la Afore, menos semanas de cotización reconocidas si haces un retiro por desempleo [f1][f2]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "**Ubica lo que ya tienes.** Localiza tu cuenta obligatoria, revisa el saldo y que tus datos y beneficiarios estén al día. En México: identifica tu Afore en la CONSAR o en AforeMóvil [f1]." },
+            { "texto": "**Fija un porcentaje, no una cantidad suelta.** Decide qué parte de tu ingreso ahorras (por ejemplo, un 10 %) y súbelo cada vez que tu ingreso suba." },
+            { "texto": "**Automatízalo.** Programa la aportación el día de pago, como [[ahorro-automatico|ahorro automático]], para que no dependa de tu fuerza de voluntad." },
+            { "texto": "**Elige el vehículo.** Según el país: aportaciones voluntarias a la cuenta obligatoria, planes personales de retiro con beneficio fiscal o fondos de inversión de largo plazo. En México, las aportaciones complementarias de retiro y los planes personales pueden deducirse en la declaración anual con topes (LISR, art. 151 fr. V), y existen cuentas especiales para el ahorro (art. 185) [f2]." },
+            { "texto": "**Invierte según tu horizonte.** Con décadas por delante puedes tolerar más renta variable; al acercarte al retiro conviene reducir el riesgo. Las SIEFORES generacionales de las Afores hacen ese ajuste solas según tu año de nacimiento [f1]. Ve [[horizonte-de-inversion|horizonte de inversión]]." },
+            { "texto": "**Cuida las comisiones.** Una diferencia de 1 punto al año, compuesta durante 30 o 40 años, se come una parte grande del saldo final. Compara la comisión y el rendimiento neto de tu administradora [f1]." },
+            { "texto": "**No lo toques y revisa una vez al año.** Compara tu saldo con tu meta, ajusta el porcentaje y rebalancea si tu mezcla de inversiones se desvió." }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Error", "Qué pasa", "Cómo evitarlo"],
+          "filas": [
+            ["Esperar a «ganar más» para empezar", "Pierdes los años en que el interés compuesto rinde más.", "Empieza con poco y sube el porcentaje con cada aumento."],
+            ["Confiar solo en la pensión obligatoria", "La pensión puede ser una fracción de tu ingreso [f4].", "Calcula tu brecha y ahórrala por tu cuenta."],
+            ["Ser demasiado conservador a los 30", "Una inversión que apenas iguala la inflación casi no crece en términos reales.", "Ajusta el riesgo a tu horizonte, no al miedo del momento."],
+            ["Retirar el ahorro al cambiar de empleo o en una emergencia", "Interrumpes el crecimiento y pagas costos.", "Ten fondo de emergencia aparte."],
+            ["Ignorar las comisiones", "Erosionan el saldo año tras año.", "Compáralas antes de elegir y revisa cada año."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Tus aportaciones salen solas cada mes y no las has interrumpido en el año.",
+            "Tu saldo, medido en dinero de hoy, avanza al ritmo que pide tu meta de retiro.",
+            "Tus datos y beneficiarios están actualizados en tu cuenta de retiro [f1].",
+            "Sabes qué comisión pagas y en qué está invertido tu dinero."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Crear meta de retiro",
+    "texto": "En Ahorro e inversión del Despacho crea una meta de retiro con tu aportación mensual y sigue cómo avanza tu saldo."
+  },
+  "comprueba": [
+    {
+      "p": "Ana empieza a ahorrar 2 000 al mes a los 25 y Beto a los 45, con el mismo rendimiento. ¿Por qué Ana termina con mucho más de lo que aportó de más?",
+      "o": ["Porque aportó el doble", "Porque su dinero se compuso durante 20 años más", "Porque eligió mejor Afore"],
+      "c": 1,
+      "x": "Aportó el doble, pero su saldo es más del triple: los años extra de interés compuesto hacen la diferencia."
+    },
+    {
+      "p": "¿Qué conviene tener antes de aportar al retiro?",
+      "o": ["Un auto nuevo", "Un fondo de emergencia y las deudas caras bajo control", "Nada, hay que empezar sin condiciones"],
+      "c": 1,
+      "x": "Sin fondo, cualquier imprevisto te obliga a retirar el ahorro; y las deudas caras cuestan más de lo que rinde la inversión."
+    },
+    {
+      "p": "¿Por qué se recomienda ahorrar un porcentaje del ingreso y no una cantidad fija?",
+      "o": ["Porque el porcentaje crece cuando crece tu ingreso", "Porque es más fácil de calcular", "No hay diferencia"],
+      "c": 0,
+      "x": "Así tu ahorro sigue a tu nivel de vida y no se queda atrás con la inflación."
+    },
+    {
+      "p": "¿Qué hacen las SIEFORES generacionales de las Afores?",
+      "o": ["Garantizan un rendimiento fijo", "Reducen el riesgo de la inversión conforme te acercas al retiro", "Te devuelven las comisiones"],
+      "c": 1,
+      "x": "Invierten según tu año de nacimiento y van bajando el riesgo con la edad."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Con 2 000 al mes, empezar a los 25 en vez de a los 45 puede triplicar tu ahorro a los 65." },
+    { "tipo": "error", "texto": "Esperar a ganar más para empezar a ahorrar para el retiro." },
+    { "tipo": "pregunta", "texto": "¿Sabes en qué Afore está tu dinero y cuánto llevas?" }
+  ]
+}

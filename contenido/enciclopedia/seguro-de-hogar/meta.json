@@ -1,0 +1,50 @@
+{
+  "id": "seguro-de-hogar",
+  "codigo": "8.1.39",
+  "temaId": "eco-seguros",
+  "plantilla": "concepto",
+  "cuartos": [
+    {
+      "plantillaId": "despacho",
+      "seccion": "patrimonio"
+    }
+  ],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    {
+      "id": "f1",
+      "titulo": "Principles of Risk Management and Insurance",
+      "autor": "George E. Rejda y Michael J. McNamara",
+      "anio": 2020
+    },
+    {
+      "id": "f2",
+      "titulo": "Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros (seguro de casa habitación)",
+      "autor": "CONDUSEF",
+      "url": "https://www.condusef.gob.mx/"
+    },
+    {
+      "id": "f3",
+      "titulo": "Insurance Information Institute (seguros de vivienda y de inquilinos)",
+      "autor": "Insurance Information Institute",
+      "url": "https://www.iii.org/"
+    },
+    {
+      "id": "f4",
+      "titulo": "Asociación Mexicana de Instituciones de Seguros",
+      "autor": "AMIS",
+      "url": "https://www.amis.com.mx/"
+    }
+  ],
+  "imagenes": [
+    {
+      "archivo": "casa-incendio.jpg",
+      "autor": "Andrea Booher",
+      "licencia": "PD",
+      "fuente": "https://commons.wikimedia.org/wiki/File:FEMA_-_30024_-_NJ_Fire_Damage_Photograph_by_Andrea_Booher_05-17-2007.jpg"
+    }
+  ],
+  "revisada": "2026-12-02",
+  "version": 1
+}

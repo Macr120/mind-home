@@ -1,0 +1,145 @@
+{
+  "titulo": "Die Mindestzahlung",
+  "esencial": "Die Mindestzahlung ist der niedrigste Betrag, den deine Karte akzeptiert, damit du nicht als säumig giltst; sie ist nicht das, was du sinnvollerweise zahlen solltest. Sie deckt die Zinsen des Monats und nur einen kleinen Teil des Saldos, sodass die Zahlung nur des Minimums eine Schuld um Jahre verlängern und das, was du zahlst, vervielfachen kann.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Auf jeder Abrechnung einer [[tarjeta-de-credito|Kreditkarte]] stehen mindestens zwei Zahlen: der **zinsfreie Zahlungsbetrag** und die **Mindestzahlung**. Das Minimum musst du begleichen, damit dein Kredit als ordnungsgemäß bedient gilt, also um nicht in Verzug zu geraten und keine Verzugszinsen zu zahlen [f1]. Alles, was unbezahlt bleibt, erzeugt weiterhin ordentliche Zinsen."
+        },
+        {
+          "t": "p",
+          "texto": "Viele Länder regeln, wie sie berechnet wird, damit jede Zahlung den Saldo etwas verringert. In **Mexiko** legt die Banco de México, die Zentralbank, die Formel seit 2011 fest: Die Mindestzahlung ist der **höhere** von zwei Beträgen [f1]:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**a)** 1,5 % des revolvierenden Saldos zum Stichtag (ohne Zinsen und Mehrwertsteuer des Zeitraums) **plus** die Zinsen des Zeitraums mit ihrer Mehrwertsteuer (IVA);",
+            "**b)** 1,25 % des Kreditlimits.",
+            "Ist das Ergebnis höher als der Saldo, wird der Saldo verlangt. Die Bank darf ein höheres Minimum verlangen, nie ein niedrigeres [f1]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Mit Teil a) der Formel deckt die Zahlung genau die Zinsen des Monats (mit ihrer Mehrwertsteuer) und tilgt 1,5 % des Saldos. Kaufst du nichts Neues, beträgt deine Schuld jeden Monat 98,5 % der vorherigen: $S_n = S_0 \\cdot 0{,}985^n$, unabhängig vom Zinssatz. Der Zinssatz ändert nicht das Tempo, in dem der Saldo sinkt, wohl aber, wie viel Zinsen du währenddessen zahlst."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": { "var": "n", "nombre": "Monate", "desde": 0, "hasta": 120 },
+          "y": { "nombre": "Kartensaldo" },
+          "series": [
+            { "expr": "20000*0.985^n", "nombre": "Nur die Mindestzahlung (1,5 % + Zinsen)" },
+            { "expr": "max(0, 20000*(1+1.16*r/12)^n - F*((1+1.16*r/12)^n - 1)/(1.16*r/12))", "nombre": "Feste monatliche Zahlung" }
+          ],
+          "parametros": [
+            { "var": "F", "nombre": "Feste Monatszahlung", "min": 1200, "max": 4000, "paso": 100, "valor": 1500 },
+            { "var": "r", "nombre": "Jahreszins (plus 16 % MwSt.)", "min": 0.2, "max": 0.6, "paso": 0.01, "valor": 0.42, "formato": "%" }
+          ],
+          "pie": "Anfangssaldo von 20.000 ohne neue Einkäufe. Die Kurve des Minimums berücksichtigt nicht die Untergrenze von 1,25 % des Limits, die in der Praxis ihr Ende verkürzt. Die feste Zahlung muss mindestens so hoch sein wie das Minimum des ersten Monats; sonst verlangt die Bank das Minimum."
+        },
+        {
+          "t": "p",
+          "texto": "Teil b) wirkt als Untergrenze: Wenn der Saldo bereits klein ist, übersteigt 1,25 % des Limits den Teil a), und die Zahlung sinkt nicht weiter, wodurch die Schuld früher endet, als es die Kurve oben zeigt. Trotzdem ist der Prozess langsam, weil über Jahre fast die ganze Zahlung für Zinsen draufgeht: Das ist der [[interes-compuesto|Zinseszins]], der gegen dich arbeitet."
+        },
+        {
+          "t": "nota",
+          "texto": "In den USA verpflichtet der CARD Act von 2009 dazu, auf der Abrechnung anzugeben, wie lange die Tilgung des aktuellen Saldos dauern würde, wenn du nur das Minimum zahlst, und wie viel du monatlich zahlen müsstest, um ihn in 3 Jahren zu tilgen [f2]. In Mexiko zeigt die Abrechnung die Mindestzahlung ebenfalls neben dem zinsfreien Zahlungsbetrag. Vergleiche beide jeden Monat."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Du schuldest 20.000 auf einer Karte mit einem Limit von 30.000, einem Zinssatz von 42 % pro Jahr (3,5 % pro Monat) plus 16 % Mehrwertsteuer auf die Zinsen, und nutzt sie nicht mehr. Wie lange brauchst du und wie viel Zinsen zahlst du, je nachdem, wie du zahlst?",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Zahlungsweise", "Erste Zahlung", "Monate bis zur Tilgung", "Gezahlte Zinsen und MwSt."],
+          "filas": [
+            ["Nur das Minimum", "1.112", "105 (fast 9 Jahre)", "41.479"],
+            ["Fest 1.200", "1.200", "29", "14.050"],
+            ["Fest 1.500", "1.500", "20", "9.385"],
+            ["Fest 2.000", "2.000", "14", "6.180"]
+          ]
+        }
+      ],
+      "pasos": [
+        { "texto": "Erste Mindestzahlung, Teil a): 1,5 % des Saldos plus Zinsen mit Mehrwertsteuer.", "tex": "0{,}015 \\cdot 20\\,000 + 20\\,000 \\cdot 0{,}035 \\cdot 1{,}16 = 300 + 812 = 1\\,112" },
+        { "texto": "Teil b): 1,25 % von 30.000 = 375. Da 1.112 höher ist, beträgt das Minimum 1.112." },
+        { "texto": "Monat für Monat sinkt der Saldo um 1,5 %, und das Minimum sinkt mit; um Monat 73, bei einem Saldo von etwa 6.737, greift die Untergrenze von 375, und die Schuld endet in Monat 105. Die festen Zahlungen wurden mit demselben Zinssatz und derselben Mehrwertsteuer berechnet." },
+        { "texto": "Wenn du nur das Minimum zahlst, zahlst du am Ende mehr als das Doppelte dessen, was du schuldetest: 20.000 Kapital und 41.479 Zinsen und Mehrwertsteuer." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Zahle das Minimum nur als letzten Ausweg** und nur kurz: Es verhindert den Verzug, der schlimmer ist (Verzugszinsen und Schaden für deine [[historial-crediticio|Kreditgeschichte]]).",
+            "**Lege eine höhere, gleichbleibende Monatszahlung fest**: Auch wenn das Minimum jeden Monat sinkt, beschleunigt es den Ausstieg stark, wenn du deine Zahlung beibehältst.",
+            "**Belaste die Karte, die du abzahlst, nicht mit neuen Einkäufen**; sonst sinkt der Saldo nie.",
+            "**Hast du mehrere Karten**, zahle bei allen das Minimum und den Rest auf eine einzige, nach der [[metodo-avalancha|Lawinenmethode]] oder der [[metodo-bola-de-nieve|Schneeballmethode]].",
+            "**Vergleiche die Kosten** mit der CAT der Karte [f3] und mit [[tasa-de-interes-y-costo-total|Zinssatz und Gesamtkosten]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Annahme", "Was tatsächlich passiert"],
+          "filas": [
+            ["„Wenn ich das Minimum zahle, werden mir keine Zinsen berechnet“", "Dir werden Zinsen auf den gesamten verbleibenden Saldo berechnet; das Minimum verhindert nur den Verzug."],
+            ["„Das Minimum ist so gedacht, dass ich in angemessener Zeit tilge“", "Es garantiert, dass jeden Monat etwas vom Saldo getilgt wird, aber bei 1,5 % pro Monat dauert es Jahre, bis der Saldo abgetragen ist [f1]."],
+            ["„Wenn das Minimum gesunken ist, schulde ich nur noch wenig“", "Es sinkt, weil der Saldo ein wenig gesunken ist; die Schuld ist immer noch da."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Meine Zahlungen im Bereich Finanzen planen",
+    "texto": "Erfasse den Saldo deiner Karte im Schuldenplan des Bereichs Finanzen, lege eine Monatszahlung über dem Minimum fest und trage sie laufend ein."
+  },
+  "comprueba": [
+    {
+      "p": "Wie hoch ist die Mindestzahlung nach der Formel der Banco de México?",
+      "o": ["Immer 1,25 % des Limits", "Der höhere Betrag aus (1,5 % des Saldos + Zinsen mit MwSt.) und 1,25 % des Limits", "Was der Kunde entscheidet"],
+      "c": 1,
+      "x": "Beide Teile werden berechnet und der höhere wird verlangt; die Bank darf mehr verlangen, nie weniger."
+    },
+    {
+      "p": "Wenn du nur Teil a) des Minimums zahlst und nichts Neues kaufst, um wie viel sinkt dein Saldo jeden Monat?",
+      "o": ["Um 1,5 % des Saldos", "Um das, was der Zinssatz vorgibt", "Um die Hälfte der Zahlung"],
+      "c": 0,
+      "x": "Die Zahlung deckt die Zinsen mit Mehrwertsteuer und 1,5 % des Saldos; nur diese 1,5 % verringern die Schuld."
+    },
+    {
+      "p": "Du schuldest 20.000 zu 42 % pro Jahr. Was spart dir am meisten Zinsen?",
+      "o": ["Das Minimum zahlen, das immer weiter sinkt", "Jeden Monat fest 1.500 zahlen", "Das Minimum zahlen und den Rest am Ende begleichen"],
+      "c": 1,
+      "x": "Mit festen 1.500 bist du in 20 Monaten fertig und zahlst etwa 9.385 Zinsen, gegenüber mehr als 41.000 mit dem Minimum."
+    },
+    {
+      "p": "Deine Mindestzahlung ist von 1.112 auf 900 gesunken. Was bedeutet das?",
+      "o": ["Dass die Bank deinen Zinssatz gesenkt hat", "Dass der Saldo ein wenig gesunken ist und sich das Minimum angepasst hat", "Dass du fast fertig bist"],
+      "c": 1,
+      "x": "Das Minimum wird auf den Saldo jedes Stichtags neu berechnet; behältst du deine Zahlung bei, kommst du schneller heraus."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Eine Schuld von 20.000 kann bei reiner Mindestzahlung fast 9 Jahre dauern und dich mehr als 41.000 an Zinsen kosten." },
+    { "tipo": "error", "texto": "Das Minimum zahlen und mit derselben Karte weiter einkaufen." },
+    { "tipo": "mito", "texto": "„Wenn ich das Minimum zahle, werden mir keine Zinsen berechnet.“" }
+  ]
+}

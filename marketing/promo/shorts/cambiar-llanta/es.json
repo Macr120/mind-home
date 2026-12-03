@@ -1,0 +1,97 @@
+{
+  "entrada": "cambiar-llanta",
+  "pilar": "tecnologia",
+  "numero": 2,
+  "casa": "garage",
+  "lineas": [
+    {
+      "id": "gancho",
+      "voz": "El error número uno al cambiar una llanta: levantar el auto primero.",
+      "pose": "rechaza",
+      "visual": {
+        "t": "rueda",
+        "marca": "mal"
+      },
+      "titular": "Error n.º 1",
+      "sfx": "faa"
+    },
+    {
+      "id": "gira",
+      "voz": "Con la rueda en el aire, gira cuando haces fuerza y las tuercas no se aflojan.",
+      "pose": "confundido",
+      "visual": {
+        "t": "rueda",
+        "gira": true
+      },
+      "titular": "La rueda gira en el aire"
+    },
+    {
+      "id": "afloja",
+      "voz": "Lo correcto: afloja cada tuerca media vuelta con la llanta todavía en el suelo.",
+      "pose": "aprueba",
+      "visual": {
+        "t": "imagen",
+        "archivo": "kit-refaccion.jpg",
+        "marca": "bien"
+      },
+      "titular": "Afloja con la llanta en el suelo",
+      "sfx": "nice"
+    },
+    {
+      "id": "gato",
+      "voz": "Luego sube el auto con el gato, en el punto que marca el manual, y quita la rueda.",
+      "pose": "explica",
+      "visual": {
+        "t": "imagen",
+        "archivo": "cambio-rueda.jpg"
+      },
+      "titular": "Gato en el punto del manual"
+    },
+    {
+      "id": "suscribete",
+      "voz": "Y si este truco ya te salvó de una ponchadura, suscríbete: aquí no hace falta gato.",
+      "pose": "contento",
+      "visual": {
+        "t": "suscribete"
+      },
+      "sfx": "nice"
+    },
+    {
+      "id": "estrella",
+      "voz": "Monta la refacción y aprieta en estrella, no en círculo: cada tuerca y luego la opuesta.",
+      "pose": "explica",
+      "visual": {
+        "t": "estrella"
+      },
+      "titular": "Aprieta en estrella"
+    },
+    {
+      "id": "final",
+      "voz": "Baja el auto y da el apriete final con la llanta ya en el suelo.",
+      "pose": "pulgar",
+      "visual": {
+        "t": "titular",
+        "texto": "Apriete final",
+        "sub": "con la llanta en el suelo"
+      }
+    },
+    {
+      "id": "galleta",
+      "voz": "Y si es galleta, respeta su límite de velocidad: es temporal.",
+      "pose": "miniatura",
+      "visual": {
+        "t": "imagen",
+        "archivo": "galleta.jpg"
+      },
+      "titular": "La galleta es temporal"
+    },
+    {
+      "id": "cierre",
+      "voz": "Construye tu casa mental o navega la enciclopedia interactiva en MindHaOS. Link en la descripción.",
+      "pose": "pulgar",
+      "visual": {
+        "t": "cierre"
+      }
+    }
+  ]
+}

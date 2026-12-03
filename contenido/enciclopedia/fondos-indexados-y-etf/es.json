@@ -1,0 +1,126 @@
+{
+  "titulo": "Fondos indexados y ETF",
+  "esencial": "Un fondo indexado no intenta ganarle al mercado: copia un índice, como el de las principales empresas de un país, y por eso suele ser muy diversificado y barato. Un ETF es un fondo que cotiza en bolsa como una acción; muchos ETF son indexados, pero no todos.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Un **índice** es una lista de valores con reglas fijas (por ejemplo, las empresas más grandes de una bolsa, ponderadas por su tamaño). Un **fondo indexado** compra esos mismos valores en las mismas proporciones para obtener el rendimiento del índice, menos sus costos [f1]. Es la forma más común de gestión **pasiva**, frente a la **activa** de los [[fondos-de-inversion|fondos de inversión]] tradicionales."
+        },
+        {
+          "t": "p",
+          "texto": "Un **ETF** (*exchange-traded fund*, fondo cotizado) es un fondo cuyas participaciones se compran y venden en la bolsa durante toda la sesión, a precio de mercado, a través de una casa de bolsa [f2]. Puede seguir un índice de acciones, de [[bonos-y-renta-fija|bonos]], de materias primas o una estrategia concreta."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["", "Fondo indexado tradicional", "ETF"],
+          "filas": [
+            ["Dónde se compra", "Con la operadora o un distribuidor del fondo.", "En la bolsa, con una casa de bolsa."],
+            ["Precio", "Valor neto por participación, una vez al día.", "Precio de mercado, que cambia durante el día y suele estar muy cerca de su valor neto [f2]."],
+            ["Costos de compra", "Según el fondo (a veces ninguno).", "Comisión del bróker y diferencial entre compra y venta."],
+            ["Gestión", "Siempre pasiva.", "Pasiva en la mayoría; hay ETF activos."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "La razón de su popularidad es aritmética. Antes de costos, el rendimiento del mercado entero es el promedio de todos sus inversionistas; si los pasivos obtienen ese promedio, los activos en conjunto también lo obtienen. Después de costos, como los activos cobran más, el inversionista activo promedio queda por debajo del pasivo promedio. Es el argumento de William Sharpe de 1991 [f4]."
+        },
+        {
+          "t": "p",
+          "texto": "Los datos lo reflejan: los informes SPIVA de S&P Dow Jones Indices comparan desde hace años los fondos activos con sus índices de referencia y encuentran que, en plazos de 10 o 15 años, la mayoría de los fondos activos de acciones quedan por debajo de su índice en casi todos los mercados que miden [f5]."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Error de seguimiento**: la diferencia entre el rendimiento del fondo y el del índice. Lo causan los gastos y la forma de replicar; cuanto menor, mejor.",
+            "**Réplica física o sintética**: el fondo compra los valores del índice, o usa contratos derivados con un banco para obtener su rendimiento (lo que añade riesgo de contraparte) [f3].",
+            "**Gastos anuales**: en los indexados amplios suelen ser bajos, pero varían mucho; compáralos siempre (ver [[comisiones-de-inversion|comisiones de inversión]])."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**[[diversificacion|Diversificación]] inmediata**: un solo ETF de un índice amplio puede contener cientos o miles de empresas.",
+            "**Costos bajos que se componen a tu favor** durante todo el [[horizonte-de-inversion|horizonte]].",
+            "**Transparencia**: sabes qué contiene porque el índice es público.",
+            "**Acceso a otros mercados**: en México, por ejemplo, se pueden comprar ETF extranjeros a través del Sistema Internacional de Cotizaciones, con el riesgo de [[tipo-de-cambio|tipo de cambio]] que eso implica."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Un fondo indexado obtiene el rendimiento del mercado, **incluidas sus caídas**: si el índice cae 30 %, el fondo también. No protege del riesgo de mercado, solo elimina el de elegir mal empresas concretas. Además, un índice muy concentrado en pocas empresas o un solo sector diversifica menos de lo que parece."
+        },
+        {
+          "t": "p",
+          "texto": "No todos los ETF son sencillos. Los **apalancados** buscan multiplicar el movimiento diario de un índice y los **inversos** buscan el movimiento contrario; por cómo se reajustan cada día, en plazos largos sus resultados pueden alejarse mucho de lo esperado y no están pensados para mantenerse [f3]."
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Idea", "Lo que pasa en realidad"],
+          "filas": [
+            ["«ETF es lo mismo que fondo indexado»", "Muchos ETF siguen índices, pero «ETF» solo dice cómo se negocia; los hay activos, temáticos o apalancados."],
+            ["«Indexado significa seguro»", "Significa diversificado y barato; el valor sube y baja con el mercado."],
+            ["«Puedo comprar y vender todo el día, así que debo hacerlo»", "Operar seguido suma comisiones y diferenciales, y suele empeorar el resultado."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Seguir índices en el Despacho",
+    "texto": "En Mercados · Acciones agrega el símbolo de un índice o ETF y observa cómo se mueve frente a las acciones individuales."
+  },
+  "comprueba": [
+    {
+      "p": "¿Qué busca un fondo indexado?",
+      "o": ["Ganarle al mercado", "Obtener el rendimiento de un índice, menos sus costos", "No perder nunca"],
+      "c": 1,
+      "x": "Copia un índice; no intenta superarlo."
+    },
+    {
+      "p": "Según el argumento de Sharpe, ¿por qué el inversionista activo promedio queda detrás del pasivo promedio?",
+      "o": ["Porque elige peor", "Porque, antes de costos, ambos promedian el mercado y el activo paga más costos", "Por los impuestos"],
+      "c": 1,
+      "x": "En conjunto, todos son el mercado; la diferencia la hacen los costos."
+    },
+    {
+      "p": "El índice que sigue tu ETF cae 25 %. ¿Qué esperas de tu ETF?",
+      "o": ["Que no baje, porque está diversificado", "Que baje alrededor de 25 %", "Que suba"],
+      "c": 1,
+      "x": "Un fondo indexado replica el índice, también en las caídas."
+    },
+    {
+      "p": "¿Para qué tipo de inversión NO están pensados los ETF apalancados?",
+      "o": ["Para mantenerlos a largo plazo", "Para operaciones de un día", "Para inversionistas profesionales"],
+      "c": 0,
+      "x": "Se reajustan cada día; en plazos largos su resultado puede alejarse mucho del múltiplo esperado."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "A 15 años, la mayoría de los fondos de acciones que intentan ganarle a su índice no lo logran." },
+    { "tipo": "mito", "texto": "«Todos los ETF son indexados y seguros»: algunos son apalancados y no sirven para largo plazo." },
+    { "tipo": "pregunta", "texto": "¿Cómo puede ser que no intentar ganarle al mercado termine dando más?" }
+  ]
+}

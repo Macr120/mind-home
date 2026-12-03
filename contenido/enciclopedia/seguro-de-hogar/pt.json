@@ -1,0 +1,213 @@
+{
+  "titulo": "Seguro residencial",
+  "esencial": "O seguro residencial paga o conserto ou a reposição da sua moradia e do que há dentro dela se forem danificados por incêndio, fenômenos naturais, roubo ou outros riscos cobertos, e costuma incluir a responsabilidade civil por danos que você cause a outras pessoas. Se você mora de aluguel, pode segurar só os seus bens e a sua responsabilidade.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "É um [[que-es-un-seguro|seguro de danos]] que protege o seu patrimônio em casa. É montado por seções, e cada uma tem a sua importância segurada [f1][f2]:"
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Seção",
+            "O que cobre",
+            "Para quem"
+          ],
+          "filas": [
+            [
+              "**Prédio ou construção**",
+              "Paredes, telhados, instalações fixas (elétrica, hidráulica, gás), acabamentos.",
+              "O dono do imóvel."
+            ],
+            [
+              "**Conteúdo**",
+              "Móveis, roupas, eletrodomésticos, aparelhos eletrônicos.",
+              "Dono ou inquilino."
+            ],
+            [
+              "**Responsabilidade civil familiar**",
+              "Danos que você, sua família ou seus animais de estimação causem a terceiros (um vazamento que danifica o vizinho de baixo, uma mordida).",
+              "Todos."
+            ],
+            [
+              "**Roubo com violência**",
+              "Bens roubados com violência ou com arrombamento; joias e dinheiro em espécie costumam ter limites baixos.",
+              "Dono ou inquilino."
+            ],
+            [
+              "**Despesas extraordinárias**",
+              "Hotel ou aluguel temporário se a casa ficar inabitável por um sinistro coberto.",
+              "Todos."
+            ],
+            [
+              "**Vidros, equipamentos eletrônicos**",
+              "Quebra de vidros; danos elétricos a aparelhos.",
+              "Opcional."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Se você mora de aluguel, o dono segura o prédio; cabe a você segurar as suas coisas e a sua responsabilidade civil. Revise o seu [[contrato-de-arrendamiento|contrato de locação]]: alguns exigem do inquilino a apólice de RC [f3]."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**Riscos cobertos.** A base costuma ser incêndio, raio e explosão. Outros riscos são acrescentados e têm regras próprias [f1][f2]:"
+        },
+        {
+          "t": "imagen",
+          "archivo": "casa-incendio.jpg",
+          "alt": "Restos carbonizados de uma casa de madeira após um incêndio, isolados com fita amarela; à frente, um poste com o número 81.",
+          "pie": "O que sobra de uma moradia depois de um incêndio. Sem seguro, a perda e a reconstrução ficam por conta do dono."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Fenômenos hidrometeorológicos**: furacão, inundação, granizo. Em áreas de risco podem ficar bem mais caros ou ter franquias especiais.",
+            "**Terremoto e erupção vulcânica**: quase sempre é uma cobertura à parte, com franquia e coparticipação próprias, expressas como porcentagem da importância segurada.",
+            "**Danos por água**: vazamentos repentinos de tubulações; a umidade por falta de manutenção fica excluída."
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Quanto segurar.** O prédio é segurado pelo seu **valor de reconstrução** (o que custaria construí-lo de novo), não pelo preço de mercado, que inclui o terreno. O conteúdo pode ser indenizado pelo **valor de reposição** (o que custa comprar um novo igual) ou pelo **valor real** (descontada a depreciação); o primeiro custa mais e paga mais [f1][f3]."
+        },
+        {
+          "t": "p",
+          "texto": "**Subseguro.** Se você segura por menos do que o bem vale, muitas apólices aplicam a **regra proporcional**: pagam o dano na mesma proporção em que o bem está segurado [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Caso",
+            "Valor de reconstrução",
+            "Importância segurada",
+            "Dano",
+            "Pagamento (antes da franquia)"
+          ],
+          "filas": [
+            [
+              "Bem segurado corretamente",
+              "1.000.000",
+              "1.000.000",
+              "200.000",
+              "200.000"
+            ],
+            [
+              "Subseguro de 60 %",
+              "1.000.000",
+              "600.000",
+              "200.000",
+              "200.000 × 0,6 = 120.000"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Para muitas famílias a moradia é o bem mais valioso: um incêndio ou um sismo sem seguro pode apagar anos de patrimônio, e ainda por cima você continua pagando o financiamento de uma casa destruída.",
+            "Se você compra com [[credito-hipotecario|crédito hipotecário]], o credor costuma exigir um seguro de danos sobre o imóvel durante todo o contrato; ele costuma cobrir só o prédio, não o seu conteúdo nem a sua RC [f2].",
+            "Um inventário com fotos e notas fiscais dos seus bens facilita muito receber a indenização de um sinistro e ajuda a definir o valor do conteúdo.",
+            "Se você mora em condomínio, a apólice do prédio (se existir) cobre as áreas comuns, não o seu apartamento por dentro; pergunte à administração."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "«Seguro minha casa pelo que ela me custou.» O preço inclui o terreno, que não pega fogo nem desaba; segure o custo de reconstruir.",
+            "«O seguro do financiamento me cobre tudo.» Normalmente cobre só a construção, e em favor do banco.",
+            "«Se moro de aluguel, não preciso de seguro.» O prédio não é seu, mas as suas coisas e a sua responsabilidade perante o dono e os vizinhos são.",
+            "«Terremoto já vem incluído.» Em muitas apólices é uma cobertura adicional com franquia própria."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "nota",
+          "texto": "As coberturas catastróficas, suas franquias e sua disponibilidade dependem do país e da região. No México, a CONDUSEF, o órgão mexicano de defesa do usuário de serviços financeiros, orienta sobre seguros residenciais [f2] e a AMIS, associação mexicana das seguradoras, publica informações do mercado [f4]. Leia as condições gerais antes de assinar, como você faria [[antes-de-firmar|com qualquer contrato]]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Ver meus ativos",
+    "texto": "Em Finanças, na aba Patrimônio líquido, anote a sua moradia e o valor dos seus bens: isso ajuda a ver quanto você teria que segurar."
+  },
+  "comprueba": [
+    {
+      "p": "Por qual valor vale a pena segurar a construção?",
+      "o": [
+        "Pelo preço de venda com terreno",
+        "Pelo que custaria reconstruí-la",
+        "Pelo valor venal do cadastro"
+      ],
+      "c": 1,
+      "x": "O terreno não é destruído num sinistro; o que é preciso repor é a construção."
+    },
+    {
+      "p": "Sua casa vale 1.000.000 de reconstrução e você a segurou por 500.000. Num dano de 100.000, com regra proporcional, quanto pagam antes da franquia?",
+      "o": [
+        "100.000",
+        "50.000",
+        "Nada"
+      ],
+      "c": 1,
+      "x": "Ela está segurada em 50 %: pagam 50 % do dano."
+    },
+    {
+      "p": "Você aluga um apartamento. O que vale a pena segurar?",
+      "o": [
+        "O prédio",
+        "Os seus bens e a sua responsabilidade civil",
+        "Nada, é do dono"
+      ],
+      "c": 1,
+      "x": "O prédio é segurado pelo dono; o seu são os seus bens e os danos que você possa causar."
+    },
+    {
+      "p": "O que distingue o valor de reposição do valor real no conteúdo?",
+      "o": [
+        "O de reposição desconta a depreciação",
+        "O de reposição paga o que custa um novo igual",
+        "São a mesma coisa"
+      ],
+      "c": 1,
+      "x": "O valor real desconta o desgaste; o de reposição permite comprar um novo."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "error",
+      "texto": "Segurar sua casa pelo preço de venda: você está pagando para segurar o terreno."
+    },
+    {
+      "tipo": "dato",
+      "texto": "Se você segura sua casa pela metade do valor, podem pagar só a metade de cada dano."
+    },
+    {
+      "tipo": "mito",
+      "texto": "«Se moro de aluguel, não preciso de seguro residencial»: as suas coisas e a sua responsabilidade dizem o contrário."
+    }
+  ]
+}

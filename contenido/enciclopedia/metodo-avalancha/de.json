@@ -1,0 +1,168 @@
+{
+  "titulo": "Schulden abbauen: die Lawinenmethode",
+  "esencial": "Du zahlst bei allen Schulden das Minimum und steckst das gesamte zusätzliche Geld in die Schuld mit dem höchsten Zinssatz; ist sie getilgt, schlägst du das, was du für sie gezahlt hast, auf die nächstteure. Bei gleichem Monatsbetrag ist das die Reihenfolge mit den geringsten Zinsen und in der Regel auch die, die am schnellsten fertig ist.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Mehrere Schulden loswerden und dabei so wenig Zinsen wie möglich zahlen. Jeder zusätzliche Peso geht an die Schuld, die pro geschuldetem Peso die meisten Zinsen erzeugt, sodass du zuerst verringerst, was am schnellsten wächst [f1]. Sie ist das Gegenstück zur [[metodo-bola-de-nieve|Schneeballmethode]], die der kleinsten Schuld Vorrang gibt, um Motivation zu gewinnen."
+        },
+        {
+          "t": "p",
+          "texto": "Ihre Schwierigkeit ist psychologisch: Ist die teuerste Schuld auch groß, können viele Monate vergehen, ohne dass du ein Konto abschließt. In Experimenten neigen viele Menschen dazu, zuerst die kleinen Schulden zu tilgen, auch wenn es sie mehr kostet [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Die Liste deiner Schulden mit Saldo, **Zinssatz** und Mindestzahlung jeder einzelnen (auf deinen Kontoauszügen oder in den Verträgen).",
+            "Eine Möglichkeit, Zinssätze auf derselben Skala zu vergleichen: den Jahreszins jeder Schuld oder, in Mexiko, ihre CAT (jährliche Gesamtkosten) [f3]. Siehe [[tasa-de-interes-y-costo-total|Zinssatz und Gesamtkosten]].",
+            "Dein [[presupuesto-personal|Budget]], um den monatlichen Gesamtbetrag für Schulden festzulegen.",
+            "Eine Aufzeichnung von Salden und Zahlungen: den Schuldenplan des Bereichs Finanzen oder eine Tabelle."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Zahle immer alle Mindestzahlungen**: Ein Verzug kostet Verzugszinsen und schadet deiner [[historial-crediticio|Kreditgeschichte]].",
+            "**Leg ein Mindestpolster an**, bevor du beschleunigst, damit du bei einem unvorhergesehenen Fall nicht wieder zur Karte greifst; siehe [[fondo-de-emergencia|Notgroschen]].",
+            "**Halte das Kritische auf dem Laufenden** (besicherte Schulden, Unterhalt, Steuern), auch wenn sein Zinssatz niedrig ist.",
+            "**Reicht es nicht für die Mindestzahlungen**, verhandle mit deinen Gläubigern oder prüfe eine [[consolidar-deudas|Umschuldung]]; meide Anbieter von [[creditos-abusivos|Wucherkrediten]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "**Nimm keinen neuen Kredit** auf die Schulden auf, die du abzahlst." },
+            { "texto": "**Erstelle die Liste** aller deiner Schulden und ordne sie **vom höchsten zum niedrigsten Zinssatz**. Vergleiche Jahreszinsen derselben Art; fällt bei einer Schuld Mehrwertsteuer auf die Zinsen an, sind ihre tatsächlichen Kosten höher." },
+            { "texto": "**Lege den monatlichen Gesamtbetrag** für Schulden fest; was nach den Mindestzahlungen übrig bleibt, ist deine Zusatzzahlung." },
+            { "texto": "**Zahle bei allen das Minimum** und die gesamte Zusatzzahlung auf die Schuld mit dem höchsten Zinssatz [f1]." },
+            { "texto": "**Ist sie getilgt**, schlag alles, was du für sie gezahlt hast, auf die nächstteure." },
+            { "texto": "**Wiederhole das** bis zum Ende und behalte den monatlichen Gesamtbetrag bei, auch wenn die Mindestzahlungen sinken." },
+            { "texto": "**Überprüfe die Reihenfolge**, wenn sich ein Zinssatz ändert (Ende einer Aktion, variabler Zins) oder eine neue Schuld hinzukommt." }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Beispiel** (dasselbe wie beim Schneeball). Du zahlst 3.500 im Monat; die Mindestzahlungen ergeben zusammen 2.300, die Zusatzzahlung beträgt 1.200. Feste Mindestzahlungen, weder Mehrwertsteuer noch neue Einkäufe; Monatszins = Jahreszins / 12 auf den Saldo."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Schuld", "Saldo", "Jahreszins", "Minimum"],
+          "filas": [
+            ["A · Darlehen", "4.000", "30 %", "300"],
+            ["B · Kreditkarte", "18.000", "65 %", "900"],
+            ["C · Gehaltskredit", "30.000", "25 %", "1.100"]
+          ]
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Methode", "Reihenfolge", "Getilgte Schulden (Monat)", "Monate insgesamt", "Gezahlte Zinsen"],
+          "filas": [
+            ["Lawine", "B → A → C", "B: 12 · A: 13 · C: 20", "20", "16.764"],
+            ["Schneeball", "A → B → C", "A: 3 · B: 13 · C: 21", "21", "18.023"]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Die Lawine spart 1.259 an Zinsen und einen Monat, weil sie zuerst die Karte mit 65 % angreift, die im ersten Monat 975 Zinsen erzeugt. Dafür fällt die erste Schuld erst in Monat 12. Der Unterschied wächst, je weiter die Zinssätze auseinanderliegen und je größer die teure Schuld ist; ähneln sich die Zinssätze, ergeben beide Methoden fast dasselbe."
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Fehler", "Was passiert", "Wie du ihn vermeidest"],
+          "filas": [
+            ["Nach Monatsrate oder Saldo ordnen", "Dann ist es keine Lawine mehr, und du zahlst mehr Zinsen.", "Ordne nur nach Zinssatz (oder CAT)."],
+            ["Einen Monatszins mit einem Jahreszins vergleichen", "Die Reihenfolge stimmt nicht.", "Rechne alle in Jahreszinsen derselben Art um."],
+            ["Auslaufende Aktionen vergessen", "Eine Schuld zu 0 % springt plötzlich auf einen hohen Zinssatz.", "Notiere das Enddatum und ordne in dem Monat neu."],
+            ["Den Mut verlieren, weil du nicht früh Konten schließt", "Du gibst den Plan auf.", "Miss den Gesamtsaldo und die Zinsen, die du schon vermieden hast; nutze bei Bedarf die Hybridvariante."],
+            ["Mit der teuren Karte weiter einkaufen", "Die vorrangige Schuld sinkt nie.", "Nutze sie nicht, solange du sie abzahlst."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Schneeball**: dasselbe Verfahren, aber nach Saldo geordnet; kostet etwas mehr, bringt aber frühe Erfolge. Siehe [[metodo-bola-de-nieve|Schneeballmethode]].",
+            "**Hybrid**: Gibt es eine sehr kleine Schuld, tilge sie zuerst, um eine Zahlung loszuwerden, und folge dann der Lawine.",
+            "**Den Zinssatz der ersten Schuld auf der Liste senken**: Mit dem Gläubiger verhandeln, den Saldo übertragen oder zu einem niedrigeren Zinssatz [[consolidar-deudas|umschulden]] packt dasselbe Problem von einer anderen Seite an.",
+            "Die Logik ist die des [[interes-compuesto|Zinseszinses]]: Die Schuld mit dem höchsten Zinssatz wächst am stärksten, wenn du sie liegen lässt."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Der Saldo der teuersten Schuld sinkt jeden Monat, und der Gesamtsaldo ebenfalls.",
+            "Die Zinsen, die du jeden Monat zahlst, sinken nach und nach (prüfe sie auf deinen Kontoauszügen).",
+            "Bei keiner Mindestzahlung gibt es Verzug.",
+            "Du tilgst jede Schuld zu dem Termin, den du berechnet hast, oder früher."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Meine Schulden nach Zinssatz ordnen",
+    "texto": "Erfasse deine Schulden mit ihrem Zinssatz im Schuldenplan des Bereichs Finanzen, setze die teuerste an die erste Stelle und trage jede Zahlung ein."
+  },
+  "comprueba": [
+    {
+      "p": "Wohin fließt bei der Lawine die Zusatzzahlung?",
+      "o": ["In die Schuld mit dem kleinsten Saldo", "In die Schuld mit dem höchsten Zinssatz", "In die Schuld mit der höchsten Monatsrate"],
+      "c": 1,
+      "x": "Zuerst wird die angegriffen, die pro geschuldetem Peso die meisten Zinsen erzeugt."
+    },
+    {
+      "p": "Du hast eine Karte zu 60 % mit 20.000 und ein Darlehen zu 20 % mit 2.000. Was kommt bei der Lawine zuerst?",
+      "o": ["Das Darlehen, weil es kleiner ist", "Die Karte, weil ihr Zinssatz höher ist", "Egal"],
+      "c": 1,
+      "x": "Die Lawine ignoriert den Saldo und ordnet nach Zinssatz; beim Schneeball käme das Darlehen zuerst."
+    },
+    {
+      "p": "Wann ergeben Lawine und Schneeball fast dasselbe Ergebnis?",
+      "o": ["Wenn die Zinssätze der Schulden ähnlich sind", "Wenn die Schulden sehr groß sind", "Nie"],
+      "c": 0,
+      "x": "Kosten alle ähnlich viel, ändert die Reihenfolge an den Zinsen kaum etwas."
+    },
+    {
+      "p": "Eine Karte hat eine 0-%-Aktion, die in 3 Monaten endet, danach kostet sie 55 %. Was tust du?",
+      "o": ["Ich ignoriere sie für immer, weil sie heute 0 % hat", "Ich notiere das Datum und ordne sie neu ein, wenn der Zinssatz steigt", "Ich zahle sie zuerst, obwohl sie heute 0 % hat"],
+      "c": 1,
+      "x": "Die Reihenfolge hängt vom geltenden Zinssatz ab; endet die Aktion, rückt sie an die Spitze der Liste."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Mit demselben Geld pro Monat sparte es in unserem Beispiel 1.259, zuerst die teuerste Schuld anzugreifen." },
+    { "tipo": "pregunta", "texto": "Zahlst du zuerst die kleinste oder die teuerste Schuld? Mathematik und Psychologie sind sich nicht einig." },
+    { "tipo": "error", "texto": "Deine Schulden nach der Monatsrate statt nach dem Zinssatz ordnen." }
+  ]
+}

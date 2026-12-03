@@ -1,0 +1,19 @@
+{
+  "id": "enganche-y-gastos-de-compra",
+  "codigo": "8.1.48",
+  "temaId": "eco-vivienda",
+  "plantilla": "concepto",
+  "cuartos": [{ "plantillaId": "despacho", "seccion": "ahorro" }],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    { "id": "f1", "titulo": "Costos ocultos al comprar una casa", "autor": "Expansión (con datos de CONDUSEF)", "url": "https://expansion.mx/finanzas-personales/2025/09/05/costos-ocultos-al-comprar-una-casa" },
+    { "id": "f2", "titulo": "¿Qué banco cobra menos por un crédito hipotecario? Así puedes usar el simulador de Condusef para comparar tus opciones", "autor": "Expansión", "url": "https://expansion.mx/finanzas-personales/2026/11/09/simulador-de-condusef-para-creditos-hipotecarios" },
+    { "id": "f3", "titulo": "Simulador de crédito hipotecario", "autor": "Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros (CONDUSEF)", "url": "https://phpapps.condusef.gob.mx/condusefhipotecario/datos.php" },
+    { "id": "f4", "titulo": "Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores, art. 29", "autor": "Cámara de Diputados del H. Congreso de la Unión", "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIFNVT.pdf" },
+    { "id": "f5", "titulo": "Owning a Home: closing costs", "autor": "Consumer Financial Protection Bureau (CFPB)", "url": "https://www.consumerfinance.gov/owning-a-home/" }
+  ],
+  "imagenes": [],
+  "revisada": "2026-12-02",
+  "version": 1
+}

@@ -1,0 +1,248 @@
+{
+  "titulo": "Obligations et revenu fixe",
+  "esencial": "Une obligation est un prêt que tu accordes à un État ou à une entreprise : elle te verse des intérêts convenus et te rembourse le capital à une date fixe. On parle de « revenu fixe » parce que les paiements sont définis dès le départ, mais son prix change si les taux montent ou baissent, et il existe un risque que l'émetteur ne paie pas.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Celui qui émet une obligation emprunte de l'argent à de nombreux investisseurs à la fois. En échange, il s'engage à payer des intérêts périodiques (le **coupon**) et à rembourser la **valeur nominale** à l'**échéance** [f1]. Acheter une obligation fait de toi un créancier, pas un propriétaire : contrairement aux [[acciones|actions]], tu ne participes pas aux bénéfices de l'émetteur, mais tu es payé avant les actionnaires s'il fait faillite."
+        },
+        {
+          "t": "imagen",
+          "archivo": "cupones-bono.jpg",
+          "alt": "Coupons en papier imprimés en 1905, chacun de deux dollars, avec un numéro de série et la signature du trésorier d'une compagnie de tramways.",
+          "pie": "Coupons d'une obligation de 1905 : le détenteur en découpait un à chaque échéance et l'encaissait à la banque. C'est de là que vient le nom de « coupon » donné à l'intérêt d'une obligation."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Terme",
+            "Signification"
+          ],
+          "filas": [
+            [
+              "Émetteur",
+              "Celui qui emprunte : un État (dette souveraine), un État fédéré ou une commune, ou une entreprise (dette d'entreprise)."
+            ],
+            [
+              "Valeur nominale",
+              "La somme remboursée à l'échéance ; c'est sur elle qu'on calcule le coupon."
+            ],
+            [
+              "Coupon",
+              "L'intérêt que verse l'obligation, en pourcentage de la valeur nominale, chaque année ou chaque semestre."
+            ],
+            [
+              "Échéance ou durée",
+              "La date à laquelle la valeur nominale est remboursée."
+            ],
+            [
+              "Obligation zéro coupon",
+              "Elle ne verse pas de coupons : on l'achète avec une décote et à l'échéance on reçoit la valeur nominale complète. Les CETES mexicains (bons du Trésor à court terme) fonctionnent ainsi."
+            ],
+            [
+              "Rendement à l'échéance",
+              "Le taux que tu obtiens si tu achètes au prix actuel et gardes l'obligation jusqu'au bout en encaissant tout [f4]."
+            ],
+            [
+              "Notation de crédit",
+              "Avis d'une agence sur la probabilité que l'émetteur paie [f2]."
+            ],
+            [
+              "Obligation indexée sur l'inflation",
+              "Sa valeur nominale s'ajuste avec l'inflation ; au Mexique, les UDIBONOS."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Le prix d'une obligation est la valeur actuelle des paiements qu'elle promet, actualisés au taux qu'exige aujourd'hui le marché. C'est pourquoi **le prix et les taux évoluent en sens inverse** : si les taux montent, les anciennes obligations au coupon plus faible valent moins ; s'ils baissent, elles valent plus [f1] [f2]."
+        },
+        {
+          "t": "p",
+          "texto": "L'effet augmente avec la durée : une obligation qui paie pendant 30 ans reste longtemps liée à son coupon, et son prix réagit davantage. Cette sensibilité se mesure par la **duration** [f4]."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "k",
+            "nombre": "Taux du marché (% par an)",
+            "desde": 1,
+            "hasta": 15
+          },
+          "y": {
+            "nombre": "Prix pour 100 de valeur nominale"
+          },
+          "series": [
+            {
+              "expr": "100*(c*(1-(1+k/100)^-2)/(k/100)+(1+k/100)^-2)",
+              "nombre": "Obligation à 2 ans"
+            },
+            {
+              "expr": "100*(c*(1-(1+k/100)^-10)/(k/100)+(1+k/100)^-10)",
+              "nombre": "Obligation à 10 ans"
+            },
+            {
+              "expr": "100*(c*(1-(1+k/100)^-30)/(k/100)+(1+k/100)^-30)",
+              "nombre": "Obligation à 30 ans"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "c",
+              "nombre": "Coupon annuel",
+              "min": 0,
+              "max": 0.12,
+              "paso": 0.005,
+              "valor": 0.05,
+              "formato": "%"
+            }
+          ],
+          "pie": "Les trois courbes se croisent à 100 quand le taux du marché est égal au coupon. Plus la durée est longue, plus la courbe est pentue : plus le prix gagne ou perd à chaque variation de taux."
+        },
+        {
+          "t": "p",
+          "texto": "Avec un coupon de 5 % par an, si le taux du marché monte à 6 %, l'obligation à 2 ans passe de 100 à environ 98,2 ; celle à 10 ans, à environ 92,6 ; et celle à 30 ans, à environ 86,2. Si tu gardes l'obligation jusqu'à l'échéance et que l'émetteur paie, tu reçois de toute façon ce qui était convenu : la perte de prix ne se matérialise que si tu vends avant."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Risque",
+            "Comment il t'affecte"
+          ],
+          "filas": [
+            [
+              "De taux d'intérêt",
+              "Si les taux montent, le prix baisse ; d'autant plus que la durée est longue [f2]."
+            ],
+            [
+              "De crédit ou de défaut",
+              "L'émetteur peut retarder ses paiements ou cesser de payer ; les moins bien notés paient plus d'intérêts pour compenser [f2]."
+            ],
+            [
+              "D'inflation",
+              "Un coupon fixe perd du pouvoir d'achat si l'[[inflacion|inflation]] augmente ; voir [[rendimiento-real-e-inflacion|rendement réel]]."
+            ],
+            [
+              "De liquidité",
+              "Certaines obligations s'échangent peu et les vendre avant l'échéance peut coûter cher."
+            ],
+            [
+              "De réinvestissement",
+              "Quand tu encaisses des coupons ou que l'obligation arrive à échéance, tu ne pourras peut-être réinvestir qu'à des taux plus faibles."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "P = \\sum_{t=1}^{T} \\frac{C}{(1+y)^t} + \\frac{VN}{(1+y)^T}",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$P$ : prix de l'obligation aujourd'hui.",
+            "$C$ : coupon de chaque période (en argent).",
+            "$VN$ : valeur nominale remboursée à l'échéance.",
+            "$y$ : rendement exigé par le marché par période.",
+            "$T$ : nombre de périodes jusqu'à l'échéance.",
+            "Si $y$ est égal au taux du coupon, $P = VN$ ; si $y$ est supérieur, l'obligation cote avec une décote ; s'il est inférieur, avec une prime [f4]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Elles stabilisent un portefeuille** : leurs paiements connus amortissent les chutes des actions, même si elles n'évoluent pas toujours en sens inverse. C'est la composante classique de la [[diversificacion|diversification]] entre classes d'actifs.",
+            "**Elles servent pour des objectifs datés** : une obligation qui arrive à échéance quand tu as besoin de l'argent te donne une somme connue à ce moment-là, si l'émetteur paie.",
+            "**Elles reflètent la politique de la [[banco-central-y-tasas|banque centrale]]** : quand celle-ci monte ou baisse son taux, les rendements des obligations ont tendance à évoluer dans le même sens.",
+            "**Elles financent les États** : la [[deuda-publica|dette publique]] est placée en grande partie sous forme d'obligations achetées par des banques, des fonds de pension et des particuliers.",
+            "**Avec peu d'argent, on y accède par des fonds** : les [[fondos-de-inversion|fonds d'investissement]] obligataires regroupent de nombreuses obligations, mais il n'y a alors plus de date d'échéance fixe."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "« Revenu fixe » ne veut pas dire « sans risque » : le prix varie avant l'échéance et l'émetteur peut faire défaut [f3]. Une obligation d'État dans sa propre monnaie est généralement considérée comme celle qui présente le plus faible risque de défaut dans ce pays, mais elle ne protège pas de l'inflation sauf si elle est indexée. Les rendements et la fiscalité dépendent du pays."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "L'inscrire dans mon patrimoine",
+    "texto": "Dans Patrimoine net · Actifs, enregistre tes obligations ou ton fonds obligataire avec leur taux annuel pour voir comment évolue ton patrimoine."
+  },
+  "comprueba": [
+    {
+      "p": "Tu as une obligation avec un coupon de 5 % et les taux du marché montent à 7 %. Que devient son prix ?",
+      "o": [
+        "Il monte",
+        "Il baisse",
+        "Il ne change pas"
+      ],
+      "c": 1,
+      "x": "Personne ne paierait 100 pour une obligation qui rapporte 5 % si les nouvelles rapportent 7 % : son prix baisse jusqu'à égaliser le rendement."
+    },
+    {
+      "p": "Quelle obligation perd le plus de valeur si les taux montent d'un point ?",
+      "o": [
+        "Celle à 2 ans",
+        "Celle à 30 ans",
+        "Elles perdent autant"
+      ],
+      "c": 1,
+      "x": "Plus la durée est longue, plus la duration est grande : le prix est plus sensible aux variations de taux."
+    },
+    {
+      "p": "Tu as acheté une obligation à 100 et son prix est tombé à 92. Tu la gardes jusqu'à l'échéance et l'émetteur paie. Que reçois-tu à la fin ?",
+      "o": [
+        "92",
+        "La valeur nominale, 100, plus les coupons",
+        "Rien"
+      ],
+      "c": 1,
+      "x": "La perte de prix ne se matérialise que si tu vends avant ; à l'échéance, l'émetteur rembourse la valeur nominale."
+    },
+    {
+      "p": "Pourquoi l'obligation d'une entreprise mal notée verse-t-elle plus d'intérêts ?",
+      "o": [
+        "Parce qu'elle est plus grande",
+        "Pour compenser un risque de défaut plus élevé",
+        "Parce que la loi l'exige"
+      ],
+      "c": 1,
+      "x": "Les investisseurs demandent une prime pour le risque de ne pas être payés."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Si les taux passent de 5 % à 6 %, une obligation à 30 ans peut perdre près de 14 % de son prix."
+    },
+    {
+      "tipo": "mito",
+      "texto": "« Revenu fixe veut dire sans risque » : son prix baisse aussi."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Pourquoi les obligations baissent-elles quand les taux montent ?"
+    }
+  ]
+}

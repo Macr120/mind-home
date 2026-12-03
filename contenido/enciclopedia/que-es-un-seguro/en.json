@@ -1,0 +1,243 @@
+{
+  "titulo": "What insurance is",
+  "esencial": "Insurance is a contract in which you pay a small, certain amount (the premium) so that an insurer pays you a large, uncertain loss if what the policy covers happens. It works because the insurer pools many people with similar risks, and the losses of a few are paid with everyone's premiums.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Insurance **transfers a risk**: you trade the possibility of a large loss (a hospital stay, a car crash, a fire, the death of the family's breadwinner) for a fixed, known expense. It is a [[que-es-un-contrato|contract]]: the **policy** states which risks it covers, for how much, under what conditions and what is left out [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Term",
+            "Meaning"
+          ],
+          "filas": [
+            [
+              "Insured / policyholder",
+              "Who is protected and who signs and pays; they can be different people."
+            ],
+            [
+              "Beneficiary",
+              "Who receives the payment (in life insurance, for example, the people you name)."
+            ],
+            [
+              "Premium",
+              "What you pay for the protection, yearly or in installments."
+            ],
+            [
+              "Claim event",
+              "The covered event that happens: the accident, the illness, the theft."
+            ],
+            [
+              "Sum insured",
+              "The most the insurer pays per event or per policy period."
+            ],
+            [
+              "[[deducible-y-coaseguro|Deductible and coinsurance]]",
+              "The part of the loss you pay yourself before and after the insurance pays."
+            ],
+            [
+              "Exclusions",
+              "What the policy does not cover even if it happens."
+            ],
+            [
+              "General terms and conditions",
+              "The document with all the rules; it is what counts when you make a claim."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "There are two broad families: **personal** insurance (life, health, personal accident) and **property and casualty** insurance (car, home, liability), which replaces the value of what was lost and cannot leave you with more than you had [f1]."
+        },
+        {
+          "t": "imagen",
+          "archivo": "cafe-lloyds.jpg",
+          "alt": "Colored engraving of an 18th-century London coffee house full of men in tricorn hats reading newssheets and talking.",
+          "pie": "Edward Lloyd's coffee house in London, in an engraving from 1789: merchants and ship insurers met there, the origin of the Lloyd's insurance market."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**Risk pooling.** Nobody knows whether their house will burn down this year, but among 10,000 similar houses the share that burns is fairly stable. That regularity is the **law of large numbers**: the more people insured, the closer the actual loss gets to the expected loss, and the insurer can work out how much to charge [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "The premium is made up of the **expected loss** (probability × cost of the claim), plus the insurer's expenses, sales commissions, a margin for uncertainty and its profit. That is why, **on average, the insured pays more than they get back**: what they buy is not a gain, but not being ruined if it happens to them [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Sample calculation (simplified)",
+            "Value"
+          ],
+          "filas": [
+            [
+              "Probability of a fire in one year",
+              "1 in 1,000 (0.1%)"
+            ],
+            [
+              "Cost if it happens",
+              "800,000"
+            ],
+            [
+              "Expected loss per house",
+              "0.001 × 800,000 = 800"
+            ],
+            [
+              "Premium with expenses and margin (assume 40% more)",
+              "1,120"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Two problems force insurers to set rules [f1]:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Adverse selection**: people who know they are at higher risk have more reason to get insured. That is why there are questionnaires, medical exams, pre-existing conditions and waiting periods, and why hiding or falsifying information can void the policy.",
+            "**Moral hazard**: being insured can make you less careful. Deductibles and coinsurance mean you always pay a share, so you still care about avoiding the loss."
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "When the event happens, you notify the insurer within the deadline set by the policy, hand in proof (invoices, official reports, assessments) and it pays the provider directly or reimburses you, minus your share. If it refuses to pay without reason, you can file a complaint with your country's financial authority; in Mexico, with CONDUSEF, the financial consumer protection agency [f2] (see [[presentar-una-queja|filing a complaint]])."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "The practical rule is to insure what you **could not pay** and absorb yourself what you can: insurance is worth it when the loss would wreck your finances, even if it is unlikely [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "",
+            "Small loss",
+            "Large loss"
+          ],
+          "filas": [
+            [
+              "**Frequent**",
+              "Pay it from your budget and your [[fondo-de-emergencia|emergency fund]].",
+              "Prevent and reduce the risk; insurance is extremely expensive."
+            ],
+            [
+              "**Rare**",
+              "Absorb it yourself; insuring it usually doesn't pay off.",
+              "**Insure it**: this is the ideal case for insurance."
+            ]
+          ]
+        },
+        {
+          "t": "lista",
+          "items": [
+            "A serious hospitalization, a lawsuit for hitting someone with your car or the death of the household's breadwinner can cost years of income: that is where insurance protects everything else you have built.",
+            "Some insurance is **mandatory depending on the country** (for example, car liability insurance in many places) or required by a loan, such as property insurance on a [[credito-hipotecario|mortgage]].",
+            "The premium is a fixed expense: put it in your [[presupuesto-personal|budget]] so renewal doesn't catch you by surprise."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "\"If I don't use it, I threw the money away.\" You paid not to carry the risk that year; it's like the seat belt you never ended up needing.",
+            "\"My insurance covers everything.\" Every policy has exclusions, limits and conditions: what counts is what the general terms say, not what the salesperson promised [f2].",
+            "\"Cheaper is better.\" A low premium can hide a small sum insured, a high deductible or broad exclusions. Compare equal coverage.",
+            "\"It's best to insure everything.\" Insuring small losses (a cheap phone, an extended warranty) usually costs more than you get back on average."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Some risks are hardly ever insured because they don't meet the conditions of an insurable risk: the loss must be accidental and measurable, there must be many similar people exposed, and it must not hit everyone at once [f1]. That is why wars, pandemics or inflation are usually excluded, and natural catastrophes come with special rules and deductibles."
+        },
+        {
+          "t": "nota",
+          "texto": "The laws governing insurance contracts, mandatory insurance and the supervising authority vary by country. In Mexico, the National Insurance and Surety Commission supervises, CONDUSEF handles complaints [f2], and insurers are grouped in AMIS, the Mexican Association of Insurance Companies [f4]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Record my premiums",
+    "texto": "Record every insurance policy you pay in Finance's Expenses, with its renewal date, to see it within your budget."
+  },
+  "comprueba": [
+    {
+      "p": "Why can an insurer work out how much to charge if it doesn't know who will have a claim?",
+      "o": [
+        "Because it guesses who will have the accident",
+        "Because with many people insured the share of claims is stable",
+        "Because the government tells it how much to charge"
+      ],
+      "c": 1,
+      "x": "It's the law of large numbers: the total loss of a large group can be predicted even though each person's cannot."
+    },
+    {
+      "p": "Which risk is most worth insuring?",
+      "o": [
+        "A rare one that would ruin you",
+        "A frequent, cheap one",
+        "Any of them, the more the better"
+      ],
+      "c": 0,
+      "x": "Insurance pays off most where the loss would be unaffordable and unlikely; small losses are covered by the emergency fund."
+    },
+    {
+      "p": "A customer hides an illness when buying health insurance. What problem is the insurer's questionnaire trying to prevent?",
+      "o": [
+        "Moral hazard",
+        "Adverse selection",
+        "Inflation"
+      ],
+      "c": 1,
+      "x": "Adverse selection means that mostly those who know they are at higher risk get insured; hiding information can void the coverage."
+    },
+    {
+      "p": "On average, who makes money from insurance?",
+      "o": [
+        "The insured",
+        "Nobody",
+        "The insurer"
+      ],
+      "c": 2,
+      "x": "The premium includes expenses and profit on top of the expected loss; the insured buys protection, not a return."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "mito",
+      "texto": "\"If I didn't use my insurance, I threw the money away\": what you bought was not carrying the risk yourself."
+    },
+    {
+      "tipo": "dato",
+      "texto": "On average you pay more than you get back, and insurance can still be a great decision."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Would you insure your phone or your house? The rule of rare and unaffordable has the answer."
+    }
+  ]
+}

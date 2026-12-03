@@ -1,0 +1,155 @@
+{
+  "titulo": "Fonctionnement d'un crédit",
+  "esencial": "Un crédit, c'est de l'argent que quelqu'un te prête aujourd'hui en échange de son remboursement futur, dans un délai convenu et avec un coût : les intérêts et les frais. Chaque paiement couvre d'abord les intérêts de la période, et le reste réduit ce que tu dois (le capital).",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Un crédit est un contrat entre un **créancier** (banque, société financière, coopérative, magasin ou particulier) et un **débiteur**. Le créancier remet de l'argent ou un bien et le débiteur s'engage à le rendre, avec son coût, aux dates convenues. Il te permet d'avancer un achat ou de couvrir un besoin, mais il engage tes revenus futurs : ce que tu rembourseras demain, tu ne pourras plus le dépenser ni l'épargner."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Terme", "Signification"],
+          "filas": [
+            ["Capital ou principal", "Le montant prêté ; ce que tu en dois encore s'appelle le **capital restant dû**."],
+            ["Taux d'intérêt", "Le prix du prêt, en pourcentage par période. Voir [[tasa-de-interes-y-costo-total|taux d'intérêt et coût total]]."],
+            ["Durée", "Le temps pour le rembourser, généralement en mois."],
+            ["Mensualité ou échéance", "Ce que tu paies à chaque période : une partie est de l'intérêt, l'autre rembourse le capital."],
+            ["Frais et assurances", "Charges en plus de l'intérêt (frais de dossier, cotisation annuelle, assurance décès ou dommages) qui augmentent le coût réel [f2]."],
+            ["Garantie", "Un bien ou une personne qui sécurise le paiement : la maison dans une hypothèque, la voiture dans un crédit auto, une caution."],
+            ["CAT", "Au Mexique, le Coût annuel total (Costo Anual Total) : un pourcentage annuel qui additionne intérêts, frais et assurances pour comparer les crédits, proche du TAEG européen [f2]."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Il existe deux grandes familles. Dans le crédit **à échéances fixes** (ou amortissable), tu reçois tout l'argent au départ et tu le rembourses par mensualités égales sur une durée fermée : prêts personnels, crédits auto, prêts immobiliers [f1]. Dans le crédit **renouvelable**, tu disposes d'une ligne de crédit que tu utilises, rembourses et réutilises ; tu ne paies des intérêts que sur ce que tu dois à la date d'arrêté si tu ne le soldes pas : c'est le cas de la [[tarjeta-de-credito|carte de crédit]]."
+        },
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "**Demande** : tu fournis tes données, tes revenus et tu autorises la consultation de ton [[historial-crediticio|historique de crédit]] [f4]." },
+            { "texto": "**Évaluation** : le créancier estime ta capacité de remboursement (ce qu'il te reste après tes dépenses et tes autres dettes) et ton risque ; il décide ainsi s'il prête, combien et à quel taux." },
+            { "texto": "**Contrat** : il fixe le montant, le taux, la durée, les frais, les assurances, les dates de paiement, les pénalités et ce qui se passe si tu rembourses par anticipation. Lis-le [[antes-de-firmar|avant de signer]]." },
+            { "texto": "**Déblocage** : tu reçois l'argent ou le bien." },
+            { "texto": "**Paiements** : à chaque période, les intérêts sont calculés sur le solde, ton paiement les couvre et le reste réduit le capital." },
+            { "texto": "**Solde** : une fois le dernier peso payé, demande ton attestation de fin de prêt ou de non-dette et vérifie que ton historique le reflète." }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Dans les crédits à échéances fixes, la mensualité est en général calculée selon l'**amortissement à échéances constantes** (appelé « système français » en Amérique latine) : la même mensualité pendant toute la durée. Au début, le solde est élevé, si bien que presque toute l'échéance part en intérêts ; à mesure que le solde baisse, les intérêts diminuent et la part de capital remboursée augmente [f3]. C'est pourquoi les remboursements anticipés de capital font économiser davantage en début de prêt."
+        },
+        {
+          "t": "p",
+          "texto": "Si tu ne paies pas à temps, des **intérêts de retard** et des frais de retard s'appliquent, et les intérêts impayés peuvent s'ajouter au solde et produire à leur tour des intérêts : ce sont les [[interes-compuesto|intérêts composés]] qui travaillent contre toi."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "C = P\\,\\dfrac{i}{1-(1+i)^{-n}}",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$C$ : échéance fixe par période.",
+            "$P$ : montant prêté.",
+            "$i$ : taux par période en décimal (le taux annuel nominal divisé par 12 si tu paies chaque mois).",
+            "$n$ : nombre de paiements.",
+            "Intérêt d'une période : $\\text{solde} \\times i$ ; capital remboursé : $C - \\text{solde} \\times i$ [f3]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Tu empruntes 100 000 sur 24 mois à un taux de 24 % par an (2 % par mois), sans frais. Combien paies-tu chaque mois, combien au total, et comment se répartissent les premiers paiements ?",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Mois", "Intérêts", "Capital remboursé", "Solde final"],
+          "filas": [
+            ["1", "2 000,00", "3 287,11", "96 712,89"],
+            ["2", "1 934,26", "3 352,85", "93 360,04"],
+            ["3", "1 867,20", "3 419,91", "89 940,13"]
+          ]
+        }
+      ],
+      "pasos": [
+        { "texto": "Mensualité avec la formule de l'amortissement à échéances constantes.", "tex": "C = 100\\,000 \\cdot \\frac{0{,}02}{1-1{,}02^{-24}} \\approx 5\\,287{,}11" },
+        { "texto": "Total payé et intérêts.", "tex": "24 \\cdot 5\\,287{,}11 = 126\\,890{,}63 \\;\\Rightarrow\\; \\text{intérêts} = 26\\,890{,}63" },
+        { "texto": "Mois 1 : l'intérêt représente 2 % de 100 000 = 2 000 ; le reste de la mensualité, 3 287,11, réduit le solde. Chaque mois, l'intérêt baisse et le capital remboursé augmente (tableau)." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Un crédit sain** finance quelque chose qui dure plus longtemps que la dette ou qui génère un revenu (une maison, des études, un outil de travail) et dont la mensualité tient dans ton [[presupuesto-personal|budget]].",
+            "**Un crédit cher pour la consommation courante** te fait payer plus pour la même chose et réduit ta marge face aux imprévus ; avoir une [[fondo-de-emergencia|épargne de précaution]] évite d'emprunter en urgence.",
+            "**Compare selon le coût total**, pas selon la mensualité : allonger la durée baisse la mensualité mais augmente les intérêts [f2].",
+            "**Payer à l'heure construit ton historique**, et un bon historique rend les crédits futurs moins chers [f4]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Idée reçue", "Ce qui se passe en réalité"],
+          "filas": [
+            ["« Si je peux payer la mensualité, le crédit est bon »", "Une mensualité basse peut cacher une durée longue et un coût total très élevé."],
+            ["« Le taux, c'est tout le coût »", "Les frais et les assurances comptent aussi ; c'est pour cela que le CAT existe [f2]."],
+            ["« Rembourser plus tôt ne sert à rien : les intérêts sont déjà calculés »", "Avec des échéances constantes, l'intérêt est calculé sur le solde ; si tu rembourses du capital, les intérêts futurs baissent. Vérifie dans ton contrat s'il y a une pénalité de remboursement anticipé."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Noter ma dette dans l'espace Finances",
+    "texto": "Enregistre chaque crédit avec son solde et note au fur et à mesure les paiements dans le plan de dettes de l'espace Finances pour voir le capital baisser."
+  },
+  "comprueba": [
+    {
+      "p": "Dans un crédit à mensualité fixe, à quel moment l'échéance contient-elle le plus d'intérêts ?",
+      "o": ["Au début de la durée", "Au milieu", "À la fin"],
+      "c": 0,
+      "x": "L'intérêt est calculé sur le solde, plus élevé au début ; c'est pourquoi les premières échéances sont presque entièrement des intérêts."
+    },
+    {
+      "p": "Tu dois 50 000 à 2 % par mois. Combien d'intérêts sont générés ce mois-ci ?",
+      "o": ["100", "1 000", "2 000"],
+      "c": 1,
+      "x": "50 000 × 0,02 = 1 000 ; ce que tu paies au-delà réduit le capital."
+    },
+    {
+      "p": "Qu'est-ce qui distingue un crédit renouvelable ?",
+      "o": ["Il se rembourse en une seule fois", "Tu peux utiliser la ligne, la rembourser et la réutiliser", "Il ne coûte pas d'intérêts"],
+      "c": 1,
+      "x": "Comme une carte de crédit : la ligne se libère au fur et à mesure que tu rembourses."
+    },
+    {
+      "p": "Deux crédits ont le même taux, mais l'un facture des frais de dossier et une assurance. Lequel revient le plus cher ?",
+      "o": ["Ils sont identiques", "Celui qui facture des frais et une assurance", "Cela dépend uniquement de la durée"],
+      "c": 1,
+      "x": "Les charges supplémentaires augmentent le coût total ; le CAT les inclut pour que tu puisses comparer."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Sur un prêt de 100 000 à 24 % par an, le premier mois, 2 000 de ton paiement sont uniquement des intérêts." },
+    { "tipo": "error", "texto": "Choisir un crédit uniquement parce que la mensualité « passe »." },
+    { "tipo": "pregunta", "texto": "Pourquoi rembourser du capital au début fait-il économiser plus que de le faire à la fin ?" }
+  ]
+}

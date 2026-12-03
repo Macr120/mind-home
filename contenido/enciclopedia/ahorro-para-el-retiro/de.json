@@ -1,0 +1,158 @@
+{
+  "titulo": "Sparen für den Ruhestand",
+  "esencial": "Für den Ruhestand sparen heißt, jeden Monat einen Teil deines Einkommens zusätzlich zu dem, was das Pflichtsystem beiträgt, beiseitezulegen und langfristig anzulegen, um davon zu leben, wenn du nicht mehr arbeitest. Am meisten zählt ein früher Start: Jedes Jahrzehnt Verzögerung zwingt dich, viel mehr zu sparen, um dasselbe zu erreichen.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Ein Kapital aufbauen, das dir zusammen mit deiner gesetzlichen Rente im Alter ein ausreichendes Einkommen sichert. In vielen Systemen deckt die Pflichtrente nur einen Teil des letzten Lohns [f4], also füllt freiwilliges Sparen die Lücke (siehe [[sistemas-de-pensiones|Rentensysteme]])."
+        },
+        {
+          "t": "p",
+          "texto": "Der Motor ist der [[interes-compuesto|Zinseszins]]: Was du mit 25 einzahlst, arbeitet 40 Jahre; was du mit 55 einzahlst, nur 10 [f3]. Die Grafik zeigt das Guthaben mit 65 Jahren je nach Einstiegsalter, bei gleicher monatlicher Einzahlung."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": { "var": "e", "nombre": "Alter beim Start", "desde": 20, "hasta": 60 },
+          "y": { "nombre": "Guthaben mit 65 (in heutigem Geld)" },
+          "series": [
+            { "expr": "A * 12 * ((1 + r)^(65 - e) - 1) / r", "nombre": "Guthaben mit Rendite" },
+            { "expr": "A * 12 * (65 - e)", "nombre": "Nur deine Einzahlungen" }
+          ],
+          "parametros": [
+            { "var": "A", "nombre": "Monatliche Einzahlung", "min": 500, "max": 10000, "paso": 500, "valor": 2000 },
+            { "var": "r", "nombre": "Reale jährliche Rendite", "min": 0.01, "max": 0.08, "paso": 0.005, "valor": 0.04, "formato": "%" }
+          ],
+          "pie": "Angenommen sind gleiche jährliche Einzahlungen und eine konstante reale Rendite (also nach Abzug der Inflation). Der Abstand zwischen den Kurven ist das, was du durch Erträge gewonnen hast: Er verschwindet fast, wenn du spät anfängst."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Start mit", "Jahre mit Einzahlungen", "Eingezahlt", "Guthaben mit 65 (4 % real)"],
+          "filas": [
+            ["25", "40", "960.000", "≈ 2.280.600"],
+            ["35", "30", "720.000", "≈ 1.346.000"],
+            ["45", "20", "480.000", "≈ 714.700"]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Mit 2.000 pro Monat. Die realen Renditen einer Geldanlage sind weder konstant noch garantiert; die Zahl veranschaulicht die Wirkung der Zeit, sie verspricht kein Ergebnis."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Ein [[presupuesto-personal|Budget]], das jeden Monat Spielraum zum Sparen lässt.",
+            "Einen separaten [[fondo-de-emergencia|Notgroschen]], damit du bei jeder Überraschung nicht an die Altersvorsorge musst.",
+            "Deine teuren Schulden im Griff: Eine Schuld zu tilgen, die mehr kostet, als du mit Anlegen zu verdienen erwartest, entspricht einer risikolosen Anlage mit genau dieser Rendite.",
+            "Deinen Kontoauszug aus dem Pflichtsystem (in Mexiko den deiner Afore), um zu wissen, wie viel du schon hast [f1].",
+            "Eine Vorstellung von deinem Ziel: siehe [[cuanto-ahorrar-para-el-retiro|wie viel für den Ruhestand sparen]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Misstraue jedem Produkt, das hohe und sichere Renditen verspricht: Je höher die erwartete Rendite, desto höher das Risiko (siehe [[riesgo-y-rendimiento|Risiko und Rendite]]).",
+            "Nutze nur zugelassene und beaufsichtigte Institute in deinem Land; in Mexiko beaufsichtigt die CONSAR die Afores [f1].",
+            "Niemand Seriöses fragt nach deinem Passwort oder deiner PIN, um deine Afore zu „übertragen“ oder „zurückzuholen“; Vorgänge werden bei der Afore selbst oder über ihre offiziellen Kanäle erledigt [f1].",
+            "Das Ersparte vorzeitig abzuheben kostet meist etwas: Steuern, verlorene Vorteile oder bei der Afore weniger anerkannte Beitragswochen, wenn du eine Auszahlung wegen Arbeitslosigkeit beantragst [f1][f2]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "**Finde heraus, was du schon hast.** Mach dein Pflichtkonto ausfindig, prüfe das Guthaben und ob deine Daten und Begünstigten aktuell sind. In Mexiko: Ermittle deine Afore über die CONSAR oder in AforeMóvil [f1]." },
+            { "texto": "**Leg einen Prozentsatz fest, keinen beliebigen Betrag.** Entscheide, welchen Teil deines Einkommens du sparst (zum Beispiel 10 %), und erhöhe ihn jedes Mal, wenn dein Einkommen steigt." },
+            { "texto": "**Automatisiere es.** Richte die Einzahlung zum Zahltag ein, als [[ahorro-automatico|automatisches Sparen]], damit es nicht von deiner Willenskraft abhängt." },
+            { "texto": "**Wähle das Vehikel.** Je nach Land: freiwillige Einzahlungen auf das Pflichtkonto, private Altersvorsorgepläne mit Steuervorteil oder langfristige Investmentfonds. In Mexiko können ergänzende Altersvorsorgebeiträge und private Pläne in der Jahressteuererklärung bis zu Höchstbeträgen abgezogen werden (LISR, das Einkommensteuergesetz, Art. 151 Abs. V), und es gibt Spezialkonten für das Sparen (Art. 185) [f2]." },
+            { "texto": "**Leg nach deinem Anlagehorizont an.** Mit Jahrzehnten vor dir kannst du mehr Aktien vertragen; je näher der Ruhestand rückt, desto eher solltest du das Risiko senken. Die generationsbezogenen SIEFORES (die Anlagefonds der Afores) passen das automatisch nach deinem Geburtsjahr an [f1]. Siehe [[horizonte-de-inversion|Anlagehorizont]]." },
+            { "texto": "**Achte auf die Gebühren.** Ein Unterschied von 1 Prozentpunkt pro Jahr frisst, über 30 oder 40 Jahre verzinst, einen großen Teil des Endguthabens. Vergleiche Gebühr und Nettorendite deines Verwalters [f1]." },
+            { "texto": "**Lass es liegen und prüfe einmal im Jahr.** Vergleiche dein Guthaben mit deinem Ziel, passe den Prozentsatz an und schichte um, wenn deine Anlagemischung abgewichen ist." }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Fehler", "Was passiert", "Wie du ihn vermeidest"],
+          "filas": [
+            ["Warten, bis man „mehr verdient“, um anzufangen", "Du verlierst die Jahre, in denen der Zinseszins am meisten bringt.", "Fang mit wenig an und erhöhe den Prozentsatz mit jeder Gehaltserhöhung."],
+            ["Sich nur auf die Pflichtrente verlassen", "Die Rente kann ein Bruchteil deines Einkommens sein [f4].", "Berechne deine Lücke und spare sie selbst an."],
+            ["Mit 30 zu vorsichtig sein", "Eine Anlage, die gerade so die Inflation ausgleicht, wächst real kaum.", "Richte das Risiko nach deinem Horizont, nicht nach der Angst des Augenblicks."],
+            ["Das Ersparte beim Jobwechsel oder in einem Notfall abheben", "Du unterbrichst das Wachstum und zahlst Kosten.", "Halte einen separaten Notgroschen."],
+            ["Die Gebühren ignorieren", "Sie zehren Jahr für Jahr am Guthaben.", "Vergleiche sie vor der Wahl und prüfe sie jedes Jahr."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Deine Einzahlungen gehen jeden Monat automatisch ab, und du hast sie im Lauf des Jahres nicht unterbrochen.",
+            "Dein Guthaben, gemessen in heutigem Geld, wächst in dem Tempo, das dein Ruhestandsziel verlangt.",
+            "Deine Daten und Begünstigten sind in deinem Rentenkonto aktuell [f1].",
+            "Du weißt, welche Gebühr du zahlst und worin dein Geld angelegt ist."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Ruhestandsziel anlegen",
+    "texto": "Leg unter Sparen/Investieren im Bereich Finanzen ein Ruhestandsziel mit deiner monatlichen Einzahlung an und verfolge, wie dein Guthaben wächst."
+  },
+  "comprueba": [
+    {
+      "p": "Ana beginnt mit 25, 2.000 im Monat zu sparen, Beto mit 45, bei gleicher Rendite. Warum hat Ana am Ende viel mehr, als sie zusätzlich eingezahlt hat?",
+      "o": ["Weil sie doppelt so viel eingezahlt hat", "Weil sich ihr Geld 20 Jahre länger verzinst hat", "Weil sie eine bessere Afore gewählt hat"],
+      "c": 1,
+      "x": "Sie hat doppelt so viel eingezahlt, aber ihr Guthaben ist mehr als dreimal so hoch: Die zusätzlichen Jahre Zinseszins machen den Unterschied."
+    },
+    {
+      "p": "Was solltest du haben, bevor du für den Ruhestand einzahlst?",
+      "o": ["Ein neues Auto", "Einen Notgroschen und deine teuren Schulden im Griff", "Nichts, man muss ohne Bedingungen anfangen"],
+      "c": 1,
+      "x": "Ohne Notgroschen zwingt dich jede Überraschung, das Ersparte abzuheben; und teure Schulden kosten mehr, als die Anlage bringt."
+    },
+    {
+      "p": "Warum wird empfohlen, einen Prozentsatz des Einkommens zu sparen und keinen festen Betrag?",
+      "o": ["Weil der Prozentsatz mit deinem Einkommen wächst", "Weil er leichter zu berechnen ist", "Es gibt keinen Unterschied"],
+      "c": 0,
+      "x": "So folgt dein Sparen deinem Lebensstandard und fällt nicht hinter die Inflation zurück."
+    },
+    {
+      "p": "Was machen die generationsbezogenen SIEFORES der Afores?",
+      "o": ["Sie garantieren eine feste Rendite", "Sie senken das Anlagerisiko, je näher du dem Ruhestand kommst", "Sie erstatten dir die Gebühren"],
+      "c": 1,
+      "x": "Sie legen nach deinem Geburtsjahr an und senken das Risiko mit dem Alter."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Mit 2.000 im Monat kann ein Start mit 25 statt mit 45 dein Erspartes mit 65 verdreifachen." },
+    { "tipo": "error", "texto": "Warten, bis man mehr verdient, um mit dem Sparen für den Ruhestand anzufangen." },
+    { "tipo": "pregunta", "texto": "Weißt du, bei welcher Afore dein Geld liegt und wie viel du schon hast?" }
+  ]
+}

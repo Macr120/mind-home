@@ -1,0 +1,219 @@
+{
+  "titulo": "Changing a tire",
+  "esencial": "Stop the car on firm, safe ground, loosen the lug nuts while the tire is still on the ground, raise the car at its jack point, swap the wheel and tighten the nuts in a star pattern, first by hand and finally with the car back on the ground.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Replacing a flat tire with the spare so you can drive yourself to a tire shop or garage. The spare, especially a temporary one (\"donut\"), is a stopgap, not a repair [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "A spare tire at the correct pressure (check it monthly; a flat spare is useless) [f1].",
+            "The jack and lug wrench that came with the car.",
+            "The key or adapter for the locking lug nut, if your wheels use one.",
+            "Warning triangles or emergency signs and, at night, a flashlight or reflective vest.",
+            "A wheel chock to block another wheel (a large rock or a piece of wood will do).",
+            "The owner's manual: it shows the jack points and the lug-nut torque [f2]."
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "kit-refaccion.jpg",
+          "alt": "Scissor jack, lug wrench and temporary spare tire on a garage floor.",
+          "pie": "The kit that usually comes in the trunk: scissor jack, lug wrench and temporary spare (\"donut\")."
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Get out of traffic: look for a wide shoulder, a parking lot or a side street. If you cannot do it safely, call roadside assistance (your [[seguro-de-auto|car insurance]] often includes it).",
+            "The ground must be firm and level: on a slope, loose dirt or soft asphalt the jack can sink or slip.",
+            "Turn on the hazard lights, set the parking brake and leave the shifter in P (automatic) or in first or reverse (manual).",
+            "Chock the wheel diagonally opposite the one you are changing.",
+            "Never put any part of your body under a car held up only by the jack: an emergency jack is for lifting, not for holding the car over someone.",
+            "Have passengers get out and wait away from traffic."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "Place the triangles behind the car, far enough back for other drivers to react (each country's law sets the distance and how many are required)."
+            },
+            {
+              "texto": "Take out the spare, the jack and the wrench. Remove the hubcap or wheel cover if it hides the nuts."
+            },
+            {
+              "texto": "With the tire still on the ground, loosen each nut half a turn counterclockwise. If they are very tight, push the wrench with your foot and body weight; do not remove them yet."
+            },
+            {
+              "texto": "Place the jack at the point shown in the manual (usually a reinforced pinch weld under the body, next to the wheel) and raise it until the tire is a few centimeters off the ground [f2]."
+            },
+            {
+              "texto": "Finish removing the nuts, keep them together and pull the wheel off toward you."
+            },
+            {
+              "texto": "Mount the spare, lining up its holes with the studs, and thread all the nuts on by hand, tapered side toward the wheel."
+            },
+            {
+              "texto": "Snug the nuts with the wrench without forcing them, in a star pattern (each nut, then the opposite one), so the wheel seats centered."
+            },
+            {
+              "texto": "Lower the car until the tire rests on the ground and remove the jack."
+            },
+            {
+              "texto": "Give the final tightening in a star pattern, firmly. If you have a torque wrench, use the torque given in the manual [f2]."
+            },
+            {
+              "texto": "Stow the flat tire, the tools and the triangles. Check the spare's pressure as soon as you can."
+            }
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "cambio-rueda.jpg",
+          "alt": "Red car raised on a hydraulic jack under its side, rear wheel removed; the wheel and a cross wrench lie on the ground.",
+          "pie": "Wheel already off: the car rests on the jack and the nuts were removed with the cross wrench. This is a workshop hydraulic jack; an emergency jack goes at the point shown in the manual."
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Mistake",
+            "What happens",
+            "How to avoid it"
+          ],
+          "filas": [
+            [
+              "Raising the car before loosening",
+              "The wheel spins in the air and you can't loosen the nuts.",
+              "Loosen first, with the tire on the ground."
+            ],
+            [
+              "Tightening in a circle",
+              "The wheel sits off-center and vibrates; it can damage studs or brakes.",
+              "Always tighten in a star pattern."
+            ],
+            [
+              "Jack off the jack point",
+              "It dents the body or the car slips off the jack.",
+              "Find the point marked in the manual."
+            ],
+            [
+              "Nuts on backwards",
+              "They don't seat and work loose while driving.",
+              "The tapered side goes toward the wheel."
+            ],
+            [
+              "Driving on the donut like a normal tire",
+              "Less grip and fast wear.",
+              "Respect its speed and distance limit, printed on it or in the manual, and repair the original tire soon [f2]."
+            ]
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "galleta.jpg",
+          "alt": "Temporary spare tire mounted on a car, marked \"Temporary use only\" with a yellow 80 km/h label.",
+          "pie": "A temporary spare in use: the \"Temporary use only\" marking and the maximum-speed label (80 km/h on this one) state its limits."
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "All the nuts are firm and the wheel has no play when you rock it by hand before fully lowering the car.",
+            "In the first few meters the car doesn't vibrate, pull to one side or make metallic noises.",
+            "The spare has the pressure shown on the door-jamb label or in the manual [f1].",
+            "Recheck the tightness after a short drive, as the manual recommends [f2]."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Log it in the Garage",
+    "texto": "Record the change and the pending tire repair in your vehicle's history."
+  },
+  "comprueba": [
+    {
+      "p": "When do you loosen the lug nuts?",
+      "o": [
+        "With the car already raised",
+        "With the tire still on the ground",
+        "After removing the wheel"
+      ],
+      "c": 1,
+      "x": "With the tire on the ground, the road stops the wheel from turning while you push."
+    },
+    {
+      "p": "In what order do you tighten the nuts?",
+      "o": [
+        "In a circle",
+        "In a star pattern, alternating opposites",
+        "It doesn't matter"
+      ],
+      "c": 1,
+      "x": "A star pattern seats the wheel centered and spreads the pressure evenly."
+    },
+    {
+      "p": "Which wheel do you chock?",
+      "o": [
+        "The one next to it",
+        "The diagonally opposite one",
+        "None, the parking brake is enough"
+      ],
+      "c": 1,
+      "x": "The diagonally opposite wheel best keeps the car from rolling when one corner is lifted."
+    },
+    {
+      "p": "Can you reach under a car held up only by the jack?",
+      "o": [
+        "Yes, for a moment",
+        "No, never",
+        "Yes, if the ground is level"
+      ],
+      "c": 1,
+      "x": "An emergency jack can give way or slip; nobody should be under the car."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "error",
+      "texto": "Mistake number one: raising the car before loosening the nuts."
+    },
+    {
+      "tipo": "dato",
+      "texto": "Lug nuts go on in a star, not a circle, and there's a reason."
+    },
+    {
+      "tipo": "mito",
+      "texto": "\"The donut is a tire like any other\": it isn't."
+    }
+  ]
+}

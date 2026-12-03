@@ -1,0 +1,56 @@
+{
+  "id": "sistemas-de-pensiones",
+  "codigo": "8.1.41",
+  "temaId": "eco-seguros",
+  "plantilla": "concepto",
+  "cuartos": [
+    {
+      "plantillaId": "despacho",
+      "seccion": "patrimonio"
+    }
+  ],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    {
+      "id": "f1",
+      "titulo": "Pensions at a Glance 2025: OECD and G20 Indicators",
+      "autor": "OCDE",
+      "url": "https://www.oecd.org/en/publications/pensions-at-a-glance-2025_e40274c1-en.html"
+    },
+    {
+      "id": "f2",
+      "titulo": "Old-Age Income Support in the 21st Century: An International Perspective on Pension Systems and Reform",
+      "autor": "Robert Holzmann y Richard Hinz (Banco Mundial)",
+      "anio": 2005
+    },
+    {
+      "id": "f3",
+      "titulo": "Comisión Nacional del Sistema de Ahorro para el Retiro",
+      "autor": "CONSAR",
+      "url": "https://www.gob.mx/consar"
+    },
+    {
+      "id": "f4",
+      "titulo": "Ley del Seguro Social",
+      "autor": "Cámara de Diputados de México",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf"
+    },
+    {
+      "id": "f5",
+      "titulo": "Fondo de Pensiones para el Bienestar",
+      "autor": "IMSS",
+      "url": "https://www.imss.gob.mx/pensiones/fondo-pensiones-bienestar"
+    }
+  ],
+  "imagenes": [
+    {
+      "archivo": "bismarck.jpg",
+      "autor": "Franz von Lenbach",
+      "licencia": "PD",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Franz_von_Lenbach_-_Otto_von_Bismarck_(1890).jpg"
+    }
+  ],
+  "revisada": "2026-12-02",
+  "version": 1
+}

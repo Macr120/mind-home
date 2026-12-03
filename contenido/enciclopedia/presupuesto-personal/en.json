@@ -1,0 +1,255 @@
+{
+  "titulo": "Personal budget",
+  "esencial": "A plan that divides a period's income (usually a month) in advance among spending, savings and debt payments; at the end of the period you compare it with what you actually spent and adjust.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "A budget looks **forward**: it decides how much will go to each purpose before you spend it. [[registrar-los-gastos|Expense tracking]] looks **backward**: it records what already happened. You need both: without tracking, the budget is a guess, and without a budget, tracking only counts what is gone [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Component",
+            "What it includes"
+          ],
+          "filas": [
+            [
+              "Net income",
+              "What you actually receive: salary after taxes and deductions, plus other income (rent, benefits, side jobs)."
+            ],
+            [
+              "Fixed expenses",
+              "Those that repeat with the same amount: rent or mortgage, tuition, subscriptions, installment payments. See [[gastos-fijos-y-variables|fixed and variable expenses]]."
+            ],
+            [
+              "Variable expenses",
+              "Those that change from month to month: food, transportation, outings, clothing."
+            ],
+            [
+              "Savings",
+              "What you set aside for your [[fondo-de-emergencia|emergency fund]] and your goals."
+            ],
+            [
+              "Debt payments",
+              "What you pay toward loans and cards, beyond the minimum if you can."
+            ],
+            [
+              "Balance",
+              "What is left: income minus all of the above. When planned, it should be zero or positive."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Every budget starts from an accounting identity: $\\text{Balance} = \\text{Net income} - \\text{Spending} - \\text{Savings} - \\text{Debt payments}$. If the planned balance comes out negative, the plan is broken before it starts: you have to raise income or cut some line item."
+        },
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Estimate the period's net income.** If it varies, use a low month rather than the average (see [[presupuesto-con-ingresos-variables|budgeting on a variable income]])."
+            },
+            {
+              "texto": "**Assign every purpose.** First the mandatory items (essential fixed expenses and minimum debt payments), then savings, and the discretionary items last."
+            },
+            {
+              "texto": "**Track what you spend** by category during the period [f4]."
+            },
+            {
+              "texto": "**Compare and adjust.** When the month closes, check which categories you overspent in and why, and correct next month's plan."
+            }
+          ]
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Method",
+            "How it divides",
+            "Who it suits"
+          ],
+          "filas": [
+            [
+              "By category",
+              "A cap for each item (food, transportation, leisure…).",
+              "People who want detail and already track their spending."
+            ],
+            [
+              "Zero-based",
+              "Assigns every peso of income until the planned balance is exactly 0.",
+              "People who want full control; it takes more time."
+            ],
+            [
+              "[[regla-50-30-20|50/30/20 rule]]",
+              "50% needs, 30% wants, 20% savings and debt.",
+              "Beginners who want a simple guide."
+            ],
+            [
+              "Envelopes or sub-accounts",
+              "Physically separates the money for each item (cash or sub-accounts).",
+              "People who overspend with a card."
+            ],
+            [
+              "Pay yourself first",
+              "Sets aside savings on payday and lives on the rest. See [[ahorro-automatico|automatic saving]].",
+              "People who don't save because \"there's never anything left\"."
+            ]
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "sobres.jpg",
+          "alt": "Hands putting bills into plastic envelopes in a ring binder; one of the envelopes is labeled \"Vacation\".",
+          "pie": "The envelope method: the cash for each category goes in its own envelope (here, the vacation one), and when it is empty, spending in that category stops."
+        },
+        {
+          "t": "p",
+          "texto": "It works largely because of how we think about money: people split their spending into \"mental accounts\" by category, and a cap per category curbs spending in it even if total income does not change [f3]. It is behavioral economics working in your favor."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "You earn 18,000 net a month. You plan: fixed 9,000 (rent, utilities, transportation, phone), variable 5,400, savings 2,000 and debt payments 1,000. When the month closes, variable expenses came to 6,300. What balance did you plan, and what did you get?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Planned balance.",
+          "tex": "18{,}000 - 9{,}000 - 5{,}400 - 2{,}000 - 1{,}000 = 600"
+        },
+        {
+          "texto": "Actual balance: variable expenses rose by 900.",
+          "tex": "18{,}000 - 9{,}000 - 6{,}300 - 2{,}000 - 1{,}000 = -300"
+        },
+        {
+          "texto": "You are 300 short. If it isn't corrected, it will come out of the card or your savings. Check which variable category overflowed and adjust its cap or next month's spending."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Few people keep track.** In Mexico, 53.2% of adults kept some record of their income and expenses in 2023, and only 32.8% said they stuck to it [f2].",
+            "**It keeps shortfalls from ending up as expensive debt**: whatever doesn't add up usually lands on the [[tarjeta-de-credito|credit card]], which charges interest on interest.",
+            "**It turns goals into installments**: you know how much you can set aside each month and how long it will take to get there.",
+            "**It brings leaks to light**: many people discover when tracking that they spend on small things that add up and don't match their priorities [f4]. See [[gastos-hormiga|small everyday expenses]].",
+            "**It reduces uncertainty**: knowing what's coming this month lowers the stress of surprises and shows ahead of time whether a month will be tight."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "What actually happens"
+          ],
+          "filas": [
+            [
+              "\"Budgeting is for people who earn a lot\"",
+              "With little margin a budget matters more: a 500-peso mistake weighs more on a small income."
+            ],
+            [
+              "\"If there's nothing left over, I can't save\"",
+              "If savings are whatever is left over, there is almost never anything left. It is assigned first, like a fixed expense."
+            ],
+            [
+              "\"A budget is forever\"",
+              "It is reviewed every month and changes when your income, [[finanzas-en-pareja-y-familia|family]] or goals change."
+            ],
+            [
+              "\"If I overspend one month, it's useless\"",
+              "Deviating is normal; the value lies in seeing where and correcting it the next month."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "A budget is an estimate: it doesn't foresee the unforeseen, which is why it needs an emergency fund behind it. Expenses that come once a year (insurance, property tax, enrollment fees) break the month they fall in unless they are spread out: divide the amount by 12 and set it aside every month."
+        },
+        {
+          "t": "nota",
+          "texto": "A budget organizes the money you have; it is no substitute for raising your income when essential expenses no longer fit in it."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Open Finance's Cash flow",
+    "texto": "Enter your monthly budget in Cash flow › Balance and compare it with your spending by category for the period."
+  },
+  "comprueba": [
+    {
+      "p": "What is the difference between a budget and expense tracking?",
+      "o": [
+        "They are the same thing under another name",
+        "The budget plans beforehand; tracking records afterward",
+        "Tracking is only useful for businesses"
+      ],
+      "c": 1,
+      "x": "The budget assigns money before it is spent; tracking records what was already spent and is used to correct the plan."
+    },
+    {
+      "p": "Net income 12,000; spending 9,500; savings 1,500; debt 1,500. What does the planned balance show?",
+      "o": [
+        "That 500 is left over",
+        "That the plan balances exactly",
+        "That you are 500 short before you start"
+      ],
+      "c": 2,
+      "x": "12,000 − 9,500 − 1,500 − 1,500 = −500: you need to cut some line item or raise your income."
+    },
+    {
+      "p": "In a zero-based budget, what is the planned balance?",
+      "o": [
+        "Zero, because every peso has a purpose",
+        "Whatever is left at the end of the month",
+        "20% of income"
+      ],
+      "c": 0,
+      "x": "Zero-based means assigning all income (savings included) until no money is left without a purpose."
+    },
+    {
+      "p": "Car insurance is paid once a year. How does it fit into a monthly budget?",
+      "o": [
+        "Only in the month it is paid",
+        "It is divided by 12 and set aside every month",
+        "It doesn't: it is an unexpected expense"
+      ],
+      "c": 1,
+      "x": "Prorating annual expenses keeps the month of the payment from overflowing."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "In Mexico only 32.8% of adults say they stick to tracking their expenses."
+    },
+    {
+      "tipo": "mito",
+      "texto": "\"I save whatever is left over\": that's why nothing is ever left over."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Do you know how much you spent last month eating out, without checking your bank?"
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "titulo": "Diversifikation",
+  "esencial": "Diversifizieren heißt, das Geld auf Anlagen zu verteilen, die nicht gleichzeitig steigen oder fallen, damit das schlechte Ergebnis einer einzelnen im Ganzen wenig ins Gewicht fällt. Es senkt das Risiko, ohne zwangsläufig die erwartete Rendite zu senken, beseitigt aber nicht das Risiko, dass der ganze Markt fällt.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Es das „Leg nicht alle Eier in einen Korb“, in Zahlen übersetzt. Ein diversifiziertes Portfolio kombiniert verschiedene Anlagen – Unternehmen, Branchen, Länder, Anlageklassen –, damit sich ihre Höhen und Tiefen teilweise ausgleichen [f3]. Harry Markowitz hat die Idee 1952 formalisiert: Das Risiko eines Portfolios ist nicht der Durchschnitt des Risikos seiner Bestandteile, weil es davon abhängt, wie sie sich zueinander bewegen [f1]."
+        },
+        {
+          "t": "imagen",
+          "archivo": "frontera-eficiente.png",
+          "alt": "Diagramm mit der erwarteten Rendite auf der senkrechten und der Standardabweichung auf der waagerechten Achse; mehrere einzelne Punkte und eine Kurve, die sie oben umschließt.",
+          "pie": "Die Effizienzkurve nach Markowitz (Beschriftung auf Englisch). Die Punkte sind einzelne Anlagen, die Kurve die bestmöglichen Kombinationen: mehr Rendite für jedes Risikoniveau."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Ebene",
+            "Beispiel für die Aufteilung"
+          ],
+          "filas": [
+            [
+              "Innerhalb einer Anlageklasse",
+              "Viele Unternehmen statt eines einzigen; Anleihen mehrerer Emittenten."
+            ],
+            [
+              "Zwischen Anlageklassen",
+              "Aktien, Anleihen, Bargeld, Immobilien. Das nennt man **Asset-Allokation** (Vermögensaufteilung) [f2]."
+            ],
+            [
+              "Geografisch und nach Währung",
+              "Märkte mehrerer Länder, mit Blick auf den [[tipo-de-cambio|Wechselkurs]]."
+            ],
+            [
+              "Zeitlich",
+              "Zu mehreren Zeitpunkten anlegen statt alles auf einmal (senkt das Risiko, zu einem schlechten Moment einzusteigen)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Der Schlüssel ist die **Korrelation** ($\\rho$), die von −1 bis 1 reicht und misst, wie stark sich zwei Anlagen gemeinsam bewegen. Bei $\\rho = 1$ steigen und fallen sie gleich, und Kombinieren bringt nichts; bei $\\rho$ kleiner als 1 heben sich ihre Schwankungen teilweise auf; bei negativem $\\rho$ bewegen sie sich tendenziell in entgegengesetzte Richtungen [f4]."
+        },
+        {
+          "t": "p",
+          "texto": "In einem einfachen Fall – $n$ Anlagen mit gleichem Gewicht, gleicher Volatilität $\\sigma$ und gleicher Korrelation $\\rho$ zwischen jedem Paar – beträgt die Volatilität des Portfolios $\\sigma_p = \\sigma\\sqrt{1/n + (1-1/n)\\rho}$. Mit wachsendem $n$ verschwindet der erste Term, und es bleibt ein Boden: $\\sigma\\sqrt{\\rho}$ [f4]."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "n",
+            "nombre": "Anzahl der Anlagen",
+            "desde": 1,
+            "hasta": 50
+          },
+          "y": {
+            "nombre": "Volatilität des Portfolios (%)"
+          },
+          "series": [
+            {
+              "expr": "100*s*sqrt(1/n+(1-1/n)*q)",
+              "nombre": "Gleichmäßig aufgeteiltes Portfolio"
+            },
+            {
+              "expr": "100*s*sqrt(q)",
+              "nombre": "Boden: Marktrisiko"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "s",
+              "nombre": "Volatilität jeder Anlage",
+              "min": 0.1,
+              "max": 0.6,
+              "paso": 0.01,
+              "valor": 0.3,
+              "formato": "%"
+            },
+            {
+              "var": "q",
+              "nombre": "Korrelation untereinander",
+              "min": 0,
+              "max": 1,
+              "paso": 0.05,
+              "valor": 0.3
+            }
+          ],
+          "pie": "Der größte Teil der Verringerung kommt mit den ersten Anlagen. Erhöhe die Korrelation auf 1: Die Kurve wird flach, und Aufteilen hilft nicht mehr."
+        },
+        {
+          "t": "p",
+          "texto": "Mit den Ausgangswerten (Volatilität 30 % und Korrelation 0,3) hat eine einzelne Aktie 30 % Volatilität, zehn Aktien etwa 18,2 %, zwanzig etwa 17,4 %, und der Boden liegt bei 16,4 %. Der Teil, der nicht verschwindet, ist das **systematische** oder Marktrisiko; der Teil, der verschwindet, ist das **spezifische Risiko** jedes Unternehmens [f4]."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Du hast 100.000 in Aktien eines einzigen Unternehmens, und das Unternehmen geht pleite. Was wäre, wenn du sie stattdessen zu gleichen Teilen auf 25 Unternehmen verteilt hättest?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Konzentriert: Du verlierst, was du in dieses Unternehmen gesteckt hast.",
+          "tex": "100\\,000 \\to 0"
+        },
+        {
+          "texto": "Verteilt: Jedes Unternehmen hat ein Gewicht von 4 %; die Pleite eines einzigen kostet dich 4.000, und die anderen 24 laufen weiter.",
+          "tex": "100\\,000 / 25 = 4\\,000"
+        },
+        {
+          "texto": "Diversifikation verhindert die Pleite nicht, sorgt aber dafür, dass ein einzelner Schlag nicht über dein Ergebnis entscheidet."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Sie kommt einer kostenlosen Verbesserung am nächsten**: Spezifisches Risiko zu beseitigen erfordert keinen Verzicht auf erwartete Rendite, weil der Markt keine Prämie für ein Risiko zahlt, das sich beseitigen lässt [f4]. Mehr unter [[riesgo-y-rendimiento|Risiko und Rendite]].",
+            "**Fonds machen sie zugänglich**: Mit wenig Geld bekommst du über einen [[fondos-de-inversion|Investmentfonds]] oder einen [[fondos-indexados-y-etf|Indexfonds oder ETF]] Hunderte Unternehmen auf einmal.",
+            "**Die Asset-Allokation bestimmt das langfristige Ergebnis maßgeblich** und wird an deinen [[horizonte-de-inversion|Anlagehorizont]] und deine Risikotoleranz angepasst [f2].",
+            "**Rebalancing erhält sie**: Mit der Zeit gewinnt das, was am stärksten steigt, an Gewicht; regelmäßig zu den gewählten Anteilen zurückzukehren verhindert, dass sich das Portfolio von selbst konzentriert [f2]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Annahme",
+            "Was tatsächlich passiert"
+          ],
+          "filas": [
+            [
+              "„Ich habe fünf Fonds, ich bin diversifiziert“",
+              "Wenn alle fünf in dieselben großen Unternehmen eines Landes investieren, bist du konzentriert – mit mehr Gebühren."
+            ],
+            [
+              "„Diversifikation schützt mich vor jedem Einbruch“",
+              "Nicht vor dem Marktrisiko: In der [[crisis-financiera-de-2008|Finanzkrise 2008]] fielen fast alle Aktien gleichzeitig, und in Krisen steigen die Korrelationen meist."
+            ],
+            [
+              "„Mein Haus und mein Job zählen nicht“",
+              "Doch: Wenn du bei einem Unternehmen arbeitest und auch fast alles in seine Aktien gesteckt hast, trifft dich ein schlechtes Jahr doppelt. Dasselbe gilt, wenn du alles in [[bienes-raices-como-inversion|Immobilien]] einer einzigen Stadt hast."
+            ],
+            [
+              "„Mehr Bestandteile sind immer besser“",
+              "Ab einigen Dutzend gut verteilter Anlagen senkt jede weitere das Risiko kaum noch und kann Kosten verursachen."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Korrelationen und Volatilitäten werden mit vergangenen Daten geschätzt und ändern sich mit der Zeit; die Formel im Beispiel ist eine didaktische Vereinfachung. Diversifikation garantiert keine Gewinne und schützt nicht vor Verlusten in einem fallenden Markt [f2]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Mein Vermögen ansehen",
+    "texto": "Trage unter Vermögen · Aktiva deine Anlagen einzeln ein und sieh nach, welcher Teil deines Geldes von einer einzigen Sache abhängt."
+  },
+  "comprueba": [
+    {
+      "p": "Zwei Anlagen haben eine Korrelation von 1. Wie viel Risiko nimmt dir ihre Kombination ab?",
+      "o": [
+        "Viel",
+        "Keines",
+        "Die Hälfte"
+      ],
+      "c": 1,
+      "x": "Bei einer Korrelation von 1 bewegen sie sich genau gleich: Ihre Schwankungen gleichen sich nicht aus."
+    },
+    {
+      "p": "Welches Risiko bleibt, auch wenn du Hunderte Unternehmen hast?",
+      "o": [
+        "Das spezifische Risiko jedes Unternehmens",
+        "Das Markt- oder systematische Risiko",
+        "Keines"
+      ],
+      "c": 1,
+      "x": "Das spezifische Risiko verdünnt sich; das, was den ganzen Markt gleichzeitig trifft, bleibt."
+    },
+    {
+      "p": "Du arbeitest bei einem Unternehmen und hast fast deine gesamten Ersparnisse in seinen Aktien. Wo liegt das Problem?",
+      "o": [
+        "Nirgends, ich kenne es gut",
+        "Geht es dem Unternehmen schlecht, verlierst du Job und Ersparnisse zugleich",
+        "Nur ein steuerliches Problem"
+      ],
+      "c": 1,
+      "x": "Dein Einkommen und deine Anlage hängen vom selben Risiko ab: eine doppelte Konzentration."
+    },
+    {
+      "p": "Was bewirkt das Rebalancing eines Portfolios?",
+      "o": [
+        "Jedes Jahr alles verkaufen",
+        "Zu den Anteilen zurückkehren, die du gewählt hast",
+        "Das kaufen, was am stärksten gestiegen ist"
+      ],
+      "c": 1,
+      "x": "Es korrigiert das Gewicht, das die am stärksten gestiegenen Bestandteile gewonnen haben, und hält das gewählte Risiko."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Mit 25 gleich gewichteten Unternehmen kostet dich die Pleite eines einzigen nur 4 % des Ganzen."
+    },
+    {
+      "tipo": "error",
+      "texto": "Fünf Fonds haben, die dieselben Unternehmen kaufen, und glauben, man sei diversifiziert."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Warum haben dich hundert Aktien 2008 nicht gerettet?"
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "titulo": "Franchise et coassurance",
+  "esencial": "La franchise est le montant fixe que tu paies toi-même avant que l'assurance ne commence à payer ; la coassurance est le pourcentage que tu continues de payer sur ce qui dépasse la franchise, en général jusqu'à un plafond. Ensemble, elles déterminent combien te coûte réellement un sinistre.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Ce sont les manières dont une [[que-es-un-seguro|assurance]] répartit la perte entre l'assureur et toi. Elles existent pour que les petits frais ne soient pas réclamés (une réclamation coûte) et pour que tu aies toujours intérêt à éviter le sinistre (aléa moral) [f3]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Terme",
+            "Ce que c'est",
+            "Où on le voit le plus"
+          ],
+          "filas": [
+            [
+              "**Franchise**",
+              "Montant fixe (ou pourcentage de la valeur du bien) que tu paies toi-même à chaque sinistre ou chaque année, avant que l'assurance ne paie [f1][f2].",
+              "Frais médicaux, auto, habitation."
+            ],
+            [
+              "**Coassurance**",
+              "Pourcentage des frais, après la franchise, qui reste à ta charge ; par exemple 10 % [f1].",
+              "Frais médicaux ; séisme en habitation."
+            ],
+            [
+              "**Plafond de coassurance**",
+              "Le maximum que tu paieras en coassurance ; au-delà, l'assureur paie 100 % [f1].",
+              "Frais médicaux."
+            ],
+            [
+              "**Participation forfaitaire**",
+              "Montant fixe par service (par exemple par consultation), au lieu d'un pourcentage [f2].",
+              "Formules avec réseau de soins."
+            ],
+            [
+              "**Plafond de reste à charge**",
+              "Aux États-Unis, le maximum annuel que tu paies en additionnant franchise, coassurance et participations forfaitaires [f2].",
+              "Assurances santé américaines."
+            ]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Les termes varient selon le pays : aux États-Unis, « coinsurance » désigne ton pourcentage et l'« out-of-pocket maximum » inclut la franchise [f2] ; au Mexique, le plafond de coassurance s'applique généralement à la seule coassurance, sans inclure la franchise [f1]. Regarde comment ta police le définit."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Face à une dépense couverte $g$, tu paies d'abord la franchise $D$ (ou toute la dépense, si elle est inférieure). Sur le reste, tu paies le pourcentage de coassurance $c$, mais jamais plus que le plafond $T$. L'assureur paie le reste, jusqu'au capital assuré."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "g",
+            "nombre": "Dépense couverte",
+            "desde": 0,
+            "hasta": 1000000
+          },
+          "y": {
+            "nombre": "Paiement"
+          },
+          "series": [
+            {
+              "expr": "min(g, D) + min(c * max(g - D, 0), T)",
+              "nombre": "Tu paies"
+            },
+            {
+              "expr": "g - (min(g, D) + min(c * max(g - D, 0), T))",
+              "nombre": "L'assureur paie"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "D",
+              "nombre": "Franchise",
+              "min": 0,
+              "max": 100000,
+              "paso": 1000,
+              "valor": 20000
+            },
+            {
+              "var": "c",
+              "nombre": "Coassurance",
+              "min": 0,
+              "max": 0.3,
+              "paso": 0.01,
+              "valor": 0.1,
+              "formato": "%"
+            },
+            {
+              "var": "T",
+              "nombre": "Plafond de coassurance",
+              "min": 0,
+              "max": 200000,
+              "paso": 5000,
+              "valor": 50000
+            }
+          ],
+          "pie": "Ton paiement monte vite jusqu'à la franchise, puis plus lentement (seulement la coassurance) et devient plat une fois le plafond atteint : à partir de là, chaque peso supplémentaire est payé par l'assureur."
+        },
+        {
+          "t": "p",
+          "texto": "**Trois zones.** Tant que la dépense est inférieure à la franchise, l'assurance ne paie rien. Dans la zone intermédiaire, tu partages chaque peso selon la coassurance. Au-delà du plafond, ton paiement n'augmente plus : c'est pourquoi le plafond est ce qui te protège vraiment face à une facture catastrophique."
+        },
+        {
+          "t": "p",
+          "texto": "**Le compromis avec la prime.** Une franchise ou une coassurance plus élevées font baisser la prime, car l'assureur s'attend à payer moins ; en échange, tu portes davantage de risque [f3]. Mieux vaut choisir la franchise la plus élevée que tu peux payer sans difficulté avec ton [[fondo-de-emergencia|fonds d'urgence]]."
+        },
+        {
+          "t": "p",
+          "texto": "**Dans les assurances de dommages** ([[seguro-de-auto|auto]], [[seguro-de-hogar|habitation]]), la franchise est souvent un pourcentage de la valeur assurée du bien ; pour les séismes et d'autres risques catastrophiques, franchise et coassurance peuvent s'appliquer en même temps [f3]. Pour la responsabilité civile envers les tiers, il n'y a normalement pas de franchise."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "P = \\min(g, D) + \\min\\big(c \\cdot \\max(g - D, 0),\\ T\\big)",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$P$ : ce que tu paies pour le sinistre.",
+            "$g$ : dépense couverte (ce que la police reconnaît, selon les barèmes et les exclusions).",
+            "$D$ : franchise.",
+            "$c$ : coassurance, en décimal (10 % = 0,10).",
+            "$T$ : plafond de coassurance.",
+            "L'assureur paie $g - P$, sans dépasser le capital assuré ; ce qui le dépasse est aussi à ta charge."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Police frais médicaux avec une franchise de 20 000, une coassurance de 10 % et un plafond de coassurance de 50 000. Combien paies-tu si la facture est de 100 000 ? Et si elle est de 1 000 000 ?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Facture de 100 000 : la franchise plus 10 % du reste, sans atteindre le plafond.",
+          "tex": "P = 20\\,000 + 0{,}10 \\cdot 80\\,000 = 28\\,000"
+        },
+        {
+          "texto": "Facture de 1 000 000 : la coassurance serait de 98 000, mais elle s'arrête au plafond.",
+          "tex": "P = 20\\,000 + \\min(98\\,000,\\ 50\\,000) = 70\\,000"
+        },
+        {
+          "texto": "Avec une facture dix fois plus élevée, tu ne paies que 2,5 fois plus : l'assurance absorbe 930 000 dans le second cas."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Ton pire scénario par sinistre est **franchise + plafond de coassurance** (si la dépense ne dépasse pas le capital assuré). Ce chiffre doit tenir dans ton épargne ; sinon, ta couverture a un trou. Vois comment cela s'applique dans l'[[seguro-de-gastos-medicos|assurance frais médicaux]].",
+            "Comparer des polices uniquement sur la prime est trompeur : deux assurances à la même prime peuvent différer de dizaines de milliers de pesos de reste à charge.",
+            "Si tu ne réclames presque jamais de petits frais, une franchise élevée te fait généralement économiser de l'argent au fil des ans ; si tu as une maladie chronique avec des frais constants, peut-être pas.",
+            "Ce que tu paies en franchise et coassurance pour des frais médicaux peut, selon le pays, être déductible des impôts ; au Mexique, les paiements médicaux et hospitaliers avec facture le sont, dans les limites des [[deducciones-personales|déductions personnelles]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "« Franchise et coassurance, c'est pareil. » L'une est un montant fixe au départ ; l'autre, un pourcentage de ce qui suit.",
+            "« Sans plafond de coassurance, ça ne change rien. » Sans plafond, 10 % d'une facture de plusieurs millions reste une fortune.",
+            "« La franchise se paie une fois par an. » Cela dépend de la police : dans beaucoup, elle se paie pour chaque affection ou chaque sinistre [f1]."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Calculer mon fonds",
+    "texto": "Dans les calculatrices financières de l'espace Finances, utilise celle du fonds d'urgence et vérifie qu'il couvre la franchise plus le plafond de coassurance de tes assurances."
+  },
+  "comprueba": [
+    {
+      "p": "Franchise de 10 000, coassurance de 20 %, sans plafond. Dépense de 60 000. Combien paies-tu ?",
+      "o": [
+        "12 000",
+        "20 000",
+        "22 000"
+      ],
+      "c": 1,
+      "x": "10 000 + 20 % de 50 000 = 10 000 + 10 000 = 20 000."
+    },
+    {
+      "p": "Quel élément limite ton paiement face à une très grosse facture ?",
+      "o": [
+        "La franchise",
+        "Le plafond de coassurance",
+        "La prime"
+      ],
+      "c": 1,
+      "x": "Une fois le plafond atteint, l'assureur paie 100 % du reste, jusqu'au capital assuré."
+    },
+    {
+      "p": "Une dépense de 5 000 avec une franchise de 15 000. Combien paie l'assureur ?",
+      "o": [
+        "Rien",
+        "5 000",
+        "La moitié"
+      ],
+      "c": 0,
+      "x": "La dépense n'atteint pas la franchise : tu la paies entièrement."
+    },
+    {
+      "p": "Si tu choisis une franchise plus élevée, à quoi t'attends-tu ?",
+      "o": [
+        "Une prime plus élevée et moins de reste à charge",
+        "Une prime plus basse et plus de reste à charge à chaque sinistre",
+        "Aucun changement"
+      ],
+      "c": 1,
+      "x": "Tu assumes plus de risque et l'assureur te facture moins en contrepartie."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Avec un plafond de coassurance, une facture dix fois plus élevée peut ne te coûter que 2,5 fois plus."
+    },
+    {
+      "tipo": "error",
+      "texto": "Choisir l'assurance sur la prime sans regarder la franchise ni le plafond de coassurance."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Quel est le maximum que peut te coûter une hospitalisation avec une assurance ?"
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "titulo": "Small everyday expenses",
+  "esencial": "Small, frequent purchases (the coffee, the soda, the snack, the delivery fee, the app you don't use) that one by one seem insignificant but added up over a year can be a large amount. You fight them by making them visible, not by banning them.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "In Mexico, the small day-to-day purchases made almost without thinking, which together drain your finances, are called **gastos hormiga** (\"ant expenses\") [f3]. The name comes from the image: one ant carries little, but many empty the pantry. Many people only discover them when they [[registrar-los-gastos|track their expenses]] for a whole month: small expenses that add up and don't match their priorities [f1]."
+        },
+        {
+          "t": "imagen",
+          "archivo": "hormigas.jpg",
+          "alt": "Many red ants carrying a twig together on a log.",
+          "pie": "One ant alone carries little; many together move a lot. The same happens with small, repeated expenses."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Type",
+            "Examples"
+          ],
+          "filas": [
+            [
+              "Cravings",
+              "Coffee to go, sodas, snacks, sweets, cigarettes."
+            ],
+            [
+              "Convenience",
+              "Food delivery and its delivery fee, short ride-hailing trips you could walk, parking from not planning ahead."
+            ],
+            [
+              "Financial",
+              "Fees for withdrawing at another bank's ATM, late-payment charges, interest on small card purchases."
+            ],
+            [
+              "Digital (\"vampire\")",
+              "Subscriptions you don't use, in-app and in-game purchases, free trials that renewed on their own."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "The problem isn't the amount but **frequency multiplied by time**: $G_{\\text{year}} = g \\times f$, where $g$ is what each one costs and $f$ is the number of times a year. Besides, the brain evaluates each purchase separately: a cost expressed \"per day\" seems trivial even if it is large over a year, which is why ads say \"less than the price of a coffee a day\" [f2]. It is a bias studied by [[economia-del-comportamiento|behavioral economics]]."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "t",
+            "nombre": "Years",
+            "desde": 0,
+            "hasta": 10
+          },
+          "y": {
+            "nombre": "Pesos"
+          },
+          "series": [
+            {
+              "expr": "d*365*t",
+              "nombre": "Total spent"
+            },
+            {
+              "expr": "d*365*((1+r)^t-1)/r",
+              "nombre": "If you had invested it"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "d",
+              "nombre": "Small expenses per day",
+              "min": 10,
+              "max": 300,
+              "paso": 5,
+              "valor": 60
+            },
+            {
+              "var": "r",
+              "nombre": "Annual return",
+              "min": 0.01,
+              "max": 0.12,
+              "paso": 0.005,
+              "valor": 0.07,
+              "formato": "%"
+            }
+          ],
+          "pie": "The straight line is what comes out of your pocket; the curve is what you would have if that money had been invested every year at the chosen rate. The gap between them is the opportunity cost."
+        },
+        {
+          "t": "p",
+          "texto": "That money has an [[escasez-y-costo-de-oportunidad|opportunity cost]]: what you gave up doing with it. If it is saved instead of spent, [[interes-compuesto|compound interest]] adds to it as well. The curve assumes a constant rate and annual contributions; it is an illustration, not a promise of returns."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "You buy a 55 coffee every workday (260 a year) and a 25 soda and snack every day. How much do they add up to in one year and in five?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Coffee.",
+          "tex": "55 \\times 260 = 14{,}300"
+        },
+        {
+          "texto": "Soda and snack.",
+          "tex": "25 \\times 365 = 9{,}125"
+        },
+        {
+          "texto": "Annual total.",
+          "tex": "14{,}300 + 9{,}125 = 23{,}425"
+        },
+        {
+          "texto": "Over five years, not counting price increases.",
+          "tex": "23{,}425 \\times 5 = 117{,}125"
+        },
+        {
+          "texto": "Cutting the coffee to twice a week (104 a year) frees up 55 × 156 = 8,580 a year without giving it up."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**They're invisible until you measure them**: they don't appear in the [[presupuesto-personal|budget]] because nobody plans them, and in cash they don't even leave a trace on your statement.",
+            "**They're among the easiest to move**: unlike rent or a loan, changing them takes no big decisions; they are dispensable [[gastos-fijos-y-variables|variable expenses]].",
+            "**They free up money for goals**: what you cut can go straight to a [[metas-de-ahorro|savings goal]] so it doesn't dissolve into some other expense.",
+            "**Digital ones pile up on their own**: a forgotten subscription charges every month without you doing anything."
+          ]
+        },
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "Track everything for two to four weeks, including small and cash expenses [f1]."
+            },
+            {
+              "texto": "Mark the expenses that repeat several times a week and add them up by month and by year."
+            },
+            {
+              "texto": "Check your subscriptions and automatic charges on your statements; cancel whatever you didn't use last month."
+            },
+            {
+              "texto": "Decide which ones you want to keep because they matter to you, and set a weekly cap on the rest."
+            },
+            {
+              "texto": "Transfer whatever you free up to your savings the same day so it doesn't go on something else."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "What actually happens"
+          ],
+          "filas": [
+            [
+              "\"Cutting out coffee will make me rich\"",
+              "It helps, but big expenses (housing, car, debts) usually weigh much more. Check both."
+            ],
+            [
+              "\"You have to eliminate every treat\"",
+              "The goal is for your spending to match your priorities [f1], not to live without treats; an impossible plan gets abandoned."
+            ],
+            [
+              "\"It's so little money it's not worth writing down\"",
+              "It slips away precisely because it's small and frequent; writing it down is the only way to see it."
+            ],
+            [
+              "\"With a card there are no small leaks\"",
+              "With a card or a phone you notice them even less, and they can pile up interest if you don't pay in full."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Find them in Finance",
+    "texto": "Record every small purchase with its category in Cash flow › Expenses for a month, and check in Balance how much \"eating out\" and \"other\" add up to."
+  },
+  "comprueba": [
+    {
+      "p": "You spend 40 on a snack 5 days a week. How much is that a year (52 weeks)?",
+      "o": [
+        "2,080",
+        "10,400",
+        "14,600"
+      ],
+      "c": 1,
+      "x": "40 × 5 × 52 = 10,400."
+    },
+    {
+      "p": "Why does \"less than the price of a coffee a day\" persuade in ads?",
+      "o": [
+        "Because coffee is cheap everywhere",
+        "Because a cost expressed per day seems trivial even if it's large over a year",
+        "Because the law requires the comparison"
+      ],
+      "c": 1,
+      "x": "Breaking a cost into daily amounts makes it seem insignificant: that's the effect Gourville studied."
+    },
+    {
+      "p": "What is the first step in fighting small everyday expenses?",
+      "o": [
+        "Banning yourself from all treats",
+        "Tracking all expenses, even small ones",
+        "Paying for everything by card"
+      ],
+      "c": 1,
+      "x": "You can't decide about what you can't see; tracking makes them visible."
+    },
+    {
+      "p": "You cut 800 a month in small everyday expenses. What keeps that money from going to something else?",
+      "o": [
+        "Leaving it in your spending account",
+        "Transferring it to a savings goal the same day",
+        "Withdrawing it in cash"
+      ],
+      "c": 1,
+      "x": "If the freed-up money stays where you spend, it usually finds another destination."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "A 55 coffee every workday comes to 14,300 a year."
+    },
+    {
+      "tipo": "mito",
+      "texto": "\"Giving up coffee will make you rich\": it helps, but look at rent, the car and debts first."
+    },
+    {
+      "tipo": "error",
+      "texto": "The free trial that renewed on its own six months ago and is still charging you."
+    }
+  ]
+}

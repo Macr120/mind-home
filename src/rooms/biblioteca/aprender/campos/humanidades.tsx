@@ -15,7 +15,7 @@ export default function Aprender({ leccion }: { leccion?: string }) {
       ruta={RUTA_HISTORIA}
       generadores={{}}
       contenido={useContenidoRuta()}
-      tituloPilar={t('biblioteca.nodo.humanidades', 'Humanidades e historia')}
+      tituloPilar={t('biblioteca.nodo.humanidades', 'Historia y geografía')}
       color={COLOR}
       opTutor={OP_TUTOR}
       leccionInicial={leccion}

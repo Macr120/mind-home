@@ -1,0 +1,245 @@
+{
+  "titulo": "Risque et rendement",
+  "esencial": "En matière de placement, un rendement espéré plus élevé s'accompagne presque toujours d'un risque plus élevé : plus de variation dans les résultats et plus de possibilités de perte. Personne ne peut légitimement offrir un rendement élevé sans risque.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Le **rendement** est ce que gagne (ou perd) un placement sur une période, en pourcentage : intérêts, dividendes ou loyers plus la variation de prix. Le **risque** est l'incertitude sur ce résultat : la possibilité que le rendement soit inférieur à celui attendu, voire négatif, et de perdre une partie ou la totalité de la somme investie [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "Les deux sont liés parce que les investisseurs exigent une récompense pour accepter l'incertitude. Si deux placements promettent la même chose et que l'un est plus incertain, personne n'achète le plus incertain tant que son prix n'a pas assez baissé pour que son rendement espéré augmente. Cette récompense supplémentaire s'appelle la **prime de risque** [f5]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Type de risque",
+            "De quoi il s'agit"
+          ],
+          "filas": [
+            [
+              "De marché",
+              "Que les prix baissent à cause de l'économie, des taux ou du moral des investisseurs ; il touche presque tout en même temps."
+            ],
+            [
+              "De crédit ou de défaut",
+              "Que celui qui te doit de l'argent (une entreprise, un État) ne paie pas les intérêts ou le capital."
+            ],
+            [
+              "De liquidité",
+              "Ne pas pouvoir vendre rapidement sans accepter un prix bien plus bas."
+            ],
+            [
+              "D'inflation",
+              "Que l'[[inflacion|inflation]] absorbe le rendement [f1]."
+            ],
+            [
+              "De change",
+              "Qu'un placement dans une autre monnaie perde de la valeur lors de la conversion, à cause du [[tipo-de-cambio|taux de change]]."
+            ],
+            [
+              "De concentration",
+              "Avoir beaucoup sur une seule entreprise, un seul secteur ou un seul pays."
+            ],
+            [
+              "De fraude ou de contrepartie",
+              "Que l'intermédiaire ou « l'opportunité » ne soient pas ce qu'ils prétendent."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Une façon courante de mesurer le risque de marché est la **volatilité** : l'écart type des rendements. Si un placement rapporte en moyenne 7 % par an avec une volatilité de 18 %, lors d'une année typique (environ deux sur trois, si les rendements suivaient une loi normale) son résultat se situe entre −11 % et 25 % [f5]. La volatilité ne dit pas tout : elle ne mesure ni le risque de défaut ni celui de fraude, et les chutes extrêmes sont plus fréquentes que ne le prédit une courbe normale."
+        },
+        {
+          "t": "p",
+          "texto": "Les chiffres historiques montrent le schéma. Dans 16 économies avancées entre 1870 et 2015, le rendement réel annuel moyen a été d'environ 1 % pour les titres d'État à court terme, 2,5 % pour les obligations et près de 7 % pour les actions et l'immobilier résidentiel, les actions étant bien plus volatiles [f3]. Ce sont des moyennes sur un siècle et demi dans des pays riches : elles ne prédisent pas ce qui arrivera à ton placement."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Classe d'actifs (1870–2015)",
+            "Rendement réel annuel moyen",
+            "Variation d'une année à l'autre"
+          ],
+          "filas": [
+            [
+              "Court terme de l'État",
+              "≈ 1 %",
+              "Faible, mais pas nulle"
+            ],
+            [
+              "Obligations d'État",
+              "≈ 2,5 %",
+              "Moyenne"
+            ],
+            [
+              "Actions",
+              "≈ 7 %",
+              "Élevée"
+            ],
+            [
+              "Logement",
+              "≈ 7 %",
+              "Inférieure à celle des actions"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Les pertes pèsent plus qu'il n'y paraît, car on les rattrape sur une base plus petite. Si tu perds une fraction $L$, pour revenir au point de départ il te faut une hausse de $L/(1-L)$ : perdre 20 % exige de gagner 25 %, et perdre 50 % exige de gagner 100 %."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "L",
+            "nombre": "Perte (%)",
+            "desde": 0,
+            "hasta": 80
+          },
+          "y": {
+            "nombre": "Hausse nécessaire (%)"
+          },
+          "series": [
+            {
+              "expr": "100*L/(100-L)",
+              "nombre": "Hausse pour te refaire"
+            },
+            {
+              "expr": "L",
+              "nombre": "Ampleur de la perte"
+            }
+          ],
+          "parametros": [],
+          "pie": "Les deux lignes s'écartent de plus en plus : une chute de 80 % exige de multiplier par cinq ce qui te reste (une hausse de 400 %)."
+        },
+        {
+          "t": "p",
+          "texto": "Pour la même raison, la volatilité réduit la croissance composée : une année à +50 % suivie d'une année à −50 % donne une moyenne de 0 %, mais transforme 100 en 75. Le rendement qui s'accumule vraiment est la moyenne géométrique, toujours inférieure ou égale à la moyenne arithmétique."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Choisir combien de risque prendre est la décision centrale** : cela dépend de ton horizon, de ta situation et de ta tolérance, c'est-à-dire de ton [[perfil-de-inversionista|profil d'investisseur]] et de ton [[horizonte-de-inversion|horizon]].",
+            "**Une partie du risque s'élimine gratuitement** : le risque de concentration se réduit par la [[diversificacion|diversification]] sans renoncer au rendement espéré ; celui de marché ne disparaît pas.",
+            "**Avant de prendre un risque de marché, couvre l'essentiel** : un [[fondo-de-emergencia|fonds d'urgence]] évite de vendre au pire moment.",
+            "**Les promesses de rendement élevé avec peu ou pas de risque sont le signe classique d'une fraude**, comme dans les systèmes de Ponzi [f4] [f2]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idée",
+            "Ce qui se passe en réalité"
+          ],
+          "filas": [
+            [
+              "« Plus de risque garantit plus de gain »",
+              "Il garantit plus d'*incertitude*. Le rendement supplémentaire est espéré en moyenne et sur le long terme, pas certain : sur une période donnée, le résultat peut être pire."
+            ],
+            [
+              "« Ce qui est sûr n'a pas de risque »",
+              "Un instrument sans risque de prix a tout de même un risque d'inflation : son rendement réel peut être négatif."
+            ],
+            [
+              "« Si ça a déjà beaucoup baissé, ça ne peut plus baisser »",
+              "Une action qui a chuté de 50 % peut chuter encore de 50 %. En [[crisis-financiera-de-2008|2008]], beaucoup l'ont fait."
+            ],
+            [
+              "« Une perte ne compte pas tant que je ne vends pas »",
+              "La valeur de marché a déjà baissé ; ne pas vendre évite de *matérialiser* la perte, cela ne l'efface pas."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "La relation risque-rendement décrit la moyenne du marché, pas chaque placement : il existe des placements très risqués au rendement espéré faible ou négatif (par exemple, parier sur une seule entreprise sans information, ou des produits aux frais élevés). Les données historiques dépendent du pays et de la période [f3]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Revoir mes objectifs de placement",
+    "texto": "Dans Objectifs · Épargne/Investissement, teste dans le simulateur le même objectif avec un taux faible et avec un taux élevé, et réfléchis à la probabilité de chacun."
+  },
+  "comprueba": [
+    {
+      "p": "Tu perds 50 % d'un placement. De combien ce qui te reste doit-il monter pour revenir au départ ?",
+      "o": [
+        "50 %",
+        "100 %",
+        "75 %"
+      ],
+      "c": 1,
+      "x": "Il te reste 50 ; pour revenir à 100, il faut doubler : L/(1−L) = 0,5/0,5 = 100 %."
+    },
+    {
+      "p": "Quelqu'un t'offre 5 % par mois garanti et « sans risque ». Qu'indique la relation risque-rendement ?",
+      "o": [
+        "C'est une bonne opportunité",
+        "C'est un signe typique de fraude",
+        "C'est normal en Bourse"
+      ],
+      "c": 1,
+      "x": "Des rendements élevés et constants sans risque sont le signe classique des systèmes de Ponzi."
+    },
+    {
+      "p": "Quel risque peut-on réduire sans sacrifier de rendement espéré ?",
+      "o": [
+        "Celui de concentration, en diversifiant",
+        "Celui de marché",
+        "Celui d'inflation"
+      ],
+      "c": 0,
+      "x": "Le risque propre à une entreprise ou à un secteur se dilue quand on répartit ; celui de tout le marché, non."
+    },
+    {
+      "p": "Une année, tu gagnes 50 % et la suivante tu perds 50 %. Que deviennent 100 ?",
+      "o": [
+        "100",
+        "75",
+        "125"
+      ],
+      "c": 1,
+      "x": "100 · 1,5 = 150 ; 150 · 0,5 = 75. La volatilité réduit la croissance composée."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Si tu perds la moitié de ton argent, il te faut gagner 100 % rien que pour revenir à zéro."
+    },
+    {
+      "tipo": "mito",
+      "texto": "« Gagner 50 % puis perdre 50 %, c'est match nul » : en réalité, tu perds un quart."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Pourquoi personne d'honnête ne peut te promettre un rendement élevé sans risque ?"
+    }
+  ]
+}

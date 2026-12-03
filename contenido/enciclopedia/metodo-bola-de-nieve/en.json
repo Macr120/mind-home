@@ -1,0 +1,282 @@
+{
+  "titulo": "Getting out of debt: the snowball method",
+  "esencial": "You pay the minimum on all your debts and put all your extra money toward the one with the smallest balance; when you pay it off, you add what you were paying on it to the next smallest, and so on. It is not the order that saves the most interest, but the early wins help many people stick with the plan.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "A clear order for paying several debts at once that gives you visible results soon: each debt you close frees up its payment, which is added to the attack on the next one and makes the \"snowball\" grow [f1]. A study of about 6,000 people in a credit card debt repayment program found that the number of accounts closed, more than their amount, predicted whether they finished the program [f2]."
+        },
+        {
+          "t": "p",
+          "texto": "The price of that motivation is that you may pay more interest than with the [[metodo-avalancha|avalanche method]], which starts with the most expensive debt [f1]. The example below measures it."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "The full list of your debts: lender, current balance, interest rate and minimum payment or installment (you'll find it on your statements).",
+            "Your monthly [[presupuesto-personal|budget]], to know how much you can put toward debts in total each month.",
+            "A place to record balances and payments: a spreadsheet, a notebook or Finance's debt plan.",
+            "Reminders or automatic payments for the minimums so you don't fall behind on any of them."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Never stop paying the minimums** on your other debts to speed one up: falling behind brings default interest, fees and damage to your [[historial-crediticio|credit history]].",
+            "**A small cushion first**: if you have no savings, set aside a minimum emergency amount before speeding up; otherwise the first unexpected expense goes back on the card. See [[fondo-de-emergencia|emergency fund]].",
+            "**Separate priorities**: secured debts (house, car), child support and taxes have serious consequences if you miss them; keep them current regardless of the method's order.",
+            "**If you can't even cover the minimums**, the method isn't enough: talk to your lenders about restructuring, look for free advice and consider [[consolidar-deudas|consolidating]]; don't turn to lenders who make the problem worse ([[creditos-abusivos|predatory loans]])."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Stop borrowing**: don't put new purchases on the cards you are paying off."
+            },
+            {
+              "texto": "**Make the list** of all your debts and order them from **smallest to largest balance**, without looking at the rate (if two have similar balances, put the one with the higher rate first)."
+            },
+            {
+              "texto": "**Set your total monthly payment** for debts according to your budget. The difference between that total and the sum of the minimums is your **extra payment**."
+            },
+            {
+              "texto": "**Each month pay the minimum on all of them** and put the entire extra payment toward the first one on the list [f1]."
+            },
+            {
+              "texto": "**When you pay off a debt**, take everything you were paying on it (its minimum plus the extra) and add it to the minimum of the next one on the list."
+            },
+            {
+              "texto": "**Repeat** until you pay off the last one. Keep the same total payment even if the minimums fall: that is what speeds up the snowball."
+            },
+            {
+              "texto": "**Record the balances every month** and update the order if something changes (a new balance, a different rate)."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Example.** You have three debts and can pay 3,500 a month; the minimums add up to 2,300, so your extra is 1,200. To keep it simple, the minimums are fixed and there is no IVA (value-added tax) and no new purchases; each month's interest is the annual rate divided by 12, applied to the balance."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Debt",
+            "Balance",
+            "Annual rate",
+            "Minimum"
+          ],
+          "filas": [
+            [
+              "A · loan",
+              "4,000",
+              "30%",
+              "300"
+            ],
+            [
+              "B · card",
+              "18,000",
+              "65%",
+              "900"
+            ],
+            [
+              "C · payroll loan",
+              "30,000",
+              "25%",
+              "1,100"
+            ]
+          ]
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Method",
+            "Order",
+            "Debts paid off (month)",
+            "Total months",
+            "Interest paid"
+          ],
+          "filas": [
+            [
+              "Snowball",
+              "A → B → C",
+              "A: 3 · B: 13 · C: 21",
+              "21",
+              "18,023"
+            ],
+            [
+              "Avalanche",
+              "B → A → C",
+              "B: 12 · A: 13 · C: 20",
+              "20",
+              "16,764"
+            ],
+            [
+              "Minimums only",
+              "—",
+              "B never goes down",
+              "You never finish",
+              "No limit"
+            ]
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "bola-de-nieve.jpg",
+          "alt": "Black-and-white photograph from 1914: women in long dresses bending over to roll snowballs on a hillside.",
+          "pie": "A snowball starts small and grows as it rolls. The method takes its name from that: each debt paid off frees money that is added to the payment on the next."
+        },
+        {
+          "t": "p",
+          "texto": "The snowball gives you your first win in month 3, versus month 12 with the avalanche, in exchange for 1,259 more in interest and one more month. Paying only the minimums, card B never goes down: its first interest charge, 18,000 × 0.65 / 12 = 975, already exceeds its 900 minimum. That is how [[interes-compuesto|compound interest]] works against you."
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Mistake",
+            "What happens",
+            "How to avoid it"
+          ],
+          "filas": [
+            [
+              "Still using the card you're paying off",
+              "The balance goes back up and the snowball doesn't move.",
+              "Put the card away or switch it to a payments-only account."
+            ],
+            [
+              "Lowering the total payment when the minimums fall",
+              "You lose the cumulative effect and the plan drags on.",
+              "Keep the monthly total fixed until the end."
+            ],
+            [
+              "Ignoring a very expensive debt because it's large",
+              "Its interest can grow faster than you pay.",
+              "If a minimum doesn't cover the interest, raise it or move that debt up (hybrid variant)."
+            ],
+            [
+              "Missing a minimum to pay more on the small one",
+              "Default interest and damage to your history wipe out the gains.",
+              "All the minimums first, then the extra."
+            ],
+            [
+              "Having no cushion",
+              "An unexpected expense sends you back to the card.",
+              "Set aside a small emergency fund before speeding up."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Avalanche**: the same procedure ordering by rate, from highest to lowest; it saves more interest. See [[metodo-avalancha|avalanche method]].",
+            "**Hybrid**: pay off one or two very small debts first to build momentum and then continue by rate.",
+            "**With consolidation**: if you get a lower-rate loan to combine several debts, you have fewer payments to order. See [[consolidar-deudas|debt consolidation]].",
+            "The tendency to pay off small debts first even when they are not the most expensive is documented in behavioral economics experiments [f3]: knowing about it helps you decide deliberately."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Your total debt balance falls every month; if it rises in some month, check for new purchases or default interest.",
+            "The number of active debts falls according to the schedule you worked out.",
+            "All the minimums are paid on time; your history shows no late payments.",
+            "When you finish, the money you were paying on debts goes to savings instead of new purchases on credit."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Build my snowball",
+    "texto": "Record your debts in Finance's debt plan, order them from smallest to largest balance and log each payment to watch them close one by one."
+  },
+  "comprueba": [
+    {
+      "p": "In the snowball method, which debt does the extra money go to?",
+      "o": [
+        "The one with the highest rate",
+        "The one with the smallest balance",
+        "The oldest one"
+      ],
+      "c": 1,
+      "x": "Debts are ordered by balance, from smallest to largest; the avalanche is the one that orders by rate."
+    },
+    {
+      "p": "You paid off the smallest debt, on which you were paying 1,500 a month. What do you do with that money?",
+      "o": [
+        "Spend it: I finished one",
+        "Add it to the payment on the next debt on the list",
+        "Split it among all of them"
+      ],
+      "c": 1,
+      "x": "That freed-up payment is what makes the snowball grow."
+    },
+    {
+      "p": "In the example, what does choosing the snowball over the avalanche cost?",
+      "o": [
+        "Nothing: they come out the same",
+        "About 1,259 more in interest and one more month",
+        "Double the interest"
+      ],
+      "c": 1,
+      "x": "18,023 versus 16,764 in interest and 21 months versus 20; in exchange, the first debt falls in month 3."
+    },
+    {
+      "p": "A card charges 975 in interest a month and its minimum is 900. If you pay only the minimum, what happens?",
+      "o": [
+        "It goes down slowly",
+        "It never goes down: it grows",
+        "It's paid off in a year"
+      ],
+      "c": 1,
+      "x": "If the payment doesn't cover the interest, the difference is added to the balance and the debt grows."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "With the snowball you close your first debt in month 3; with the avalanche, in month 12. Which do you choose?"
+    },
+    {
+      "tipo": "error",
+      "texto": "Lowering what you pay when the minimums fall: that's how the snowball melts."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Is it worth paying a little more interest in exchange for seeing wins soon?"
+    }
+  ]
+}

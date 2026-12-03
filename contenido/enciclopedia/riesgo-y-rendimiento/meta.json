@@ -1,0 +1,19 @@
+{
+  "id": "riesgo-y-rendimiento",
+  "codigo": "8.1.13",
+  "temaId": "eco-inversion",
+  "plantilla": "concepto",
+  "cuartos": [{ "plantillaId": "despacho", "seccion": "ahorro" }],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    { "id": "f1", "titulo": "What is Risk?", "autor": "U.S. Securities and Exchange Commission (Investor.gov)", "url": "https://www.investor.gov/introduction-investing/investing-basics/what-risk" },
+    { "id": "f2", "titulo": "Risk", "autor": "FINRA", "url": "https://www.finra.org/investors/investing/investing-basics/risk" },
+    { "id": "f3", "titulo": "The Rate of Return on Everything, 1870–2015 (NBER Working Paper 24112)", "autor": "Jordà, Knoll, Kuvshinov, Schularick y Taylor", "url": "https://www.nber.org/papers/w24112" },
+    { "id": "f4", "titulo": "Ponzi Scheme", "autor": "U.S. Securities and Exchange Commission (Investor.gov)", "url": "https://www.investor.gov/protect-your-investments/fraud/types-fraud/ponzi-scheme" },
+    { "id": "f5", "titulo": "Investments", "autor": "Bodie, Kane y Marcus", "anio": 2021 }
+  ],
+  "imagenes": [],
+  "revisada": "2026-12-02",
+  "version": 1
+}

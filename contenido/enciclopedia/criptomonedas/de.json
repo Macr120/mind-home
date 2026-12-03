@@ -1,0 +1,214 @@
+{
+  "titulo": "Kryptowährungen",
+  "esencial": "Kryptowährungen sind digitale Vermögenswerte, die statt bei einer Bank in einem dezentralen Netzwerk (einer Blockchain) verbucht werden. Keine Zentralbank gibt sie aus oder deckt sie, und ihr Preis hängt allein davon ab, was andere zu zahlen bereit sind, weshalb er sehr stark schwankt; dazu kommen Risiken durch Betrug, Diebstahl, verlorene Schlüssel und Änderungen der Regulierung.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Bitcoin, die erste, wurde 2008 als System für „elektronisches Bargeld“ beschrieben, mit dem man ohne Finanzvermittler von Person zu Person zahlen kann: Die Teilnehmer des Netzwerks führen gemeinsam ein Register aller Transaktionen und einigen sich darauf, welches gültig ist [f1]. Danach entstanden Tausende Kryptowerte mit unterschiedlichen Zwecken."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Begriff",
+            "Bedeutung"
+          ],
+          "filas": [
+            [
+              "Blockchain (*blockchain*)",
+              "Öffentliches Register von Transaktionen, gebündelt in Blöcken, die kryptografisch verkettet und auf vielen Computern kopiert sind [f1]."
+            ],
+            [
+              "Konsensmechanismus",
+              "Die Regel, mit der das Netzwerk entscheidet, welcher Block gültig ist: unter anderem Proof of Work (Mining, mit hohem Energieverbrauch) oder Proof of Stake [f2]."
+            ],
+            [
+              "Wallet (*wallet*)",
+              "Programm oder Gerät, das die privaten Schlüssel speichert, mit denen du deine Kryptowerte bewegen kannst."
+            ],
+            [
+              "Privater Schlüssel",
+              "Das Geheimnis, das beweist, dass du der Eigentümer bist. Wer ihn hat, kontrolliert die Guthaben; geht er verloren, lassen sie sich nicht wiederherstellen."
+            ],
+            [
+              "Handelsplattform (*exchange*)",
+              "Unternehmen, das Kryptowerte für dich kauft, verkauft und oft auch verwahrt."
+            ],
+            [
+              "*Stablecoin*",
+              "Kryptowert, der einen festen Wert gegenüber einer Währung halten will, gedeckt durch Reserven oder Algorithmen; seine Stabilität hängt davon ab, dass diese Deckung existiert und funktioniert [f4]."
+            ]
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "cartera-papel.png",
+          "alt": "Bedrucktes Blatt mit zwei QR-Codes: links eine mit „SHARE“ markierte Adresse, rechts ein mit „SECRET“ markierter privater Schlüssel.",
+          "pie": "Eine Beispiel-Papierwallet: Die Adresse (links) gibt man weiter, um Zahlungen zu empfangen; der private Schlüssel (rechts) erlaubt das Ausgeben und darf niemandem gezeigt werden."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Wenn du einen Kryptowert versendest, signierst du die Transaktion mit deinem privaten Schlüssel und verbreitest sie im Netzwerk. Die Validatoren nehmen sie in einen Block auf, und sobald dieser akzeptiert ist, wäre eine Änderung sehr teuer: Die Transaktion ist praktisch **unumkehrbar** [f1]. Es gibt keine Bank, die eine fehlerhafte oder betrügerische Zahlung stornieren könnte."
+        },
+        {
+          "t": "p",
+          "texto": "Ihr Preis stützt sich nicht auf Zahlungsströme wie die Dividenden einer [[acciones|Aktie]] oder die Zinsen einer [[bonos-y-renta-fija|Anleihe]]: Er ergibt sich aus Angebot und Nachfrage, aus dem Vertrauen in das Netzwerk und aus Spekulation. Deshalb steigt und fällt er viel heftiger als Währungen oder Aktien. Die Bank für Internationalen Zahlungsausgleich wies 2018 darauf hin, dass sie als Geld Probleme mit Skalierbarkeit, Energieverbrauch und Wertstabilität haben [f2]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Risiko",
+            "Was es bedeutet"
+          ],
+          "filas": [
+            [
+              "Volatilität",
+              "Der Preis kann stark, unvorhersehbar und innerhalb weniger Stunden steigen oder fallen; du kannst die gesamte Anlage verlieren [f4]."
+            ],
+            [
+              "Betrug",
+              "Gefälschte Projekte, Schneeballsysteme, falsche Berater und Liebesbetrug nutzen Kryptowährungen, weil sie schnell und unumkehrbar sind [f3] [f4]."
+            ],
+            [
+              "Verwahrung",
+              "Geht eine Plattform pleite, wird sie gehackt oder schließt sie, kannst du das Eingezahlte verlieren; viele bieten nicht den Schutz einer Bank oder eines regulierten Brokers [f4]."
+            ],
+            [
+              "Verlust der Schlüssel",
+              "Ohne den privaten Schlüssel oder die Wiederherstellungsphrase sind die Guthaben für immer unzugänglich."
+            ],
+            [
+              "Regulierung",
+              "Die Regeln unterscheiden sich von Land zu Land und ändern sich mit der Zeit; manche Aktivitäten sind eingeschränkt oder verboten."
+            ],
+            [
+              "Liquidität",
+              "Viele Kryptowerte werden weniger gehandelt als Aktien oder Anleihen, und kleine sind Ziel von Systemen, die ihren Preis aufblähen und dann abstürzen lassen [f4]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**In den meisten Ländern sind sie kein gesetzliches Zahlungsmittel** und nicht von einer Zentralbank gedeckt, anders als das Geld, das in [[del-trueque-al-dinero|Vom Tauschhandel zum Geld]] behandelt wird. In Mexiko erlaubt die Banco de México, die Zentralbank, Banken und Fintech-Unternehmen nur genehmigte interne Geschäfte mit virtuellen Vermögenswerten, ohne deren Risiko an die Kunden weiterzugeben [f5].",
+            "**Ihr Platz in einem Portfolio ist eine Frage des [[riesgo-y-rendimiento|Risikos]]**: Wer sie halten will, begrenzt den Betrag meist auf das, was er vollständig verlieren könnte, ohne seine Ziele zu gefährden, je nach seinem [[perfil-de-inversionista|Anlegerprofil]].",
+            "**Sie ersetzen keine [[diversificacion|Streuung]]**: Viele Kryptowerte steigen und fallen tendenziell gemeinsam.",
+            "**Es gibt echte Anwendungen und offene Debatten**: internationale Zahlungen, Zuflucht in Ländern mit [[hiperinflacion|Hyperinflation]] oder Devisenkontrollen und programmierbare Verträge; aber auch Kritik an ihrem Energieverbrauch und ihrer Nutzung für illegale Aktivitäten [f2].",
+            "**Sie verursachen Kosten**: Spannen zwischen Kauf und Verkauf, Gebühren der Plattform und des Netzwerks (siehe [[comisiones-de-inversion|Anlagekosten]]), und Gewinne können je nach Land steuerpflichtig sein."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Annahme",
+            "Was tatsächlich passiert"
+          ],
+          "filas": [
+            [
+              "„Sie sind anonym“",
+              "Die meisten Blockchains sind öffentlich: Jede Bewegung wird verbucht und lässt sich zurückverfolgen, und regulierte Plattformen verlangen einen Identitätsnachweis."
+            ],
+            [
+              "„Was auf der Blockchain steht, ist sicher“",
+              "Die Blockchain mag robust sein, aber Diebstähle passieren auf Plattformen, in Wallets und durch Täuschung der Nutzer."
+            ],
+            [
+              "„Ein Stablecoin kann nicht an Wert verlieren“",
+              "Manche haben ihre Parität verloren, andere sind zusammengebrochen [f4]."
+            ],
+            [
+              "„Wenn er früher stark gestiegen ist, steigt er wieder“",
+              "Vergangene Rendite garantiert keine zukünftige, und viele Projekte sind verschwunden."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "nota",
+          "texto": "Niemand, der garantierte Renditen verspricht, wenn er für dich „in Krypto investiert“, ist eine seriöse Gelegenheit; das ist eines der von Aufsichtsbehörden am häufigsten genannten Betrugsanzeichen [f3] [f4]. Dieser Eintrag dient der Bildung: Er empfiehlt weder den Kauf noch den Verkauf eines Kryptowerts."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Kryptos im Bereich Finanzen ansehen",
+    "texto": "Verfolge unter Märkte · Krypto einige Wochen lang den Preis einiger Kryptowährungen und achte darauf, wie stark sie im Vergleich zu Devisen schwanken."
+  },
+  "comprueba": [
+    {
+      "p": "Du sendest eine Kryptowährung an eine falsche Adresse. Was passiert normalerweise?",
+      "o": [
+        "Die Bank erstattet sie zurück",
+        "Es ist praktisch unumkehrbar",
+        "Es wird nach 24 Stunden automatisch storniert"
+      ],
+      "c": 1,
+      "x": "Es gibt keinen Vermittler, der eine bereits auf der Blockchain bestätigte Transaktion rückgängig machen kann."
+    },
+    {
+      "p": "Wovon hängt der Preis einer Kryptowährung wie Bitcoin ab?",
+      "o": [
+        "Von ihren Dividenden",
+        "Von Angebot und Nachfrage",
+        "Von der Zentralbank"
+      ],
+      "c": 1,
+      "x": "Sie erzeugt keine Zahlungsströme und wird von keiner Zentralbank gedeckt: Sie ist wert, was andere dafür zahlen."
+    },
+    {
+      "p": "Du verlierst den privaten Schlüssel und die Wiederherstellungsphrase deiner Wallet. Was passiert mit den Guthaben?",
+      "o": [
+        "Das Netzwerk gibt sie dir zurück",
+        "Sie sind unzugänglich",
+        "Sie gehen an die Plattform"
+      ],
+      "c": 1,
+      "x": "Wer den Schlüssel kontrolliert, kontrolliert die Guthaben; ohne ihn lassen sie sich nicht bewegen."
+    },
+    {
+      "p": "Jemand bietet an, dein Geld in einem Monat zu verdoppeln, indem er für dich „in Krypto investiert“. Was ist am wahrscheinlichsten?",
+      "o": [
+        "Eine Gelegenheit",
+        "Ein Betrug",
+        "Ein reguliertes Produkt"
+      ],
+      "c": 1,
+      "x": "Garantierte, schnelle Renditen sind das von Aufsichtsbehörden am häufigsten genannte Betrugsanzeichen."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "mito",
+      "texto": "„Kryptowährungen sind anonym“: Fast alle hinterlassen eine öffentliche Spur."
+    },
+    {
+      "tipo": "dato",
+      "texto": "Wenn du deinen privaten Schlüssel verlierst, kann dir niemand auf der Welt deine Kryptowährungen zurückgeben."
+    },
+    {
+      "tipo": "error",
+      "texto": "Einem „Krypto-Berater“ Geld schicken, der verspricht, es in einem Monat zu verdoppeln."
+    }
+  ]
+}

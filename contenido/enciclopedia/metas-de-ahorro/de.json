@@ -1,0 +1,284 @@
+{
+  "titulo": "Sparziele",
+  "esencial": "Mach aus einem Wunsch ein Ziel mit Betrag, Datum und Zweck; teile den fehlenden Betrag durch die verbleibenden Monate, um eine Monatsrate zu erhalten, lege sie gleich nach dem Zahltag auf ein separates Konto und überprüfe den Fortschritt jeden Monat.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Vom „Ich will sparen“ zu einem messbaren Plan kommen: wie viel, wofür, bis wann und wie viel im Monat. Konkrete und anspruchsvolle Ziele mit Fortschrittskontrolle führen zu besseren Ergebnissen als das vage „Ich tue, was ich kann“ [f1]; und im Voraus festzulegen, **wann und wie** du handelst („Am Zahltag überweise ich 1.000“), erhöht die Wahrscheinlichkeit, es auch zu schaffen [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Dein [[presupuesto-personal|Budget]] oder wenigstens einen erfassten Ausgabenmonat, um zu wissen, wie viel du zurücklegen kannst, ohne aus dem Gleichgewicht zu geraten.",
+            "Den ungefähren Preis des Ziels (Angebote, die Anzahlung, die die Bank verlangt, die Kosten der Schulgebühren).",
+            "Ein separates Konto oder Unterkonto für jedes große Ziel, bei einem regulierten Institut.",
+            "Einen realistischen Stichtag."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Bewahre das Ersparte bei zugelassenen und beaufsichtigten Instituten auf. In Mexiko schützt das IPAB (die staatliche Einlagensicherung) Bankeinlagen bis zu 400.000 UDIS pro Person und Bank [f4]; informelle Modelle (tandas – private Sparrunden –, nicht registrierte Sparkassen, Geld zu Hause) haben diesen Schutz nicht.",
+            "Misstraue jedem, der hohe „garantierte“ Renditen verspricht oder verlangt, dass du andere anwirbst: Das ist das typische Zeichen eines Schneeballsystems.",
+            "Nutze für Ziele unter zwei oder drei Jahren keine Geldanlagen, die kurz vor dem Termin fallen können; der [[horizonte-de-inversion|Anlagehorizont]] entscheidet, wie viel Risiko drin ist.",
+            "Hab vor einem Konsumziel wenigstens den Anfang deines [[fondo-de-emergencia|Notgroschens]]: Sonst frisst das erste Unvorhergesehene das Ziel auf."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Schreib das Ziel als vollständigen Satz auf**: spezifisch, messbar, erreichbar, relevant und terminiert (das SMART-Format, das das CFPB verwendet [f3]). „30.000 für die Anzahlung auf ein Motorrad bis zum 30. Juni 2028 ansparen“, nicht „für ein Motorrad sparen“."
+            },
+            {
+              "texto": "**Berechne, was fehlt**: Betrag des Ziels minus das, was du dafür schon zurückgelegt hast."
+            },
+            {
+              "texto": "**Berechne die Rate**: was fehlt, geteilt durch die verbleibenden Monate. Passt die Rate nicht in dein Budget, verschiebe das Datum, senke den Betrag oder such zusätzliches Einkommen; belass es nicht bei „so viel, wie geht“."
+            },
+            {
+              "texto": "**Bring deine Ziele in eine Reihenfolge**, wenn du mehrere hast: zuerst der Notgroschen, dann die mit nahem Termin oder mit Kosten, wenn du sie verfehlst (Anzahlung, Schulgebühren), zuletzt die Wunschziele."
+            },
+            {
+              "texto": "**Leg fest, wann und wie du einzahlst**: ein fester Tag (der Zahltag) und ein fester Weg (Dauerauftrag). Noch besser: automatisiere es (siehe [[ahorro-automatico|automatisches Sparen]]) [f2]."
+            },
+            {
+              "texto": "**Trenne das Geld** auf einem Konto oder Unterkonto mit dem Namen des Ziels, damit du es nicht mit den Alltagsausgaben verwechselst."
+            },
+            {
+              "texto": "**Erfasse jede Einzahlung und prüfe den Fortschritt** jeden Monat: Die Kontrolle ist ein Teil dessen, was ein Ziel funktionieren lässt [f1]."
+            },
+            {
+              "texto": "**Passe an, ohne aufzugeben**: Wenn du einen Monat nicht kannst, berechne die Rate mit den verbleibenden Monaten neu, statt das Ziel verloren zu geben."
+            }
+          ]
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "n",
+            "nombre": "Monate bis zum Zieldatum",
+            "desde": 1,
+            "hasta": 60
+          },
+          "y": {
+            "nombre": "Monatsrate"
+          },
+          "series": [
+            {
+              "expr": "M/n",
+              "nombre": "Ohne Rendite"
+            },
+            {
+              "expr": "M*(R/12)/((1+R/12)^n-1)",
+              "nombre": "Mit Jahresrendite R"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "M",
+              "nombre": "Fehlender Betrag",
+              "min": 5000,
+              "max": 200000,
+              "paso": 5000,
+              "valor": 30000
+            },
+            {
+              "var": "R",
+              "nombre": "Jahresrendite",
+              "min": 0.01,
+              "max": 0.12,
+              "paso": 0.005,
+              "valor": 0.07,
+              "formato": "%"
+            }
+          ],
+          "pie": "Eine längere Laufzeit senkt die Rate anfangs enorm und danach immer weniger. Bei kurzen Laufzeiten verändert die Rendite die Rate kaum: Entscheidend ist, wie viel und wie lange du einzahlst."
+        },
+        {
+          "t": "nota",
+          "texto": "Die Kurve mit Rendite unterstellt Einzahlungen am Ende jedes Monats und einen konstanten Zinssatz: $c = M\\,\\frac{r}{(1+r)^n - 1}$ mit $r = R/12$. Das ist der [[interes-compuesto|Zinseszins]], angewendet auf regelmäßige Einzahlungen; in Wirklichkeit schwankt der Zinssatz, und die [[inflacion|Inflation]] muss abgezogen werden."
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Fehler",
+            "Was passiert",
+            "Wie du ihn vermeidest"
+          ],
+          "filas": [
+            [
+              "Ziel ohne Betrag und Datum",
+              "Es gibt keine Rate und keine Möglichkeit zu wissen, ob du auf Kurs bist.",
+              "Schreib es mit Zahl und Datum auf."
+            ],
+            [
+              "Sparen, „was übrig bleibt“",
+              "Am Monatsende bleibt selten etwas übrig.",
+              "Lege die Rate am Zahltag zurück."
+            ],
+            [
+              "Alles auf demselben Konto",
+              "Das Ersparte vermischt sich mit den Ausgaben und ist weg.",
+              "Ein Konto oder Unterkonto pro großem Ziel."
+            ],
+            [
+              "Zu viele Ziele auf einmal",
+              "Die Raten passen nicht hinein, und du gibst alle auf.",
+              "Setz Prioritäten bei zwei oder drei; die anderen warten, bis sie dran sind."
+            ],
+            [
+              "Kurzfristiges Ziel in einer schwankungsanfälligen Anlage",
+              "Sie kann genau dann im Minus sein, wenn du das Geld brauchst.",
+              "Kurzfristig stabile Instrumente; langfristig mehr Spielraum."
+            ],
+            [
+              "Die Zusatzkosten vergessen",
+              "Die Anzahlung ist da, aber es fehlen die Kaufnebenkosten oder die Versicherung.",
+              "Kalkuliere die Gesamtkosten; siehe [[enganche-y-gastos-de-compra|Anzahlung und Kaufnebenkosten]]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Art des Ziels",
+            "Typische Laufzeit",
+            "Wo es meist aufbewahrt wird"
+          ],
+          "filas": [
+            [
+              "Notgroschen",
+              "So bald wie möglich",
+              "Liquides, reguliertes Sparkonto."
+            ],
+            [
+              "Anschaffung oder Reise",
+              "Monate bis 2 Jahre",
+              "Stabiles Konto oder Unterkonto; vielleicht eine Festgeldanlage, die vor dem Termin fällig wird."
+            ],
+            [
+              "Anzahlung für Wohnung oder Auto",
+              "2 bis 5 Jahre",
+              "Stabile oder risikoarme Instrumente, die nahe am Termin fällig werden."
+            ],
+            [
+              "Ruhestand oder Ausbildung der Kinder",
+              "Mehr als 10 Jahre",
+              "Langfristige Geldanlage; siehe [[ahorro-para-el-retiro|Altersvorsorge]]."
+            ]
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "libreta-ahorro.jpg",
+          "alt": "Grünes Sparbuch von 1953 einer Bank aus Allentown, Pennsylvania, neben seiner Hülle.",
+          "pie": "Sparbuch von 1953: Jede Einzahlung wurde von Hand eingetragen. Heute macht die Banking-App dasselbe, und dem Konto einen Namen zu geben hilft, es nicht anzurühren."
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Du kannst Betrag, Datum und Rate jedes Ziels nennen, ohne nachzusehen.",
+            "Der Kontostand des Ziels entspricht der Summe deiner Einzahlungen (plus Erträgen, falls vorhanden).",
+            "Du zahlst seit mindestens drei Monaten in Folge die Rate ein.",
+            "Wenn du abgewichen bist, hast du die Rate mit dem, was fehlt, und den verbleibenden Monaten neu berechnet."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Ein Ziel in Finanzen anlegen",
+    "texto": "Lege unter Ziele › Sparen/Investieren das Ziel mit seinem Betrag an und erfasse jede Einzahlung; liegt das Geld verzinst, trag den Zinssatz ein, um den tatsächlichen Fortschritt zu sehen."
+  },
+  "comprueba": [
+    {
+      "p": "Dir fehlen 24.000, und dein Termin ist in 16 Monaten. Welche Monatsrate brauchst du, ohne Erträge?",
+      "o": [
+        "1.200",
+        "1.500",
+        "2.400"
+      ],
+      "c": 1,
+      "x": "24.000 / 16 = 1.500 im Monat."
+    },
+    {
+      "p": "Welches Ziel ist besser formuliert?",
+      "o": [
+        "Dieses Jahr mehr sparen",
+        "18.000 für einen Laptop bis August 2027 ansparen",
+        "Sparen, so viel ich kann, für den Laptop"
+      ],
+      "c": 1,
+      "x": "Es hat Betrag, Zweck und Datum: Es lässt sich in eine Rate umwandeln und messen."
+    },
+    {
+      "p": "Du brauchst das Geld in 8 Monaten für eine Reise. Wo bewahrst du es auf?",
+      "o": [
+        "In Aktien, die bringen mehr",
+        "Auf einem stabilen, regulierten Konto oder Instrument",
+        "In einer Sparrunde mit Unbekannten"
+      ],
+      "c": 1,
+      "x": "Bei kurzen Laufzeiten wiegt das Risiko eines Kursrückgangs schwerer als die zusätzliche Rendite."
+    },
+    {
+      "p": "Einen Monat konntest du nichts einzahlen. Was tust du?",
+      "o": [
+        "Ich gebe das Ziel auf",
+        "Ich berechne die Rate mit dem, was fehlt, und den verbleibenden Monaten neu oder verschiebe das Datum",
+        "Ich nehme einen Kredit auf, um aufzuholen"
+      ],
+      "c": 1,
+      "x": "Anpassen hält das Ziel am Leben; sich zum Sparen zu verschulden kommt meist teuer."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "„Am Zahltag überweise ich 1.000“ funktioniert besser als „Ich werde mehr sparen“."
+    },
+    {
+      "tipo": "error",
+      "texto": "Das Geld für den Urlaub im nächsten Jahr in Aktien anlegen."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Hat dein Ziel ein Datum? Ohne Datum keine Rate, und ohne Rate kein Ziel."
+    }
+  ]
+}

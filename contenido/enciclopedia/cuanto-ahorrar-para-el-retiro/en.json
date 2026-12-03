@@ -1,0 +1,272 @@
+{
+  "titulo": "How much to save for retirement",
+  "esencial": "What you need to save depends on how much you want to spend in retirement, how much your pension will provide, how many years you will live off your savings, how much they earn and, above all, the age at which you start. A common benchmark is to gather about 25 times the annual spending your pension doesn't cover (the 4% rule); starting at 25, that can be achieved by saving around 10–12% of your salary, and at 45, close to a third.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "It is the calculation of your **retirement goal** and of the **savings rate** needed to reach it. It combines five pieces:"
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Piece",
+            "What it is",
+            "How to estimate it"
+          ],
+          "filas": [
+            [
+              "**Desired income** ($R$)",
+              "The share of your current salary you want to have in retirement (target replacement rate).",
+              "Start from your [[presupuesto-personal|budget]]: without dependent children or a mortgage, many expenses go down; health costs go up."
+            ],
+            [
+              "**Expected pension** ($p$)",
+              "The share of your salary the mandatory system and the non-contributory pension will cover.",
+              "Your account statement and official calculators; in Mexico, those of CONSAR, the national pension savings commission [f4]."
+            ],
+            [
+              "**Years in retirement** ($N$)",
+              "How long you will live off your savings.",
+              "Use a generous life expectancy: running out of money at 85 is worse than having some left over."
+            ],
+            [
+              "**Real return** ($r$)",
+              "What the investment earns after [[rendimiento-real-e-inflacion|inflation]].",
+              "Moderate assumptions; better to err on the low side."
+            ],
+            [
+              "**Years of saving** ($T$)",
+              "From today to retirement age.",
+              "It is the piece that moves the result most."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**1. The goal: how much capital you need.** Once retired, you will draw money from your savings. The **4% rule** comes from studies of historical U.S. data: withdrawing 4% of the initial balance in the first year, and then that amount adjusted for inflation, lasted at least 30 years in every period Bengen analyzed [f1], a result confirmed by the so-called Trinity study [f2]. Turned around: you need about $1 / 0.04 = 25$ times the annual spending your pension doesn't cover."
+        },
+        {
+          "t": "p",
+          "texto": "**2. The pace: how much to save each year.** The capital is built with contributions that compound until retirement, and is then spent down like an annuity [f5]. Setting what you accumulate equal to what you need gives the savings rate (see the formula). The chart shows that rate depending on the age at which you start, retiring at 65."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "e",
+            "nombre": "Age you start",
+            "desde": 20,
+            "hasta": 55
+          },
+          "y": {
+            "nombre": "Savings needed (% of salary)"
+          },
+          "series": [
+            {
+              "expr": "100 * (R - p) * (1 - (1 + r)^(-N)) / ((1 + r)^(65 - e) - 1)",
+              "nombre": "Required savings rate"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "R",
+              "nombre": "Desired income (% of salary)",
+              "min": 0.5,
+              "max": 1,
+              "paso": 0.05,
+              "valor": 0.7,
+              "formato": "%"
+            },
+            {
+              "var": "p",
+              "nombre": "Expected pension (% of salary)",
+              "min": 0,
+              "max": 0.4,
+              "paso": 0.05,
+              "valor": 0.2,
+              "formato": "%"
+            },
+            {
+              "var": "r",
+              "nombre": "Annual real return",
+              "min": 0.01,
+              "max": 0.06,
+              "paso": 0.005,
+              "valor": 0.03,
+              "formato": "%"
+            },
+            {
+              "var": "N",
+              "nombre": "Years in retirement",
+              "min": 15,
+              "max": 35,
+              "paso": 1,
+              "valor": 25
+            }
+          ],
+          "pie": "Assumes a constant salary in today's money, a fixed real return and that the savings are fully spent in N years. Move the age: the curve shoots up after 40."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "You start at",
+            "Years of saving",
+            "Savings needed (70% desired, 20% pension, 3% real, 25 years in retirement)"
+          ],
+          "filas": [
+            [
+              "25",
+              "40",
+              "≈ 11.5% of salary"
+            ],
+            [
+              "35",
+              "30",
+              "≈ 18.3%"
+            ],
+            [
+              "45",
+              "20",
+              "≈ 32.4%"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "s = (R - p)\\,\\frac{1-(1+r)^{-N}}{(1+r)^{T}-1}",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$s$: share of salary you must save each year.",
+            "$R$: desired retirement income, as a fraction of salary (70% = 0.7).",
+            "$p$: expected pension, as a fraction of salary.",
+            "$r$: annual real return.",
+            "$N$: years in retirement; $T$: years of saving.",
+            "The numerator is the value, at retirement, of receiving $R - p$ for $N$ years; the denominator, how much an annual saving grows over $T$ years, both divided by $r$, which cancels out [f5]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "You spend 20,000 a month and expect a pension of 8,000. How much capital do you need under the 4% rule?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "What your savings must cover each year.",
+          "tex": "(20{,}000 - 8{,}000) \\cdot 12 = 144{,}000"
+        },
+        {
+          "texto": "Multiply by 25 (the same as dividing by 0.04).",
+          "tex": "144{,}000 \\cdot 25 = 3{,}600{,}000"
+        },
+        {
+          "texto": "That's the goal in today's money. The [[interes-compuesto|compounding]] of your contributions does the rest: the chart tells you what share of your salary to set aside depending on your age."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Without a number, saving for retirement is a wish; with one, it's a measurable [[metas-de-ahorro|savings goal]].",
+            "The calculation shows the **cost of waiting**: between starting at 25 and at 45, the required rate almost triples.",
+            "It helps you choose between real levers: saving more, retiring later (more years of saving and fewer in retirement), spending less in retirement or investing with more risk, depending on your [[perfil-de-inversionista|profile]].",
+            "Your mandatory pension counts: in many countries it covers a significant share of income [f3], so knowing it keeps you from saving too much or too little. See [[sistemas-de-pensiones|pension systems]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "The 4% rule is based on historical U.S. market data and a portfolio with a large share in stocks; it guarantees nothing in other countries, with other portfolios or in the future [f1][f2].",
+            "For retirements longer than 30 years, or with high fees, many analyses suggest a lower withdrawal rate, that is, a larger goal.",
+            "The formula assumes constant returns. In reality, a bad market streak right at the start of retirement can seriously damage the plan (sequence risk).",
+            "Health costs in old age and longevity are uncertain: [[seguro-de-gastos-medicos|health insurance]] and an extra margin reduce that risk."
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "This is an educational estimate, not a personal plan. Pensions, taxes and available products depend on the country."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Calculate my goal",
+    "texto": "In Finance's financial calculators, use \"Financial independence\": enter the monthly spending your pension won't cover and the withdrawal rate, and create the goal with the result."
+  },
+  "comprueba": [
+    {
+      "p": "Under the 4% rule, how much capital do you need to withdraw 100,000 a year?",
+      "o": [
+        "400,000",
+        "2,500,000",
+        "4,000,000"
+      ],
+      "c": 1,
+      "x": "100,000 / 0.04 = 2,500,000, that is, 25 times your annual spending."
+    },
+    {
+      "p": "Which change reduces the required savings rate the most?",
+      "o": [
+        "Starting 10 years earlier",
+        "Switching banks",
+        "Saving in cash"
+      ],
+      "c": 0,
+      "x": "More years of saving give compound interest more time and spread out the effort."
+    },
+    {
+      "p": "If your expected pension goes up, what happens to what you need to save?",
+      "o": [
+        "It goes up",
+        "It goes down",
+        "It doesn't change"
+      ],
+      "c": 1,
+      "x": "The pension covers a larger share of the desired income; your savings need to cover less."
+    },
+    {
+      "p": "Why isn't the 4% rule a guarantee?",
+      "o": [
+        "Because it's illegal",
+        "Because it's based on one country's historical data and assumes a certain portfolio",
+        "Because it only applies to young people"
+      ],
+      "c": 1,
+      "x": "It worked in the past of U.S. markets; the future, other markets and other fees may be different."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "To spend 144,000 a year from your savings you need about 3.6 million: 25 times the spending."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "What share of your salary would you have to save if you start at 45 instead of 25?"
+    },
+    {
+      "tipo": "mito",
+      "texto": "\"The 4% rule is a guarantee\": it's a lesson from history, not a promise."
+    }
+  ]
+}

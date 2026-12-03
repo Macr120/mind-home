@@ -1,0 +1,204 @@
+{
+  "titulo": "Down payment and closing costs",
+  "esencial": "The **down payment** is the part of the home's price you pay with your own money; the loan covers the rest. On top of that are the **closing costs** (taxes, notary, registration, appraisal and fees), which are almost never financed: in Mexico, notary-related costs are around 6% to 8% of the value, according to CONDUSEF. You need to save both without leaving yourself without a cushion.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "A bank or institution rarely lends 100% of the home's value. The part it finances is called the **loan-to-value** (aforo in Mexico); the part you put in, the **down payment**: if the loan-to-value is 80%, the down payment is 20%. The down payment is not an expense: it remains your wealth inside the house. Closing costs, on the other hand, are paid once and not recovered [f5]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Cost",
+            "What it is",
+            "Who usually pays it"
+          ],
+          "filas": [
+            [
+              "Property acquisition tax",
+              "A local tax on the purchase; in Mexico, the ISAI, at a rate set by each state or municipality.",
+              "The buyer."
+            ],
+            [
+              "Notary fees",
+              "For reviewing the transaction, drafting the deed and processing it. See [[que-hace-un-notario|what a notary does]].",
+              "The buyer, unless agreed otherwise."
+            ],
+            [
+              "Registration fees",
+              "For recording the purchase (and the mortgage) in the public property registry.",
+              "The buyer."
+            ],
+            [
+              "Appraisal",
+              "An assessment of the home's value required by the loan. See [[avaluo-y-escrituras|appraisal and deeds]].",
+              "The buyer."
+            ],
+            [
+              "Origination fee and other loan charges",
+              "What the institution charges for granting the loan: origination, credit check, first insurance premiums.",
+              "The buyer."
+            ],
+            [
+              "Tax on the gain from the sale",
+              "In Mexico, the seller's income tax (ISR), which may be exempt if it is their home, within limits.",
+              "The seller."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "In Mexico, CONDUSEF, the financial consumer protection agency, estimates notary-related costs (fees, ISAI and registration) at between 6% and 8% of the home's value [f1]. The exact figures depend on the state, the value and the institution: ask the notary and the bank for a written estimate."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "The **cash you need** on closing day is the down payment plus closing costs; it's wise to add a margin for moving, initial repairs and furniture, and not to touch your [[fondo-de-emergencia|emergency fund]]:"
+        },
+        {
+          "t": "p",
+          "texto": "$\\text{Cash} = V \\cdot (e + g) + \\text{margin}$, where $V$ is the home's value, $e$ the down payment percentage and $g$ the closing cost percentage."
+        },
+        {
+          "t": "p",
+          "texto": "The upfront cost varies a lot from one institution to another. In a 2026 example using CONDUSEF's simulator, for a 2,000,000 home with a 20% down payment over 15 years, the upfront cost ranged from 400,000 at one bank to 553,916 at another, even though the latter had the lowest monthly payment [f2][f3]. Compare both things, not just one."
+        },
+        {
+          "t": "p",
+          "texto": "**A larger down payment** means a smaller loan: the monthly payment goes down, total interest goes down and sometimes the rate improves. **A smaller down payment** lets you buy sooner and keep liquidity, but makes the [[credito-hipotecario|mortgage]] more expensive. At a 10.5% rate over 20 years, each additional 100,000 of down payment lowers the monthly payment by about 998 and total interest by about 139,611."
+        },
+        {
+          "t": "nota",
+          "texto": "Depending on the country, there is help with the down payment. In Mexico, the balance of the Infonavit housing sub-account, which the employer funds with 5% of salary, can be applied to the loan as part of the payment [f4]; Fovissste has a similar scheme for government workers."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "You want a 2,000,000 home. You estimate closing costs of 7% (within CONDUSEF's range) and a loan at 10.5% over 20 years. Compare putting down 10% or 20%.",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Closing costs in both cases:",
+          "tex": "2{,}000{,}000 \\times 0.07 = 140{,}000"
+        },
+        {
+          "texto": "10% down payment: cash = 200,000 + 140,000 = 340,000; loan of 1,800,000 → monthly payment ≈ 17,970.84; total interest ≈ 2,513,001."
+        },
+        {
+          "texto": "20% down payment: cash = 400,000 + 140,000 = 540,000; loan of 1,600,000 → monthly payment ≈ 15,974.08; total interest ≈ 2,233,779."
+        },
+        {
+          "texto": "Saving 200,000 more saves about 1,997 a month and about 279,222 in interest over 20 years. If saving it would take you several years of renting, compare with [[rentar-o-comprar|rent or buy]]."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Forgetting closing costs leaves many purchases half-done**: at 7%, on a 2,000,000 home that's 140,000 the loan doesn't cover.",
+            "**The down payment is a large savings goal with a date**: break it into monthly contributions. See [[metas-de-ahorro|savings goals]] and [[ahorro-automatico|automatic saving]].",
+            "**A good down payment reduces risk**: if prices fall, you are less likely to owe more than the house is worth.",
+            "**Liquidity after buying**: being left without savings just as you take on new debt and owner's costs (property tax, maintenance, repairs) is the most fragile situation."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "What really happens"
+          ],
+          "filas": [
+            [
+              "\"Once I have the down payment I can buy.\"",
+              "The closing costs are still missing, and in Mexico they are usually 6% to 8% of the value in notary-related costs alone [f1]."
+            ],
+            [
+              "\"The down payment is money lost.\"",
+              "It is your capital inside the home; what you don't get back are the closing costs and the interest."
+            ],
+            [
+              "\"The smallest down payment is always best.\"",
+              "You keep liquidity, but pay more interest; the ideal depends on your cushion and the rate."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Create the goal in Finance",
+    "texto": "In Savings, create a goal with the down payment plus closing costs and the date you want to buy; you'll see how much to set aside each month."
+  },
+  "comprueba": [
+    {
+      "p": "The bank finances 85% of the home's value. What percentage is your down payment?",
+      "o": [
+        "85%",
+        "15%",
+        "It depends on the notary"
+      ],
+      "c": 1,
+      "x": "The down payment is what the loan-to-value doesn't cover: 100% − 85% = 15%."
+    },
+    {
+      "p": "Which of these payments is NOT recovered when you buy a home?",
+      "o": [
+        "The down payment",
+        "The notary costs",
+        "The principal payment"
+      ],
+      "c": 1,
+      "x": "The down payment and the principal paid remain as wealth; notary costs are paid and don't come back."
+    },
+    {
+      "p": "A 1,500,000 home, a 10% down payment and closing costs of 7%. What is the minimum cash you need?",
+      "o": [
+        "150,000",
+        "255,000",
+        "105,000"
+      ],
+      "c": 1,
+      "x": "150,000 down payment plus 105,000 in costs: 1,500,000 × 0.17 = 255,000, not counting the margin."
+    },
+    {
+      "p": "Two banks: one has a lower monthly payment, the other a lower upfront cost. What do you do?",
+      "o": [
+        "Always choose the lower monthly payment",
+        "Compare both, plus the total payment, against the cash I have available",
+        "Choose the lower upfront cost without looking further"
+      ],
+      "c": 1,
+      "x": "In CONDUSEF's simulator, the bank with the lowest monthly payment asked for almost 154,000 more upfront: you have to look at everything."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "error",
+      "texto": "Saving only the down payment and forgetting closing costs: in Mexico, between 6% and 8% of the value."
+    },
+    {
+      "tipo": "dato",
+      "texto": "For the same house, the upfront cost ranged from 400,000 to almost 554,000 depending on the bank."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "How much do you save in interest by putting down 20% instead of 10%?"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "titulo": "La regla 50/30/20",
+  "esencial": "Es una guía para repartir el ingreso neto: alrededor del 50 % para necesidades, el 30 % para deseos y el 20 % para ahorro y pago adicional de deudas. Sirve como punto de partida, no como ley: con ingresos bajos las necesidades suelen pasar del 50 %.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "La propusieron Elizabeth Warren y su hija Amelia Warren Tyagi en el libro *All Your Worth* (2005) como una forma sencilla de equilibrar el [[presupuesto-personal|presupuesto personal]] sin llevar decenas de categorías [f1]. Se aplica sobre el **ingreso neto**, es decir, lo que llega después de impuestos y descuentos de nómina."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Bloque", "Qué entra", "Prueba para clasificar"],
+          "filas": [
+            ["50 % Necesidades", "Vivienda, servicios básicos, comida del súper, transporte al trabajo, seguros obligatorios, cuidado de los hijos y el [[pago-minimo|pago mínimo]] de las deudas.", "¿Lo tendrías que pagar aunque perdieras el empleo mañana? [f1]"],
+            ["30 % Deseos", "Comer fuera, entretenimiento, suscripciones, ropa más allá de lo básico, viajes, mejoras que podrías posponer.", "¿Podrías dejarlo un mes sin consecuencias graves?"],
+            ["20 % Ahorro y deudas", "[[fondo-de-emergencia|Fondo de emergencia]], [[ahorro-para-el-retiro|ahorro para el retiro]], metas, e inversión; también lo que pagas a tus deudas **por encima** del mínimo.", "¿Mejora tu situación futura?"]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "Calcula tu ingreso neto mensual (si cobras por quincena, súmalas; si tu ingreso varía, usa un mes bajo)." },
+            { "texto": "Multiplica por 0,5, 0,3 y 0,2 para obtener los tres topes." },
+            { "texto": "Clasifica cada gasto con la prueba de la tabla. Un mismo rubro puede partirse: la comida del súper es necesidad; la comida a domicilio, deseo." },
+            { "texto": "Compara tu reparto real con el ideal y decide qué bloque ajustar." }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "La regla no dice qué gastar dentro de cada bloque: solo pone límites a los tres grandes. Por eso es fácil de mantener, y por eso mismo no sustituye al registro detallado cuando hay que encontrar en qué se va el dinero."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": { "var": "I", "nombre": "Ingreso neto mensual", "desde": 5000, "hasta": 60000 },
+          "y": { "nombre": "% del ingreso" },
+          "series": [
+            { "expr": "100*N/I", "nombre": "Lo que se llevan tus necesidades" },
+            { "expr": "50", "nombre": "Tope de la regla (50 %)" }
+          ],
+          "parametros": [
+            { "var": "N", "nombre": "Costo mensual de tus necesidades", "min": 3000, "max": 20000, "paso": 500, "valor": 8000 }
+          ],
+          "pie": "Unas necesidades que cuestan lo mismo pesan mucho más sobre un ingreso pequeño: a la izquierda del cruce con la línea del 50 %, la regla no se puede cumplir tal cual."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "N = 0{,}5\\,I \\qquad D = 0{,}3\\,I \\qquad A = 0{,}2\\,I",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$I$: ingreso neto del mes.",
+            "$N$: tope para necesidades.",
+            "$D$: tope para deseos.",
+            "$A$: mínimo para ahorro y pago extra de deudas."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Tu ingreso neto es 20 000 al mes. Hoy gastas 11 500 en necesidades, 6 500 en deseos y ahorras 2 000. ¿Cómo te compara la regla?",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Topes de la regla.", "tex": "N = 10\\,000 \\quad D = 6\\,000 \\quad A = 4\\,000" },
+        { "texto": "Necesidades: te pasas por 1 500 (57,5 % del ingreso)." },
+        { "texto": "Deseos: te pasas por 500 (32,5 %). Ahorro: te faltan 2 000 (10 %)." },
+        { "texto": "Lo más rápido de mover suele ser el bloque de deseos; las necesidades bajan más despacio (mudanza, cambiar de plan de celular, renegociar un crédito)." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Da un orden de prioridades claro**: primero lo indispensable, luego el futuro y lo demás con lo que queda.",
+            "**Protege el ahorro**: al fijar un 20 %, el ahorro deja de ser «lo que sobre».",
+            "**Pone a las deudas en su lugar**: el mínimo es obligación (necesidad); lo que abonas de más acelera la salida y cuenta como avance, por ejemplo con el [[metodo-avalancha|método avalancha]].",
+            "**Sirve como diagnóstico rápido**: si las necesidades pasan del 50 %, el problema es estructural (vivienda, auto, deudas) y no se arregla recortando cafés."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Los porcentajes salieron de la realidad de clase media de Estados Unidos. En México, en 2024, alimentos, bebidas y tabaco se llevaron el 37,7 % del gasto monetario de los hogares, y transporte y comunicaciones el 19,5 %: esos dos rubros ya suman más de la mitad del gasto promedio [f2]. Con ingresos bajos, las necesidades pueden superar con facilidad el 50 %."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Ajusta las proporciones a tu caso**: 60/20/20 o 70/20/10 son adaptaciones comunes; lo importante es que el ahorro exista y que los deseos no se coman el futuro.",
+            "**Con deudas caras o sin fondo de emergencia**, conviene pasar parte del 30 % al 20 % hasta salir de ellas.",
+            "**Con ingresos que suben y bajan**, la regla se aplica sobre un ingreso base prudente, no sobre el mes bueno (ver [[presupuesto-con-ingresos-variables|presupuesto con ingresos variables]]).",
+            "**La frontera necesidad–deseo es personal**: la regla funciona si clasificas con honestidad, no si todo termina en «necesidades»."
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Es una regla práctica de educación financiera, no un estándar oficial; los organismos públicos recomiendan en general registrar gastos y fijar metas, con el reparto que cada hogar pueda sostener [f3]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Revisar mi reparto en el Despacho",
+    "texto": "En Flujo › Balance mira tus gastos por categoría y compara el total con el 50 % y el 30 % de tus ingresos del mes."
+  },
+  "comprueba": [
+    {
+      "p": "Con un ingreso neto de 15 000, ¿cuánto debería ir a ahorro y deudas según la regla?",
+      "o": ["1 500", "3 000", "4 500"],
+      "c": 1,
+      "x": "El 20 % de 15 000 es 3 000."
+    },
+    {
+      "p": "El pago mínimo de tu tarjeta, ¿en qué bloque va?",
+      "o": ["Necesidades", "Deseos", "Ahorro y deudas"],
+      "c": 0,
+      "x": "El mínimo es una obligación; solo lo que pagas por encima del mínimo cuenta en el 20 %."
+    },
+    {
+      "p": "Tus necesidades fijas cuestan 9 000 y tu ingreso neto es 12 000. ¿Qué dice eso?",
+      "o": ["Que gastas demasiado en deseos", "Que la regla no cabe tal cual y el ajuste es estructural", "Que ya ahorras el 25 %"],
+      "c": 1,
+      "x": "9 000 / 12 000 = 75 % en necesidades: recortar deseos no basta; hay que mover vivienda, transporte, deudas o ingreso."
+    },
+    {
+      "p": "¿Sobre qué ingreso se calcula la regla?",
+      "o": ["El bruto, antes de impuestos", "El neto, lo que de verdad llega", "El del mejor mes del año"],
+      "c": 1,
+      "x": "Warren y Tyagi la plantean sobre el ingreso después de impuestos."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "En México, comida y transporte ya se llevan más de la mitad del gasto de un hogar promedio." },
+    { "tipo": "error", "texto": "Meter Netflix y comer fuera en «necesidades» para que la regla cuadre." },
+    { "tipo": "pregunta", "texto": "¿Lo tendrías que pagar aunque perdieras el trabajo mañana? Así se distingue necesidad de deseo." }
+  ]
+}

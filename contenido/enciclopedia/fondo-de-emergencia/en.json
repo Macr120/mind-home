@@ -1,0 +1,257 @@
+{
+  "titulo": "Emergency fund",
+  "esencial": "Money set aside only for unexpected events (a repair, an illness, losing your income), kept in a safe place and available immediately. The usual goal is to cover three to six months of essential expenses, starting with a small amount.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "A cash reserve for expenses you didn't plan —repairing the car or the house, a medical bill, a loss of income—, kept separate from your day-to-day money [f1]. Its job is not to earn a return but to **keep an unexpected event from turning into debt** or into selling something in a hurry at a bad price."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "It is an emergency",
+            "It is not an emergency"
+          ],
+          "filas": [
+            [
+              "Losing your job or a sharp drop in income.",
+              "Sales, vacations, the new phone."
+            ],
+            [
+              "An urgent medical expense not covered by insurance.",
+              "Expenses you knew were coming: property tax, enrollment fees, the annual insurance premium (those go in the budget)."
+            ],
+            [
+              "An essential repair to the car you work with or to your home.",
+              "Year-end gifts and parties."
+            ]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Write down what counts as an emergency for you and always apply it the same way; that way the fund doesn't get diluted in expenses that were in fact foreseeable [f1]."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "It is calculated on **essential expenses**, the ones you would have to keep paying even if you stopped earning: housing, food, utilities, transportation, health and minimum debt payments (mainly the necessary [[gastos-fijos-y-variables|fixed expenses]]). The most common benchmark is three to six months of those expenses [f2]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Your situation",
+            "What to aim for"
+          ],
+          "filas": [
+            [
+              "Stable job, two incomes at home, no dependents",
+              "About 3 months."
+            ],
+            [
+              "A single income, children or other people in your care",
+              "About 6 months."
+            ],
+            [
+              "Variable income, self-employed or a highly specialized career",
+              "More than 6 months: it takes you longer to recover your income [f2]. See [[presupuesto-con-ingresos-variables|budgeting on a variable income]]."
+            ]
+          ]
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "m",
+            "nombre": "Months saving",
+            "desde": 0,
+            "hasta": 60
+          },
+          "y": {
+            "nombre": "Pesos"
+          },
+          "series": [
+            {
+              "expr": "A*m",
+              "nombre": "Fund accumulated"
+            },
+            {
+              "expr": "k*G",
+              "nombre": "Fund goal"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "A",
+              "nombre": "Monthly contribution",
+              "min": 500,
+              "max": 10000,
+              "paso": 250,
+              "valor": 1500
+            },
+            {
+              "var": "G",
+              "nombre": "Essential expenses per month",
+              "min": 3000,
+              "max": 40000,
+              "paso": 500,
+              "valor": 12000
+            },
+            {
+              "var": "k",
+              "nombre": "Months of coverage",
+              "min": 1,
+              "max": 12,
+              "paso": 1,
+              "valor": 3
+            }
+          ],
+          "pie": "Where the two lines cross is the month you complete the fund. Raise the contribution or lower essential expenses and see how much sooner you get there."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Where to keep it**: liquid and safe, in a savings account at a regulated bank or credit union, separate from your spending account [f1][f2]. In Mexico, IPAB (the bank deposit insurance agency) protects bank deposits up to 400,000 UDIS (inflation-indexed investment units) per person per bank [f5].",
+            "**Where not to**: in investments that may fall just when you need them, or in anything that takes days to turn into cash. Earning something helps against [[rendimiento-real-e-inflacion|inflation]], but availability comes first.",
+            "**How to fill it**: with a concrete goal, steady contributions, automatic transfers and windfalls (year-end bonus, tax refund, cash gifts) [f1]. See [[ahorro-automatico|automatic saving]].",
+            "**After using it**: refill it with the same strategies before going back to other goals [f1]."
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "alcancia.jpg",
+          "alt": "Clear plastic container full of bills and coins, on a rug.",
+          "pie": "Savings kept at home are close at hand, but they earn nothing and can be lost or stolen. For the emergency fund, a protected and available account is better."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "F = k \\cdot G \\qquad m = \\frac{F - S}{A}",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$F$: size of the fund.",
+            "$k$: months of coverage (usually 3 to 6).",
+            "$G$: essential expenses for one month.",
+            "$S$: what you have already saved for this.",
+            "$A$: monthly contribution; $m$: months it will take you to complete it."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Your essential expenses are 12,000 a month, you have nothing saved and you can set aside 1,500 a month. How long until you have one month of coverage, and how long until you have three?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "First goal, one month of expenses.",
+          "tex": "m = 12{,}000 / 1{,}500 = 8 \\text{ months}"
+        },
+        {
+          "texto": "Three-month goal.",
+          "tex": "F = 3 \\cdot 12{,}000 = 36{,}000 \\qquad m = 36{,}000 / 1{,}500 = 24 \\text{ months}"
+        },
+        {
+          "texto": "If you also put in half of a 9,000 year-end bonus, you subtract 4,500 from what's left: three months of coverage in 21 months instead of 24."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Many households don't have one.** In the United States, 63% of adults said in 2025 that they would cover an unexpected 400-dollar expense with cash or its equivalent; the rest would have to borrow, sell something or couldn't pay it [f3].",
+            "**In Mexico the cushion tends to be thin**: in 2023, 52.0% of adults had some savings, and for 57.3% of them it amounted to half a month's income or less; only 10.3% had more than three months. 34.6% said they had little or no ability to cope with unexpected expenses [f4].",
+            "**It avoids expensive debt**: without a fund, the unexpected ends up on the [[tarjeta-de-credito|credit card]] or in high-interest loans [f1].",
+            "**It gives you room in the face of [[desempleo|unemployment]]**: looking for work with months covered lets you choose better.",
+            "**It protects your investments**: with a separate fund you don't have to sell when the market is down [f2]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Three to six months is a benchmark, not an exact figure: different experts suggest more or less depending on how stable the income is. A fund is no substitute for insurance: an accident or a major hospital stay can cost much more than six months of expenses, and that is what [[seguro-de-gastos-medicos|health insurance]] is for."
+        },
+        {
+          "t": "nota",
+          "texto": "If you have very high-interest debts, a common strategy is to first build a small fund (for example, one month of expenses) and then split the effort between the debt and completing the fund."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Create my fund in Finance",
+    "texto": "In Goals › Savings/Investing, create the goal \"Emergency fund\" for three months of your essential expenses and record each contribution."
+  },
+  "comprueba": [
+    {
+      "p": "Your essential expenses are 10,000 a month. What fund range is the usual benchmark?",
+      "o": [
+        "10,000 to 20,000",
+        "30,000 to 60,000",
+        "100,000 to 120,000"
+      ],
+      "c": 1,
+      "x": "Three to six months of essential expenses: 3 × 10,000 to 6 × 10,000."
+    },
+    {
+      "p": "What is the best place for the emergency fund?",
+      "o": [
+        "Shares of a single company",
+        "A regulated, separate and available savings account",
+        "A five-year term deposit"
+      ],
+      "c": 1,
+      "x": "It must be available immediately and not lose value just when you need it."
+    },
+    {
+      "p": "You're self-employed and your income changes a lot from month to month. What do you do with the goal?",
+      "o": [
+        "I lower it to one month",
+        "I raise it above six months",
+        "I don't need a fund"
+      ],
+      "c": 1,
+      "x": "With an income that varies or is hard to replace, a larger reserve is wise."
+    },
+    {
+      "p": "You used half the fund on a repair. What comes next?",
+      "o": [
+        "Refill it before going back to other goals",
+        "Leave it as is: it did its job",
+        "Take out a loan to refill it"
+      ],
+      "c": 0,
+      "x": "The fund exists to be used, and afterward it is rebuilt with contributions."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "In Mexico, more than half of those who save have only two weeks' income put away."
+    },
+    {
+      "tipo": "error",
+      "texto": "Using the emergency fund for vacations or property tax: that's not an emergency."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "If you lost your income tomorrow, how many months could you hold out?"
+    }
+  ]
+}

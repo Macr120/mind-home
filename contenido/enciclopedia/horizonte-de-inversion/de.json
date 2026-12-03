@@ -1,0 +1,216 @@
+{
+  "titulo": "Anlagehorizont",
+  "esencial": "Der Anlagehorizont ist die Zeit, bis du das Geld brauchst. Er ist der Faktor, der am stärksten bestimmt, wie viel Risiko du eingehen kannst: Was du bald brauchst, gehört in stabile Anlagen, und nur Geld, das jahrelang warten kann, sollte den Einbrüchen der Börse ausgesetzt werden.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Er ist die Zahl der Monate oder Jahre, die du eine Anlage halten willst, bevor du das Geld für ein konkretes Ziel verwendest [f1]. Jedes Ziel hat seinen eigenen: Der [[fondo-de-emergencia|Notgroschen]] hat Horizont null (er kann morgen gebraucht werden), die Anzahlung für ein Haus vielleicht drei Jahre und die [[ahorro-para-el-retiro|Altersvorsorge]] dreißig oder mehr."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Horizont",
+            "Priorität",
+            "Anlagen, die meist passen"
+          ],
+          "filas": [
+            [
+              "Kurz (weniger als 3 Jahre)",
+              "Dass das Geld vollständig und verfügbar ist.",
+              "Einlagen, kurzfristige Schuldtitel, Geldmarktfonds."
+            ],
+            [
+              "Mittel (3 bis 10 Jahre)",
+              "Gleichgewicht zwischen Stabilität und Wachstum.",
+              "Mischung aus [[bonos-y-renta-fija|festverzinslichen Anlagen]] und etwas Aktien."
+            ],
+            [
+              "Lang (mehr als 10 Jahre)",
+              "Wachstum über der Inflation.",
+              "Höherer Aktienanteil, gestreut."
+            ]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Die Grenzen bei 3 und 10 Jahren sind Richtwerte, wie sie in der Finanzbildung üblich sind; wichtig ist die Logik, nicht die genaue Zahl."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Ein langer Zeitraum erlaubt mehr Risiko aus zwei Gründen: Es bleibt Zeit, damit sich der Markt von einem Einbruch erholt, ohne dass man im schlechtesten Moment verkaufen muss, und gute und schlechte Jahre gleichen sich im Durchschnitt tendenziell aus [f1] [f2]."
+        },
+        {
+          "t": "p",
+          "texto": "In einem einfachen Modell, in dem jedes Jahr unabhängig ist, mit mittlerer Rendite $\\mu$ und Volatilität $\\sigma$, hat die **durchschnittliche jährliche** Rendite über $T$ Jahre eine Streuung von $\\sigma/\\sqrt{T}$: Sie wird mit der Dauer enger [f3]. Mit $\\mu = 7$ % und $\\sigma = 18$ % reicht die ungefähre Spanne von zwei Standardabweichungen in einem Jahr von −29 % bis 43 %, über 20 Jahre aber von −1 % bis 15 % im Jahresdurchschnitt."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "T",
+            "nombre": "Jahre investiert",
+            "desde": 1,
+            "hasta": 30
+          },
+          "y": {
+            "nombre": "Durchschnittliche Jahresrendite (%)"
+          },
+          "series": [
+            {
+              "expr": "100*(m+2*s/sqrt(T))",
+              "nombre": "Günstiges Szenario"
+            },
+            {
+              "expr": "100*m",
+              "nombre": "Mittlere Rendite"
+            },
+            {
+              "expr": "100*(m-2*s/sqrt(T))",
+              "nombre": "Ungünstiges Szenario"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "m",
+              "nombre": "Mittlere Jahresrendite",
+              "min": 0,
+              "max": 0.12,
+              "paso": 0.005,
+              "valor": 0.07,
+              "formato": "%"
+            },
+            {
+              "var": "s",
+              "nombre": "Jährliche Volatilität",
+              "min": 0.02,
+              "max": 0.35,
+              "paso": 0.01,
+              "valor": 0.18,
+              "formato": "%"
+            }
+          ],
+          "pie": "Der Fächer schließt sich mit den Jahren: Nach einem Jahr kann das Ergebnis stark negativ sein; nach 20 Jahren bleibt der Jahresdurchschnitt in diesem Modell fast immer positiv. Erhöhe die Volatilität und sieh, wie viele Jahre nötig sind, bis das ungünstige Szenario über null kommt."
+        },
+        {
+          "t": "p",
+          "texto": "Achte darauf, was enger wird: der **Jahresdurchschnitt**, nicht der Endbetrag. In Geld gemessen ist der Unterschied zwischen einem guten und einem schlechten Szenario nach 30 Jahren riesig, weil er sich über viele Jahre aufzinst [f3]. Deshalb wechselt man meist nach und nach in stabilere Anlagen, je näher das Ziel rückt: So ruiniert ein schlechtes Jahr am Ende nicht das Angesparte [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Du sparst 200.000 für die Anzahlung auf ein Haus, das du in 18 Monaten kaufen willst. Ein Freund rät dir, es in Aktien zu stecken, „weil die mehr bringen“. Was passiert, wenn der Markt kurz vor dem Kauf um 30 % fällt?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Wert nach dem Einbruch.",
+          "tex": "200\\,000 \\cdot 0{,}70 = 140\\,000"
+        },
+        {
+          "texto": "Um die 200.000 zurückzuholen, brauchst du einen Anstieg um 43 %, und du hast keine Zeit, darauf zu warten.",
+          "tex": "200\\,000 / 140\\,000 - 1 \\approx 42{,}9\\,\\%"
+        },
+        {
+          "texto": "Bei 18 Monaten Horizont wiegt das Risiko, das Ziel zu verfehlen, schwerer als die erwartete Zusatzrendite: Ein stabiles Instrument passt besser."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Er ordnet deine Entscheidungen**: Jedem deiner [[metas-de-ahorro|Sparziele]] einen Horizont zuzuordnen legt fest, welcher Teil des Geldes [[riesgo-y-rendimiento|Risiko]] tragen kann.",
+            "**Er ist die Grundlage des [[perfil-de-inversionista|Anlegerprofils]]**, zusammen mit deiner Risikotoleranz und deiner Lage [f2].",
+            "**Er gibt dem [[interes-compuesto|Zinseszins]] Zeit**: Mehr Anlagejahre vervielfachen die Wirkung jeder Einzahlung.",
+            "**Er ändert sich mit dem Leben**: Ein langer Horizont wird mit den Jahren kurz; die [[diversificacion|Vermögensaufteilung]] sollte entsprechend überprüft werden."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Das Modell unabhängiger Jahre ist eine Vereinfachung: In der Realität gibt es lange Phasen schlechter Ergebnisse. Der japanische Nikkei-Index etwa brauchte mehr als drei Jahrzehnte, um sein Hoch von 1989 wieder zu erreichen. Die langfristigen historischen Zahlen sprechen im Durchschnitt für Aktien [f4], aber ein langer Zeitraum verringert das Risiko, er beseitigt es nicht."
+        },
+        {
+          "t": "imagen",
+          "archivo": "nikkei.png",
+          "alt": "Rotes Liniendiagramm des Nikkei 225 von 1970 bis 2025: Er steigt bis 1989 auf fast 39.000, fällt dann und übertrifft dieses Niveau erst Mitte der 2020er-Jahre.",
+          "pie": "Der Nikkei 225 der Tokioter Börse. Wer auf dem Hoch von 1989 kaufte, wartete mehr als drei Jahrzehnte, bis dieses Niveau wieder erreicht war."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Meinen Zielen ein Datum geben",
+    "texto": "Lege unter Ziele · Sparen/Investieren jedes Ziel mit seinem Datum an; die Zeit bis zu diesem Datum ist sein Anlagehorizont."
+  },
+  "comprueba": [
+    {
+      "p": "Welchen Anlagehorizont hat der Notgroschen?",
+      "o": [
+        "Lang",
+        "Praktisch null: Er kann morgen gebraucht werden",
+        "Mittel"
+      ],
+      "c": 1,
+      "x": "Seine Aufgabe ist, jederzeit verfügbar zu sein, also darf er nicht von der Börse abhängen."
+    },
+    {
+      "p": "Was wird im Modell unabhängiger Jahre mit längerer Dauer enger?",
+      "o": [
+        "Der Unterschied in Geld zwischen den Szenarien",
+        "Die Streuung der durchschnittlichen Jahresrendite",
+        "Die mittlere Rendite"
+      ],
+      "c": 1,
+      "x": "Die Streuung des Jahresdurchschnitts sinkt wie σ/√T; die des Endsaldos in Geld nicht."
+    },
+    {
+      "p": "In 18 Monaten brauchst du deine Ersparnisse. Welche Art von Anlage passt am besten?",
+      "o": [
+        "Aktien eines einzigen Unternehmens",
+        "Stabile kurzfristige Instrumente",
+        "Kryptowährungen"
+      ],
+      "c": 1,
+      "x": "Bei wenig Zeit bleibt kein Spielraum, sich von einem Einbruch zu erholen."
+    },
+    {
+      "p": "Warum senkt man meist das Risiko, wenn das Ziel näher rückt?",
+      "o": [
+        "Weil Aktien keine Rendite mehr bringen",
+        "Damit ein schlechtes Jahr am Ende nicht das Angesparte ruiniert",
+        "Wegen der Steuern"
+      ],
+      "c": 1,
+      "x": "Am Ende bleibt keine Zeit mehr zur Erholung, und der Saldo, um den es geht, ist am größten."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "error",
+      "texto": "Das Geld für die Anzahlung, das du nächstes Jahr brauchst, an die Börse bringen."
+    },
+    {
+      "tipo": "dato",
+      "texto": "Fällt der Markt um 30 %, muss er um 43 % steigen, nur damit du wieder da bist, wo du warst."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Wann wirst du dein Geld brauchen? Diese Antwort entscheidet, wie du es anlegst."
+    }
+  ]
+}

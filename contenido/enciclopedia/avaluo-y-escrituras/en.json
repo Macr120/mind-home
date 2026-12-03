@@ -1,0 +1,244 @@
+{
+  "titulo": "Appraisal and deeds",
+  "esencial": "For a home to be legally yours, the purchase must be formalized in a **public deed** before a notary and recorded in the **public property registry**; if there is a loan, an **appraisal** is done first, the assessment by an authorized appraiser of what the property is worth. The notary checks that the seller is the owner and that there are no debts or liens.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Having the home securely in your name: with a supported value, no surprises from previous debts and the ownership recorded, because the sale of a property has no effect against third parties until it is registered [f2]. In Mexico, the sale of real estate requires a special formality and, except in cases of very low value, must be done by public deed [f2]. The details vary **depending on the country**; Mexico is used here as an example."
+        },
+        {
+          "t": "imagen",
+          "archivo": "registro-publico.jpg",
+          "alt": "Large public office hall with colorful murals on the walls and many people lined up between queue barriers.",
+          "pie": "A Public Property Registry in Mexico: recording the deed there is what makes the purchase valid against third parties."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Document",
+            "What it is"
+          ],
+          "filas": [
+            [
+              "Appraisal",
+              "An assessment by an appraiser that estimates the property's market value using comparable sales, its replacement cost and, if applicable, its rent. In Mexico, for home loans, it is governed by rules of the Sociedad Hipotecaria Federal (the federal mortgage agency) and is administratively valid for six months [f1]."
+            ],
+            [
+              "Public deed",
+              "A document drafted by the notary, signed by the parties before them and kept in their official records (protocolo). See [[que-hace-un-notario|what a notary does]]."
+            ],
+            [
+              "Testimonio",
+              "The certified copy of the deed the buyer receives, with the registry recording details."
+            ],
+            [
+              "Certificate of no liens",
+              "A record from the public registry stating who the owner is and whether the property has mortgages, seizures or other encumbrances."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Valid official ID, proof of address and tax details for buyer and seller.",
+            "Marriage certificate and marital property regime for anyone who is married: it determines whether the spouse must sign and in whose name the house will be. See [[matrimonio-y-regimen-de-bienes|marriage and marital property regime]].",
+            "The seller's previous deed (their title) and, if they sell through someone else, a valid [[poder-notarial|power of attorney]].",
+            "Paid property tax and water bills or certificates of no debt; if it's a condominium, a certificate of no unpaid fees. See [[predial-y-mantenimiento|property tax and maintenance]].",
+            "The appraisal, if there is a loan or the local tax authority requires it.",
+            "If you buy with a loan, the institution's approval or instruction letter.",
+            "The money for the price and the costs: taxes, fees, registration fees. See [[enganche-y-gastos-de-compra|down payment and closing costs]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Don't hand over a holding deposit or advance payments without having seen the seller's deed and a recent certificate of no liens.",
+            "Pay by transfer to an account in the name of the seller or the notary, never in cash or to third parties, and keep the receipt.",
+            "Check that the notary is active with the college of notaries or your state's authority.",
+            "Be wary of prices far below market, sellers in a hurry and anyone selling \"with a power of attorney\" you can't verify.",
+            "For pre-sales and purchases from developers, in Mexico the contract must comply with NOM-247-SE-2021 and be registered with Profeco, the consumer protection agency [f3].",
+            "Read the draft deed before signing: names, area, price, boundaries and method of payment must match what was agreed."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "Choose a notary. The buyer usually chooses; if there is a loan, it must be one the institution accepts. Ask for a written estimate of costs and taxes."
+            },
+            {
+              "texto": "Request the appraisal from an authorized valuation unit (if there is a loan, the institution tells you which ones). The appraiser visits the property, measures it, checks its condition and compares it with similar sales [f1]."
+            },
+            {
+              "texto": "Give the documents to the notary. They request the certificate of no liens from the public registry and check that property tax, water and, where applicable, condominium fees are up to date."
+            },
+            {
+              "texto": "The notary calculates the taxes and fees: the local property acquisition tax (in Mexico, ISAI), the registration fees and, on the seller's side, the income tax (ISR) on the sale, from which they may be exempt if it is their home and the price does not exceed 700,000 UDIS [f4]."
+            },
+            {
+              "texto": "Review the draft deed and ask for any errors to be corrected before signing."
+            },
+            {
+              "texto": "Sign the deed before the notary together with the seller (and their spouse, if needed) and, if there is a loan, with the institution, which also signs the mortgage. The price is paid at that moment."
+            },
+            {
+              "texto": "The notary pays the taxes and submits the deed for recording in the public property registry."
+            },
+            {
+              "texto": "Receive the recorded testimonio; it can take weeks or months depending on the state. Keep it in a safe place, along with a digital copy."
+            },
+            {
+              "texto": "Transfer the property tax and water accounts to your name at your municipality, if the notary didn't."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Mistake",
+            "What happens",
+            "How to avoid it"
+          ],
+          "filas": [
+            [
+              "Buying with a private contract and not getting a deed",
+              "The purchase has no effect against third parties; the seller could sell again or one of their creditors could seize the house [f2].",
+              "A deed before a notary and recording in the registry."
+            ],
+            [
+              "Not checking for liens",
+              "You inherit a mortgage or a seizure from the previous owner.",
+              "A recent certificate of no liens before paying."
+            ],
+            [
+              "Ignoring the seller's marital property regime",
+              "The spouse who didn't sign can challenge the sale.",
+              "Check the marriage certificate and that whoever needs to sign does."
+            ],
+            [
+              "Expired appraisal",
+              "The loan is delayed and you have to pay for another one.",
+              "Sign within the six-month validity period [f1]."
+            ],
+            [
+              "Forgetting the costs",
+              "Money runs short on signing day.",
+              "A written estimate from the notary; in Mexico notary-related costs are usually 6% to 8% of the value [f5]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**With a mortgage**: the deed includes the purchase and the mortgage contract; the appraisal is mandatory. See [[credito-hipotecario|mortgage]].",
+            "**Inheritance**: there is no sale; the property passes to the heirs through a court case or a notarial probate procedure, which also ends in a deed and recording. Making a [[testamento|will]] simplifies that step.",
+            "**Gift between relatives**: also requires a deed and its own taxes, depending on the state.",
+            "**Irregular housing**: without a previous deed, no deed can be made in your favor until it is regularized; ask your municipality about regularization programs."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "You have the testimonio of the deed with the stamp and recording details from the public registry.",
+            "A certificate from the registry shows you as the owner (and, if applicable, the mortgage in favor of your bank).",
+            "The property tax bill now comes in your name.",
+            "When you finish paying the loan, request the cancellation of the mortgage, which is also done before a notary and recorded."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Record the home in Finance",
+    "texto": "Record the house in Net worth as an asset with its appraised value and the date of the deed."
+  },
+  "comprueba": [
+    {
+      "p": "You bought with a private contract and never got a deed. What is the main risk?",
+      "o": [
+        "None, the contract is enough",
+        "The purchase has no effect against third parties until it is recorded",
+        "You just pay more property tax"
+      ],
+      "c": 1,
+      "x": "Without recording, the sale has no effect against third parties: another buyer or a creditor of the seller can affect you."
+    },
+    {
+      "p": "Which document tells you whether the house has a mortgage or a seizure from the previous owner?",
+      "o": [
+        "The appraisal",
+        "The certificate of no liens",
+        "The property tax bill"
+      ],
+      "c": 1,
+      "x": "It is issued by the public property registry and shows the encumbrances recorded on the property."
+    },
+    {
+      "p": "What is the appraisal for in a purchase with a loan?",
+      "o": [
+        "To set the price the seller must accept",
+        "So the institution knows what the collateral is worth and how much it can lend",
+        "To calculate the rent"
+      ],
+      "c": 1,
+      "x": "The loan is calculated on the home's value; the appraisal supports it with a technical method."
+    },
+    {
+      "p": "The seller is married under community property and their spouse doesn't sign. What can happen?",
+      "o": [
+        "Nothing",
+        "The spouse can challenge the sale",
+        "The sale becomes cheaper"
+      ],
+      "c": 1,
+      "x": "If the property belongs to both, both must consent; that's why the notary checks the marital property regime."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "error",
+      "texto": "Buying a house \"with a private contract\" and never getting a deed."
+    },
+    {
+      "tipo": "dato",
+      "texto": "An appraisal for a home loan in Mexico is administratively valid for six months."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Do you know which document reveals whether the house you're about to buy has a hidden mortgage?"
+    }
+  ]
+}

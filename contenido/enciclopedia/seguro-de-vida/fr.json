@@ -1,0 +1,207 @@
+{
+  "titulo": "Assurance vie",
+  "esencial": "Une assurance vie verse une somme d'argent aux personnes que tu désignes (les bénéficiaires) si tu meurs pendant qu'elle est en vigueur. Elle permet à ceux qui dépendent de ton revenu de payer les dettes et de continuer à vivre ; si personne ne dépend de toi, tu en as en général peu ou pas besoin.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "C'est une [[que-es-un-seguro|assurance de personnes]] : en échange d'une prime, l'assureur s'engage à verser le **capital assuré** à tes **bénéficiaires** à ton décès. Elle ne remplace pas un bien perdu, mais le revenu et le soutien que ta famille cesse de recevoir [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Type",
+            "Comment elle fonctionne",
+            "Coût et usage"
+          ],
+          "filas": [
+            [
+              "**Temporaire** (à terme)",
+              "Ne couvre qu'une période (1, 10, 20 ans ou jusqu'à un certain âge). Si tu es en vie à l'échéance, elle ne verse rien.",
+              "La moins chère pour chaque peso de protection. Idéale tant qu'il y a de jeunes enfants ou des dettes."
+            ],
+            [
+              "**Vie entière**",
+              "Couvre toute la vie ; elle accumule une valeur de rachat que tu peux retirer ou utiliser si tu résilies.",
+              "Prime beaucoup plus élevée. Utile pour les frais d'obsèques ou la planification successorale."
+            ],
+            [
+              "**Mixte** (dotale)",
+              "Verse le capital si tu meurs pendant la durée du contrat ou, si tu survis, te le remet à l'échéance.",
+              "Mélange protection et épargne ; l'épargne rapporte généralement moins que si tu investissais séparément."
+            ],
+            [
+              "**Avec placement** (universelle, en unités de compte)",
+              "Une partie de la prime est investie ; la valeur dépend des marchés.",
+              "Plus souple et plus complexe ; examine les frais et les garanties."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Beaucoup d'employeurs offrent une **assurance vie collective** comme [[prestaciones-laborales|avantage social]], presque toujours de quelques mois ou années de salaire, qui prend fin quand tu quittes l'emploi [f1]."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "La prime dépend de la probabilité de mourir pendant la durée de validité : ton **âge**, ta **santé**, si tu fumes, ton métier et les sports à risque, en plus du capital assuré et de la durée. C'est pourquoi l'assureur fait remplir un questionnaire et, pour les montants élevés, demande des examens médicaux ; y mentir peut conduire à un refus de paiement [f1]."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Bénéficiaires** : c'est toi qui les désignes et tu peux les changer quand tu veux. Indique leur nom complet et un pourcentage ; s'il n'y a pas de bénéficiaire valable, le capital revient à la succession et peut rester bloqué dans une procédure judiciaire (voir [[herencia-sin-testamento|succession sans testament]]).",
+            "**Mineurs** : selon le pays, ils ne peuvent pas toucher directement le capital ; il faut généralement un tuteur ou une fiducie. Mieux vaut le prévoir avec ton [[testamento|testament]].",
+            "**Exclusions habituelles** : le suicide pendant une période initiale (au Mexique, généralement les deux premières années) et les fausses déclarations à la souscription [f2].",
+            "**Garanties complémentaires** : décès accidentel (capital doublé), invalidité totale et permanente (te verse le capital ou t'exonère des primes), maladies graves."
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Au décès, le bénéficiaire présente l'acte de décès, la police ou ses références et une pièce d'identité. Si tu penses être bénéficiaire et que tu n'as pas la police, au Mexique la CONDUSEF, l'organisme de protection des usagers des services financiers, propose un service gratuit, **SIAB-Vida**, pour vérifier si une personne décédée t'a désigné dans une assurance vie [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "S = D + G + I_a \\cdot n - A",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Une manière simple d'estimer le capital assuré dont tu as besoin est la **méthode des besoins** [f1] :"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "$S$ : capital assuré nécessaire.",
+            "$D$ : les dettes qui resteraient (celles qui ont déjà leur propre assurance, comme beaucoup de crédits immobiliers, ne comptent pas).",
+            "$G$ : frais d'obsèques et objectifs fixes (funérailles, études des enfants).",
+            "$I_a \\cdot n$ : le revenu annuel dont ta famille a besoin de ta part, multiplié par le nombre d'années pendant lesquelles elle en aura besoin.",
+            "$A$ : ce qui existe déjà : épargne, autres assurances, celle de ton emploi.",
+            "C'est une estimation simple : elle ignore les rendements du placement du capital et l'[[inflacion|inflation]], qui sur de longues durées se compensent en partie."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Tu gagnes 15 000 par mois et ta famille aurait besoin de ce revenu pendant 10 ans. Il y a une dette de 300 000 sans assurance, tu prévois 60 000 de frais d'obsèques et tu as déjà 200 000 entre ton épargne et l'assurance de ton emploi. Quel capital assuré chercher ?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Revenu à remplacer.",
+          "tex": "15\\,000 \\cdot 12 \\cdot 10 = 1\\,800\\,000"
+        },
+        {
+          "texto": "Additionne les besoins et soustrais ce qui existe déjà.",
+          "tex": "S = 300\\,000 + 60\\,000 + 1\\,800\\,000 - 200\\,000 = 1\\,960\\,000"
+        },
+        {
+          "texto": "Une assurance temporaire de 10 ou 20 ans pour environ 2 millions couvre ce besoin tant qu'il dure."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Si ta famille dépend de ton revenu, ton décès serait pour elle la perte rare mais impossible à payer que l'assurance est faite pour couvrir.",
+            "Si personne ne dépend de toi et que tu n'as pas de dettes que tu laisserais à d'autres, la priorité est généralement ailleurs : [[fondo-de-emergencia|fonds d'urgence]], [[seguro-de-gastos-medicos|frais médicaux]] et retraite.",
+            "Le besoin évolue avec la vie : il augmente quand tu te maries, as des enfants ou contractes un crédit immobilier, et diminue quand les enfants deviennent autonomes et que les dettes sont remboursées. Réévalue-le à chaque changement.",
+            "**Acheter une temporaire et investir la différence** est une alternative aux assurances avec épargne qu'il vaut la peine de comparer : elle sépare la protection de l'épargne et rend les frais visibles [f1]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "« Les célibataires sans enfants en ont autant besoin. » Si personne ne dépend de ton revenu, l'avantage est faible.",
+            "« L'assurance du travail suffit. » Elle couvre souvent peu d'années de salaire et disparaît si tu changes d'emploi.",
+            "« C'est le testament qui décide qui touche l'assurance. » En général, c'est la désignation des bénéficiaires dans la police qui prime ; tiens-la à jour [f2].",
+            "« Une assurance avec épargne est toujours meilleure parce qu'on “récupère son argent”. » Tu le récupères en échange de primes beaucoup plus élevées ; compare avec une temporaire plus un placement."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "nota",
+          "texto": "Les règles sur les bénéficiaires mineurs, l'imposition du capital assuré et les délais d'exclusion varient selon le pays et la police. Au Mexique, la CONDUSEF conseille et reçoit les réclamations sur les assurances vie [f2]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Voir mon patrimoine",
+    "texto": "Dans le Patrimoine de l'espace Finances, examine tes dettes et ton épargne : ce sont le D et le A du calcul du capital assuré."
+  },
+  "comprueba": [
+    {
+      "p": "Quel type d'assurance vie offre le plus de protection pour chaque peso de prime ?",
+      "o": [
+        "Vie entière",
+        "Temporaire",
+        "Mixte"
+      ],
+      "c": 1,
+      "x": "La temporaire ne couvre qu'une durée et n'accumule pas d'épargne, c'est pourquoi sa prime est la plus basse."
+    },
+    {
+      "p": "Qui a le plus besoin d'une assurance vie ?",
+      "o": [
+        "Une personne seule sans dettes",
+        "Quelqu'un qui fait vivre de jeunes enfants avec son salaire",
+        "Un retraité sans personne à charge"
+      ],
+      "c": 1,
+      "x": "L'assurance vie remplace le revenu dont d'autres dépendent."
+    },
+    {
+      "p": "S'il n'y a pas de bénéficiaire valable dans la police, que devient généralement le capital assuré ?",
+      "o": [
+        "L'assureur le garde",
+        "Il revient à la succession de l'assuré",
+        "Il est partagé entre les voisins"
+      ],
+      "c": 1,
+      "x": "Il fait partie de l'héritage et se répartit selon le testament ou la loi, ce qui peut prendre du temps."
+    },
+    {
+      "p": "Des besoins de 2 000 000 et tu as déjà 500 000 en épargne et en assurances. Quel capital assuré te manque-t-il ?",
+      "o": [
+        "2 500 000",
+        "1 500 000",
+        "500 000"
+      ],
+      "c": 1,
+      "x": "On soustrait ce qui existe déjà : 2 000 000 − 500 000."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "pregunta",
+      "texto": "As-tu besoin d'une assurance vie si personne ne dépend de ton salaire ?"
+    },
+    {
+      "tipo": "error",
+      "texto": "Oublier de mettre à jour les bénéficiaires après un divorce ou la naissance d'un enfant."
+    },
+    {
+      "tipo": "dato",
+      "texto": "Au Mexique, tu peux vérifier gratuitement auprès de la CONDUSEF si quelqu'un t'a désigné bénéficiaire d'une assurance vie."
+    }
+  ]
+}

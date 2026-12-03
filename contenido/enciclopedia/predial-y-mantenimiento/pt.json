@@ -1,0 +1,126 @@
+{
+  "titulo": "Imposto predial e taxas de condomínio",
+  "esencial": "O **imposto predial** é um imposto local que o dono de um imóvel paga todo ano, calculado sobre o seu valor venal (cadastral); as **taxas de condomínio** são o que cada proprietário de um condomínio contribui para as despesas comuns. Junto com os reparos da própria moradia, são custos permanentes de ser dono que precisam entrar no orçamento desde antes da compra.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**Imposto predial.** É um imposto sobre a propriedade imobiliária. No México, quem o cobra são os municípios (na Cidade do México, o governo local): a Constituição reserva a eles os tributos sobre a propriedade imobiliária, e as prefeituras propõem aos congressos estaduais as alíquotas e as **tabelas de valores unitários de terreno e construção** que servem de base para cobrá-los [f1]. Com esse dinheiro são pagos serviços locais como iluminação pública, ruas ou coleta de lixo. Veja [[para-que-sirven-los-impuestos|para que servem os impostos]]."
+        },
+        {
+          "t": "p",
+          "texto": "**Taxas de condomínio.** Quando você mora num condomínio (prédio de apartamentos ou loteamento com áreas comuns), cada proprietário é dono da sua unidade e coproprietário do que é comum: elevadores, jardins, vigilância, limpeza, bombas de água. A lei de condomínios de cada lugar obriga todos a contribuir para essas despesas, na proporção da sua parte, com as taxas que a assembleia de condôminos aprova [f2]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Item", "Quem fixa", "Com que frequência", "Para quê"],
+          "filas": [
+            ["Imposto predial", "A lei local (alíquotas e valores cadastrais)", "Anual ou bimestral, conforme o lugar", "Serviços públicos locais."],
+            ["Taxa ordinária de condomínio", "A assembleia do condomínio", "Mensal, em geral", "Despesas comuns do dia a dia: limpeza, vigilância, luz das áreas comuns, administração."],
+            ["Fundo de reserva", "A assembleia do condomínio", "Junto com a taxa ordinária", "Reparos grandes e reposição de equipamentos comuns."],
+            ["Taxa extra", "A assembleia do condomínio", "Quando é aprovada", "Obras ou despesas não previstas, como impermeabilizar ou trocar um elevador."],
+            ["Manutenção da sua moradia", "Você", "Quando chega a hora ou quando algo quebra", "Pintura, encanamento, impermeabilização, eletrodomésticos, jardim."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "O imposto predial é calculado aplicando uma alíquota ao **valor venal (cadastral)** do imóvel, que a autoridade determina com a área do terreno e da construção, a região e o tipo de construção, a partir das tabelas de valores [f1]. Muitas alíquotas são por faixas: quanto maior o valor, maior a taxa. As regras exatas mudam **conforme o país** e, no México, conforme o município."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Descontos**: muitos municípios dão desconto no imposto predial se você paga o ano todo em janeiro ou fevereiro, e alguns têm reduções para idosos, aposentados ou pessoas com deficiência. Consulte a secretaria de finanças do seu município.",
+            "**Encargos**: se você não paga em dia, acumulam-se correção, juros e multas, e a dívida pode ser cobrada com o próprio imóvel.",
+            "**Ao vender ou lavrar a escritura**, o notário exige o imposto predial e a água em dia, então uma dívida trava a operação. Veja [[avaluo-y-escrituras|avaliação e escritura]].",
+            "**Se você mora de aluguel**, o imposto predial normalmente é pago pelo dono; as taxas de condomínio dependem do que diz o [[contrato-de-arrendamiento|contrato]]."
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Num condomínio, a taxa de cada unidade costuma ser calculada conforme a sua porcentagem de propriedade sobre o conjunto (a **fração ideal**) ou conforme o regulamento determinar. Quem não paga gera dívidas que o administrador pode cobrar, e na Cidade do México a lei prevê vias para exigi-las [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Você compra um apartamento: o imposto predial anual é de 3.600, a taxa de condomínio é de 1.200 por mês e você quer separar 6.000 por ano para reparos da sua unidade. Quanto deve reservar por mês?",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Imposto predial por mês:", "tex": "3.600 / 12 = 300" },
+        { "texto": "Reparos por mês:", "tex": "6.000 / 12 = 500" },
+        { "texto": "Total mensal:", "tex": "300 + 1.200 + 500 = 2.000" },
+        { "texto": "São 24.000 por ano que se somam à prestação do crédito. Se você paga o imposto predial em janeiro com desconto, tenha esse dinheiro separado desde o ano anterior." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**São custos que esquece quem compara alugar com comprar**: o dono os paga além da prestação [f3]. Veja [[rentar-o-comprar|alugar ou comprar?]].",
+            "**Devem entrar no seu orçamento**: a taxa de condomínio é um gasto fixo mensal e o imposto predial um anual que convém ratear por mês. Veja [[presupuesto-personal|orçamento pessoal]] e [[gastos-fijos-y-variables|gastos fixos e variáveis]].",
+            "**Antes de comprar em condomínio**, pergunte o valor da taxa, a situação do fundo de reserva, as atas recentes e se há taxas extras aprovadas: um prédio sem reserva pode cobrar de você uma obra grande pouco tempo depois.",
+            "**Os reparos grandes chegam sem aviso**: uma poupança para a moradia, separada da [[fondo-de-emergencia|reserva de emergência]], e um [[seguro-de-hogar|seguro residencial]] evitam que você se endivide."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Ideia", "O que acontece na realidade"],
+          "filas": [
+            ["«Se a guia não chega, não preciso pagar o imposto predial.»", "A obrigação existe mesmo que a guia não chegue; consulte o valor na secretaria de finanças local."],
+            ["«A taxa de condomínio é voluntária.»", "É obrigatória para todos os condôminos, mesmo que não usem certas áreas comuns [f2]."],
+            ["«Uma casa quitada já não custa nada.»", "Continua custando imposto predial, manutenção, seguros e reparos enquanto você for dono [f3]."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Adicionar em Finanças",
+    "texto": "Na aba Gastos, registre a taxa de condomínio como gasto fixo mensal e o imposto predial como gasto anual para que o seu orçamento os leve em conta."
+  },
+  "comprueba": [
+    {
+      "p": "No México, quem cobra o imposto predial?",
+      "o": ["O governo federal (SAT, o fisco mexicano)", "O município (ou o governo local na Cidade do México)", "O banco que concedeu a hipoteca"],
+      "c": 1,
+      "x": "A Constituição reserva aos municípios os tributos sobre a propriedade imobiliária."
+    },
+    {
+      "p": "Sobre que base o imposto predial é normalmente calculado?",
+      "o": ["Sobre o valor venal (cadastral) do imóvel", "Sobre a sua renda anual", "Sobre o aluguel que você recebe"],
+      "c": 0,
+      "x": "Aplica-se uma alíquota ao valor cadastral, que sai das tabelas de valores de terreno e construção."
+    },
+    {
+      "p": "Você mora num condomínio e não usa a academia comum. Pode deixar de pagar a parte da taxa que corresponde a ela?",
+      "o": ["Sim, só pago o que uso", "Não, a taxa é aprovada pela assembleia e é obrigatória para todos", "Só se eu avisar por escrito"],
+      "c": 1,
+      "x": "As despesas comuns são divididas entre todos os condôminos conforme a sua parte, usem-nas ou não."
+    },
+    {
+      "p": "Imposto predial de 4.800 por ano e taxa de condomínio de 900 por mês. Quanto você deve reservar por mês para os dois?",
+      "o": ["1.300", "900", "5.700"],
+      "c": 0,
+      "x": "4.800 / 12 = 400; 400 + 900 = 1.300."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "mito", "texto": "«Uma casa quitada já não custa nada»: o imposto predial e o condomínio continuam todo ano." },
+    { "tipo": "error", "texto": "Comprar num condomínio sem perguntar quanto há no fundo de reserva." },
+    { "tipo": "dato", "texto": "No México o imposto predial é cobrado pelo município, não pelo SAT, e muitos dão desconto se você paga em janeiro." }
+  ]
+}

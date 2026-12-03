@@ -130,6 +130,36 @@ diseño y ocio. Los ids NUNCA cambian; si una rama muda de pilar, migrar `pilarI
 Viven en la pestaña Aprender de la Biblioteca (`rooms/biblioteca/AprenderTab.tsx`):
 una cuadrícula de pilares con ruta y, al tocar uno, su ruta, cargada de `rooms/biblioteca/aprender/campos/<pilar>.tsx`
 (Economía aún no tiene ruta y no sale en la cuadrícula).
+**Enciclopedia de fábrica** (spec `docs/superpowers/specs/2026-12-01-enciclopedia-fabrica-design.md`):
+entradas escritas por nosotros, iguales para todos, en `contenido/enciclopedia/<id>/` (`meta.json` +
+`<idioma>.json`, plantillas concepto/procedimiento/hecho/ficha). `npm run enciclopedia:validar` las
+revisa, `npm run enciclopedia:test` prueba validador y lógica pura, y `npm run enciclopedia:publicar
+-- --r2` las sube a `media.mindhaos.com/enciclopedia/` (índice por idioma + `<id>.v<version>.json`
+inmutable; subir `version` al corregir). En DEV: `-- --salida .enciclopedia-dev` (la sirve
+`vite.enciclopediaDev.ts`). La app (`core/enciclopedia/`, `rooms/biblioteca/fabrica/`) las cuelga del
+árbol de la Enciclopedia; el progreso va en `progresoLeccion` con `ambito: 'enciclopedia'` y solo se
+guarda con pago o en la demo; «Guardar» en la tabla `guardadasEnciclopedia` (v158), «Mis notas» =
+`EntradaBiblio.deFabrica`. Los `ganchos` (ideas para video) NUNCA se pintan.
+**Índice numerado** (spec `docs/superpowers/specs/2026-12-02-indice-enciclopedia-design.md`):
+`contenido/enciclopedia/indice.json` lista TODAS las entradas planeadas con su código fijo por
+posición `pilar.rama.entrada` (se muestra «8·1·11»); los números de pilar y rama están congelados
+ahí, así que reordenar `pilares.ts` no los mueve. Nunca se renumera: una entrada nueva toma el
+siguiente número libre de su rama (`node scripts/enciclopedia/indice.mjs --agregar <lista.json>`,
+listas por pilar en `contenido/enciclopedia/listas/`; una rama nueva de `pilares.ts` se congela con
+`--congelar`). Cada entrada escrita lleva `codigo` en su `meta.json` y `enciclopedia:validar` lo
+cruza con el índice.
+**Enlaces y grafo** (spec `docs/superpowers/specs/2026-12-02-enlaces-y-grafo-enciclopedia-design.md`):
+en el texto de una entrada, `[[id]]` o `[[id|texto]]` enlaza otra entrada del índice (escrita = abre;
+planeada = gris «próximamente»); lógica pura en `core/enciclopedia/enlaces.ts`. `publicar.mjs` genera
+`grafo.json` (nodos del índice, temas, aristas de los enlaces del español y posiciones del grafo
+general ya calculadas con `core/grafo/layout.ts`). La app lo lee con `useGrafoFabrica`: «Lo que enlaza
+aquí» al final de cada entrada y el botón «Grafo» de la pestaña Enciclopedia
+(`fabrica/GrafoEnciclopedia.tsx`, vistas General · Pilar · Rama).
+Imágenes (Anexo A del spec): solo PD, CC0 1.0, CC BY y CC BY-SA, con crédito visible; se traen con
+`node scripts/enciclopedia/traer-imagen.mjs <entrada> "File:… en Commons" <local.jpg>` (comprueba la
+licencia, baja la versión de 1600 px y apunta autor/licencia/fuente en `meta.imagenes`). Descargar
+pide el OK del usuario. Gráficas: bloque `grafica` (`funcion` con deslizadores sobre el `PlanoSvg` de
+Cómputo, o `datos` en SVG propio); fórmulas y rangos iguales en todos los idiomas (lo valida mathjs).
 Salud, Psicología, Tierra y Sociales son de la Biblioteca (`aprender/<campo>/`, ámbito `biblioteca`);
 las demás son las de Cómputo, Laboratorio, Museo, Taller, Arte, Idiomas (lengua) e Ideas
 (filosofía) tal cual y con SU ámbito, así que el progreso es uno solo.

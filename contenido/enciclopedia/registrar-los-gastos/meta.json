@@ -1,0 +1,17 @@
+{
+  "id": "registrar-los-gastos",
+  "codigo": "8.1.03",
+  "temaId": "eco-presupuesto",
+  "plantilla": "procedimiento",
+  "cuartos": [{ "plantillaId": "despacho", "seccion": "gastos" }],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    { "id": "f1", "titulo": "Spending tracker (Your Money, Your Goals)", "autor": "Consumer Financial Protection Bureau (CFPB)", "url": "https://files.consumerfinance.gov/f/documents/cfpb_spending-tracker_tool_2021-08.pdf" },
+    { "id": "f2", "titulo": "Encuesta Nacional sobre Salud Financiera (ENSAFI) 2023, comunicado de prensa 385/24", "autor": "INEGI", "url": "https://inegi.org.mx/contenidos/saladeprensa/boletines/2024/ENSAFI/ENSAFI.pdf" },
+    { "id": "f3", "titulo": "Your Money, Your Goals toolkit", "autor": "Consumer Financial Protection Bureau (CFPB)", "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/" }
+  ],
+  "imagenes": [],
+  "revisada": "2026-12-02",
+  "version": 1
+}

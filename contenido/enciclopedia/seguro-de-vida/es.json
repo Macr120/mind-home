@@ -1,0 +1,154 @@
+{
+  "titulo": "Seguro de vida",
+  "esencial": "Un seguro de vida paga una suma de dinero a las personas que tú designas (beneficiarios) si mueres mientras está vigente. Sirve para que quienes dependen de tu ingreso puedan pagar deudas y seguir viviendo; si nadie depende de ti, normalmente lo necesitas poco o nada.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Es un [[que-es-un-seguro|seguro de personas]]: a cambio de una prima, la aseguradora se compromete a pagar la **suma asegurada** a tus **beneficiarios** cuando falleces. No repone un bien perdido, sino el ingreso y el sostén que tu familia deja de recibir [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Tipo", "Cómo funciona", "Costo y uso"],
+          "filas": [
+            ["**Temporal** (a plazo)", "Cubre solo un periodo (1, 10, 20 años o hasta cierta edad). Si vives al terminar, no paga nada.", "El más barato por cada peso de protección. Ideal mientras hay hijos pequeños o deudas."],
+            ["**Vitalicio** (ordinario de vida)", "Cubre toda la vida; acumula un valor de rescate que puedes retirar o usar si cancelas.", "Prima mucho más alta. Útil para gastos finales o planeación de herencia."],
+            ["**Dotal**", "Paga si mueres durante el plazo o, si sobrevives, te entrega la suma al terminar.", "Mezcla protección y ahorro; el ahorro suele rendir menos que invertir por separado."],
+            ["**Con inversión** (universal, unit-linked)", "Parte de la prima se invierte; el valor depende de los mercados.", "Más flexible y complejo; revisa comisiones y garantías."]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Muchos empleadores dan un **seguro de vida grupal** como [[prestaciones-laborales|prestación]], casi siempre de algunos meses o años de sueldo, que termina al dejar el empleo [f1]."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "La prima depende de la probabilidad de morir durante la vigencia: tu **edad**, tu **salud**, si fumas, tu ocupación y deportes de riesgo, además de la suma asegurada y el plazo. Por eso la aseguradora hace un cuestionario y, para sumas altas, exámenes médicos; mentir en él puede llevar a que nieguen el pago [f1]."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Beneficiarios**: los designas tú y puedes cambiarlos cuando quieras. Ponlos por nombre completo y con porcentaje; si no hay beneficiario válido, la suma pasa a la sucesión y puede tardar en un juicio (ve [[herencia-sin-testamento|herencia sin testamento]]).",
+            "**Menores de edad**: según el país, no pueden cobrar directamente; suele requerirse un tutor o un fideicomiso. Conviene preverlo junto con tu [[testamento|testamento]].",
+            "**Exclusiones típicas**: el suicidio durante un periodo inicial (en México suele ser los dos primeros años) y la información falsa al contratar [f2].",
+            "**Coberturas adicionales**: muerte accidental (paga doble), invalidez total y permanente (te paga a ti o exime de primas), enfermedades graves."
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Cuando alguien fallece, el beneficiario presenta el acta de defunción, la póliza o sus datos y una identificación. Si crees que eres beneficiario y no tienes la póliza, en México la CONDUSEF ofrece un servicio gratuito, **SIAB-Vida**, para consultar si una persona fallecida te designó en algún seguro de vida [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "S = D + G + I_a \\cdot n - A",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Una forma sencilla de estimar cuánta suma asegurada necesitas es el **método de necesidades** [f1]:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "$S$: suma asegurada necesaria.",
+            "$D$: deudas que quedarían (las que ya tienen su propio seguro, como muchos créditos hipotecarios, no se cuentan).",
+            "$G$: gastos finales y metas fijas (funeral, estudios de los hijos).",
+            "$I_a \\cdot n$: el ingreso anual que tu familia necesita de ti, por los años que lo necesitará.",
+            "$A$: lo que ya existe: ahorros, otros seguros, el de tu empleo.",
+            "Es una cota simple: ignora los rendimientos de invertir la suma y la [[inflacion|inflación]], que en plazos largos se compensan en parte."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Ganas 15 000 al mes y tu familia necesitaría ese ingreso durante 10 años. Hay una deuda de 300 000 sin seguro, prevés 60 000 de gastos finales y ya tienes 200 000 entre ahorro y el seguro de tu empleo. ¿Qué suma asegurada buscar?",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Ingreso que hay que reponer.", "tex": "15\\,000 \\cdot 12 \\cdot 10 = 1\\,800\\,000" },
+        { "texto": "Suma necesidades y resta lo que ya existe.", "tex": "S = 300\\,000 + 60\\,000 + 1\\,800\\,000 - 200\\,000 = 1\\,960\\,000" },
+        { "texto": "Un seguro temporal a 10 o 20 años por unos 2 millones cubre esa necesidad mientras dura." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Si tu familia depende de tu ingreso, tu muerte sería para ella la pérdida rara pero impagable que el seguro existe para cubrir.",
+            "Si nadie depende de ti y no tienes deudas que dejarías a otros, la prioridad suele ser otra: [[fondo-de-emergencia|fondo de emergencia]], [[seguro-de-gastos-medicos|gastos médicos]] y retiro.",
+            "La necesidad cambia con la vida: crece al casarte, tener hijos o contratar una hipoteca, y baja cuando los hijos se independizan y las deudas se pagan. Revísala en cada cambio.",
+            "**Comprar temporal e invertir la diferencia** es una alternativa a los seguros con ahorro que conviene comparar: separa la protección del ahorro y deja ver las comisiones [f1]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "«Los solteros sin hijos lo necesitan igual.» Si nadie depende de tu ingreso, el beneficio es pequeño.",
+            "«El seguro del trabajo es suficiente.» Suele cubrir pocos años de sueldo y desaparece si cambias de empleo.",
+            "«El testamento decide quién cobra el seguro.» En general manda la designación de beneficiarios de la póliza; mantenla al día [f2].",
+            "«Un seguro con ahorro siempre es mejor porque “recuperas tu dinero”.» Lo recuperas a cambio de primas mucho más altas; compara con temporal más inversión."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "nota",
+          "texto": "Reglas sobre beneficiarios menores, impuestos sobre la suma asegurada y plazos de exclusión varían según el país y la póliza. En México, la CONDUSEF orienta y recibe quejas sobre seguros de vida [f2]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Ver mi patrimonio",
+    "texto": "En Patrimonio del Despacho revisa tus deudas y tus ahorros: son la D y la A del cálculo de la suma asegurada."
+  },
+  "comprueba": [
+    {
+      "p": "¿Qué tipo de seguro de vida da más protección por cada peso de prima?",
+      "o": ["Vitalicio", "Temporal", "Dotal"],
+      "c": 1,
+      "x": "El temporal solo cubre un plazo y no acumula ahorro, por eso su prima es la más baja."
+    },
+    {
+      "p": "¿Quién necesita más un seguro de vida?",
+      "o": ["Una persona sola sin deudas", "Quien mantiene a hijos pequeños con su sueldo", "Un jubilado sin dependientes"],
+      "c": 1,
+      "x": "El seguro de vida repone el ingreso del que otros dependen."
+    },
+    {
+      "p": "Si en la póliza no hay beneficiario válido, ¿qué suele pasar con la suma asegurada?",
+      "o": ["Se la queda la aseguradora", "Pasa a la sucesión del asegurado", "Se reparte entre los vecinos"],
+      "c": 1,
+      "x": "Forma parte de la herencia y se reparte por testamento o por la ley, lo que puede tardar."
+    },
+    {
+      "p": "Necesidades por 2 000 000 y ya tienes 500 000 en ahorros y seguros. ¿Qué suma asegurada te falta?",
+      "o": ["2 500 000", "1 500 000", "500 000"],
+      "c": 1,
+      "x": "Se resta lo que ya existe: 2 000 000 − 500 000."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "pregunta", "texto": "¿Necesitas seguro de vida si nadie depende de tu sueldo?" },
+    { "tipo": "error", "texto": "Olvidar actualizar los beneficiarios después de un divorcio o de tener hijos." },
+    { "tipo": "dato", "texto": "En México puedes consultar gratis en la CONDUSEF si alguien te dejó como beneficiario de un seguro de vida." }
+  ]
+}

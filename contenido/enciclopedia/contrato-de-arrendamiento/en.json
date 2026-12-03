@@ -1,0 +1,217 @@
+{
+  "titulo": "Lease agreement",
+  "esencial": "It is the contract by which the landlord grants you temporary use of a property in exchange for rent. It should set out in writing the rent, the term, the security, the condition of the property and each party's obligations; each country's civil law (in Mexico, each state's) sets minimum rules that the contract cannot take away.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "There is a lease when one party agrees to grant the temporary use or enjoyment of a thing and the other agrees to pay a set price for it, the **rent** [f1]. It is a bilateral, onerous [[que-es-un-contrato|contract]]: both parties take on obligations and both get something. It does not transfer ownership: the tenant only uses the property for a period of time."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Term",
+            "Meaning"
+          ],
+          "filas": [
+            [
+              "Landlord (lessor)",
+              "Who rents out the property; usually the owner or someone authorized by them."
+            ],
+            [
+              "Lessee or tenant",
+              "Who uses the property and pays the rent."
+            ],
+            [
+              "Guarantor or joint obligor",
+              "A third party who answers if the tenant doesn't pay. See [[deposito-fiador-y-aval|deposit, guarantor and aval]]."
+            ],
+            [
+              "Security deposit",
+              "Money the tenant hands over at the start to cover debts or damage; it is returned at the end if there are none."
+            ],
+            [
+              "Term",
+              "How long the contract lasts. Under Mexico's Federal Civil Code, a residential lease cannot exceed 10 years [f1]."
+            ],
+            [
+              "Sublease",
+              "Renting all or part of the property to someone else. It is not allowed without the landlord's consent [f1]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "The [[elementos-de-un-contrato|elements]] of any contract apply here, but housing has its own rules, because where a family lives is at stake. They are set by civil law, vary **depending on the country** and, in Mexico, by state. As an example, the Federal Civil Code requires a residential lease to be **in writing** (if it isn't, the landlord is held at fault) and to contain, at a minimum [f1]:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "Names of the landlord and the tenant.",
+            "Location and detailed description of the property, its installations and fixtures, and their condition.",
+            "Amount of the rent (in national currency), method and date of payment.",
+            "The security, if any.",
+            "An express statement that the use is residential.",
+            "The term of the contract.",
+            "Any additional obligations the parties agree on."
+          ]
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "The landlord must",
+            "The tenant must"
+          ],
+          "filas": [
+            [
+              "Hand over the property fit to live in, with hygiene and safety.",
+              "Pay the rent in the agreed way and on time."
+            ],
+            [
+              "Make the repairs needed to keep it in good condition.",
+              "Answer for damage caused through their fault or that of those living with them."
+            ],
+            [
+              "Not interfere with the use of the property, except for urgent repairs, and guarantee its peaceful use.",
+              "Use it only for the agreed purpose (housing) and make minor everyday repairs."
+            ],
+            [
+              "Answer for hidden defects that existed before the lease.",
+              "Return it as received, except for wear due to time."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "That is what the Federal Civil Code establishes, for example [f1]. Other rules in the same code for housing: the minimum term is **one year** for both parties unless agreed otherwise; rent is paid monthly in arrears if nothing else was agreed; the contract does not end with the death of the landlord or the tenant, and those who lived with the tenant can continue it; and if the term ends and the tenant stays on without objection, the contract continues for an indefinite period [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "In **Mexico City**, since the 2024 reform, residential rent can only go up once a year and the increase cannot exceed the previous year's [[inflacion|inflation]] as reported by the Bank of Mexico; the Supreme Court upheld that rule in 2026, along with a digital registry of leases run by the local government [f2][f3]."
+        },
+        {
+          "t": "imagen",
+          "archivo": "cartel-renta.jpg",
+          "alt": "Metal plaque on a building facade reading \"Ministry of Labor. This house enjoys the benefits of the Law of Nov. 23, 1944 and is of limited rent\", above the number 517.",
+          "pie": "Plaque on a \"limited rent\" building under a 1944 law: a historical example of rent control."
+        },
+        {
+          "t": "p",
+          "texto": "How it ends: when the term expires; by agreement of the parties; or by **termination for breach**. The landlord can seek it, among other grounds, for non-payment, for using the property for another purpose, for subletting without permission or for serious damage; the tenant, for example, if the landlord doesn't make necessary repairs [f1]. See [[incumplimiento-de-contrato|breach of contract]]."
+        },
+        {
+          "t": "nota",
+          "texto": "Depending on the country, rental housing law can be very different: longer minimum terms, caps on deposits or increases, or special eviction procedures. Check the law of your country or state before signing."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**It is your proof**: in a dispute, what is in writing and your payment receipts count for more than any verbal agreement.",
+            "**The inventory protects your deposit**: if you received the property without a description of its condition, the law presumes you received it in good condition [f1]. Note down and photograph everything when you move in.",
+            "**Clauses that contradict the law are not valid**: for example, waiving rules the law declares cannot be waived. See [[clausulas-abusivas|unfair terms]].",
+            "**Reading it before signing avoids surprises** with increases, penalties for leaving early, who pays maintenance, property tax or repairs, and how the deposit is returned. See [[antes-de-firmar|before signing a contract]].",
+            "If you rent through a real estate agency that charges for its service, in Mexico you can file a complaint about that service with Profeco, the consumer protection agency; disputes between landlord and tenant are resolved in the civil courts or through mediation [f4]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "What the law says (example: Mexico)"
+          ],
+          "filas": [
+            [
+              "\"If there's no signed contract, there's no lease.\"",
+              "The lease exists if there is use and rent; the lack of a written form is attributed to the landlord [f1]."
+            ],
+            [
+              "\"The owner can come in whenever they want, it's their house.\"",
+              "While the contract lasts they must guarantee peaceful use and not interfere with it, except for urgent repairs [f1]."
+            ],
+            [
+              "\"The landlord can raise the rent whenever they want.\"",
+              "During the term the agreed rent applies; in Mexico City, the annual increase is also capped [f3]."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Record the rent in Finance",
+    "texto": "Record the rent as a fixed monthly expense in Expenses to see how much weight it carries in your budget."
+  },
+  "comprueba": [
+    {
+      "p": "You received the apartment with no inventory or photos, and when you leave the owner claims damage. What does Mexican law presume?",
+      "o": [
+        "That you received it in bad condition",
+        "That you received it in good condition, unless proven otherwise",
+        "Nothing: the owner must prove everything"
+      ],
+      "c": 1,
+      "x": "Without a description of its condition, it is presumed you received it in good condition; that is why the inventory protects you too."
+    },
+    {
+      "p": "Who must make the repairs needed for the home to remain habitable?",
+      "o": [
+        "The tenant",
+        "The landlord",
+        "Whoever notices them first"
+      ],
+      "c": 1,
+      "x": "The landlord must keep the property in good condition; the tenant is responsible only for minor everyday wear."
+    },
+    {
+      "p": "The contract's term ends and you keep living there and paying, with nobody objecting. What happens under the Federal Civil Code?",
+      "o": [
+        "You must leave immediately",
+        "The contract continues for an indefinite period",
+        "It is automatically renewed for another year with any increase"
+      ],
+      "c": 1,
+      "x": "It continues indefinitely and either party can end it with prior notice."
+    },
+    {
+      "p": "Can you sublet a room in the apartment without the landlord's permission?",
+      "o": [
+        "Yes, if you pay the rent on time",
+        "No: their consent is required, and doing it without it is grounds for termination",
+        "Yes, if it's for less than a year"
+      ],
+      "c": 1,
+      "x": "Subletting without consent makes you liable for damage and allows the landlord to terminate the contract."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "error",
+      "texto": "Not making a photo inventory when you move in: the law presumes you received everything in good condition."
+    },
+    {
+      "tipo": "dato",
+      "texto": "In Mexico City, residential rent cannot go up more than the previous year's inflation."
+    },
+    {
+      "tipo": "mito",
+      "texto": "\"The owner can come in whenever they want\": the law requires them to respect your peaceful use."
+    }
+  ]
+}

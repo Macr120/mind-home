@@ -1,0 +1,125 @@
+{
+  "titulo": "Historique de crédit",
+  "esencial": "Ton historique de crédit est le registre de la façon dont tu as demandé et remboursé tes crédits ; il est conservé par des entreprises spécialisées (bureaux de crédit) et consulté par les créanciers, avec ton autorisation, pour décider s'ils te prêtent et à quel taux. Il se construit en payant à l'heure et se dégrade avec les retards, qui restent inscrits pendant des années.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "C'est le dossier de ton comportement d'emprunteur : quels crédits tu as ou as eus, auprès de qui, pour quel montant, combien tu dois et si tu as payé à temps [f2]. Il est constitué par des **sociétés d'information sur le crédit** (couramment appelées « bureaux de crédit »), qui reçoivent les données des banques, des sociétés financières et des commerces qui accordent du crédit. Au Mexique, il y en a deux : **Buró de Crédito** et **Círculo de Crédito** ; aux États-Unis, Equifax, Experian et TransUnion. Leur fonctionnement est encadré par la loi de chaque pays [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Ce qu'il contient", "Exemple"],
+          "filas": [
+            ["Données d'identification", "Nom, adresse, RFC (numéro fiscal mexicain) ou numéro d'identification."],
+            ["Comptes de crédit", "Cartes, prêts, crédits immobiliers, crédits de magasins et de certains services, avec leur limite ou leur montant et leur solde."],
+            ["Comportement de paiement", "Si chaque paiement est arrivé à temps ou avec combien de jours de retard."],
+            ["Consultations", "Qui a consulté ton historique et quand."],
+            ["Codes d'observation", "Mentions comme compte en recouvrement, remise de dette ou solde réglé avec réduction."]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "À partir de cet historique, on calcule une **note de crédit** (score) : un nombre qui estime la probabilité que tu rembourses. Dans le modèle FICO des États-Unis, comptent l'historique de paiement (35 %), ce que tu dois et la part de tes lignes que tu utilises (30 %), l'ancienneté (15 %), le crédit nouveau (10 %) et la diversité des types de crédit (10 %) [f3]. Chaque bureau et chaque pays utilise son propre modèle, mais les facteurs se ressemblent."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "Quand tu demandes un crédit, le créancier a besoin de ton **autorisation expresse** pour consulter ton historique (au Mexique, la loi l'exige pour les personnes physiques) [f1]." },
+            { "texto": "Avec l'historique et tes revenus, il décide s'il te prête, combien et à quel taux ; un bon historique se traduit généralement par de meilleures conditions." },
+            { "texto": "Chaque mois, tes créanciers communiquent au bureau l'état de tes comptes." },
+            { "texto": "Les informations sont conservées pendant des durées fixées par la loi ; les retards sont effacés après ces délais, même si la dette existe toujours." }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Délais au Mexique** (Loi encadrant les sociétés d'information sur le crédit, Ley para Regular las Sociedades de Información Crediticia) [f1] :"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "L'information sur un incident de paiement est supprimée **72 mois (6 ans)** après l'enregistrement du premier incident, même si tu paies ensuite partiellement ou signes un accord de solde.",
+            "Les crédits inférieurs à 1 000 UDIS (unités de compte indexées sur l'inflation) sont effacés dans des délais plus courts, que fixe la Banque du Mexique selon le montant.",
+            "Ne sont pas effacés les incidents sur des crédits de 400 000 UDIS ou plus, ni ceux d'une personne condamnée pour un délit patrimonial lié au crédit ; en cas de procès en cours, l'effacement est reporté.",
+            "Tu as droit à ton **Rapport de crédit spécial (Reporte de Crédito Especial) gratuit tous les 12 mois** par courrier électronique ou au bureau, remis sous 5 jours ouvrés, et à déposer une réclamation en cas d'erreur (art. 40 à 42)."
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Payer une dette échue ne l'efface pas de l'historique : elle reste inscrite comme payée, avec son retard, jusqu'à l'expiration du délai. Il vaut tout de même mieux la payer, car la dette ne se prescrit pas en sortant du bureau et un historique avec le compte soldé pèse plus favorablement."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Il rend ton argent moins cher ou plus cher** : un [[credito-hipotecario|crédit immobilier]] ou un [[credito-automotriz|crédit auto]] peut coûter très différemment selon ton historique.",
+            "**D'autres que les banques le consultent** : dans certains pays, aussi les bailleurs, les assureurs ou les opérateurs téléphoniques, quand la loi le permet [f2].",
+            "**Comment le construire** : utilise une [[tarjeta-de-credito|carte de crédit]] pour des dépenses que tu aurais faites de toute façon, paie le total à l'heure et n'utilise pas une part élevée de tes lignes [f3].",
+            "**Comment en prendre soin** : consulte ton rapport au moins une fois par an, conteste les erreurs et méfie-toi des débits ou crédits que tu ne reconnais pas : il peut s'agir d'une usurpation d'identité ; voir [[proteccion-de-datos-personales|protection des données personnelles]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Idée reçue", "Ce qui se passe en réalité"],
+          "filas": [
+            ["« Être au bureau de crédit, c'est mauvais »", "Toute personne qui a ou a eu un crédit figure au bureau ; ce qui compte, c'est la façon dont elle a payé."],
+            ["« Sans historique, c'est mieux »", "Sans historique, le créancier n'a aucun moyen de t'évaluer et a tendance à te refuser le crédit ou à te facturer plus."],
+            ["« Quelqu'un peut nettoyer mon historique contre paiement »", "Personne ne peut effacer des informations exactes avant le délai légal ; ces offres sont souvent des arnaques. Voir [[creditos-abusivos|crédits abusifs]] et la CONDUSEF, l'organisme mexicain de protection des usagers des services financiers [f4]."],
+            ["« Si je paie, on me retire du bureau immédiatement »", "L'inscription suit le délai légal ; payer améliore ta situation mais n'efface pas le retard [f1]."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Suivre mes paiements dans l'espace Finances",
+    "texto": "Enregistre tes crédits dans le plan de dettes de l'espace Finances et note chaque paiement pour ne manquer aucune échéance."
+  },
+  "comprueba": [
+    {
+      "p": "Quel facteur pèse le plus dans une note de type FICO ?",
+      "o": ["Les revenus", "L'historique de paiement", "Le nombre de cartes"],
+      "c": 1,
+      "x": "Payer à temps est le facteur principal (35 % chez FICO) ; les revenus ne figurent même pas dans l'historique."
+    },
+    {
+      "p": "Au Mexique, à quelle fréquence peux-tu demander gratuitement ton Rapport de crédit spécial ?",
+      "o": ["Chaque mois", "Tous les 12 mois", "Une seule fois dans la vie"],
+      "c": 1,
+      "x": "La loi donne droit à un envoi gratuit chaque fois que 12 mois se sont écoulés."
+    },
+    {
+      "p": "Tu as été en retard, puis tu as remboursé toute la dette. Que montre ton historique ?",
+      "o": ["Rien : tout s'efface au paiement", "Le compte payé, avec son retard, jusqu'à l'expiration du délai légal", "Seulement le paiement final"],
+      "c": 1,
+      "x": "Payer n'efface pas le retard ; il reste inscrit jusqu'à la fin du délai de conservation."
+    },
+    {
+      "p": "Quelqu'un te propose d'effacer ton mauvais historique contre paiement. Qu'est-ce que c'est, le plus probablement ?",
+      "o": ["Un service légal et rapide", "Une arnaque", "Une démarche de la CONDUSEF"],
+      "c": 1,
+      "x": "Les informations exactes ne s'effacent qu'à l'expiration du délai légal ; ce que tu peux faire gratuitement, c'est contester les erreurs."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "mito", "texto": "« Être au bureau de crédit, c'est mauvais » : toute personne qui a eu un crédit y figure." },
+    { "tipo": "dato", "texto": "Au Mexique, tu peux demander gratuitement ton rapport de crédit tous les 12 mois." },
+    { "tipo": "error", "texto": "Payer quelqu'un pour qu'il « nettoie » ton historique de crédit." }
+  ]
+}

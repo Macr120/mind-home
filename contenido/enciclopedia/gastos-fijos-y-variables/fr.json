@@ -1,0 +1,217 @@
+{
+  "titulo": "Dépenses fixes et variables",
+  "esencial": "Les dépenses fixes reviennent à chaque période avec le même montant (loyer, frais de scolarité, mensualité d'un crédit) ; les variables changent selon ce que tu consommes (nourriture, transport, loisirs). Les distinguer te dit quelle part de tes dépenses est déjà engagée et laquelle tu peux faire bouger ce mois-ci.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "C'est une façon de classer les dépenses d'un ménage selon **leur comportement dans le temps**. Une dépense fixe arrive à une date et pour un montant connus ; une dépense variable dépend de tes décisions et des circonstances du mois. Entre les deux, il existe une troisième catégorie à ne pas oublier : les dépenses **périodiques**, fixes mais pas mensuelles."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Type",
+            "Comment elle se comporte",
+            "Exemples"
+          ],
+          "filas": [
+            [
+              "Fixe",
+              "Même montant, même date, chaque mois.",
+              "Loyer ou crédit immobilier, frais de scolarité, forfait téléphonique, internet, mensualité de la voiture, abonnements."
+            ],
+            [
+              "Variable",
+              "Le montant change selon l'usage ou la décision.",
+              "Courses, repas à l'extérieur, essence, taxis et applis de transport, vêtements, sorties."
+            ],
+            [
+              "Semi-variable",
+              "Une partie fixe et une autre selon la consommation.",
+              "Électricité, eau et gaz : abonnement de base plus ce que tu consommes."
+            ],
+            [
+              "Périodique",
+              "Fixe et prévisible, mais tous les 2, 6 ou 12 mois.",
+              "[[predial-y-mantenimiento|Taxe foncière (predial)]], [[seguro-de-auto|assurance auto]], inscriptions, vignette ou taxe sur le véhicule, factures bimestrielles."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Dans une entreprise, on parle de [[costos-fijos-y-variables|coûts fixes et variables]] selon qu'ils changent ou non avec la production ; dans un ménage, le critère est plus simple : le montant et la date se répètent-ils ou non."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**Fixe ne veut pas dire nécessaire.** Ce sont deux questions différentes : est-ce que cela se répète à l'identique ? et en ai-je besoin ? Les croiser donne quatre cases qui disent à quel point il est facile de réduire chaque dépense."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "",
+            "Nécessaire",
+            "Superflue"
+          ],
+          "filas": [
+            [
+              "**Fixe**",
+              "Loyer, frais de scolarité, minimum du crédit. La baisser exige une grande décision (déménager, renégocier).",
+              "Abonnements, salle de sport que tu n'utilises pas, forfait de données surdimensionné. Elle se coupe avec un appel ou un clic."
+            ],
+            [
+              "**Variable**",
+              "Courses de base, transport pour aller au travail, médicaments. On l'optimise (comparer les prix, les trajets), on ne la supprime pas.",
+              "Repas à l'extérieur, grignotages, achats impulsifs. C'est la première chose que tu peux faire bouger ce mois-ci."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Quand tu notes un mois, entoure ce qui se répète à l'identique chaque mois : ce sont en général des besoins ou des obligations, et ils servent de base au budget ; ce que tu pourrais supprimer ou réduire est en général une envie [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "Pour que les dépenses périodiques ne fassent pas exploser le mois où elles tombent, on les transforme en une mensualité qu'on met de côté chaque mois : $\\text{mensualité} = \\text{montant} / \\text{mois entre deux paiements}$. Un calendrier de paiements avec les dates de chaque dépense fixe aide à ce que le revenu arrive avant les prélèvements [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Tu paies 7 200 par an d'assurance auto, 2 400 de taxe foncière par an et 900 d'électricité tous les deux mois. Combien dois-tu mettre de côté par mois pour ces trois dépenses ?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Assurance annuelle.",
+          "tex": "7\\,200 / 12 = 600"
+        },
+        {
+          "texto": "Taxe foncière annuelle.",
+          "tex": "2\\,400 / 12 = 200"
+        },
+        {
+          "texto": "Électricité bimestrielle.",
+          "tex": "900 / 2 = 450"
+        },
+        {
+          "texto": "Total à mettre de côté chaque mois.",
+          "tex": "600 + 200 + 450 = 1\\,250"
+        },
+        {
+          "texto": "Avec 1 250 par mois sur un compte à part, le mois de l'assurance cesse d'être un « imprévu »."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Dit quelle marge tu as vraiment.** Si les dépenses fixes absorbent la plus grande partie du revenu, le moindre imprévu devient une dette ; l'ajustement est alors structurel, pas une affaire de cafés en moins.",
+            "**Montre où agir en premier.** Les variables superflues se modifient ce mois-ci ; les fixes superflues, avec un appel ; les fixes nécessaires, avec des décisions à long terme.",
+            "**Fixe la taille du [[fondo-de-emergencia|fonds d'urgence]]** : il se calcule sur ce que tu devrais payer même si tu cessais de gagner de l'argent, c'est-à-dire surtout les dépenses fixes nécessaires.",
+            "**Chaque nouvelle dépense fixe est une décision sur de nombreux mois.** Une mensualité de 1 500 sur 36 mois engage 54 000 de tes revenus futurs.",
+            "**Organise la répartition de la [[regla-50-30-20|règle des 50/30/20]]** : les dépenses fixes nécessaires sont le cœur des 50 % de besoins."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idée",
+            "Ce qui se passe en réalité"
+          ],
+          "filas": [
+            [
+              "« Les dépenses fixes ne peuvent pas baisser »",
+              "Beaucoup le peuvent : forfaits téléphone et internet, assurances, abonnements et même taux de crédit se renégocient ou se changent."
+            ],
+            [
+              "« Le variable, c'est ce qui reste »",
+              "Les courses et le transport sont variables et nécessaires ; on ne peut pas les budgéter à zéro."
+            ],
+            [
+              "« Les dépenses périodiques sont des imprévus »",
+              "On sait quand elles arrivent ; le problème est de ne pas les mettre de côté à temps."
+            ],
+            [
+              "« Les dépenses de nourriture sont faibles »",
+              "Au Mexique, l'alimentation, les boissons et le tabac ont représenté 37,7 % des dépenses monétaires des ménages en 2024 [f3] : c'est la plus grande catégorie variable."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Classer dans Finances",
+    "texto": "Dans Trésorerie › Dépenses, quand tu ajoutes une opération, choisis « fixe » ou « variable » ; pour les fixes, on te demande leur fréquence et elles se notent toutes seules."
+  },
+  "comprueba": [
+    {
+      "p": "La facture d'électricité comporte un abonnement de base puis facture selon ta consommation. Quel type de dépense est-ce ?",
+      "o": [
+        "Fixe",
+        "Semi-variable",
+        "Périodique superflue"
+      ],
+      "c": 1,
+      "x": "Elle a une partie qui ne change pas et une autre qui dépend de la consommation."
+    },
+    {
+      "p": "Un abonnement de streaming que tu n'utilises presque pas est une dépense…",
+      "o": [
+        "Fixe et superflue",
+        "Variable et nécessaire",
+        "Fixe et nécessaire"
+      ],
+      "c": 0,
+      "x": "Elle se répète avec le même montant (fixe), mais tu peux la résilier sans conséquences graves (superflue)."
+    },
+    {
+      "p": "L'inscription scolaire de 6 000 se paie une fois par an. Combien vaut-il mieux mettre de côté par mois ?",
+      "o": [
+        "500",
+        "600",
+        "6 000 en août"
+      ],
+      "c": 0,
+      "x": "6 000 / 12 = 500 par mois, pour que le paiement ne fasse pas déborder le mois où il tombe."
+    },
+    {
+      "p": "Tu dois libérer de l'argent dès ce mois-ci. Où est-il le plus rapide de réduire ?",
+      "o": [
+        "Les dépenses fixes nécessaires, comme le loyer",
+        "Les dépenses variables superflues, comme les repas à l'extérieur",
+        "Les dépenses périodiques, comme l'assurance"
+      ],
+      "c": 1,
+      "x": "Les dépenses variables superflues dépendent de décisions au jour le jour ; les fixes nécessaires exigent de grands changements."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "mito",
+      "texto": "« Fixe » ne veut pas dire « nécessaire » : ta salle de sport inutilisée est fixe et superflue."
+    },
+    {
+      "tipo": "error",
+      "texto": "Traiter l'assurance annuelle comme un imprévu : on met un peu de côté chaque mois."
+    },
+    {
+      "tipo": "dato",
+      "texto": "La nourriture absorbe plus d'un tiers des dépenses des ménages au Mexique."
+    }
+  ]
+}

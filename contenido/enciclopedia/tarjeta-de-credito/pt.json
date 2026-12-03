@@ -1,0 +1,216 @@
+{
+  "titulo": "Cartão de crédito",
+  "esencial": "Um cartão de crédito é uma linha de crédito rotativo: o banco paga suas compras e você devolve o dinheiro depois. Se todo mês você paga o total antes do vencimento, não paga juros; se deixa saldo, esse saldo gera juros altos que se acumulam.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "É um meio de pagamento ligado a um [[como-funciona-un-credito|crédito]] rotativo: você tem um **limite de crédito**, cada compra o consome e cada pagamento o libera para ser usado de novo [f1]. Ao contrário do cartão de débito, você não gasta o seu dinheiro, e sim dinheiro emprestado."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Termo",
+            "Significado"
+          ],
+          "filas": [
+            [
+              "Limite ou linha de crédito",
+              "O máximo que você pode dever ao mesmo tempo."
+            ],
+            [
+              "Data de fechamento",
+              "O dia em que o período se encerra e a sua fatura é calculada."
+            ],
+            [
+              "Data de vencimento",
+              "Até quando você pode pagar o que é do período sem encargos; chega alguns dias depois do fechamento."
+            ],
+            [
+              "Pagamento para não gerar juros",
+              "O que você deve pagar para não pagar juros: normalmente o total das compras do período mais as parcelas que vencem."
+            ],
+            [
+              "Pagamento mínimo",
+              "O mínimo para ficar em dia; deixa um saldo que gera juros. Ver [[pago-minimo|o pagamento mínimo]] [f2]."
+            ],
+            [
+              "Taxa e CAT",
+              "A taxa anual sobre o saldo rotativo e o custo anual total que a resume com as tarifas [f3]."
+            ],
+            [
+              "Anuidade",
+              "Tarifa anual por ter o cartão; alguns não a cobram ou a perdoam."
+            ],
+            [
+              "Saque em dinheiro",
+              "Sacar dinheiro em um caixa eletrônico com o cartão: costuma cobrar tarifa e juros desde o primeiro dia."
+            ]
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "tarjeta.png",
+          "alt": "Esquema da frente de um cartão bancário com seus elementos numerados de 1 a 8.",
+          "pie": "Frente de um cartão: 1, banco emissor; 2, chip; 3, holograma; 4, número; 5, logotipo da bandeira; 6, data de validade; 7, nome do titular; 8, pagamento por aproximação."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "Durante o período você faz compras; elas se somam ao seu saldo."
+            },
+            {
+              "texto": "Na data de fechamento, o banco emite a sua fatura com o saldo, o pagamento mínimo e o pagamento para não gerar juros."
+            },
+            {
+              "texto": "Se você paga o total do período antes do vencimento, usou o dinheiro do banco por algumas semanas de graça: não há juros sobre essas compras [f1]."
+            },
+            {
+              "texto": "Se você paga menos, o saldo que sobra é **saldo rotativo** e gera juros diários ou mensais à taxa do cartão, que em muitos países ainda leva imposto (no México, IVA sobre os juros) [f2]."
+            },
+            {
+              "texto": "O que você não paga é somado ao saldo, e os juros do mês seguinte são calculados sobre uma base maior: [[interes-compuesto|juros compostos]] contra você."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Meses sem juros (MSI)**: você divide uma compra em parcelas iguais sem juros. Cada parcela entra no seu pagamento para não gerar juros; se você não a cobre, o banco pode cobrar juros sobre o saldo. Várias compras parceladas sem juros ao mesmo tempo comprometem sua renda dos meses futuros, mesmo que não custem juros."
+        },
+        {
+          "t": "p",
+          "texto": "**Uso do limite**: dever uma proporção alta do seu limite piora a sua pontuação de crédito; no modelo FICO dos EUA, «o que você deve», incluindo essa proporção, pesa 30 % da pontuação e o histórico de pagamentos, 35 % [f4]. Ver [[historial-crediticio|histórico de crédito]]."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Seu cartão tem um limite de 30.000. No mês você compra 8.000 com ele. No fechamento pedem 8.000 como pagamento para não gerar juros e 375 como pagamento mínimo. A taxa é de 42 % ao ano (3,5 % ao mês) mais IVA de 16 % sobre os juros. O que acontece em cada caso no mês seguinte?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Você paga os 8.000 antes do vencimento: não há juros; você financiou suas compras de graça por algumas semanas."
+        },
+        {
+          "texto": "Você paga só 375: ficam 7.625 de saldo rotativo. Juros aproximados do mês seguinte:",
+          "tex": "7.625 \\cdot 0{,}035 \\cdot 1{,}16 \\approx 309{,}58"
+        },
+        {
+          "texto": "Do seu próximo pagamento, uns 310 vão para juros e IVA antes de reduzir um centavo do saldo, e qualquer compra nova se soma por cima."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Bem usado, é grátis e útil**: protege contra cobranças não reconhecidas melhor que o dinheiro vivo, serve para compras on-line e constrói histórico.",
+            "**Mal usado, é uma das dívidas mais caras**: sua taxa costuma ser maior que a de um empréstimo pessoal ou de um crédito com garantia; compare pelo CAT [f3] e pela [[tasa-de-interes-y-costo-total|taxa e custo total]].",
+            "**Regra prática**: se você não pode pagar o total neste mês, não compre com o cartão, salvo em emergência.",
+            "**Se você já acumulou saldo**, organize o pagamento das suas dívidas (por exemplo, com o [[metodo-avalancha|método avalanche]]) e avalie [[consolidar-deudas|consolidar]] a uma taxa menor."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Ideia",
+            "O que acontece na realidade"
+          ],
+          "filas": [
+            [
+              "«Pagando o mínimo estou bem»",
+              "Você está em dia, mas o saldo gera juros e pode levar anos para ser quitado [f2]."
+            ],
+            [
+              "«Deixar um pouco de saldo aumenta minha pontuação»",
+              "O que constrói histórico é usar o cartão e pagar em dia; deixar saldo só faz você pagar juros."
+            ],
+            [
+              "«O limite que me deram é o que posso gastar»",
+              "O limite é o que o banco empresta a você, não o que o seu orçamento aguenta."
+            ],
+            [
+              "«Sacar dinheiro com o cartão de crédito é como usar o caixa eletrônico com o de débito»",
+              "Costuma cobrar tarifa e juros desde o dia do saque."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Registrar meu cartão em Finanças",
+    "texto": "Se o seu cartão tem saldo, registre-o no plano de dívidas de Finanças e anote cada pagamento para ver quanto falta."
+  },
+  "comprueba": [
+    {
+      "p": "Que pagamento evita juros sobre as compras do período?",
+      "o": [
+        "O pagamento mínimo",
+        "O pagamento para não gerar juros",
+        "Qualquer pagamento antes do fechamento"
+      ],
+      "c": 1,
+      "x": "Ele cobre o total do período; o mínimo deixa um saldo que gera juros."
+    },
+    {
+      "p": "Você compra 5.000 e paga o total antes do vencimento. Quanto paga de juros?",
+      "o": [
+        "Zero",
+        "3,5 % de 5.000",
+        "Depende do CAT"
+      ],
+      "c": 0,
+      "x": "Se você quita o período a tempo, não há saldo rotativo sobre o qual cobrar juros."
+    },
+    {
+      "p": "Por que a dívida do cartão cresce rápido se você paga pouco?",
+      "o": [
+        "Porque o banco aumenta o limite",
+        "Porque os juros não pagos se somam ao saldo",
+        "Porque cobram a anuidade todo mês"
+      ],
+      "c": 1,
+      "x": "Os juros do mês seguinte são calculados sobre um saldo que já inclui juros anteriores."
+    },
+    {
+      "p": "Você tem 4 compras parceladas em meses sem juros. Que risco você corre?",
+      "o": [
+        "Nenhum: não custam juros",
+        "Comprometer sua renda futura e ficar sem margem",
+        "Pagar IVA em dobro"
+      ],
+      "c": 1,
+      "x": "Mesmo sem juros, as parcelas se somam e reduzem o que sobra para você a cada mês."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "mito",
+      "texto": "«Deixar saldo no cartão melhora seu histórico»: falso, você só paga juros."
+    },
+    {
+      "tipo": "dato",
+      "texto": "Pagando o total antes do vencimento, o cartão empresta dinheiro a você de graça por algumas semanas."
+    },
+    {
+      "tipo": "error",
+      "texto": "Sacar dinheiro com o cartão de crédito: tarifa e juros desde o primeiro dia."
+    }
+  ]
+}

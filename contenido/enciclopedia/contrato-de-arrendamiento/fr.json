@@ -1,0 +1,217 @@
+{
+  "titulo": "Bail d'habitation",
+  "esencial": "C'est le contrat par lequel le bailleur t'accorde l'usage temporaire d'un bien immobilier en échange d'un loyer. Il doit fixer par écrit le loyer, la durée, la garantie, l'état du logement et les obligations de chaque partie ; le droit civil de chaque pays (au Mexique, de chaque État) impose des règles minimales que le contrat ne peut pas supprimer.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Il y a bail lorsqu'une partie s'oblige à accorder l'usage ou la jouissance temporaire d'une chose et l'autre à payer pour cela un prix déterminé, le **loyer** [f1]. C'est un [[que-es-un-contrato|contrat]] synallagmatique et à titre onéreux : les deux parties s'obligent et toutes deux obtiennent quelque chose. Il ne transfère pas la propriété : le locataire ne fait qu'utiliser le logement pendant un temps."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Terme",
+            "Signification"
+          ],
+          "filas": [
+            [
+              "Bailleur",
+              "Celui qui donne le logement en location ; en général le propriétaire ou une personne autorisée par lui."
+            ],
+            [
+              "Preneur ou locataire",
+              "Celui qui occupe le logement et paie le loyer."
+            ],
+            [
+              "Garant ou codébiteur solidaire",
+              "Tiers qui répond si le locataire ne paie pas. Voir [[deposito-fiador-y-aval|dépôt de garantie, caution et aval]]."
+            ],
+            [
+              "Dépôt de garantie",
+              "Argent que le locataire remet au départ pour couvrir les impayés ou les dégâts ; il est restitué à la fin s'il n'y en a pas."
+            ],
+            [
+              "Durée",
+              "Le temps que dure le contrat. Dans le Code civil fédéral du Mexique, le bail d'habitation ne peut pas dépasser 10 ans [f1]."
+            ],
+            [
+              "Sous-location",
+              "Louer à quelqu'un d'autre tout ou partie du logement. Elle n'est pas permise sans l'accord du bailleur [f1]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Les [[elementos-de-un-contrato|éléments]] de tout contrat s'appliquent ici, mais le logement a ses propres règles, car c'est le lieu de vie d'une famille qui est en jeu. Elles sont fixées par le droit civil, varient **selon le pays** et, au Mexique, selon l'État. Par exemple, le Code civil fédéral exige que le bail d'habitation soit conclu **par écrit** (à défaut, la faute est imputée au bailleur) et qu'il contienne au minimum [f1] :"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "Les noms du bailleur et du locataire.",
+            "L'adresse et la description détaillée du logement, de ses installations et équipements, et leur état.",
+            "Le montant du loyer (en monnaie nationale), le mode et la date de paiement.",
+            "La garantie, s'il y en a une.",
+            "La mention expresse que le logement est destiné à l'habitation.",
+            "La durée du contrat.",
+            "Les obligations supplémentaires convenues par les parties."
+          ]
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Le bailleur doit",
+            "Le locataire doit"
+          ],
+          "filas": [
+            [
+              "Remettre un logement en état d'être habité, dans des conditions d'hygiène et de sécurité.",
+              "Payer le loyer selon les modalités et aux dates convenues."
+            ],
+            [
+              "Effectuer les réparations nécessaires à sa conservation.",
+              "Répondre des dégâts causés par sa faute ou par celle des personnes qui vivent avec lui."
+            ],
+            [
+              "Ne pas gêner l'usage du logement, sauf réparations urgentes, et en garantir la jouissance paisible.",
+              "L'utiliser uniquement pour l'usage convenu (habitation) et effectuer les menues réparations de l'usage quotidien."
+            ],
+            [
+              "Répondre des vices cachés antérieurs à la location.",
+              "Le rendre tel qu'il l'a reçu, sauf l'usure due au temps."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "C'est ce que prévoit, par exemple, le Code civil fédéral [f1]. Autres règles du même code pour l'habitation : la durée minimale est d'**un an** pour les deux parties, sauf convention contraire ; le loyer se paie à terme échu, mois par mois, sauf accord différent ; le contrat ne prend pas fin au décès du bailleur ni du locataire, et les personnes qui vivaient avec ce dernier peuvent le poursuivre ; et si la durée prend fin et que le locataire reste sans opposition, le contrat se poursuit pour une durée indéterminée [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "À **Mexico** (la capitale), depuis la réforme de 2024, le loyer d'un logement ne peut augmenter qu'une fois par an et la hausse ne peut pas dépasser l'[[inflacion|inflation]] de l'année précédente publiée par la Banque du Mexique ; la Cour suprême a validé cette règle en 2026, ainsi qu'un registre numérique des baux tenu par le gouvernement local [f2][f3]."
+        },
+        {
+          "t": "imagen",
+          "archivo": "cartel-renta.jpg",
+          "alt": "Plaque métallique sur la façade d'un immeuble portant l'inscription en espagnol « Ministère du Travail. Cette maison bénéficie des avantages de la loi du 23 nov. 1944 et est à loyer limité », au-dessus du numéro 517.",
+          "pie": "Plaque d'un immeuble « à loyer limité » en vertu d'une loi de 1944 : un exemple historique d'encadrement des loyers."
+        },
+        {
+          "t": "p",
+          "texto": "Comment il prend fin : à l'échéance ; d'un commun accord ; ou par **résiliation**. Le bailleur peut la demander, entre autres, pour défaut de paiement, pour usage du logement à une autre fin, pour sous-location sans autorisation ou pour dégâts graves ; le locataire, par exemple, si le bailleur n'effectue pas les réparations nécessaires [f1]. Voir [[incumplimiento-de-contrato|inexécution du contrat]]."
+        },
+        {
+          "t": "nota",
+          "texto": "Selon le pays, la loi sur les logements loués peut être très différente : durées minimales plus longues, plafonds du dépôt ou des hausses, ou procédures d'expulsion particulières. Consulte celle de ton pays ou de ton État avant de signer."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**C'est ta preuve** : en cas de conflit, l'écrit et les reçus de paiement valent plus que n'importe quel accord verbal.",
+            "**L'état des lieux protège ton dépôt** : si tu as reçu le logement sans description de son état, la loi présume que tu l'as reçu en bon état [f1]. Note et photographie tout à l'entrée.",
+            "**Les clauses contraires à la loi ne valent rien** : par exemple, renoncer à des règles que la loi déclare d'ordre public. Voir [[clausulas-abusivas|clauses abusives]].",
+            "**Le lire avant de signer évite les surprises** sur les hausses, les pénalités en cas de départ anticipé, qui paie les charges, la taxe foncière ou les réparations, et comment le dépôt est restitué. Voir [[antes-de-firmar|avant de signer un contrat]].",
+            "Si tu loues par l'intermédiaire d'une agence qui facture son service, au Mexique tu peux déposer une réclamation auprès de la Profeco, l'organisme de protection des consommateurs, pour ce service ; les litiges entre bailleur et locataire se règlent devant les tribunaux civils ou par médiation [f4]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idée",
+            "Ce que dit la loi (exemple : Mexique)"
+          ],
+          "filas": [
+            [
+              "« S'il n'y a pas de contrat signé, il n'y a pas de bail. »",
+              "Le bail existe s'il y a usage et loyer ; l'absence d'écrit est imputée au bailleur [f1]."
+            ],
+            [
+              "« Le propriétaire peut entrer quand il veut, c'est sa maison. »",
+              "Pendant la durée du contrat, il doit garantir la jouissance paisible et ne pas la gêner, sauf réparations urgentes [f1]."
+            ],
+            [
+              "« Le propriétaire peut augmenter le loyer quand il veut. »",
+              "Pendant la durée du bail, c'est le loyer convenu qui s'applique ; à Mexico, en outre, la hausse annuelle est plafonnée [f3]."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Noter le loyer dans l'espace Finances",
+    "texto": "Enregistre le loyer comme dépense fixe mensuelle dans Dépenses pour voir quel poids il a dans ton budget."
+  },
+  "comprueba": [
+    {
+      "p": "Tu as reçu l'appartement sans état des lieux ni photos et, à ton départ, le propriétaire réclame des dégâts. Que présume la loi mexicaine ?",
+      "o": [
+        "Que tu l'as reçu en mauvais état",
+        "Que tu l'as reçu en bon état, sauf preuve contraire",
+        "Rien : le propriétaire doit tout prouver"
+      ],
+      "c": 1,
+      "x": "Sans description de l'état, on présume que tu l'as reçu en bon état ; c'est pourquoi l'état des lieux te protège aussi."
+    },
+    {
+      "p": "Qui doit faire les réparations nécessaires pour que le logement reste habitable ?",
+      "o": [
+        "Le locataire",
+        "Le bailleur",
+        "Celui qui les remarque en premier"
+      ],
+      "c": 1,
+      "x": "Le bailleur doit entretenir le logement ; au locataire ne reviennent que les menues dégradations de l'usage quotidien."
+    },
+    {
+      "p": "La durée du bail prend fin et tu continues d'y vivre en payant, sans que personne ne s'y oppose. Que se passe-t-il selon le Code civil fédéral ?",
+      "o": [
+        "Tu dois partir immédiatement",
+        "Le contrat se poursuit pour une durée indéterminée",
+        "Il se renouvelle automatiquement pour un an avec une hausse libre"
+      ],
+      "c": 1,
+      "x": "Il se poursuit pour une durée indéterminée et chacune des parties peut y mettre fin avec un préavis."
+    },
+    {
+      "p": "Peux-tu sous-louer une chambre de l'appartement sans l'autorisation du bailleur ?",
+      "o": [
+        "Oui, si tu paies le loyer à temps",
+        "Non : il faut son accord, et le faire sans est un motif de résiliation",
+        "Oui, si c'est pour moins d'un an"
+      ],
+      "c": 1,
+      "x": "Sous-louer sans accord te rend responsable des dégâts et permet au bailleur de résilier le contrat."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "error",
+      "texto": "Ne pas faire d'état des lieux avec photos à l'entrée : la loi présume que tu as tout reçu en bon état."
+    },
+    {
+      "tipo": "dato",
+      "texto": "À Mexico, le loyer d'un logement ne peut pas augmenter plus que l'inflation de l'année précédente."
+    },
+    {
+      "tipo": "mito",
+      "texto": "« Le propriétaire peut entrer quand il veut » : la loi l'oblige à respecter ta jouissance paisible."
+    }
+  ]
+}

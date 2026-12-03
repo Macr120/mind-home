@@ -1,0 +1,211 @@
+{
+  "titulo": "Pension systems",
+  "esencial": "A pension system is the set of rules a country uses to guarantee people an income when they stop working due to old age, disability or the death of the breadwinner. There are two main models: pay-as-you-go, where today's workers pay today's pensions, and individual funded accounts, where each person saves in their own account; almost every country combines several pillars.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "A pension is a regular income that replaces a salary. It is usually organized by the state as part of [[seguridad-social|social security]], funded by contributions from workers, employers and government, and supplemented by employer plans and personal savings [f2]. The first law of mandatory pensions for workers was Germany's in 1889, under Bismarck."
+        },
+        {
+          "t": "imagen",
+          "archivo": "bismarck.jpg",
+          "alt": "Oil portrait of an elderly man with a white mustache, a black hat and a dark coat, leaning on a cane.",
+          "pie": "Otto von Bismarck, painted by Franz von Lenbach around 1890. His government created one of the first public old-age insurance schemes in Germany in 1889."
+        },
+        {
+          "t": "p",
+          "texto": "The World Bank sorts systems into **pillars** [f2]:"
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Pillar",
+            "What it is",
+            "Example in Mexico"
+          ],
+          "filas": [
+            [
+              "**0 · Non-contributory**",
+              "A basic pension paid from taxes, without having contributed, to prevent poverty in old age.",
+              "Pensión para el Bienestar de las Personas Adultas Mayores (welfare pension for older adults), from age 65."
+            ],
+            [
+              "**1 · Mandatory public**",
+              "The social security system's pension, almost always pay-as-you-go.",
+              "The regime of the 1973 Social Security Law (for those who contributed before July 1997) [f4]."
+            ],
+            [
+              "**2 · Mandatory individual accounts**",
+              "Mandatory contributions to an account in your name, which is invested.",
+              "Afore (retirement fund administrator), under the 1997 Social Security Law [f3][f4]."
+            ],
+            [
+              "**3 · Voluntary**",
+              "Additional savings, often with tax benefits.",
+              "Voluntary contributions to the Afore, personal retirement plans."
+            ],
+            [
+              "**4 · Informal support**",
+              "Family, home ownership, public health care.",
+              "The family network, very important in Latin America."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "",
+            "Pay-as-you-go (defined benefit)",
+            "Individual funded accounts (defined contribution)"
+          ],
+          "filas": [
+            [
+              "Who pays your pension",
+              "Those working when you are retired.",
+              "Your own accumulated balance."
+            ],
+            [
+              "How it is calculated",
+              "With a formula: average salary, years of contributions, age.",
+              "Based on what was contributed, the returns and the fees."
+            ],
+            [
+              "Main risk",
+              "Demographic and fiscal: if there are fewer workers per retiree, contributions must rise, pensions fall or the retirement age go up.",
+              "Market risk and low contributions: if you contributed little or it earned little, the pension is low."
+            ],
+            [
+              "Advantage",
+              "Shares risks between generations; the pension is predictable.",
+              "Every peso is yours and can be inherited; the link between contributions and pension is clear."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**The demographic problem.** As life expectancy rises and birth rates fall, there are fewer and fewer working-age people for each older person. The OECD tracks this indicator and the **replacement rate**, the percentage of your last income that the pension represents, to compare systems [f1]. Many recent reforms raise the retirement age or link it to life expectancy."
+        },
+        {
+          "t": "p",
+          "texto": "**Mexico as an example (depending on the country).** Since July 1, 1997, private-sector workers registered with IMSS, the Mexican Social Security Institute, save in an **Afore**, an individual account regulated by CONSAR, the national pension savings commission [f3][f4]. The main rules of the 1997 regime, after the 2020 reform [f3][f4]:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Contribution**: shared by worker, employer and government; the total rises gradually from 6.5% of the contribution base salary to about 15% in 2030, and most of the increase is paid by the employer [f3].",
+            "**Weeks of contributions** needed to retire: they dropped to 750 in 2021 and rise by 25 per year up to 1,000 in 2031 (875 in 2026) [f3][f4].",
+            "**Age**: 60 for early old-age retirement (cesantía en edad avanzada) and 65 for old age [f4].",
+            "**Guaranteed pension**: a floor paid by the government for those who meet the requirements and whose balance falls short; the amount depends on age, weeks and salary [f4].",
+            "**If you don't have enough weeks**, you can withdraw your balance as a lump sum, but you won't get a monthly pension.",
+            "**Fondo de Pensiones para el Bienestar** (welfare pension fund, 2024): tops up the old-age pension of those retiring at 65 or older under the 1997 law, to bring it closer to their last salary, with a cap tied to the IMSS average salary [f5].",
+            "Government workers have their own regime (ISSSTE, with PENSIONISSSTE as administrator) and [[trabajo-independiente|self-employed people]] can open an Afore and contribute voluntarily [f3]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Knowing which system applies to you tells you **how much you can expect** and how much more you need to save on your own: see [[cuanto-ahorrar-para-el-retiro|how much to save for retirement]].",
+            "In an individual-account system, **your decisions count**: years of contributions, the salary you're registered with, the administrator and its [[comisiones-de-inversion|fees]], and voluntary contributions all change your pension. [[interes-compuesto|Compound interest]] works on your account for decades.",
+            "Informal or unregistered work generates no weeks or balance: in countries with a lot of informality, like Mexico, many people reach old age with only the non-contributory pension [f1].",
+            "Check your account statement regularly and make sure your details and beneficiaries are up to date; in Mexico you can check it with your Afore or in the AforeMóvil app [f3]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "\"My pension will be the same as my salary.\" In most systems the replacement rate is below 100% of the last salary; the OECD compares it across countries [f1].",
+            "\"My Afore belongs to the government.\" The balance is yours; it is managed by an authorized company and supervised by CONSAR [f3].",
+            "\"Individual accounts guarantee a good pension.\" They guarantee that your balance is yours, not how much it is: that depends on how much and for how long you contributed."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "nota",
+          "texto": "Pension rules change with reforms and differ in each country; the figures in this entry are Mexico's as of the review date. For your case, check your country's authority: in Mexico, CONSAR, IMSS or ISSSTE [f3][f5]. To compare systems, the OECD publishes *Pensions at a Glance* every two years [f1]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Record my Afore",
+    "texto": "Record your retirement account balance as an asset in Finance's Net worth and update it with each statement."
+  },
+  "comprueba": [
+    {
+      "p": "In a pay-as-you-go system, where does the money for current pensions come from?",
+      "o": [
+        "From each retiree's individual account",
+        "From the contributions of those working today",
+        "From the sale of the retiree's bonds"
+      ],
+      "c": 1,
+      "x": "In pay-as-you-go, today's contributions pay today's pensions; that's why demographics affect it so much."
+    },
+    {
+      "p": "Which risk weighs most in an individual funded system?",
+      "o": [
+        "Having fewer young people than retirees",
+        "Having contributed little or savings earning little",
+        "The government changing the formula"
+      ],
+      "c": 1,
+      "x": "Your pension depends on your balance: contributions, years, returns and fees."
+    },
+    {
+      "p": "What is the replacement rate?",
+      "o": [
+        "The Afore's fee",
+        "The percentage of your last income that the pension represents",
+        "The retirement age"
+      ],
+      "c": 1,
+      "x": "It measures how much of your work income the pension replaces; the OECD uses it to compare countries."
+    },
+    {
+      "p": "A person never contributed because they worked in the informal economy. Which pillar can protect them in old age?",
+      "o": [
+        "The non-contributory pillar",
+        "The individual accounts pillar",
+        "None"
+      ],
+      "c": 0,
+      "x": "Pillar 0 is paid from taxes and doesn't require having contributed."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "The first mandatory pension for workers was created by Bismarck in Germany in 1889."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Who will pay your pension: you yourself or the young people of the future?"
+    },
+    {
+      "tipo": "mito",
+      "texto": "\"My pension will be the same as my last salary\": it almost never is."
+    }
+  ]
+}

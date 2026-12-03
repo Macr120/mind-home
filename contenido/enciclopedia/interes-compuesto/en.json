@@ -1,0 +1,258 @@
+{
+  "titulo": "Compound interest",
+  "esencial": "Interest calculated on the initial principal plus the interest already earned: each period earns on a larger base, so the balance grows exponentially rather than in a straight line.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Interest is the price of money over time: what a lender charges and a borrower pays. With **simple** interest only the initial principal earns interest. With **compound** interest each period's interest is added to the principal (it is *capitalized*) and from then on it earns interest too [f2]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Term",
+            "Meaning"
+          ],
+          "filas": [
+            [
+              "Principal ($C_0$)",
+              "The amount you start with."
+            ],
+            [
+              "Rate ($r$)",
+              "The percentage paid per period, as a decimal (7% = 0.07)."
+            ],
+            [
+              "Period ($n$)",
+              "How many times interest is compounded: years, months, days."
+            ],
+            [
+              "Compounding",
+              "The moment interest is added to the principal."
+            ],
+            [
+              "Annual percentage yield (APY)",
+              "The equivalent yearly rate after compounding several times a year; use it to compare products."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Each period the balance is multiplied by $(1 + r)$. After $n$ periods the principal is worth $C_n = C_0(1+r)^n$ [f2]. Because time is the exponent, growth speeds up: the last years add far more than the first ones."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "n",
+            "nombre": "Years",
+            "desde": 0,
+            "hasta": 40
+          },
+          "y": {
+            "nombre": "Balance"
+          },
+          "series": [
+            {
+              "expr": "C*(1+r)^n",
+              "nombre": "Compound interest"
+            },
+            {
+              "expr": "C*(1+r*n)",
+              "nombre": "Simple interest"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "r",
+              "nombre": "Annual rate",
+              "min": 0,
+              "max": 0.15,
+              "paso": 0.005,
+              "valor": 0.07,
+              "formato": "%"
+            },
+            {
+              "var": "C",
+              "nombre": "Initial principal",
+              "min": 1000,
+              "max": 100000,
+              "paso": 1000,
+              "valor": 10000
+            }
+          ],
+          "pie": "Move the rate: with simple interest the line only tilts; with compound interest the curve takes off and the gap between them widens every year."
+        },
+        {
+          "t": "p",
+          "texto": "If the bank compounds $m$ times a year at a nominal annual rate $r$, the formula is $C_t = C_0(1+r/m)^{mt}$. The more often it compounds, the larger the result, up to a ceiling: continuous compounding, $C_t = C_0 e^{rt}$ [f2]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Compounding a 10% nominal rate",
+            "Effective annual rate"
+          ],
+          "filas": [
+            [
+              "Yearly",
+              "10.00%"
+            ],
+            [
+              "Monthly",
+              "10.47%"
+            ],
+            [
+              "Daily",
+              "10.52%"
+            ],
+            [
+              "Continuous",
+              "10.52%"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Rule of 72**: money doubles in about $72 / (\\text{rate in \\%})$ periods. At 7% a year, $72/7 \\approx 10.3$ years; the exact value is $\\ln 2 / \\ln 1.07 \\approx 10.24$ years. The approximation is good between 4% and 12%."
+        },
+        {
+          "t": "p",
+          "texto": "It works the same way against you: in a debt, unpaid interest is added to the balance and generates new interest. That is why a [[tarjeta-de-credito|credit card]] that only receives the [[pago-minimo|minimum payment]] can take years to pay off."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "C_n = C_0\\,(1+r)^n",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$C_n$: principal at the end of period $n$.",
+            "$C_0$: initial principal.",
+            "$r$: rate per period, as a decimal.",
+            "$n$: number of periods.",
+            "To solve for time: $n = \\ln(C_n/C_0) / \\ln(1+r)$."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "You invest 10,000 at 7% a year for 10 years without withdrawing the interest. How much do you have at the end, and how much would you have with simple interest?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Compound interest: apply the formula.",
+          "tex": "C_{10} = 10{,}000 \\cdot 1.07^{10} = 10{,}000 \\cdot 1.96715 \\approx 19{,}671.51"
+        },
+        {
+          "texto": "Simple interest: each year's interest is always 700.",
+          "tex": "10{,}000 + 10 \\cdot 700 = 17{,}000"
+        },
+        {
+          "texto": "The difference, 2,671.51, is interest earned on earlier interest."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Time matters more than the amount**: starting to save earlier usually matters more than contributing more later, because it gives the exponent more periods [f1].",
+            "**Fees compound too**: a 1% [[comisiones-de-inversion|annual fee]] is taken every year from a balance that has already grown, and its cumulative effect over decades is large.",
+            "**Expensive debts snowball**: [[metodo-avalancha|paying the highest-rate ones first]] reduces the amount compounding against you.",
+            "**Comparing products means looking at the APY**, not the nominal rate, because compounding frequency changes the result."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "The formula assumes a constant rate and that everything is reinvested. In real investments returns vary from year to year and can be negative: compound interest describes the geometric average, it does not guarantee a result."
+        },
+        {
+          "t": "p",
+          "texto": "What matters for your purchasing power is the **real** rate, after [[inflacion|inflation]]: $(1+i)/(1+\\pi) - 1$, where $i$ is the nominal rate and $\\pi$ is inflation [f3]. With 5% interest and 6% inflation you lose purchasing power even though the balance goes up."
+        },
+        {
+          "t": "nota",
+          "texto": "Taxes on returns lower the effective rate; they depend on each country's law."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Calculate it in Finance",
+    "texto": "Try it with your own savings and rate in Finance's financial calculators."
+  },
+  "comprueba": [
+    {
+      "p": "You invest 1,000 at 10% compounded yearly. How much do you have after 2 years?",
+      "o": [
+        "1,200",
+        "1,210",
+        "1,100"
+      ],
+      "c": 1,
+      "x": "The first year you earn 100; the second, 10% of 1,100, which is 110: 1,000 · 1.1² = 1,210."
+    },
+    {
+      "p": "By the rule of 72, how long does money take to double at 6% a year?",
+      "o": [
+        "6 years",
+        "12 years",
+        "72 years"
+      ],
+      "c": 1,
+      "x": "72 / 6 = 12 years; the exact value is ln 2 / ln 1.06 ≈ 11.9."
+    },
+    {
+      "p": "At the same nominal rate, which compounding gives more by the end of the year?",
+      "o": [
+        "Yearly",
+        "Monthly",
+        "Daily"
+      ],
+      "c": 2,
+      "x": "The more often interest is added to the principal, the higher the effective rate."
+    },
+    {
+      "p": "Your savings earn 5% and inflation is 6%. What happens to your purchasing power?",
+      "o": [
+        "It rises 5%",
+        "It stays the same",
+        "It falls"
+      ],
+      "c": 2,
+      "x": "The real rate is (1.05 / 1.06) − 1 ≈ −0.94%: the balance grows, but it buys less."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "At 7% a year your money doubles in about 10 years without you doing anything."
+    },
+    {
+      "tipo": "error",
+      "texto": "Paying only the card minimum: compound interest works against you."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Which is worth more: saving for 10 years from age 25, or for 30 years from age 35?"
+    }
+  ]
+}

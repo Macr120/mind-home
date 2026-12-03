@@ -1,0 +1,56 @@
+{
+  "id": "creditos-abusivos",
+  "codigo": "8.1.34",
+  "temaId": "eco-credito",
+  "plantilla": "concepto",
+  "cuartos": [
+    {
+      "plantillaId": "despacho",
+      "seccion": "deuda"
+    }
+  ],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    {
+      "id": "f1",
+      "titulo": "¡Cuídate de las App Montadeudas! (ficha de Educación Financiera Integral)",
+      "autor": "CONDUSEF (copia publicada por la Universidad Veracruzana)",
+      "url": "https://www.uv.mx/iiesca/files/2023/08/EFI_H_Cuidate-de-las-App-Montadeudas.pdf"
+    },
+    {
+      "id": "f2",
+      "titulo": "What is an annual percentage rate (APR), and why is it higher than the interest rate for my payday loan?",
+      "autor": "Consumer Financial Protection Bureau (CFPB)",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-an-annual-percentage-rate-apr-and-why-is-it-higher-than-the-interest-rate-for-my-payday-loan-en-1625/"
+    },
+    {
+      "id": "f3",
+      "titulo": "Jurisprudencias 1a./J. 46/2014 (10a.) y 1a./J. 47/2014 (10a.) sobre intereses usurarios en pagarés",
+      "autor": "Suprema Corte de Justicia de la Nación, Primera Sala",
+      "anio": 2014
+    },
+    {
+      "id": "f4",
+      "titulo": "Código Penal Federal, artículo 387, fracción VIII",
+      "autor": "Cámara de Diputados del H. Congreso de la Unión",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf"
+    },
+    {
+      "id": "f5",
+      "titulo": "Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros (SIPRES y quejas)",
+      "autor": "CONDUSEF",
+      "url": "https://www.condusef.gob.mx/"
+    }
+  ],
+  "imagenes": [
+    {
+      "archivo": "casa-empeno.jpg",
+      "autor": "Infrogmation of New Orleans",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Pawn_Shop_Instant_Cash_-_Airline_Highway,_Metairie,_Louisiana,_August_2021.jpg"
+    }
+  ],
+  "revisada": "2026-12-02",
+  "version": 1
+}

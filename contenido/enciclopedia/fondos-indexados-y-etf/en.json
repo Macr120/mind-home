@@ -1,0 +1,183 @@
+{
+  "titulo": "Index funds and ETFs",
+  "esencial": "An index fund does not try to beat the market: it copies an index, such as the one of a country's leading companies, and that is why it is usually highly diversified and cheap. An ETF is a fund that trades on the stock exchange like a stock; many ETFs are index funds, but not all.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "An **index** is a list of securities with fixed rules (for example, the largest companies on an exchange, weighted by size). An **index fund** buys those same securities in the same proportions to obtain the index's return, minus its costs [f1]. It is the most common form of **passive** management, as opposed to the **active** management of traditional [[fondos-de-inversion|investment funds]]."
+        },
+        {
+          "t": "p",
+          "texto": "An **ETF** (*exchange-traded fund*) is a fund whose units are bought and sold on the exchange throughout the trading session, at market price, through a brokerage firm [f2]. It can track an index of stocks, [[bonos-y-renta-fija|bonds]] or commodities, or a specific strategy."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "",
+            "Traditional index fund",
+            "ETF"
+          ],
+          "filas": [
+            [
+              "Where you buy it",
+              "From the fund's operator or a distributor.",
+              "On the exchange, through a brokerage firm."
+            ],
+            [
+              "Price",
+              "Net asset value per unit, once a day.",
+              "Market price, which changes during the day and is usually very close to its net asset value [f2]."
+            ],
+            [
+              "Purchase costs",
+              "Depends on the fund (sometimes none).",
+              "Broker commission and bid-ask spread."
+            ],
+            [
+              "Management",
+              "Always passive.",
+              "Passive in most cases; there are active ETFs."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "The reason for their popularity is arithmetic. Before costs, the return of the whole market is the average of all its investors; if passive investors get that average, active investors as a group get it too. After costs, since active investors pay more, the average active investor ends up behind the average passive one. This is William Sharpe's 1991 argument [f4]."
+        },
+        {
+          "t": "p",
+          "texto": "The data reflect it: the SPIVA reports from S&P Dow Jones Indices have compared active funds with their benchmarks for years and find that, over 10 or 15 years, most active equity funds fall short of their index in almost every market they measure [f5]."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Tracking error**: the difference between the fund's return and the index's. It is caused by expenses and by the replication method; the smaller, the better.",
+            "**Physical or synthetic replication**: the fund buys the index's securities, or uses derivative contracts with a bank to obtain its return (which adds counterparty risk) [f3].",
+            "**Annual expenses**: in broad index funds they are usually low, but they vary a lot; always compare them (see [[comisiones-de-inversion|investment fees]])."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Instant [[diversificacion|diversification]]**: a single ETF on a broad index can hold hundreds or thousands of companies.",
+            "**Low costs that compound in your favor** over your whole [[horizonte-de-inversion|horizon]].",
+            "**Transparency**: you know what it holds because the index is public.",
+            "**Access to other markets**: in Mexico, for example, foreign ETFs can be bought through the International Quotation System (Sistema Internacional de Cotizaciones), with the [[tipo-de-cambio|exchange rate]] risk that this implies."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "An index fund gets the market's return, **including its declines**: if the index falls 30%, so does the fund. It does not protect against market risk; it only removes the risk of picking the wrong individual companies. Also, an index heavily concentrated in a few companies or a single sector diversifies less than it seems."
+        },
+        {
+          "t": "p",
+          "texto": "Not all ETFs are simple. **Leveraged** ETFs aim to multiply an index's daily move and **inverse** ETFs aim for the opposite move; because of how they reset every day, over long periods their results can stray far from what you expect, and they are not meant to be held [f3]."
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "What actually happens"
+          ],
+          "filas": [
+            [
+              "“An ETF is the same as an index fund”",
+              "Many ETFs track indexes, but “ETF” only says how it trades; there are active, thematic and leveraged ones."
+            ],
+            [
+              "“Index means safe”",
+              "It means diversified and cheap; the value goes up and down with the market."
+            ],
+            [
+              "“I can buy and sell all day, so I should”",
+              "Trading often adds up commissions and spreads, and usually worsens the result."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Follow indexes in Finance",
+    "texto": "In Markets · Stocks, add the symbol of an index or ETF and watch how it moves compared with individual stocks."
+  },
+  "comprueba": [
+    {
+      "p": "What does an index fund aim for?",
+      "o": [
+        "To beat the market",
+        "To get an index's return, minus its costs",
+        "To never lose"
+      ],
+      "c": 1,
+      "x": "It copies an index; it does not try to beat it."
+    },
+    {
+      "p": "According to Sharpe's argument, why does the average active investor fall behind the average passive one?",
+      "o": [
+        "Because they pick worse",
+        "Because, before costs, both average the market and the active one pays more costs",
+        "Because of taxes"
+      ],
+      "c": 1,
+      "x": "Taken together, everyone is the market; costs make the difference."
+    },
+    {
+      "p": "The index your ETF tracks falls 25%. What do you expect from your ETF?",
+      "o": [
+        "That it doesn't fall, because it's diversified",
+        "That it falls about 25%",
+        "That it rises"
+      ],
+      "c": 1,
+      "x": "An index fund replicates the index, declines included."
+    },
+    {
+      "p": "What kind of investing are leveraged ETFs NOT meant for?",
+      "o": [
+        "Holding them long term",
+        "Day trading",
+        "Professional investors"
+      ],
+      "c": 0,
+      "x": "They reset every day; over long periods their result can stray far from the expected multiple."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Over 15 years, most stock funds that try to beat their index fail to do so."
+    },
+    {
+      "tipo": "mito",
+      "texto": "“All ETFs are index funds and safe”: some are leveraged and useless for the long term."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "How can not trying to beat the market end up giving you more?"
+    }
+  ]
+}

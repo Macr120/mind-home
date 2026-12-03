@@ -1,0 +1,130 @@
+{
+  "titulo": "Eigenkapital und Kaufnebenkosten",
+  "esencial": "Das **Eigenkapital** (die Anzahlung) ist der Teil des Wohnungspreises, den du mit deinem eigenen Geld zahlst; der Kredit deckt den Rest. Hinzu kommen die **Kaufnebenkosten** (Steuern, Notar, Grundbuch, Wertgutachten und Provisionen), die fast nie finanziert werden: In Mexiko liegen allein die notariellen Kosten laut CONDUSEF bei etwa 6 % bis 8 % des Werts. Du musst beides ansparen, ohne deinen Puffer aufzubrauchen.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Eine Bank oder ein Institut leiht selten 100 % des Wohnungswerts. Den finanzierten Anteil nennt man **Beleihungsauslauf**, den Anteil, den du selbst aufbringst, **Eigenkapital**: Beträgt der Beleihungsauslauf 80 %, liegt das Eigenkapital bei 20 %. Das Eigenkapital ist keine Ausgabe: Es bleibt als dein Vermögen im Haus. Die Kaufnebenkosten dagegen werden einmal gezahlt und kommen nicht zurück [f5]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Kostenposten", "Was er ist", "Wer ihn normalerweise zahlt"],
+          "filas": [
+            ["Grunderwerbsteuer", "Örtliche Steuer auf den Kauf; in Mexiko die ISAI, deren Satz jeder Bundesstaat oder jede Gemeinde festlegt.", "Der Käufer."],
+            ["Notarhonorar", "Für die Prüfung des Geschäfts, die Abfassung der Urkunde und ihre Abwicklung. Siehe [[que-hace-un-notario|was ein Notar macht]].", "Der Käufer, sofern nichts anderes vereinbart ist."],
+            ["Grundbuchgebühren", "Für die Eintragung des Kaufs (und der Hypothek) im öffentlichen Grundbuch.", "Der Käufer."],
+            ["Wertgutachten", "Gutachten über den Wert der Wohnung, das für den Kredit verlangt wird. Siehe [[avaluo-y-escrituras|Wertgutachten und notarielle Urkunden]].", "Der Käufer."],
+            ["Bearbeitungsgebühr und andere Kreditkosten", "Was das Institut für die Kreditvergabe verlangt: Bearbeitung, Bonitätsprüfung, erste Versicherungsprämien.", "Der Käufer."],
+            ["Steuer auf den Veräußerungsgewinn", "In Mexiko die Einkommensteuer (ISR) des Verkäufers, die befreit sein kann, wenn es seine selbst genutzte Wohnung ist, mit Grenzen.", "Der Verkäufer."]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "In Mexiko schätzt die CONDUSEF, die Verbraucherschutzbehörde für Finanzdienstleistungen, die notariellen Kosten – Honorar, ISAI und Eintragungen – auf 6 % bis 8 % des Wohnungswerts [f1]. Die genauen Beträge hängen vom Bundesstaat, vom Wert und vom Institut ab: Lass dir von Notar und Bank einen schriftlichen Kostenvoranschlag geben."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Das **Bargeld, das du am Tag der Unterzeichnung brauchst**, ist Eigenkapital plus Kaufnebenkosten; addiere am besten einen Puffer für Umzug, erste Reparaturen und Möbel, und rühr deinen [[fondo-de-emergencia|Notgroschen]] nicht an:"
+        },
+        {
+          "t": "p",
+          "texto": "$\\text{Bargeld} = V \\cdot (e + g) + \\text{Puffer}$, wobei $V$ der Wert der Wohnung ist, $e$ der Anteil des Eigenkapitals und $g$ der der Kaufnebenkosten."
+        },
+        {
+          "t": "p",
+          "texto": "Die Anfangsauszahlung unterscheidet sich stark von Institut zu Institut. In einem Beispiel aus dem Jahr 2026 mit dem Rechner der CONDUSEF lag sie für eine Wohnung von 2.000.000 mit 20 % Eigenkapital auf 15 Jahre zwischen 400.000 bei einer Bank und 553.916 bei einer anderen, obwohl Letztere die niedrigste Monatsrate hatte [f2][f3]. Vergleiche beides, nicht nur eines."
+        },
+        {
+          "t": "p",
+          "texto": "**Mehr Eigenkapital** bedeutet einen kleineren Kredit: Die Monatsrate sinkt, die Gesamtzinsen sinken, und manchmal verbessert sich der Zinssatz. **Weniger Eigenkapital** erlaubt dir, früher zu kaufen und flüssig zu bleiben, verteuert aber den [[credito-hipotecario|Hypothekenkredit]]. Bei 10,5 % Zins und 20 Jahren senkt jede zusätzlichen 100.000 Eigenkapital die Monatsrate um etwa 998 und die Gesamtzinsen um etwa 139.611."
+        },
+        {
+          "t": "nota",
+          "texto": "Je nach Land gibt es Hilfen für das Eigenkapital. In Mexiko kann das Guthaben des Wohnungsunterkontos beim Infonavit, das der Arbeitgeber mit 5 % des Lohns speist, als Teil der Zahlung in den Kredit eingebracht werden [f4]; der Fovissste hat ein ähnliches Modell für Staatsbedienstete."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Du möchtest eine Wohnung für 2.000.000. Du rechnest mit Kaufnebenkosten von 7 % (innerhalb der Spanne der CONDUSEF) und einem Kredit zu 10,5 % auf 20 Jahre. Vergleiche 10 % und 20 % Eigenkapital.",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Kaufnebenkosten in beiden Fällen:", "tex": "2\\,000\\,000 \\times 0{,}07 = 140\\,000" },
+        { "texto": "10 % Eigenkapital: Bargeld = 200.000 + 140.000 = 340.000; Kredit über 1.800.000 → Monatsrate ≈ 17.970,84; Gesamtzinsen ≈ 2.513.001." },
+        { "texto": "20 % Eigenkapital: Bargeld = 400.000 + 140.000 = 540.000; Kredit über 1.600.000 → Monatsrate ≈ 15.974,08; Gesamtzinsen ≈ 2.233.779." },
+        { "texto": "200.000 mehr anzusparen spart rund 1.997 im Monat und rund 279.222 Zinsen in 20 Jahren. Würde das Ansparen mehrere Jahre Miete kosten, vergleiche mit [[rentar-o-comprar|Mieten oder kaufen]]." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Wer die Kaufnebenkosten vergisst, bleibt beim Kauf oft auf halber Strecke stehen**: Bei 7 % sind es bei einer Wohnung von 2.000.000 rund 140.000, die der Kredit nicht deckt.",
+            "**Das Eigenkapital ist ein großes Sparziel mit Datum**: Teile es in monatliche Einzahlungen auf. Siehe [[metas-de-ahorro|Sparziele]] und [[ahorro-automatico|automatisches Sparen]].",
+            "**Gutes Eigenkapital senkt das Risiko**: Fallen die Preise, ist es weniger wahrscheinlich, dass du mehr schuldest, als das Haus wert ist.",
+            "**Liquidität nach dem Kauf**: Ohne Ersparnisse dazustehen, genau wenn neue Schulden und Eigentümerkosten (Grundsteuer, Hausgeld, Reparaturen) beginnen, ist die verletzlichste Lage."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Vorstellung", "Was tatsächlich passiert"],
+          "filas": [
+            ["„Wenn ich das Eigenkapital habe, kann ich kaufen.“", "Es fehlen die Kaufnebenkosten, die in Mexiko allein im notariellen Teil meist 6 % bis 8 % des Werts ausmachen [f1]."],
+            ["„Das Eigenkapital ist verlorenes Geld.“", "Es ist dein Kapital in der Wohnung; nicht zurück kommen die Kaufnebenkosten und die Zinsen."],
+            ["„Das kleinste Eigenkapital ist immer am besten.“", "Du bleibst flüssig, zahlst aber mehr Zinsen; das Ideal hängt von deinem Puffer und vom Zinssatz ab."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Ziel im Bereich Finanzen anlegen",
+    "texto": "Leg unter Sparen ein Ziel mit Eigenkapital plus Kaufnebenkosten und dem Datum an, an dem du kaufen willst; du siehst, wie viel du jeden Monat beiseitelegen musst."
+  },
+  "comprueba": [
+    {
+      "p": "Die Bank finanziert 85 % des Wohnungswerts. Wie viel Prozent beträgt dein Eigenkapital?",
+      "o": ["85 %", "15 %", "Hängt vom Notar ab"],
+      "c": 1,
+      "x": "Das Eigenkapital ist, was der Beleihungsauslauf nicht deckt: 100 % − 85 % = 15 %."
+    },
+    {
+      "p": "Welche dieser Zahlungen bekommst du beim Wohnungskauf NICHT zurück?",
+      "o": ["Das Eigenkapital", "Die Notarkosten", "Die Tilgung"],
+      "c": 1,
+      "x": "Eigenkapital und getilgtes Kapital bleiben als Vermögen; die Notarkosten werden gezahlt und kommen nicht zurück."
+    },
+    {
+      "p": "Wohnung für 1.500.000, 10 % Eigenkapital und 7 % Kaufnebenkosten. Wie viel Bargeld brauchst du mindestens?",
+      "o": ["150.000", "255.000", "105.000"],
+      "c": 1,
+      "x": "150.000 Eigenkapital plus 105.000 Nebenkosten: 1.500.000 × 0,17 = 255.000, ohne den Puffer."
+    },
+    {
+      "p": "Zwei Banken: Eine hat die niedrigere Monatsrate, die andere die niedrigere Anfangsauszahlung. Was tust du?",
+      "o": ["Ich wähle immer die niedrigere Monatsrate", "Ich vergleiche beides und die Gesamtzahlung mit meinem verfügbaren Bargeld", "Ich wähle die mit der niedrigeren Auszahlung, ohne weiter zu schauen"],
+      "c": 1,
+      "x": "Im Rechner der CONDUSEF verlangte die Bank mit der niedrigsten Monatsrate zu Beginn fast 154.000 mehr: Man muss alles ansehen."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "error", "texto": "Nur das Eigenkapital ansparen und die Kaufnebenkosten vergessen: In Mexiko 6 % bis 8 % des Werts." },
+    { "tipo": "dato", "texto": "Für dasselbe Haus schwankte die Anfangsauszahlung je nach Bank zwischen 400.000 und fast 554.000." },
+    { "tipo": "pregunta", "texto": "Wie viel Zinsen sparst du, wenn du 20 % statt 10 % Eigenkapital einbringst?" }
+  ]
+}

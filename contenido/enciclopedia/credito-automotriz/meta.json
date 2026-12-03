@@ -1,0 +1,50 @@
+{
+  "id": "credito-automotriz",
+  "codigo": "8.1.30",
+  "temaId": "eco-credito",
+  "plantilla": "concepto",
+  "cuartos": [
+    {
+      "plantillaId": "despacho",
+      "seccion": "financieras"
+    }
+  ],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    {
+      "id": "f1",
+      "titulo": "Take control of your auto loan: A step-by-step guide",
+      "autor": "Consumer Financial Protection Bureau (CFPB)",
+      "url": "https://files.consumerfinance.gov/f/documents/cfpb_auto_loan_guide.pdf"
+    },
+    {
+      "id": "f2",
+      "titulo": "Auto loans (herramientas para el consumidor)",
+      "autor": "Consumer Financial Protection Bureau (CFPB)",
+      "url": "https://www.consumerfinance.gov/consumer-tools/auto-loans/"
+    },
+    {
+      "id": "f3",
+      "titulo": "Calculadora del Costo Anual Total (CAT): explicaciones",
+      "autor": "Banco de México",
+      "url": "https://www.banxico.org.mx/CAT/Explicaciones.html"
+    },
+    {
+      "id": "f4",
+      "titulo": "Principles of Corporate Finance, cap. 2: valor del dinero en el tiempo (anualidades)",
+      "autor": "Brealey, Myers y Allen",
+      "anio": 2020
+    }
+  ],
+  "imagenes": [
+    {
+      "archivo": "agencia-autos.jpg",
+      "autor": "JThomas",
+      "licencia": "CC BY-SA 2.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Car_dealership,_Rotherham_-_geograph.org.uk_-_2582974.jpg"
+    }
+  ],
+  "revisada": "2026-12-02",
+  "version": 1
+}

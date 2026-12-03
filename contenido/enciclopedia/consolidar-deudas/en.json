@@ -1,0 +1,272 @@
+{
+  "titulo": "Debt consolidation",
+  "esencial": "Consolidating means combining several debts into one, ideally at a lower rate: a new loan pays off the old ones and you make a single payment. It is only worth it if the total cost goes down (rate, fees and term included) and if you stop using the credit that caused the debts; otherwise, you are only postponing the problem.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Swapping expensive, scattered debts (several [[tarjeta-de-credito|credit cards]], store credit) for a single debt with a lower rate, a closed term and one payment date. Done well, you pay less interest and know when you'll finish. Done badly, a lower payment hides a longer term and a higher total cost [f1]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "The list of your debts: balance, rate, monthly payment, and whether they charge a prepayment penalty.",
+            "Your [[presupuesto-personal|budget]], to understand why you got into debt and how much you can pay each month [f1].",
+            "Your [[historial-crediticio|credit history]]: the rate you are offered depends on it [f1].",
+            "At least two or three written offers with the rate, CAT (total annual cost), fees, term and total to be paid [f2]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Be wary of companies that charge up front** promising to \"consolidate\" or \"settle\" your debts, or that ask you to stop paying your lenders and pay them instead: many are debt settlement companies, and falling behind generates charges and damages your history [f1].",
+            "**Check the institution**: in Mexico, confirm that it is listed in the SIPRES registry of CONDUSEF (Mexico's financial consumer protection agency) before giving your data [f3]. See [[creditos-abusivos|predatory loans]].",
+            "**Be careful about putting your house up as collateral**: a home-secured loan usually has a lower rate, but if you don't pay you can lose your home [f1].",
+            "**Don't sign, by phone or by message,** an offer you didn't ask for."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Address the cause**: review your budget; if you spend more than you earn, consolidating only kicks the problem down the road [f1]."
+            },
+            {
+              "texto": "**Ask your lenders first**: some agree to lower the rate, waive fees, restructure or change the payment date [f1]."
+            },
+            {
+              "texto": "**Get quotes** (see Variants) and ask for each one's rate, CAT, fees, term and total to be paid in writing [f2]."
+            },
+            {
+              "texto": "**Compare with your current situation at the same monthly payment**: work out how many months and how much interest you have left today and how much you would pay with the new loan, fees included."
+            },
+            {
+              "texto": "**Choose the shortest term you can afford**: a lower payment over a longer term can cost more in total [f1]."
+            },
+            {
+              "texto": "**Pay off the old debts** (preferably with the new lender paying them directly) and ask each one for a zero-balance statement."
+            },
+            {
+              "texto": "**Stop using the paid-off cards** or lower their limits; if you run them up again you'll have the old debts and the new one."
+            },
+            {
+              "texto": "**Pay on time and pay down principal** when you can to finish sooner."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Example.** You owe 18,000 on one card at 60% a year and 12,000 on another at 48% (no IVA and no new purchases); in the first month they generate 1,380 in interest. You can pay 1,677 a month. You are offered a 30,000 loan at 30% a year with a 900 origination fee paid separately."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Option",
+            "Monthly payment",
+            "Months",
+            "Interest",
+            "Total extra cost"
+          ],
+          "filas": [
+            [
+              "Keep the cards (avalanche)",
+              "1,677",
+              "36",
+              "28,827",
+              "28,827"
+            ],
+            [
+              "Consolidate over 24 months",
+              "1,677",
+              "24",
+              "10,257",
+              "11,157 (with fee)"
+            ],
+            [
+              "Consolidate over 48 months",
+              "1,080",
+              "48",
+              "21,849",
+              "22,749 (with fee)"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "With the same payment, consolidating over 24 months saves about 17,670 and finishes a year earlier. Stretching to 48 months lowers the payment by almost 600, but doubles the cost of the loan compared with the 24-month version. Loan payments calculated with the French amortization system; the cards, paying the highest-rate one first as in the [[metodo-avalancha|avalanche method]]."
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Mistake",
+            "What happens",
+            "How to avoid it"
+          ],
+          "filas": [
+            [
+              "Using the paid-off cards again",
+              "You double the debt: the old one again plus the new one.",
+              "Put them away, lower their limits or cancel them."
+            ],
+            [
+              "Choosing by the lowest payment",
+              "The long term raises the total cost [f1].",
+              "Compare the total to be paid at the same monthly payment."
+            ],
+            [
+              "Ignoring fees and insurance",
+              "The rate looks low but the CAT doesn't.",
+              "Compare by CAT and total [f2]."
+            ],
+            [
+              "Falling for a temporary promotional rate",
+              "When the promotion ends the rate goes up [f1].",
+              "Ask for the rate after the promotion and the date."
+            ],
+            [
+              "Stopping payments while they \"consolidate you\"",
+              "Default interest, collections and damage to your history [f1].",
+              "Keep paying until your debts are really paid off."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Form",
+            "What it's like",
+            "Watch out for"
+          ],
+          "filas": [
+            [
+              "Consolidation loan",
+              "A [[prestamos-personales|personal loan]] that pays off your debts; fixed payment and term.",
+              "Temporary \"teaser\" rates and long terms [f1]."
+            ],
+            [
+              "Balance transfer",
+              "You move the balance to a card with a low promotional rate.",
+              "Transfer fee, end of the promotion and new purchases with no grace period [f1]."
+            ],
+            [
+              "Restructuring with your lender",
+              "The same lender changes the rate, term or payment.",
+              "Get it in writing; it may be noted in your history."
+            ],
+            [
+              "Secured loan",
+              "You use your house (or another asset) to get a lower rate.",
+              "You can lose the asset; see [[credito-hipotecario|mortgage]] [f1]."
+            ],
+            [
+              "Free counseling",
+              "Consumer protection agencies or nonprofit counselors help you negotiate.",
+              "Make sure it's free and doesn't ask you for money up front."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "You have it in writing that the old debts are at zero.",
+            "You make a single payment and the total you'll pay is less than what you had ahead of you.",
+            "The paid-off cards are still at zero several months later.",
+            "Your total balance falls every month according to the new loan's schedule."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Compare in the debt plan",
+    "texto": "Record your current debts in Finance's debt plan; if you consolidate, mark them as paid and add the new loan."
+  },
+  "comprueba": [
+    {
+      "p": "When is consolidating worth it?",
+      "o": [
+        "Whenever the payment goes down",
+        "When the total cost goes down and you stop using the credit that created the debts",
+        "When a company offers it to you by phone"
+      ],
+      "c": 1,
+      "x": "A lower payment can come from a longer term and cost more in total."
+    },
+    {
+      "p": "In the example, why does consolidating over 48 months cost more than over 24?",
+      "o": [
+        "Because of the fee",
+        "Because you pay interest for twice as many months",
+        "Because the rate goes up"
+      ],
+      "c": 1,
+      "x": "At the same rate, a longer term means more months with a balance generating interest: 21,849 versus 10,257."
+    },
+    {
+      "p": "A company asks you to stop paying your banks and pay it instead so it can \"negotiate\" your debts. What is the risk?",
+      "o": [
+        "None: it's normal",
+        "Default interest, collections and damage to your history, on top of its fees",
+        "That they lower your debt too much"
+      ],
+      "c": 1,
+      "x": "While you don't pay, your debts keep generating charges and recorded late payments."
+    },
+    {
+      "p": "You consolidated your cards. What matters most afterwards?",
+      "o": [
+        "Using the freed-up cards for big purchases",
+        "Not running up a balance on them again",
+        "Taking out another loan"
+      ],
+      "c": 1,
+      "x": "If you run them up again, you'll have the old debts plus the new one."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "With the same monthly payment, consolidating two cards into a loan at 30% saved about 17,670 in our example."
+    },
+    {
+      "tipo": "error",
+      "texto": "Consolidating your cards and running them up again: now you have twice the debt."
+    },
+    {
+      "tipo": "mito",
+      "texto": "“If the monthly payment goes down, I'm already saving”: not always."
+    }
+  ]
+}

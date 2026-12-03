@@ -16,7 +16,7 @@ export default function Aprender({ leccion }: { leccion?: string }) {
       ruta={RUTA_SALUD}
       generadores={GEN_SALUD}
       contenido={useContenidoSalud()}
-      tituloPilar={t('biblioteca.nodo.salud', 'Salud y medicina')}
+      tituloPilar={t('biblioteca.nodo.salud', 'Salud, alimentación y deporte')}
       color={COLOR}
       opTutor={OP_TUTOR}
       leccionInicial={leccion}

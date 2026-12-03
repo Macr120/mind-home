@@ -1,0 +1,50 @@
+{
+  "id": "tarjeta-de-credito",
+  "codigo": "8.1.26",
+  "temaId": "eco-credito",
+  "plantilla": "concepto",
+  "cuartos": [
+    {
+      "plantillaId": "despacho",
+      "seccion": "deuda"
+    }
+  ],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    {
+      "id": "f1",
+      "titulo": "Credit cards (guías de términos, tasas y cargos)",
+      "autor": "Consumer Financial Protection Bureau (CFPB)",
+      "url": "https://www.consumerfinance.gov/consumer-tools/credit-cards/"
+    },
+    {
+      "id": "f2",
+      "titulo": "Circular 13/2011: Disposiciones en materia de pago mínimo para tarjetas de crédito",
+      "autor": "Banco de México",
+      "url": "https://www.banxico.org.mx/marco-normativo/normativa-emitida-por-el-banco-de-mexico/circular-13-2011/pago-minimo-tarjetas-disposic.html"
+    },
+    {
+      "id": "f3",
+      "titulo": "Calculadora del CAT para tarjetas de crédito",
+      "autor": "Banco de México",
+      "url": "https://www.banxico.org.mx/CATWebTarjetas/"
+    },
+    {
+      "id": "f4",
+      "titulo": "What's in my FICO Scores?",
+      "autor": "myFICO (Fair Isaac Corporation)",
+      "url": "https://www.myfico.com/crediteducation/whatsinyourscore.aspx"
+    }
+  ],
+  "imagenes": [
+    {
+      "archivo": "tarjeta.png",
+      "autor": "AlexJ, Andreasl01, and VulcanSphere",
+      "licencia": "PD",
+      "fuente": "https://commons.wikimedia.org/wiki/File:CCardFront.svg"
+    }
+  ],
+  "revisada": "2026-12-02",
+  "version": 1
+}

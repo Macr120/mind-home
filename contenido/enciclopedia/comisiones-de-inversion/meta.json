@@ -1,0 +1,18 @@
+{
+  "id": "comisiones-de-inversion",
+  "codigo": "8.1.22",
+  "temaId": "eco-inversion",
+  "plantilla": "concepto",
+  "cuartos": [{ "plantillaId": "despacho", "seccion": "ahorro" }],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    { "id": "f1", "titulo": "Understanding Fees", "autor": "U.S. Securities and Exchange Commission (Investor.gov)", "url": "https://www.investor.gov/introduction-investing/getting-started/understanding-fees" },
+    { "id": "f2", "titulo": "Expense Ratio", "autor": "U.S. Securities and Exchange Commission (Investor.gov)", "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/expense-ratio" },
+    { "id": "f3", "titulo": "Fees and Commissions", "autor": "FINRA", "url": "https://www.finra.org/investors/investing/investing-basics/fees-commissions" },
+    { "id": "f4", "titulo": "Investor Bulletin: How Fees and Expenses Affect Your Investment Portfolio", "autor": "U.S. Securities and Exchange Commission, Office of Investor Education and Advocacy", "anio": 2014 }
+  ],
+  "imagenes": [],
+  "revisada": "2026-12-02",
+  "version": 1
+}

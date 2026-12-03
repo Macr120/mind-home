@@ -1,0 +1,284 @@
+{
+  "titulo": "Objectifs d'épargne",
+  "esencial": "Transforme un souhait en objectif avec un montant, une date et un but ; divise ce qui manque par le nombre de mois restants pour obtenir une mensualité, mets-la de côté dès que tu es payé sur un compte séparé et vérifie l'avancement chaque mois.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Passer de « je veux épargner » à un plan mesurable : combien, pour quoi, pour quand et combien par mois. Les objectifs précis et exigeants, avec un suivi de l'avancement, donnent de meilleurs résultats que le vague « je ferai ce que je peux » [f1] ; et décider à l'avance **quand et comment** tu vas agir (« le jour de paie, je vire 1 000 ») augmente la probabilité d'y arriver [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Ton [[presupuesto-personal|budget]] ou au moins un mois de dépenses noté, pour savoir combien tu peux mettre de côté sans te déséquilibrer.",
+            "Le prix approximatif de l'objectif (devis, l'apport que demande la banque, le coût des frais de scolarité).",
+            "Un compte ou sous-compte séparé pour chaque gros objectif, dans un établissement réglementé.",
+            "Une date limite réaliste."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Place ton épargne dans des établissements agréés et contrôlés. Au Mexique, l'IPAB (l'organisme public de garantie des dépôts) protège les dépôts bancaires jusqu'à 400 000 UDIS (unités de compte indexées sur l'inflation) par personne et par banque [f4] ; les systèmes informels (tontines ou « tandas », caisses non enregistrées, argent à la maison) n'ont pas cette protection.",
+            "Méfie-toi de quiconque promet des rendements élevés « garantis » ou demande de recruter d'autres personnes : c'est le signe typique d'une escroquerie pyramidale.",
+            "Pour des objectifs à moins de deux ou trois ans, n'utilise pas de placements qui peuvent baisser juste avant la date ; l'[[horizonte-de-inversion|horizon de placement]] décide du risque acceptable.",
+            "Avant un objectif de consommation, aie au moins le début de ton [[fondo-de-emergencia|fonds d'urgence]] : sinon, le premier imprévu engloutit l'objectif."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Écris l'objectif en une phrase complète** : précis, mesurable, atteignable, pertinent et daté (le format SMART qu'utilise le CFPB, l'agence américaine de protection des consommateurs en matière financière [f3]). « Réunir 30 000 pour l'apport d'une moto avant le 30 juin 2028 », et non « épargner pour une moto »."
+            },
+            {
+              "texto": "**Calcule ce qui manque** : le montant de l'objectif moins ce que tu as déjà mis de côté pour lui."
+            },
+            {
+              "texto": "**Calcule la mensualité** : ce qui manque divisé par les mois restants. Si la mensualité ne tient pas dans ton budget, déplace la date, baisse le montant ou cherche un revenu supplémentaire ; ne la laisse pas à « ce qui sera possible »."
+            },
+            {
+              "texto": "**Classe tes objectifs** si tu en as plusieurs : d'abord le fonds d'urgence, puis ceux dont la date est proche ou qui coûtent cher à rater (apport, frais de scolarité), et enfin ceux de plaisir."
+            },
+            {
+              "texto": "**Décide quand et comment tu verses** : un jour fixe (celui de la paie) et un moyen fixe (virement programmé). Mieux encore, automatise-le (voir [[ahorro-automatico|épargne automatique]]) [f2]."
+            },
+            {
+              "texto": "**Sépare l'argent** sur un compte ou sous-compte portant le nom de l'objectif, pour ne pas le confondre avec les dépenses quotidiennes."
+            },
+            {
+              "texto": "**Note chaque versement et vérifie l'avancement** chaque mois : le suivi fait partie de ce qui fait fonctionner un objectif [f1]."
+            },
+            {
+              "texto": "**Ajuste sans abandonner** : si un mois tu ne peux pas, recalcule la mensualité avec les mois restants au lieu de considérer l'objectif comme perdu."
+            }
+          ]
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "n",
+            "nombre": "Mois jusqu'à la date visée",
+            "desde": 1,
+            "hasta": 60
+          },
+          "y": {
+            "nombre": "Mensualité"
+          },
+          "series": [
+            {
+              "expr": "M/n",
+              "nombre": "Sans rendement"
+            },
+            {
+              "expr": "M*(R/12)/((1+R/12)^n-1)",
+              "nombre": "Avec un rendement annuel R"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "M",
+              "nombre": "Montant manquant",
+              "min": 5000,
+              "max": 200000,
+              "paso": 5000,
+              "valor": 30000
+            },
+            {
+              "var": "R",
+              "nombre": "Rendement annuel",
+              "min": 0.01,
+              "max": 0.12,
+              "paso": 0.005,
+              "valor": 0.07,
+              "formato": "%"
+            }
+          ],
+          "pie": "Allonger le délai fait énormément baisser la mensualité au début, puis de moins en moins ensuite. Sur des délais courts, le rendement ne change presque pas la mensualité : ce qui compte, c'est combien et pendant combien de temps tu verses."
+        },
+        {
+          "t": "nota",
+          "texto": "La courbe avec rendement suppose des versements à la fin de chaque mois et un taux constant : $c = M\\,\\frac{r}{(1+r)^n - 1}$ avec $r = R/12$. C'est l'[[interes-compuesto|intérêt composé]] appliqué à des versements périodiques ; dans la réalité, le taux varie et il faut déduire l'[[inflacion|inflation]]."
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Erreur",
+            "Ce qui se passe",
+            "Comment l'éviter"
+          ],
+          "filas": [
+            [
+              "Objectif sans montant ni date",
+              "Pas de mensualité ni de moyen de savoir si tu es sur la bonne voie.",
+              "Écris-le avec un chiffre et une date."
+            ],
+            [
+              "Épargner « ce qui reste »",
+              "À la fin du mois, il reste rarement quelque chose.",
+              "Mets la mensualité de côté le jour de paie."
+            ],
+            [
+              "Tout sur le même compte",
+              "L'épargne se mélange aux dépenses et s'en va.",
+              "Un compte ou sous-compte par gros objectif."
+            ],
+            [
+              "Trop d'objectifs à la fois",
+              "Les mensualités ne tiennent pas et tu les abandonnes tous.",
+              "Donne la priorité à deux ou trois ; les autres attendent leur tour."
+            ],
+            [
+              "Objectif à court terme dans un placement volatil",
+              "Il peut être en baisse juste quand tu en as besoin.",
+              "Court terme, instruments stables ; long terme, plus de marge."
+            ],
+            [
+              "Oublier les coûts supplémentaires",
+              "L'apport est réuni, mais il manque les frais d'achat ou l'assurance.",
+              "Chiffre le coût complet ; voir [[enganche-y-gastos-de-compra|apport et frais d'achat]]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Type d'objectif",
+            "Délai typique",
+            "Où on le place en général"
+          ],
+          "filas": [
+            [
+              "Fonds d'urgence",
+              "Le plus tôt possible",
+              "Compte d'épargne liquide et réglementé."
+            ],
+            [
+              "Achat ou voyage",
+              "De quelques mois à 2 ans",
+              "Compte ou sous-compte stable ; éventuellement un dépôt à terme qui arrive à échéance avant la date."
+            ],
+            [
+              "Apport pour un logement ou une voiture",
+              "2 à 5 ans",
+              "Instruments stables ou peu risqués arrivant à échéance près de la date."
+            ],
+            [
+              "Retraite ou études des enfants",
+              "Plus de 10 ans",
+              "Placement à long terme ; voir [[ahorro-para-el-retiro|épargne retraite]]."
+            ]
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "libreta-ahorro.jpg",
+          "alt": "Livret d'épargne vert de 1953 d'une banque d'Allentown, en Pennsylvanie, à côté de sa pochette.",
+          "pie": "Livret d'épargne de 1953 : chaque dépôt était inscrit à la main. Aujourd'hui, l'application de la banque fait la même chose, et donner un nom au compte aide à ne pas y toucher."
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Tu peux dire le montant, la date et la mensualité de chaque objectif sans les consulter.",
+            "Le solde de l'objectif correspond à la somme de tes versements (plus les rendements, s'il y en a).",
+            "Tu verses la mensualité depuis au moins trois mois d'affilée.",
+            "Si tu t'es écarté, tu as recalculé la mensualité avec ce qui manque et les mois restants."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Créer un objectif dans Finances",
+    "texto": "Dans Objectifs › Épargne/Investissement, crée l'objectif avec son montant et note chaque versement ; si tu le places là où il rapporte, indique son taux pour voir l'avancement réel."
+  },
+  "comprueba": [
+    {
+      "p": "Il te manque 24 000 et ta date est dans 16 mois. Quelle mensualité te faut-il, sans compter les rendements ?",
+      "o": [
+        "1 200",
+        "1 500",
+        "2 400"
+      ],
+      "c": 1,
+      "x": "24 000 / 16 = 1 500 par mois."
+    },
+    {
+      "p": "Quel objectif est le mieux formulé ?",
+      "o": [
+        "Épargner plus cette année",
+        "Réunir 18 000 pour un ordinateur portable avant août 2027",
+        "Épargner ce que je peux pour l'ordinateur portable"
+      ],
+      "c": 1,
+      "x": "Il a un montant, un but et une date : on peut le transformer en mensualité et le mesurer."
+    },
+    {
+      "p": "Tu as besoin de l'argent dans 8 mois pour un voyage. Où le places-tu ?",
+      "o": [
+        "En actions, qui rapportent plus",
+        "Sur un compte ou un instrument stable et réglementé",
+        "Dans une tontine avec des inconnus"
+      ],
+      "c": 1,
+      "x": "Sur des délais courts, le risque d'une baisse pèse plus que le rendement supplémentaire."
+    },
+    {
+      "p": "Un mois, tu n'as pas pu verser. Que fais-tu ?",
+      "o": [
+        "J'abandonne l'objectif",
+        "Je recalcule la mensualité avec ce qui manque et les mois restants, ou je déplace la date",
+        "J'emprunte pour rattraper mon retard"
+      ],
+      "c": 1,
+      "x": "Ajuster garde l'objectif vivant ; s'endetter pour épargner coûte généralement cher."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Décider « le jour de paie, je vire 1 000 » fonctionne mieux que « je vais épargner plus »."
+    },
+    {
+      "tipo": "error",
+      "texto": "Placer l'argent des vacances de l'an prochain en actions."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Ton objectif a-t-il une date ? Sans date, pas de mensualité, et sans mensualité, pas d'objectif."
+    }
+  ]
+}

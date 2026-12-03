@@ -1,0 +1,235 @@
+{
+  "titulo": "Autokredit",
+  "esencial": "Ein Autokredit finanziert den Kauf eines Autos mit dem Fahrzeug selbst als Sicherheit: Du leistest eine Anzahlung, zahlst den Rest in Monatsraten, und wenn du nicht mehr zahlst, kann der Gläubiger das Auto behalten. Am stärksten verändert die Laufzeit seine Kosten: Je länger sie ist, desto mehr Zinsen und desto größer das Risiko, mehr zu schulden, als das Auto wert ist.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Er ist ein [[como-funciona-un-credito|Ratenkredit]] für den Kauf eines neuen oder gebrauchten Fahrzeugs. Vergeben wird er von Banken, Herstellerbanken (über das Autohaus), Genossenschaften und anderen Instituten [f2]. Das Auto dient als **Sicherheit**: Je nach Land behält der Gläubiger den Fahrzeugbrief oder ein Pfandrecht, bis du fertig gezahlt hast, und kann es zurückholen, wenn du nicht zahlst."
+        },
+        {
+          "t": "imagen",
+          "archivo": "agencia-autos.jpg",
+          "alt": "Autohaus mit einem runden Glasgebäude und einer Reihe von Autos auf dem Parkplatz, neben einem Kreisverkehr.",
+          "pie": "Ein Autohaus. Dort wird der Kredit meist direkt angeboten; vergleiche ihn vor dem Unterschreiben mit dem deiner Bank."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Element",
+            "Was es ist"
+          ],
+          "filas": [
+            [
+              "Preis des Autos",
+              "Wird getrennt von der Finanzierung verhandelt: erst der Preis, dann der Kredit [f1]."
+            ],
+            [
+              "Anzahlung",
+              "Was du bar bezahlst; sie verringert den finanzierten Betrag und die Zinsen."
+            ],
+            [
+              "Laufzeit",
+              "Typischerweise 12 bis 72 Monate oder mehr; eine längere Laufzeit senkt die Rate und erhöht die Kosten."
+            ],
+            [
+              "Zinssatz und CAT",
+              "Der Preis des Kredits; in Mexiko vergleichst du ihn anhand der CAT (jährliche Gesamtkosten) [f3] und des Gesamtbetrags."
+            ],
+            [
+              "Kfz-Versicherung",
+              "Solange du schuldest, verlangt der Gläubiger meist eine [[seguro-de-auto|Kfz-Versicherung]] mit Vollkasko, die zu deinen monatlichen Ausgaben hinzukommt."
+            ],
+            [
+              "Gebühren und Extras",
+              "Bearbeitungsgebühr, Garantieverlängerungen, Lebensversicherungen oder Zubehör, die mitfinanziert werden: Jedes davon erhöht den Gesamtbetrag [f1]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Rechne aus, wie viel du insgesamt** für das Auto zahlen kannst: Monatsrate, Versicherung, Kraftstoff, Wartung, Kfz-Steuer oder andere Abgaben und Parken [f1]."
+            },
+            {
+              "texto": "**Prüfe deine [[historial-crediticio|Kreditgeschichte]]** und hol dir, wenn möglich, vor dem Besuch im Autohaus eine Vorabzusage einer Bank oder Genossenschaft: Sie gibt dir einen Vergleichszinssatz [f2]."
+            },
+            {
+              "texto": "**Verhandle den Preis des Autos**, ohne schon über die Monatsrate zu sprechen; vergleiche dann das Angebot des Autohauses mit dem, das du schon mitbringst [f1]."
+            },
+            {
+              "texto": "**Vergleiche nach CAT und Gesamtbetrag**, bei gleicher Anzahlung und Laufzeit, und prüfe, welche Extras dem finanzierten Betrag zugeschlagen wurden."
+            },
+            {
+              "texto": "**Lies den Vertrag**: fester oder variabler Zinssatz, Vorfälligkeitsentschädigung, was bei Verzug passiert und wann du den Fahrzeugbrief erhältst."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Ein Auto verliert mit den Jahren an Wert, während die Restschuld anfangs nur langsam sinkt, weil die ersten Raten überwiegend Zinsen sind [f4]. Mit wenig Anzahlung und langer Laufzeit hat man häufig über einen guten Teil der Kreditzeit eine **Restschuld, die höher ist als der Wert des Autos**: Hast du einen Unfall, wird es gestohlen oder musst du es verkaufen, reichen Verkaufserlös oder Versicherung womöglich nicht, um die Schuld zu tilgen [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "Eine oft zitierte Faustregel, die **20/4/10**-Regel, schlägt mindestens 20 % Anzahlung, höchstens 4 Jahre Laufzeit und Autokosten von nicht mehr als 10 % deines Einkommens vor. Sie ist kein Gesetz und passt nicht für alle gleich, hilft aber, nicht mehr Auto zu kaufen, als dein [[presupuesto-personal|Budget]] verkraftet."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Du finanzierst 250.000 für ein Auto zu 14 % pro Jahr mit fester Rate. Wie ändern sich Monatsrate und Zinsen je nach Laufzeit?",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Laufzeit",
+            "Monatsrate",
+            "Gesamtzinsen"
+          ],
+          "filas": [
+            [
+              "36 Monate",
+              "8.544",
+              "57.599"
+            ],
+            [
+              "48 Monate",
+              "6.832",
+              "77.918"
+            ],
+            [
+              "60 Monate",
+              "5.817",
+              "99.024"
+            ],
+            [
+              "72 Monate",
+              "5.151",
+              "120.903"
+            ]
+          ]
+        }
+      ],
+      "pasos": [
+        {
+          "texto": "Monatszins: 14 % / 12 ≈ 1,167 %. Rate bei 48 Monaten:",
+          "tex": "C = 250\\,000 \\cdot \\frac{0{,}14/12}{1-(1+0{,}14/12)^{-48}} \\approx 6\\,832"
+        },
+        {
+          "texto": "Zinsen: 48 · 6.832 − 250.000 ≈ 77.918 (mit der ungerundeten Rate)."
+        },
+        {
+          "texto": "Der Wechsel von 36 auf 72 Monate senkt die Rate um 3.393 pro Monat, kostet aber 63.304 mehr an Zinsen, ohne die Versicherung für die zusätzlichen Jahre."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Ein Auto ist selten eine Investition**: Es verliert an Wert; es zu finanzieren ist sinnvoll, wenn du es brauchst und seine Gesamtkosten in dein Budget passen.",
+            "**Mehr Anzahlung und weniger Laufzeit** senken die Zinsen und das Risiko, mehr zu schulden, als das Auto wert ist.",
+            "**Betrachte die vollständige Monatsbelastung**: Kredit plus Versicherung plus Nutzung; die Kreditrate allein täuscht [f1].",
+            "**Vergleiche mit Alternativen**: ein günstigeres oder gebrauchtes Auto, ein paar Monate für eine höhere Anzahlung sparen oder ein [[prestamos-personales|Privatkredit]], falls er günstiger ist, verglichen nach [[tasa-de-interes-y-costo-total|Gesamtkosten]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Annahme",
+            "Was tatsächlich passiert"
+          ],
+          "filas": [
+            [
+              "„Hauptsache, ich kann mir die Monatsrate leisten“",
+              "Eine niedrige Monatsrate ergibt sich meist aus einer langen Laufzeit und viel höheren Gesamtkosten [f1]."
+            ],
+            [
+              "„Der Zinssatz des Autohauses ist die einzige Option“",
+              "Du kannst eine Vorabzusage eines anderen Instituts mitbringen und vergleichen [f2]."
+            ],
+            [
+              "„Die Extras bezahlen sich im Kredit von selbst“",
+              "Alles, was dem finanzierten Betrag zugeschlagen wird, kostet über die ganze Laufzeit Zinsen."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Die 20/4/10-Regel ausprobieren",
+    "texto": "Unter den Finanzrechnern des Bereichs Finanzen schlägt dir der Rechner Auto 20/4/10 mit deinen Zahlen Anzahlung, Laufzeit und maximale Ausgaben vor; passe die Prozentsätze an, wenn du willst."
+  },
+  "comprueba": [
+    {
+      "p": "Was solltest du im Autohaus zuerst verhandeln?",
+      "o": [
+        "Die Monatsrate",
+        "Den Preis des Autos",
+        "Die Laufzeit"
+      ],
+      "c": 1,
+      "x": "Wer über die Monatsrate verhandelt, lässt zu, dass ein hoher Preis in einer längeren Laufzeit versteckt wird."
+    },
+    {
+      "p": "Du finanzierst 250.000 zu 14 %. Bei welcher Laufzeit zahlst du am wenigsten Zinsen?",
+      "o": [
+        "36 Monate",
+        "60 Monate",
+        "72 Monate"
+      ],
+      "c": 0,
+      "x": "Bei 36 Monaten zahlst du etwa 57.599 Zinsen; bei 72 mehr als das Doppelte."
+    },
+    {
+      "p": "Warum kannst du mit wenig Anzahlung und langer Laufzeit mehr schulden, als das Auto wert ist?",
+      "o": [
+        "Weil das Auto anfangs schneller an Wert verliert, als die Restschuld sinkt",
+        "Weil die Versicherung der Schuld zugeschlagen wird",
+        "Weil der Zinssatz jedes Jahr steigt"
+      ],
+      "c": 0,
+      "x": "Die ersten Raten sind überwiegend Zinsen, während das Auto ab dem Verlassen des Autohauses an Wert verliert."
+    },
+    {
+      "p": "Was ist die 20/4/10-Regel NICHT?",
+      "o": [
+        "Eine Orientierung, um nicht mehr Auto zu kaufen, als du bezahlen kannst",
+        "Eine gesetzliche Pflicht",
+        "Ein Vorschlag für Anzahlung, Laufzeit und maximale Ausgaben"
+      ],
+      "c": 1,
+      "x": "Sie ist eine Faustregel zur Orientierung, kein Gesetz."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "250.000 über 72 statt 36 Monate zu finanzieren kostet dich mehr als 63.000 zusätzlich an Zinsen."
+    },
+    {
+      "tipo": "error",
+      "texto": "Beim Autokauf über die Monatsrate verhandeln statt über den Preis."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Kannst du für dein Auto mehr schulden, als es wert ist? Mit wenig Anzahlung und langer Laufzeit: ja."
+    }
+  ]
+}

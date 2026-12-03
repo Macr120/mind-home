@@ -1,0 +1,125 @@
+{
+  "titulo": "Kreditgeschichte",
+  "esencial": "Deine Kreditgeschichte ist die Aufzeichnung darüber, wie du Kredite aufgenommen und zurückgezahlt hast; spezialisierte Unternehmen (Auskunfteien) speichern sie, und Gläubiger rufen sie mit deiner Zustimmung ab, um zu entscheiden, ob und zu welchem Zinssatz sie dir Geld leihen. Sie entsteht durch pünktliches Zahlen und wird durch Zahlungsverzug beschädigt, der jahrelang gespeichert bleibt.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Sie ist die Akte über dein Verhalten als Schuldner: welche Kredite du hast oder hattest, bei wem, in welcher Höhe, wie viel du schuldest und ob du pünktlich gezahlt hast [f2]. Sie wird von **Kreditauskunfteien** (in Mexiko umgangssprachlich „burós“) zusammengestellt, die die Daten von Banken, Finanzierungsgesellschaften und Händlern erhalten, die Kredit gewähren. In Mexiko gibt es zwei: **Buró de Crédito** und **Círculo de Crédito**; in den USA Equifax, Experian und TransUnion. Ihre Arbeitsweise regelt das Recht des jeweiligen Landes [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Was sie enthält", "Beispiel"],
+          "filas": [
+            ["Identifikationsdaten", "Name, Anschrift, RFC (mexikanische Steuernummer) oder Identifikationsnummer."],
+            ["Kreditkonten", "Karten, Darlehen, Hypotheken, Kredite von Geschäften und einigen Dienstleistern, mit Limit oder Betrag und Saldo."],
+            ["Zahlungsverhalten", "Ob jede Zahlung pünktlich kam oder mit wie vielen Tagen Verzug."],
+            ["Abfragen", "Wer deine Kreditgeschichte wann eingesehen hat."],
+            ["Vermerke", "Hinweise wie Konto im Inkasso, Schuldenerlass oder Vergleich mit Abschlag."]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Auf Grundlage dieser Kreditgeschichte wird ein **Kredit-Score** berechnet: eine Zahl, die die Wahrscheinlichkeit schätzt, dass du zahlst. Im FICO-Modell der USA zählen die Zahlungshistorie (35 %), was du schuldest und wie viel du von deinen Kreditrahmen nutzt (30 %), die Dauer der Kreditgeschichte (15 %), neue Kredite (10 %) und die Mischung der Kreditarten (10 %) [f3]. Jede Auskunftei und jedes Land hat ein eigenes Modell, aber die Faktoren ähneln sich."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "Wenn du einen Kredit beantragst, braucht der Gläubiger deine **ausdrückliche Zustimmung**, um deine Kreditgeschichte abzufragen (in Mexiko schreibt das Gesetz sie bei natürlichen Personen vor) [f1]." },
+            { "texto": "Anhand der Kreditgeschichte und deines Einkommens entscheidet er, ob, wie viel und zu welchem Zinssatz er dir leiht; eine gute Kreditgeschichte führt meist zu besseren Konditionen." },
+            { "texto": "Jeden Monat melden deine Gläubiger der Auskunftei den Stand deiner Konten." },
+            { "texto": "Die Einträge werden für gesetzlich festgelegte Fristen aufbewahrt; Zahlungsrückstände werden nach diesen Fristen gelöscht, auch wenn die Schuld weiterbesteht." }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Fristen in Mexiko** (Gesetz zur Regulierung der Kreditauskunfteien, Ley para Regular las Sociedades de Información Crediticia) [f1]:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "Die Angaben zu einem Zahlungsausfall werden **72 Monate (6 Jahre)** nach Eintragung des ersten Ausfalls gelöscht, auch wenn du danach teilweise zahlst oder einen Vergleich unterschreibst.",
+            "Kredite unter 1.000 UDIS (inflationsindexierte Rechnungseinheiten) werden nach kürzeren Fristen gelöscht, die die Banco de México je nach Betrag festlegt.",
+            "Nicht gelöscht werden Ausfälle bei Krediten ab 400.000 UDIS sowie die einer Person, die wegen eines mit dem Kredit verbundenen Vermögensdelikts verurteilt wurde; ist ein Gerichtsverfahren anhängig, wird die Löschung aufgeschoben.",
+            "Du hast Anspruch auf deinen **Sonderkreditbericht (Reporte de Crédito Especial), kostenlos alle 12 Monate**, per E-Mail oder in der Geschäftsstelle der Auskunftei, zugestellt binnen 5 Werktagen, und kannst bei einem Fehler Beschwerde einlegen (Art. 40 bis 42)."
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Das Bezahlen einer überfälligen Schuld löscht sie nicht aus der Kreditgeschichte: Sie bleibt als bezahlt, mitsamt ihrem Verzug, gespeichert, bis die Frist abgelaufen ist. Trotzdem lohnt es sich zu zahlen, denn die Schuld verjährt nicht dadurch, dass sie aus der Auskunftei verschwindet, und eine Kreditgeschichte mit beglichenem Konto wiegt besser."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Sie macht dein Geld billiger oder teurer**: Ein [[credito-hipotecario|Hypothekendarlehen]] oder ein [[credito-automotriz|Autokredit]] kann je nach Kreditgeschichte sehr unterschiedlich kosten.",
+            "**Nicht nur Banken fragen sie ab**: In manchen Ländern auch Vermieter, Versicherer oder Telefongesellschaften, wenn das Gesetz es erlaubt [f2].",
+            "**Wie du sie aufbaust**: Nutze eine [[tarjeta-de-credito|Kreditkarte]] für Ausgaben, die du ohnehin hättest, zahle pünktlich den Gesamtbetrag und nutze keinen hohen Anteil deiner Kreditrahmen [f3].",
+            "**Wie du sie schützt**: Prüfe deinen Bericht mindestens einmal im Jahr, reklamiere Fehler und sei misstrauisch bei Belastungen oder Krediten, die du nicht kennst: Es kann Identitätsdiebstahl sein; siehe [[proteccion-de-datos-personales|Schutz personenbezogener Daten]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Annahme", "Was tatsächlich passiert"],
+          "filas": [
+            ["„In der Auskunftei zu stehen ist schlecht“", "Jeder, der einen Kredit hat oder hatte, steht in der Auskunftei; entscheidend ist, wie er gezahlt hat."],
+            ["„Ohne Kreditgeschichte ist es besser“", "Ohne Kreditgeschichte kann der Gläubiger dich nicht einschätzen und lehnt den Kredit meist ab oder verlangt mehr."],
+            ["„Jemand kann meine Kreditgeschichte gegen eine Gebühr bereinigen“", "Niemand kann zutreffende Einträge vor Ablauf der gesetzlichen Frist löschen; solche Angebote sind meist Betrug. Siehe [[creditos-abusivos|Wucherkredite]] und die CONDUSEF, Mexikos Verbraucherschutzbehörde für Finanzdienstleistungen [f4]."],
+            ["„Wenn ich zahle, werde ich sofort aus der Auskunftei gestrichen“", "Der Eintrag folgt der gesetzlichen Frist; Zahlen verbessert deine Lage, löscht aber den Verzug nicht [f1]."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Meine Zahlungen im Bereich Finanzen führen",
+    "texto": "Erfasse deine Kredite im Schuldenplan des Bereichs Finanzen und trage jede Zahlung ein, damit du keinen Termin verpasst."
+  },
+  "comprueba": [
+    {
+      "p": "Welcher Faktor wiegt bei einem Score nach FICO-Art am schwersten?",
+      "o": ["Das Einkommen", "Die Zahlungshistorie", "Die Anzahl der Karten"],
+      "c": 1,
+      "x": "Pünktlich zu zahlen ist der Hauptfaktor (35 % bei FICO); das Einkommen steht nicht einmal in der Kreditgeschichte."
+    },
+    {
+      "p": "Wie oft kannst du in Mexiko deinen Sonderkreditbericht kostenlos anfordern?",
+      "o": ["Jeden Monat", "Alle 12 Monate", "Nur einmal im Leben"],
+      "c": 1,
+      "x": "Das Gesetz gewährt eine kostenlose Zusendung, sobald jeweils 12 Monate vergangen sind."
+    },
+    {
+      "p": "Du warst im Verzug und hast dann die ganze Schuld bezahlt. Was zeigt deine Kreditgeschichte?",
+      "o": ["Nichts: Beim Zahlen wird alles gelöscht", "Das bezahlte Konto mit seinem Verzug, bis die gesetzliche Frist abläuft", "Nur die letzte Zahlung"],
+      "c": 1,
+      "x": "Zahlen löscht den Verzug nicht; er bleibt bis zum Ende der Aufbewahrungsfrist gespeichert."
+    },
+    {
+      "p": "Jemand bietet dir an, deine schlechte Kreditgeschichte gegen eine Zahlung zu löschen. Was ist am wahrscheinlichsten?",
+      "o": ["Ein legaler, schneller Service", "Ein Betrug", "Ein Verfahren der CONDUSEF"],
+      "c": 1,
+      "x": "Korrekte Einträge werden nur nach Ablauf der gesetzlichen Frist gelöscht; was du kostenlos tun kannst, ist Fehler zu reklamieren."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "mito", "texto": "„In der Kreditauskunftei zu stehen ist schlecht“: Jeder, der einmal einen Kredit hatte, steht dort." },
+    { "tipo": "dato", "texto": "In Mexiko kannst du deinen Kreditbericht alle 12 Monate kostenlos anfordern." },
+    { "tipo": "error", "texto": "Jemanden dafür bezahlen, dass er deine Kreditgeschichte „bereinigt“." }
+  ]
+}

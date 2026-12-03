@@ -1,0 +1,112 @@
+{
+  "titulo": "Kaution, Bürge und Aval",
+  "esencial": "Das sind Sicherheiten, damit der Vermieter sein Geld bekommt, wenn der Mieter seine Pflichten nicht erfüllt: Die **Kaution** ist Geld des Mieters, das einbehalten und am Ende zurückgegeben wird, wenn es keine Rückstände oder Schäden gibt; der **Bürge** ist eine Person, die sich verpflichtet zu zahlen, wenn der Mieter nicht zahlt; und das **Aval** (Wechselbürgschaft) sichert im engeren Sinn einen Schuldschein oder einen Wechsel, auch wenn man bei Mietverhältnissen in Mexiko den Bürgen so nennt.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Wer eine Immobilie vermietet, trägt das Risiko, dass der Mieter nicht mehr zahlt oder sie beschädigt zurückgibt. Deshalb verlangt der [[contrato-de-arrendamiento|Mietvertrag]] meist eine oder mehrere Sicherheiten. Im Alltag werden die Begriffe locker verwendet, rechtlich sind es aber verschiedene Rechtsfiguren mit verschiedenen Folgen für den, der sie stellt. Die rechtlichen Beispiele stammen aus Mexiko; die Figuren gibt es mit Abweichungen **je nach Land**."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Sicherheit", "Was sie ist", "Wer haftet und wie"],
+          "filas": [
+            ["Mietkaution", "Geld, das der Mieter bei der Unterschrift übergibt; die Höhe legt der Vertrag fest (häufig eine Monatsmiete).", "Der Vermieter behält sie ein und zieht am Ende nur nachgewiesene Rückstände und Schäden ab; der Rest wird zurückgezahlt."],
+            ["Bürge (zivilrechtliche Bürgschaft)", "Vertrag, mit dem sich eine Person gegenüber dem Gläubiger verpflichtet, für den Schuldner zu zahlen, wenn dieser es nicht tut [f1].", "Grundsätzlich erst, nachdem der Mieter in Anspruch genommen und aus seinem Vermögen vollstreckt wurde (Rechte auf Reihenfolge und Vorausklage), es sei denn, der Bürge verzichtet darauf [f1]."],
+            ["Gesamtschuldner", "Person, die sich zusammen mit dem Mieter verpflichtet, als Schuldner auf derselben Stufe.", "Der Vermieter kann den Gesamtbetrag direkt von ihr verlangen, ohne vorher den Mieter in Anspruch zu nehmen."],
+            ["Aval (Wechselbürgschaft)", "Sicherheit für ein Wertpapier wie einen Wechsel oder einen Schuldschein (pagaré), die auf dem Dokument selbst unterschrieben wird [f2].", "Der Avalist haftet gesamtschuldnerisch mit dem, den er absichert, und seine Verpflichtung gilt auch dann, wenn die gesicherte Verpflichtung nichtig ist [f2]."],
+            ["Bürgschaft einer Kautionsversicherung", "Ein zugelassenes Unternehmen, das gegen eine Prämie die Zahlung garantiert; in Mexiko geregelt im Gesetz über Versicherungs- und Bürgschaftsinstitute (Ley de Instituciones de Seguros y de Fianzas) [f3].", "Das Unternehmen zahlt und holt sich danach vom Mieter zurück, was es gezahlt hat."],
+            ["Póliza jurídica (Rechtsschutzpaket)", "Private Dienstleistung, die meist Immobilienagenturen oder Kanzleien anbieten: Prüfung des Mieters und Rechtsberatung.", "Ihr Umfang hängt vom Dienstleistungsvertrag ab: Lies, was sie abdeckt und was nicht, bevor du sie als Ersatz für einen Bürgen akzeptierst."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**Die Kaution.** Sie ist keine Mietzahlung, sondern dein Geld als Sicherheit. Am Vertragsende prüft der Vermieter die Immobilie und zieht nur ab, was wegen Schäden oder Rückständen (Miete, Strom, Wasser, Hausgeld) zu begleichen ist. Normale Abnutzung durch Gebrauch und Zeit wird nicht berechnet: Der Mieter muss die Immobilie so zurückgeben, wie er sie erhalten hat, abgesehen von dem, was sich durch die Zeit oder aus unvermeidbarer Ursache verschlechtert hat [f1]. Gab es beim Einzug keine Zustandsbeschreibung, vermutet das Gesetz, dass du sie in gutem Zustand erhalten hast [f1]; ein von beiden unterschriebenes Übergabeprotokoll mit Fotos vermeidet Streit."
+        },
+        {
+          "t": "p",
+          "texto": "**Der Bürge.** Seine Verpflichtung ist akzessorisch: Sie besteht nicht ohne eine gültige Verpflichtung des Mieters [f1]. Er hat zwei Schutzrechte, auf die er laut Vertrag meist **verzichten** soll: das Recht auf **Reihenfolge** (zuerst muss der Mieter in Anspruch genommen werden) und die **Einrede der Vorausklage** (zuerst wird aus dem Vermögen des Mieters vollstreckt, und von ihm wird nur der Rest verlangt) [f1]. Zahlt der Bürge, kann er danach alles, was er gezahlt hat, vom Mieter zurückfordern [f1]. Nach dem mexikanischen Bundeszivilgesetzbuch enden Sicherheiten Dritter bei einem Mietverhältnis mit Ablauf der festen Laufzeit, sofern nichts anderes vereinbart wurde [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "In der Praxis verlangen viele Vermieter einen Bürgen, der eine lastenfreie Immobilie auf seinen Namen in derselben Stadt besitzt, weil sie diese bei einem Prozess pfänden lassen können. Diese Forderung ist ein Marktbrauch, keine allgemeine gesetzliche Regel."
+        },
+        {
+          "t": "p",
+          "texto": "**Das Aval.** Es ist eine Figur des Wertpapierrechts: Es wird auf dem Schuldschein oder dem Wechsel unterschrieben, mit dem Vermerk „por aval“ („als Bürge“) oder mit der bloßen Unterschrift, wenn sie keine andere Bedeutung haben kann [f2]. Verlangt ein Mietvertrag zusätzlich vom Mieter unterschriebene und von einem Dritten avalierte Schuldscheine, kann dieser Dritte im schnellen Wertpapierverfahren verklagt werden. Bei [[como-funciona-un-credito|Krediten]] und Darlehen ist das Aval häufig."
+        },
+        {
+          "t": "nota",
+          "texto": "Je nach Land kann das Gesetz die Kaution begrenzen (zum Beispiel auf eine oder zwei Monatsmieten), vorschreiben, dass sie auf einem öffentlichen Konto hinterlegt wird, oder Fristen für die Rückzahlung festlegen. Prüfe das Wohnraummietrecht deines Landes oder Bundesstaats."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Bürge oder Gesamtschuldner zu sein ist ein echtes Risiko**: Du kannst verklagt und dein Vermögen für die Schuld einer anderen Person gepfändet werden. Unterschreib nur, wenn du diese Schuld bezahlen könntest.",
+            "**Lies, worauf du verzichtest**: Eine Klausel, mit der du auf die Rechte auf Reihenfolge und Vorausklage verzichtest, macht dich praktisch zum direkten Schuldner. Siehe [[antes-de-firmar|vor der Unterschrift eines Vertrags]].",
+            "**Lass dir die Kaution quittieren** und im Vertrag festhalten, wann und wie sie zurückgezahlt wird und was abgezogen werden darf. Wird dir die Kaution ohne Begründung einbehalten, ist das ein [[incumplimiento-de-contrato|Vertragsbruch]].",
+            "**Unverhältnismäßige Forderungen** (mehrere Kautionen, Schuldscheine für die gesamte Laufzeit, Verzicht auf unverzichtbare Rechte) können je nach örtlichem Recht [[clausulas-abusivas|missbräuchliche Klauseln]] oder unwirksam sein.",
+            "Die Bürgschaft einer Kautionsversicherung ist für den Mieter keine [[que-es-un-seguro|Versicherung]]: Zahlt das Unternehmen, fordert es das Geld von dir zurück."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Vorstellung", "Was tatsächlich passiert"],
+          "filas": [
+            ["„Aval und Bürge sind dasselbe.“", "Der Bürge sichert einen Vertrag und hat die Rechte auf Reihenfolge und Vorausklage; das Aval sichert ein Wertpapier und haftet gesamtschuldnerisch [f1][f2]."],
+            ["„Die Kaution ist für die letzte Monatsmiete da.“", "Nur wenn der Vertrag es erlaubt; sonst wird der letzte Monat bezahlt und die Kaution nach Prüfung der Immobilie zurückgegeben."],
+            ["„Bürge sein heißt nur unterschreiben.“", "Es heißt, dein Vermögen einzusetzen: Zahlt der Mieter nicht, kann man das Geld von dir verlangen."]
+          ]
+        }
+      ]
+    }
+  ],
+  "comprueba": [
+    {
+      "p": "Du gibst die Wohnung zurück, und die Wände sind durch jahrelange normale Nutzung etwas abgenutzt. Darf der Vermieter das von der Kaution abziehen?",
+      "o": ["Ja, jede Abnutzung wird berechnet", "Nein, Verschlechterung durch die Zeit wird nicht berechnet", "Nur wenn mehr als ein Jahr vergangen ist"],
+      "c": 1,
+      "x": "Du musst die Immobilie so zurückgeben, wie du sie erhalten hast, abgesehen von dem, was sich durch die Zeit oder aus unvermeidbarer Ursache verschlechtert."
+    },
+    {
+      "p": "Der Bürge hat NICHT auf die Einrede der Vorausklage verzichtet. Was muss der Vermieter zuerst tun, wenn der Mieter nicht mehr zahlt?",
+      "o": ["Direkt vom Bürgen kassieren", "Aus dem Vermögen des Mieters vollstrecken und vom Bürgen nur den Rest verlangen", "Den Vertrag aufheben und die Schuld vergessen"],
+      "c": 1,
+      "x": "Die Vorausklage bedeutet, dass zuerst das freie Vermögen des Schuldners zur Zahlung herangezogen wird; der Bürge haftet für das, was nicht gedeckt wird."
+    },
+    {
+      "p": "Worin unterscheidet sich ein Gesamtschuldner von einem gewöhnlichen Bürgen?",
+      "o": ["Vom Gesamtschuldner kann direkt der Gesamtbetrag verlangt werden", "Der Gesamtschuldner zahlt nur die Hälfte", "Es gibt keinen Unterschied"],
+      "c": 0,
+      "x": "Weil er sich auf derselben Stufe wie der Schuldner verpflichtet, kann der Gläubiger alles von ihm verlangen, ohne vorher den Mieter in Anspruch zu nehmen."
+    },
+    {
+      "p": "Wo wird ein Aval im engeren Sinn erteilt?",
+      "o": ["Im Mietvertrag", "Auf dem Wertpapier, etwa einem Schuldschein oder einem Wechsel", "Vor dem öffentlichen Grundbuchamt"],
+      "c": 1,
+      "x": "Das Aval muss auf dem Wertpapier selbst oder einem angehefteten Blatt stehen, mit dem Vermerk „por aval“ oder der Unterschrift."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "mito", "texto": "„Aval und Bürge sind dasselbe“: Nein, und der Unterschied kann dich dein Haus kosten." },
+    { "tipo": "error", "texto": "Als Bürge unterschreiben, ohne zu lesen, dass du auf die Rechte auf Reihenfolge und Vorausklage verzichtest." },
+    { "tipo": "pregunta", "texto": "Darf man dir die normale Abnutzung der Wohnung von der Kaution abziehen?" }
+  ]
+}

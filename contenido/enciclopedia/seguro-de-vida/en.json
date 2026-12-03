@@ -1,0 +1,207 @@
+{
+  "titulo": "Life insurance",
+  "esencial": "Life insurance pays a sum of money to the people you name (beneficiaries) if you die while it is in force. It lets those who depend on your income pay off debts and keep living; if nobody depends on you, you usually need little or none.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "It is a [[que-es-un-seguro|personal insurance]]: in exchange for a premium, the insurer commits to paying the **sum insured** to your **beneficiaries** when you die. It doesn't replace a lost asset, but the income and support your family stops receiving [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Type",
+            "How it works",
+            "Cost and use"
+          ],
+          "filas": [
+            [
+              "**Term**",
+              "Covers only a period (1, 10, 20 years or up to a certain age). If you are alive when it ends, it pays nothing.",
+              "The cheapest per unit of protection. Ideal while there are young children or debts."
+            ],
+            [
+              "**Whole life**",
+              "Covers your whole life; it builds a cash surrender value you can withdraw or use if you cancel.",
+              "Much higher premium. Useful for final expenses or estate planning."
+            ],
+            [
+              "**Endowment**",
+              "Pays if you die during the term or, if you survive, gives you the sum when it ends.",
+              "Mixes protection and savings; the savings usually earn less than investing separately."
+            ],
+            [
+              "**Investment-linked** (universal, unit-linked)",
+              "Part of the premium is invested; the value depends on the markets.",
+              "More flexible and complex; check fees and guarantees."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Many employers provide **group life insurance** as a [[prestaciones-laborales|benefit]], almost always worth a few months or years of salary, which ends when you leave the job [f1]."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "The premium depends on the probability of dying while the policy is in force: your **age**, your **health**, whether you smoke, your occupation and risky sports, plus the sum insured and the term. That is why the insurer uses a questionnaire and, for large sums, medical exams; lying on it can lead to the claim being denied [f1]."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Beneficiaries**: you name them and can change them whenever you want. List them by full name and with a percentage; if there is no valid beneficiary, the sum goes to the estate and can be delayed in probate (see [[herencia-sin-testamento|inheritance without a will]]).",
+            "**Minors**: depending on the country, they cannot collect directly; a guardian or a trust is usually required. It is worth planning this together with your [[testamento|will]].",
+            "**Typical exclusions**: suicide during an initial period (in Mexico usually the first two years) and false information when buying [f2].",
+            "**Riders**: accidental death (pays double), total and permanent disability (pays you or waives premiums), critical illness."
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "When someone dies, the beneficiary submits the death certificate, the policy or its details and an ID. If you think you are a beneficiary and don't have the policy, in Mexico CONDUSEF, the financial consumer protection agency, offers a free service, **SIAB-Vida**, to check whether a deceased person named you in any life insurance policy [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "S = D + G + I_a \\cdot n - A",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "A simple way to estimate how much coverage you need is the **needs method** [f1]:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "$S$: sum insured needed.",
+            "$D$: debts that would remain (those that already have their own insurance, like many mortgages, are not counted).",
+            "$G$: final expenses and fixed goals (funeral, children's education).",
+            "$I_a \\cdot n$: the annual income your family needs from you, times the years they will need it.",
+            "$A$: what already exists: savings, other insurance, your employer's policy.",
+            "It is a simple estimate: it ignores the returns from investing the sum and [[inflacion|inflation]], which partly offset each other over long periods."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "You earn 15,000 a month and your family would need that income for 10 years. There is an uninsured debt of 300,000, you expect 60,000 in final expenses and you already have 200,000 between savings and your employer's insurance. What sum insured should you look for?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Income that must be replaced.",
+          "tex": "15{,}000 \\cdot 12 \\cdot 10 = 1{,}800{,}000"
+        },
+        {
+          "texto": "Add up the needs and subtract what already exists.",
+          "tex": "S = 300{,}000 + 60{,}000 + 1{,}800{,}000 - 200{,}000 = 1{,}960{,}000"
+        },
+        {
+          "texto": "A 10- or 20-year term policy for about 2 million covers that need while it lasts."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "If your family depends on your income, your death would be for them the rare but unaffordable loss that insurance exists to cover.",
+            "If nobody depends on you and you have no debts you would leave to others, the priority is usually something else: an [[fondo-de-emergencia|emergency fund]], [[seguro-de-gastos-medicos|health insurance]] and retirement.",
+            "The need changes over your life: it grows when you marry, have children or take out a mortgage, and shrinks when the children become independent and the debts are paid. Review it at each change.",
+            "**Buying term and investing the difference** is an alternative to savings-type policies worth comparing: it separates protection from saving and makes the fees visible [f1]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "\"Single people without children need it just as much.\" If nobody depends on your income, the benefit is small.",
+            "\"My employer's insurance is enough.\" It usually covers a few years of salary and disappears if you change jobs.",
+            "\"The will decides who collects the insurance.\" In general the policy's beneficiary designation prevails; keep it up to date [f2].",
+            "\"A policy with savings is always better because 'you get your money back'.\" You get it back in exchange for much higher premiums; compare it with term plus investing."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "nota",
+          "texto": "Rules on underage beneficiaries, taxes on the sum insured and exclusion periods vary by country and policy. In Mexico, CONDUSEF provides guidance and receives complaints about life insurance [f2]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "See my net worth",
+    "texto": "In Finance's Net worth, review your debts and your savings: they are the D and the A in the sum insured calculation."
+  },
+  "comprueba": [
+    {
+      "p": "Which type of life insurance gives the most protection per unit of premium?",
+      "o": [
+        "Whole life",
+        "Term",
+        "Endowment"
+      ],
+      "c": 1,
+      "x": "Term only covers a period and builds no savings, which is why its premium is the lowest."
+    },
+    {
+      "p": "Who needs life insurance most?",
+      "o": [
+        "A single person with no debts",
+        "Someone supporting young children with their salary",
+        "A retiree with no dependents"
+      ],
+      "c": 1,
+      "x": "Life insurance replaces the income others depend on."
+    },
+    {
+      "p": "If the policy has no valid beneficiary, what usually happens to the sum insured?",
+      "o": [
+        "The insurer keeps it",
+        "It goes to the insured's estate",
+        "It is shared among the neighbors"
+      ],
+      "c": 1,
+      "x": "It becomes part of the inheritance and is distributed by will or by law, which can take time."
+    },
+    {
+      "p": "Your needs total 2,000,000 and you already have 500,000 in savings and insurance. How much coverage are you missing?",
+      "o": [
+        "2,500,000",
+        "1,500,000",
+        "500,000"
+      ],
+      "c": 1,
+      "x": "Subtract what already exists: 2,000,000 − 500,000."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "pregunta",
+      "texto": "Do you need life insurance if nobody depends on your salary?"
+    },
+    {
+      "tipo": "error",
+      "texto": "Forgetting to update your beneficiaries after a divorce or having children."
+    },
+    {
+      "tipo": "dato",
+      "texto": "In Mexico you can check for free with CONDUSEF whether someone named you as a life insurance beneficiary."
+    }
+  ]
+}

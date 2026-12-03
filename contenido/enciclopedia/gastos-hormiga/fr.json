@@ -1,0 +1,252 @@
+{
+  "titulo": "Petites dépenses (« gastos hormiga »)",
+  "esencial": "Ce sont des achats petits et fréquents (le café, le soda, le grignotage, les frais de livraison, l'appli que tu n'utilises pas) qui, un par un, semblent insignifiants mais qui, additionnés sur un an, peuvent représenter une grosse somme. On les combat en les rendant visibles, pas en les interdisant.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Au Mexique, on appelle **gasto hormiga** (« dépense fourmi ») les petites consommations du quotidien qu'on fait presque sans y penser et qui, ensemble, grignotent les finances [f3]. Le nom vient de l'image : une fourmi porte peu, mais beaucoup de fourmis vident le garde-manger. Beaucoup de personnes ne les découvrent qu'en [[registrar-los-gastos|suivant leurs dépenses]] pendant un mois entier : de petites dépenses qui s'additionnent et ne correspondent pas à leurs priorités [f1]."
+        },
+        {
+          "t": "imagen",
+          "archivo": "hormigas.jpg",
+          "alt": "De nombreuses fourmis rouges portant ensemble une brindille sur un tronc.",
+          "pie": "Une fourmi seule porte peu ; beaucoup ensemble déplacent beaucoup. Il en va de même des petites dépenses répétées."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Type",
+            "Exemples"
+          ],
+          "filas": [
+            [
+              "D'envie",
+              "Café à emporter, sodas, grignotages, bonbons, cigarettes."
+            ],
+            [
+              "De confort",
+              "Repas livrés et leurs frais de livraison, courts trajets en VTC que tu pourrais faire à pied, parking faute d'avoir anticipé."
+            ],
+            [
+              "Financières",
+              "Frais de retrait aux distributeurs d'une autre banque, pénalités de retard, intérêts sur de petits achats par carte."
+            ],
+            [
+              "Numériques (« vampires »)",
+              "Abonnements que tu n'utilises pas, achats dans les applis et les jeux, essais gratuits qui se sont renouvelés tout seuls."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Le problème n'est pas le montant, mais **la fréquence multipliée par le temps** : $G_{\\text{an}} = g \\times f$, où $g$ est ce que coûte chaque achat et $f$ le nombre de fois par an. En outre, le cerveau évalue chaque achat séparément : un coût exprimé « par jour » paraît dérisoire même s'il est important sur l'année, et c'est pourquoi les publicités disent « moins que le prix d'un café par jour » [f2]. C'est un biais étudié par l'[[economia-del-comportamiento|économie comportementale]]."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "t",
+            "nombre": "Années",
+            "desde": 0,
+            "hasta": 10
+          },
+          "y": {
+            "nombre": "Pesos"
+          },
+          "series": [
+            {
+              "expr": "d*365*t",
+              "nombre": "Total dépensé"
+            },
+            {
+              "expr": "d*365*((1+r)^t-1)/r",
+              "nombre": "Si tu l'avais investi"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "d",
+              "nombre": "Petites dépenses par jour",
+              "min": 10,
+              "max": 300,
+              "paso": 5,
+              "valor": 60
+            },
+            {
+              "var": "r",
+              "nombre": "Rendement annuel",
+              "min": 0.01,
+              "max": 0.12,
+              "paso": 0.005,
+              "valor": 0.07,
+              "formato": "%"
+            }
+          ],
+          "pie": "La droite est ce qui sort de ta poche ; la courbe, ce que tu aurais si cet argent avait été investi chaque année au taux choisi. L'écart entre les deux est le coût d'opportunité."
+        },
+        {
+          "t": "p",
+          "texto": "Cet argent a un [[escasez-y-costo-de-oportunidad|coût d'opportunité]] : ce que tu n'as pas fait avec. Si au lieu de le dépenser on l'épargne, l'[[interes-compuesto|intérêt composé]] s'y ajoute. La courbe suppose un taux constant et des versements annuels ; c'est une illustration, pas une promesse de rendement."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Tu achètes un café à 55 chaque jour ouvré (260 par an) et un soda avec un en-cas à 25 tous les jours. Combien cela fait-il en un an et en cinq ans ?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Café.",
+          "tex": "55 \\times 260 = 14\\,300"
+        },
+        {
+          "texto": "Soda et en-cas.",
+          "tex": "25 \\times 365 = 9\\,125"
+        },
+        {
+          "texto": "Total annuel.",
+          "tex": "14\\,300 + 9\\,125 = 23\\,425"
+        },
+        {
+          "texto": "Sur cinq ans, sans compter les hausses de prix.",
+          "tex": "23\\,425 \\times 5 = 117\\,125"
+        },
+        {
+          "texto": "Réduire le café à deux fois par semaine (104 par an) libère 55 × 156 = 8 580 par an sans le supprimer."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Elles sont invisibles tant qu'on ne les mesure pas** : elles n'apparaissent pas dans le [[presupuesto-personal|budget]] parce que personne ne les prévoit, et en espèces elles ne laissent même pas de trace sur le relevé.",
+            "**Elles comptent parmi les plus faciles à faire bouger** : contrairement au loyer ou au crédit, les changer n'exige pas de grandes décisions ; ce sont des [[gastos-fijos-y-variables|dépenses variables]] superflues.",
+            "**Elles libèrent de l'argent pour tes objectifs** : ce que tu économises peut aller directement vers un [[metas-de-ahorro|objectif d'épargne]] pour ne pas se diluer dans une autre dépense.",
+            "**Les numériques s'accumulent toutes seules** : un abonnement oublié prélève chaque mois sans que tu fasses quoi que ce soit."
+          ]
+        },
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "Note tout pendant deux à quatre semaines, y compris les petites sommes et les espèces [f1]."
+            },
+            {
+              "texto": "Repère les dépenses qui se répètent plusieurs fois par semaine et additionne-les par mois et par an."
+            },
+            {
+              "texto": "Passe en revue tes abonnements et prélèvements automatiques sur tes relevés ; résilie ce que tu n'as pas utilisé le mois dernier."
+            },
+            {
+              "texto": "Décide lesquelles tu veux garder parce qu'elles comptent pour toi, et fixe un plafond hebdomadaire pour le reste."
+            },
+            {
+              "texto": "Ce que tu as libéré, vire-le sur ton épargne le jour même pour qu'il ne parte pas ailleurs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idée",
+            "Ce qui se passe en réalité"
+          ],
+          "filas": [
+            [
+              "« Supprimer le café me rendra riche »",
+              "Cela aide, mais les grosses dépenses (logement, voiture, dettes) pèsent souvent bien plus. Examine les deux."
+            ],
+            [
+              "« Il faut supprimer tous les plaisirs »",
+              "Le but est que tes dépenses correspondent à tes priorités [f1], pas de vivre sans plaisirs ; un plan impossible est abandonné."
+            ],
+            [
+              "« C'est peu d'argent, ça ne vaut pas la peine de le noter »",
+              "C'est justement parce que c'est peu et fréquent que ça échappe ; le noter est le seul moyen de le voir."
+            ],
+            [
+              "« Avec la carte, pas de petites dépenses »",
+              "Avec la carte ou le téléphone, elles se remarquent encore moins et peuvent coûter des intérêts si tu ne paies pas le total."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Les traquer dans Finances",
+    "texto": "Note dans Trésorerie › Dépenses chaque petit achat pendant un mois avec sa catégorie, et regarde dans Solde combien font « repas à l'extérieur » et « divers »."
+  },
+  "comprueba": [
+    {
+      "p": "Tu dépenses 40 pour un en-cas 5 jours par semaine. Combien cela fait-il par an (52 semaines) ?",
+      "o": [
+        "2 080",
+        "10 400",
+        "14 600"
+      ],
+      "c": 1,
+      "x": "40 × 5 × 52 = 10 400."
+    },
+    {
+      "p": "Pourquoi « moins que le prix d'un café par jour » convainc-il dans les publicités ?",
+      "o": [
+        "Parce que le café est bon marché partout",
+        "Parce qu'un coût exprimé par jour paraît dérisoire même s'il est important sur l'année",
+        "Parce que la loi oblige à faire la comparaison"
+      ],
+      "c": 1,
+      "x": "Découper un coût en montants quotidiens le fait paraître insignifiant : c'est l'effet qu'a étudié Gourville."
+    },
+    {
+      "p": "Quelle est la première étape pour combattre les petites dépenses ?",
+      "o": [
+        "T'interdire toutes les envies",
+        "Noter toutes les dépenses, même les petites",
+        "Tout payer par carte"
+      ],
+      "c": 1,
+      "x": "Ce qu'on ne voit pas, on ne peut pas en décider ; le suivi les rend visibles."
+    },
+    {
+      "p": "Tu as réduit tes petites dépenses de 800 par mois. Qu'est-ce qui empêche cet argent de partir ailleurs ?",
+      "o": [
+        "Le laisser sur le compte courant",
+        "Le virer vers un objectif d'épargne le jour même",
+        "Le retirer en espèces"
+      ],
+      "c": 1,
+      "x": "Si l'argent libéré reste là où tu dépenses, il trouve en général une autre destination."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Un café à 55 chaque jour ouvré, c'est 14 300 par an."
+    },
+    {
+      "tipo": "mito",
+      "texto": "« Arrêter le café te rendra riche » : ça aide, mais regarde d'abord le loyer, la voiture et les dettes."
+    },
+    {
+      "tipo": "error",
+      "texto": "L'essai gratuit qui s'est renouvelé tout seul il y a six mois et qui continue de prélever."
+    }
+  ]
+}

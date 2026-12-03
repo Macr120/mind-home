@@ -1,0 +1,184 @@
+{
+  "titulo": "Revolución francesa",
+  "esencial": "Entre 1789 y 1799 Francia derribó la monarquía absoluta y la sociedad de privilegios por estamentos, proclamó la igualdad ante la ley y la soberanía nacional, y atravesó una república radical y una guerra europea hasta que Napoleón Bonaparte tomó el poder.",
+  "partes": [
+    {
+      "tipo": "cuandoDonde",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Francia, de la convocatoria de los Estados Generales (mayo de 1789) al golpe de Estado del 18 de brumario (9 de noviembre de 1799). París fue el centro político, pero hubo levantamientos campesinos, guerra civil en el oeste (Vendée) y guerra contra casi toda Europa [f1]."
+        }
+      ]
+    },
+    {
+      "tipo": "causas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Quiebra del Estado**: las guerras, en especial el apoyo a la independencia de Estados Unidos, dejaron una [[deuda-publica|deuda]] cuyos [[interes-compuesto|intereses]] consumían buena parte del presupuesto; la nobleza y el clero rechazaron pagar impuestos para cubrirla [f1].",
+            "**Sociedad de estamentos**: clero (primer estado) y nobleza (segundo) tenían privilegios fiscales y jurídicos; el tercer estado —burguesía, artesanos y campesinos, la inmensa mayoría— cargaba con los impuestos [f1].",
+            "**Crisis económica**: la mala cosecha de 1788 disparó el precio del pan en 1789, el principal gasto de las familias pobres [f5].",
+            "**Ideas de la Ilustración**: la soberanía de la nación, la separación de poderes y los derechos naturales daban un lenguaje para cuestionar el absolutismo [f1]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "quePaso",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**1789, el fin del Antiguo Régimen.** Los diputados del tercer estado se proclamaron Asamblea Nacional y juraron no separarse hasta dar una constitución a Francia (Juramento del Juego de Pelota). El pueblo de París tomó la Bastilla el 14 de julio. En agosto la Asamblea abolió los privilegios feudales y aprobó la Declaración de los Derechos del Hombre y del Ciudadano [f2]."
+        },
+        {
+          "t": "imagen",
+          "archivo": "toma-bastilla.jpg",
+          "alt": "Pintura de la multitud armada asaltando la fortaleza de la Bastilla, con cañones y humo.",
+          "pie": "La toma de la Bastilla, 14 de julio de 1789. Pintura anónima."
+        },
+        {
+          "t": "p",
+          "texto": "**1789–1792, la monarquía constitucional.** La Constitución de 1791 limitó el poder del rey, pero Luis XVI intentó huir (Varennes, junio de 1791) y perdió la confianza del pueblo. En 1792 empezó la guerra contra Austria y Prusia; en agosto fue asaltado el palacio de las Tullerías y en septiembre se proclamó la República [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "**1792–1794, la república radical.** La Convención juzgó y ejecutó a Luis XVI (21 de enero de 1793). Ante la guerra exterior y las revueltas internas, el Comité de Salvación Pública, dominado por Robespierre, impuso el Terror: unas 17 000 condenas a muerte oficiales y muchas más muertes en prisión o sin juicio [f3]. Robespierre cayó y fue ejecutado en julio de 1794 (9 de termidor)."
+        },
+        {
+          "t": "p",
+          "texto": "**1795–1799, el Directorio.** Un gobierno más moderado, de cinco directores, enfrentó inestabilidad, crisis económica y golpes de Estado, y dependió cada vez más del ejército. Napoleón Bonaparte lo derribó el 18 de brumario de 1799 [f1]."
+        }
+      ]
+    },
+    {
+      "tipo": "fechasClave",
+      "bloques": [
+        {
+          "t": "linea",
+          "fechas": [
+            {
+              "t": "Apertura de los Estados Generales",
+              "a": 1789
+            },
+            {
+              "t": "Toma de la Bastilla",
+              "a": 1789
+            },
+            {
+              "t": "Declaración de los Derechos del Hombre y del Ciudadano",
+              "a": 1789
+            },
+            {
+              "t": "Primera Constitución y fuga a Varennes",
+              "a": 1791
+            },
+            {
+              "t": "Proclamación de la República",
+              "a": 1792
+            },
+            {
+              "t": "Ejecución de Luis XVI",
+              "a": 1793
+            },
+            {
+              "t": "Caída de Robespierre (9 de termidor)",
+              "a": 1794
+            },
+            {
+              "t": "Golpe del 18 de brumario",
+              "a": 1799
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "consecuencias",
+      "bloques": [
+        {
+          "t": "imagen",
+          "archivo": "declaracion-1789.jpg",
+          "alt": "Cuadro con el texto de la Declaración de los Derechos del Hombre y del Ciudadano entre dos figuras alegóricas.",
+          "pie": "La Declaración de los Derechos del Hombre y del Ciudadano de 1789, pintada por Jean-Jacques-François Le Barbier."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Fin de los privilegios**: igualdad ante la ley y ante el impuesto; desaparecen los derechos feudales [f2].",
+            "**Derechos y soberanía nacional**: la Declaración de 1789 sigue vigente como parte de la constitución francesa e inspiró las cartas de derechos posteriores [f2].",
+            "**Un Estado moderno y centralizado**: departamentos, administración uniforme, sistema métrico decimal y, ya con Napoleón, el Código Civil de 1804 [f1].",
+            "**Nacionalismo y ejército de ciudadanos**: la guerra revolucionaria creó la idea de la nación en armas y extendió las ideas revolucionarias por Europa [f1].",
+            "**La esclavitud**: la Convención la abolió en las colonias en 1794; Napoleón la restableció en 1802 y no se abolió definitivamente hasta 1848 [f1]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "debates",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "La interpretación clásica, marxista (Lefebvre, Soboul), la vio como una revolución de la burguesía contra la aristocracia feudal [f5]. Desde los años sesenta, los historiadores «revisionistas» como Furet discutieron esa lectura social y pusieron el acento en la política, el lenguaje y la dinámica propia de la Revolución, que llevó del liberalismo de 1789 al Terror [f4]. Hoy se estudia también el papel de las mujeres, del campesinado y de las colonias."
+        }
+      ]
+    }
+  ],
+  "comprueba": [
+    {
+      "p": "¿Qué problema obligó a Luis XVI a convocar los Estados Generales?",
+      "o": [
+        "Una invasión extranjera",
+        "La quiebra de la hacienda",
+        "La muerte del heredero"
+      ],
+      "c": 1,
+      "x": "La deuda por las guerras hizo necesario subir impuestos, y los privilegiados se negaban a pagarlos."
+    },
+    {
+      "p": "¿Qué ocurrió el 14 de julio de 1789?",
+      "o": [
+        "La toma de la Bastilla",
+        "La ejecución del rey",
+        "El golpe de Napoleón"
+      ],
+      "c": 0,
+      "x": "La toma de la Bastilla se volvió el símbolo del inicio de la Revolución; hoy es la fiesta nacional francesa."
+    },
+    {
+      "p": "¿Qué periodo se conoce como el Terror?",
+      "o": [
+        "1789–1791",
+        "1793–1794",
+        "1795–1799"
+      ],
+      "c": 1,
+      "x": "Entre 1793 y la caída de Robespierre en julio de 1794."
+    },
+    {
+      "p": "¿Cómo terminó la Revolución, según la fecha usual?",
+      "o": [
+        "Con la restauración de los Borbones",
+        "Con el golpe del 18 de brumario de Napoleón",
+        "Con la Constitución de 1791"
+      ],
+      "c": 1,
+      "x": "El 9 de noviembre de 1799 Bonaparte derribó el Directorio e inició el Consulado."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "La Declaración de 1789 sigue vigente hoy dentro de la constitución francesa."
+    },
+    {
+      "tipo": "error",
+      "texto": "La Revolución no empezó con la república: Francia siguió siendo monarquía tres años más."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "¿Cómo una revolución por la libertad terminó con un emperador?"
+    }
+  ]
+}

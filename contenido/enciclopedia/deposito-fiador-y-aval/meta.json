@@ -1,0 +1,17 @@
+{
+  "id": "deposito-fiador-y-aval",
+  "codigo": "8.1.46",
+  "temaId": "eco-vivienda",
+  "plantilla": "concepto",
+  "cuartos": [],
+  "relacionadas": [],
+  "aviso": "legal",
+  "fuentes": [
+    { "id": "f1", "titulo": "Código Civil Federal: arrendamiento (arts. 2442, 2443, 2487) y fianza (arts. 2794 a 2855)", "autor": "Cámara de Diputados del H. Congreso de la Unión", "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CCF.pdf" },
+    { "id": "f2", "titulo": "Ley General de Títulos y Operaciones de Crédito: del aval (arts. 109 a 116)", "autor": "Cámara de Diputados del H. Congreso de la Unión", "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGTOC.pdf" },
+    { "id": "f3", "titulo": "Ley de Instituciones de Seguros y de Fianzas", "autor": "Cámara de Diputados del H. Congreso de la Unión", "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISF.pdf" }
+  ],
+  "imagenes": [],
+  "revisada": "2026-12-02",
+  "version": 1
+}

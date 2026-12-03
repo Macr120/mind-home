@@ -1,0 +1,284 @@
+{
+  "titulo": "Savings goals",
+  "esencial": "Turn a wish into a goal with an amount, a date and a purpose; divide what's missing by the months left to get a monthly installment, set it aside as soon as you're paid in a separate account, and check your progress every month.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Moving from \"I want to save\" to a measurable plan: how much, for what, by when and how much a month. Specific, challenging goals with progress tracking produce better results than a vague \"I'll do what I can\" [f1]; and deciding in advance **when and how** you will act (\"on payday, I transfer 1,000\") makes you more likely to follow through [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Your [[presupuesto-personal|budget]], or at least one month of tracked expenses, to know how much you can set aside without throwing yourself off balance.",
+            "The approximate price of the goal (quotes, the down payment the bank asks for, the cost of tuition).",
+            "A separate account or savings pot for each big goal, at a regulated institution.",
+            "A realistic deadline."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Keep your savings in authorized, supervised institutions. In Mexico, IPAB (the bank deposit insurance agency) protects bank deposits up to 400,000 UDIS (inflation-indexed investment units) per person per bank [f4]; informal schemes (*tandas* or rotating savings circles, unregistered savings clubs, cash at home) have no such protection.",
+            "Be wary of anyone promising high \"guaranteed\" returns or asking you to recruit others: that's the typical sign of a pyramid scheme.",
+            "For goals less than two or three years away, don't use investments that might fall just before the date; your [[horizonte-de-inversion|investment horizon]] decides how much risk fits.",
+            "Before a spending goal, have at least the beginnings of your [[fondo-de-emergencia|emergency fund]]: otherwise the first surprise eats the goal."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Write the goal as a complete sentence**: specific, measurable, achievable, relevant and time-bound (the SMART format the CFPB, the US Consumer Financial Protection Bureau, uses [f3]). \"Save 30,000 for the down payment on a motorcycle by June 30, 2028\", not \"save for a motorcycle\"."
+            },
+            {
+              "texto": "**Work out what's missing**: the goal amount minus what you've already set aside for it."
+            },
+            {
+              "texto": "**Work out the installment**: what's missing divided by the months left. If the installment doesn't fit in your budget, move the date, lower the amount or look for extra income; don't leave it at \"whatever I can\"."
+            },
+            {
+              "texto": "**Rank your goals** if you have several: first the emergency fund, then those with a near date or a cost to missing them (down payment, tuition), and the nice-to-haves last."
+            },
+            {
+              "texto": "**Decide when and how you contribute**: a fixed day (payday) and a fixed method (a scheduled transfer). Better still, automate it (see [[ahorro-automatico|automatic saving]]) [f2]."
+            },
+            {
+              "texto": "**Separate the money** into an account or savings pot named after the goal, so you don't mix it up with everyday spending."
+            },
+            {
+              "texto": "**Record each contribution and check your progress** every month: tracking is part of what makes a goal work [f1]."
+            },
+            {
+              "texto": "**Adjust without giving up**: if you can't contribute one month, recalculate the installment with the months left instead of writing the goal off."
+            }
+          ]
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "n",
+            "nombre": "Months until the target date",
+            "desde": 1,
+            "hasta": 60
+          },
+          "y": {
+            "nombre": "Monthly installment"
+          },
+          "series": [
+            {
+              "expr": "M/n",
+              "nombre": "With no return"
+            },
+            {
+              "expr": "M*(R/12)/((1+R/12)^n-1)",
+              "nombre": "With annual return R"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "M",
+              "nombre": "Amount still needed",
+              "min": 5000,
+              "max": 200000,
+              "paso": 5000,
+              "valor": 30000
+            },
+            {
+              "var": "R",
+              "nombre": "Annual return",
+              "min": 0.01,
+              "max": 0.12,
+              "paso": 0.005,
+              "valor": 0.07,
+              "formato": "%"
+            }
+          ],
+          "pie": "Extending the term lowers the installment enormously at first and less and less afterward. Over short terms the return barely changes the installment: what counts is how much you contribute and for how long."
+        },
+        {
+          "t": "nota",
+          "texto": "The curve with a return assumes contributions at the end of each month and a constant rate: $c = M\\,\\frac{r}{(1+r)^n - 1}$ with $r = R/12$. It is [[interes-compuesto|compound interest]] applied to periodic contributions; in reality the rate varies and you have to subtract [[inflacion|inflation]]."
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Mistake",
+            "What happens",
+            "How to avoid it"
+          ],
+          "filas": [
+            [
+              "A goal with no amount or date",
+              "There's no installment and no way to know if you're on track.",
+              "Write it with a number and a date."
+            ],
+            [
+              "Saving \"whatever is left over\"",
+              "At the end of the month there's rarely anything left.",
+              "Set aside the installment on payday."
+            ],
+            [
+              "Everything in the same account",
+              "Savings get mixed with spending and disappear.",
+              "One account or savings pot per big goal."
+            ],
+            [
+              "Too many goals at once",
+              "The installments don't fit and you abandon them all.",
+              "Prioritize two or three; the rest wait their turn."
+            ],
+            [
+              "A short-term goal in a volatile investment",
+              "It may be down just when you need it.",
+              "Short term, stable instruments; long term, more room."
+            ],
+            [
+              "Forgetting the extra costs",
+              "The down payment is ready, but the closing costs or the insurance are missing.",
+              "Price out the full cost; see [[enganche-y-gastos-de-compra|down payment and closing costs]]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Type of goal",
+            "Typical time frame",
+            "Where it's usually kept"
+          ],
+          "filas": [
+            [
+              "Emergency fund",
+              "As soon as possible",
+              "A liquid, regulated savings account."
+            ],
+            [
+              "A purchase or a trip",
+              "Months to 2 years",
+              "A stable account or savings pot; perhaps a term deposit that matures before the date."
+            ],
+            [
+              "Down payment on a home or car",
+              "2 to 5 years",
+              "Stable or low-risk instruments that mature close to the date."
+            ],
+            [
+              "Retirement or children's education",
+              "More than 10 years",
+              "Long-term investing; see [[ahorro-para-el-retiro|retirement savings]]."
+            ]
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "libreta-ahorro.jpg",
+          "alt": "A green 1953 savings passbook from a bank in Allentown, Pennsylvania, next to its cover.",
+          "pie": "A 1953 savings passbook: each deposit was written in by hand. Today the bank's app does the same, and giving the account a name helps you leave it alone."
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "You can state the amount, date and installment of each goal without looking them up.",
+            "The goal's balance matches the sum of your contributions (plus returns, if any).",
+            "You've contributed the installment for at least three months in a row.",
+            "If you fell behind, you recalculated the installment with what's missing and the months left."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Create a goal in Finance",
+    "texto": "In Goals › Savings/Investing, create the goal with its amount and record each deposit; if you keep it somewhere that earns a return, add its rate to see your real progress."
+  },
+  "comprueba": [
+    {
+      "p": "You still need 24,000 and your date is 16 months away. What monthly installment do you need, not counting returns?",
+      "o": [
+        "1,200",
+        "1,500",
+        "2,400"
+      ],
+      "c": 1,
+      "x": "24,000 / 16 = 1,500 a month."
+    },
+    {
+      "p": "Which goal is better framed?",
+      "o": [
+        "Save more this year",
+        "Save 18,000 for a laptop by August 2027",
+        "Save what I can for the laptop"
+      ],
+      "c": 1,
+      "x": "It has an amount, a purpose and a date: it can be turned into an installment and measured."
+    },
+    {
+      "p": "You need the money in 8 months for a trip. Where do you keep it?",
+      "o": [
+        "In stocks, which earn more",
+        "In a stable, regulated account or instrument",
+        "In a *tanda* (rotating savings circle) with strangers"
+      ],
+      "c": 1,
+      "x": "Over short terms, the risk of a drop outweighs the extra return."
+    },
+    {
+      "p": "One month you couldn't contribute. What do you do?",
+      "o": [
+        "I give up the goal",
+        "I recalculate the installment with what's missing and the months left, or I move the date",
+        "I take out a loan to catch up"
+      ],
+      "c": 1,
+      "x": "Adjusting keeps the goal alive; borrowing to save usually turns out expensive."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Deciding \"on payday I transfer 1,000\" works better than \"I'm going to save more\"."
+    },
+    {
+      "tipo": "error",
+      "texto": "Keeping next year's vacation money in stocks."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Does your goal have a date? No date, no installment, and no installment, no goal."
+    }
+  ]
+}

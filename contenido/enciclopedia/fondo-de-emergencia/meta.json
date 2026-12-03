@@ -1,0 +1,56 @@
+{
+  "id": "fondo-de-emergencia",
+  "codigo": "8.1.05",
+  "temaId": "eco-presupuesto",
+  "plantilla": "concepto",
+  "cuartos": [
+    {
+      "plantillaId": "despacho",
+      "seccion": "ahorro"
+    }
+  ],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    {
+      "id": "f1",
+      "titulo": "An essential guide to building an emergency fund",
+      "autor": "Consumer Financial Protection Bureau (CFPB)",
+      "url": "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/"
+    },
+    {
+      "id": "f2",
+      "titulo": "Financial Foundations: start an emergency fund",
+      "autor": "FINRA",
+      "url": "https://www.finra.org/investors/personal-finance/start-emergency-fund"
+    },
+    {
+      "id": "f3",
+      "titulo": "Economic Well-Being of U.S. Households in 2025 (SHED), resumen ejecutivo",
+      "autor": "Board of Governors of the Federal Reserve System",
+      "url": "https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-executive-summary.htm"
+    },
+    {
+      "id": "f4",
+      "titulo": "Encuesta Nacional sobre Salud Financiera (ENSAFI) 2023, comunicado de prensa 385/24",
+      "autor": "INEGI",
+      "url": "https://inegi.org.mx/contenidos/saladeprensa/boletines/2024/ENSAFI/ENSAFI.pdf"
+    },
+    {
+      "id": "f5",
+      "titulo": "Instituto para la Protección al Ahorro Bancario (seguro de depósitos)",
+      "autor": "IPAB, Gobierno de México",
+      "url": "https://www.gob.mx/ipab"
+    }
+  ],
+  "imagenes": [
+    {
+      "archivo": "alcancia.jpg",
+      "autor": "Сергей Михель",
+      "licencia": "CC BY-SA 3.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:A_plastic_container_used_as_a_piggy_bank.jpg"
+    }
+  ],
+  "revisada": "2026-12-02",
+  "version": 1
+}

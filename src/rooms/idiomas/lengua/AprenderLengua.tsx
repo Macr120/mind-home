@@ -17,7 +17,7 @@ export function AprenderLengua({ leccionInicial }: { leccionInicial?: string }) 
       ruta={RUTA_LENGUA}
       generadores={{}}
       contenido={useContenidoLengua()}
-      tituloPilar={t('biblioteca.nodo.lengua', 'Lengua y literatura')}
+      tituloPilar={t('biblioteca.nodo.lengua', 'Lengua, literatura e idiomas')}
       color={COLOR}
       opTutor={OP_TUTOR}
       leccionInicial={leccionInicial}

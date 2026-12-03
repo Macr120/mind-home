@@ -1,0 +1,149 @@
+{
+  "titulo": "Seguro de gastos médicos",
+  "esencial": "Es un seguro que paga hospital, cirugías, médicos y medicinas cuando tienes una enfermedad o un accidente cubiertos, a cambio de una prima. Tú pagas primero el deducible y luego un porcentaje (coaseguro) hasta un tope; la aseguradora paga el resto hasta la suma asegurada.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Es un [[que-es-un-seguro|seguro de personas]] que protege tu dinero frente a los costos de atención médica. Según el país, convive con un sistema público (en México, el IMSS, el ISSSTE o el IMSS-Bienestar [f3]) o es la vía principal de acceso a la salud, como en Estados Unidos [f2]. Hay dos variantes principales:"
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Tipo", "Qué cubre", "Para qué sirve"],
+          "filas": [
+            ["**Gastos médicos mayores** (SGMM)", "Hospitalización, cirugías, terapia intensiva, tratamientos caros (cáncer, trasplantes), honorarios y medicinas durante el padecimiento.", "Evitar que una enfermedad grave te arruine. Es el más importante."],
+            ["**Gastos médicos menores**", "Consultas, estudios y medicinas de rutina, a veces con red de médicos y copago fijo.", "Comodidad y prevención; protege poco frente a lo catastrófico."],
+            ["**Accidentes personales**", "Solo lesiones por accidente y, a veces, indemnización por pérdida orgánica o muerte.", "Complemento barato; no cubre enfermedades."]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Puede ser **individual o familiar**, que contratas tú, o **colectivo**, que da tu empleador como [[prestaciones-laborales|prestación]]; el colectivo suele terminar cuando dejas el empleo, así que revisa si permite convertirlo a individual sin perder antigüedad [f1]."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Cuando ocurre un padecimiento cubierto, la cuenta se reparte en capas [f1][f2]:"
+        },
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "**Deducible**: los primeros gastos los pagas tú completos. En muchas pólizas mexicanas se aplica por cada enfermedad o accidente; en otras, como en EE. UU., es anual [f2]." },
+            { "texto": "**Coaseguro**: de lo que pasa del deducible pagas un porcentaje (con frecuencia 10 % o 20 %) y la aseguradora el resto [f1]." },
+            { "texto": "**Tope de coaseguro** (o límite de gasto de bolsillo): cuando tu coaseguro llega a ese máximo, la aseguradora paga el 100 % de lo demás [f1][f2]." },
+            { "texto": "**Suma asegurada**: es lo máximo que pagará la aseguradora por padecimiento o por año; lo que la rebase vuelve a ser tuyo." }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "El cálculo detallado, con fórmula y gráfica, está en [[deducible-y-coaseguro|Deducible y coaseguro]]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Cláusula", "Qué revisar"],
+          "filas": [
+            ["Red hospitalaria o nivel", "En qué hospitales aplica; ir a uno de nivel más alto puede subir tu coaseguro o no estar cubierto."],
+            ["Pago directo o reembolso", "Con pago directo la aseguradora paga al hospital; con reembolso pagas tú y luego te devuelven lo que corresponde."],
+            ["Periodos de espera", "Tiempo desde que contratas hasta que se cubren ciertos padecimientos (por ejemplo parto o algunas cirugías programadas)."],
+            ["Preexistencias", "Enfermedades que tenías antes de contratar: suelen excluirse o cubrirse tras un plazo; declararlas con verdad evita que te rechacen un reclamo [f5]."],
+            ["Tabulador de honorarios", "Lo máximo que se paga a cada médico por procedimiento; si el tuyo cobra más, pagas la diferencia."],
+            ["Exclusiones", "Estética, tratamientos experimentales, lesiones por deportes de alto riesgo, entre otras, según la póliza."],
+            ["Renovación", "Que sea vitalicia o garantizada, y cómo sube la prima con la edad."]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "La **prima** depende sobre todo de la edad, el sexo, la zona, el nivel de hospitales, la suma asegurada, el deducible y el coaseguro: subir el deducible baja la prima, porque tú absorbes los gastos chicos [f5]."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Una cirugía mayor o una terapia intensiva en un hospital privado pueden costar más que varios años de ahorro; sin seguro, esa cuenta sale de tu patrimonio o de nuevas deudas.",
+            "Contratarlo **joven y sano** importa: la prima es menor, no hay preexistencias que excluir y la antigüedad cuenta para los periodos de espera.",
+            "Tu parte (deducible más tope de coaseguro) debe caber en tu [[fondo-de-emergencia|fondo de emergencia]]: si no, el seguro no te protege del todo.",
+            "**Según el país**, la prima puede reducir impuestos. En México, las primas de seguros de gastos médicos son deducción personal en la declaración anual (LISR, art. 151) [f4]; ve [[deducciones-personales|deducciones personales]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Tu póliza tiene deducible de 20 000, coaseguro de 10 % y tope de coaseguro de 50 000. Una apendicitis con cirugía cuesta 150 000. ¿Cuánto pagas tú?",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Deducible: pagas los primeros 20 000.", "tex": "150\\,000 - 20\\,000 = 130\\,000 \\text{ restantes}" },
+        { "texto": "Coaseguro: 10 % de lo restante; no llega al tope de 50 000.", "tex": "0{,}10 \\cdot 130\\,000 = 13\\,000" },
+        { "texto": "Tú pagas 20 000 + 13 000 = 33 000; la aseguradora, 117 000." }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "«Con el seguro no pago nada.» Pagas el deducible y el coaseguro, y lo que rebase la suma asegurada o el tabulador.",
+            "«Lo contrato cuando me enferme.» Lo ya diagnosticado es preexistencia y suele quedar fuera; además hay periodos de espera.",
+            "«Gastos médicos menores me protege de lo grave.» Cubre lo rutinario; para una hospitalización larga necesitas gastos médicos mayores.",
+            "«El de mi trabajo basta para siempre.» Se pierde al cambiar de empleo y su suma asegurada puede ser baja."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "nota",
+          "texto": "Coberturas, términos y reglas fiscales cambian según el país y la póliza. Lo que obliga es lo que dicen las condiciones generales; en México puedes compararlas y presentar quejas en la CONDUSEF [f1]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Anotar la prima",
+    "texto": "Registra en Gastos del Despacho la prima de tu seguro médico y su renovación, y revisa que tu fondo cubra deducible más tope de coaseguro."
+  },
+  "comprueba": [
+    {
+      "p": "¿Qué seguro protege mejor frente a una hospitalización de varios días?",
+      "o": ["Gastos médicos menores", "Gastos médicos mayores", "Accidentes personales"],
+      "c": 1,
+      "x": "Gastos médicos mayores está hecho para lo caro y grave; los otros cubren lo rutinario o solo accidentes."
+    },
+    {
+      "p": "Si subes el deducible de tu póliza, ¿qué suele pasar con la prima?",
+      "o": ["Sube", "Baja", "No cambia"],
+      "c": 1,
+      "x": "Absorbes más gastos chicos tú; la aseguradora espera pagar menos y cobra menos."
+    },
+    {
+      "p": "Te diagnostican diabetes y después contratas el seguro. ¿Qué es probable?",
+      "o": ["Que la cubra desde el primer día", "Que se trate como preexistencia y se excluya o espere", "Que la cubra al doble"],
+      "c": 1,
+      "x": "Lo diagnosticado antes de contratar es preexistencia; ocultarla puede anular el reclamo."
+    },
+    {
+      "p": "Deducible 10 000, coaseguro 10 %, tope 30 000. Una cuenta de 1 000 000. ¿Cuánto pagas?",
+      "o": ["40 000", "109 000", "10 000"],
+      "c": 0,
+      "x": "10 000 de deducible más el coaseguro, que serían 99 000 pero se detienen en el tope de 30 000."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "error", "texto": "Contratar el seguro médico cuando ya te diagnosticaron: llega tarde." },
+    { "tipo": "dato", "texto": "El tope de coaseguro es la cifra que más te protege en una cuenta millonaria." },
+    { "tipo": "mito", "texto": "«Con seguro no pago nada en el hospital»: deducible y coaseguro dicen otra cosa." }
+  ]
+}

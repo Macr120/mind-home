@@ -1,0 +1,149 @@
+{
+  "titulo": "Seguro de despesas médicas",
+  "esencial": "É um seguro que paga hospital, cirurgias, médicos e remédios quando você tem uma doença ou um acidente cobertos, em troca de um prêmio. Você paga primeiro a franquia e depois uma porcentagem (coparticipação) até um teto; a seguradora paga o resto até a importância segurada.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "É um [[que-es-un-seguro|seguro de pessoas]] que protege o seu dinheiro diante dos custos de atendimento médico. Conforme o país, convive com um sistema público (no México, o IMSS, o ISSSTE ou o IMSS-Bienestar, as instituições públicas de saúde [f3]) ou é a via principal de acesso à saúde, como nos Estados Unidos [f2]. Há duas variantes principais:"
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Tipo", "O que cobre", "Para que serve"],
+          "filas": [
+            ["**Despesas médicas maiores** (SGMM)", "Internação, cirurgias, terapia intensiva, tratamentos caros (câncer, transplantes), honorários e remédios durante a doença.", "Evitar que uma doença grave arruíne você. É o mais importante."],
+            ["**Despesas médicas menores**", "Consultas, exames e remédios de rotina, às vezes com rede de médicos e copagamento fixo.", "Comodidade e prevenção; protege pouco diante do catastrófico."],
+            ["**Acidentes pessoais**", "Apenas lesões por acidente e, às vezes, indenização por perda de membro ou morte.", "Complemento barato; não cobre doenças."]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Pode ser **individual ou familiar**, que você contrata, ou **coletivo**, que o empregador oferece como [[prestaciones-laborales|benefício]]; o coletivo costuma terminar quando você sai do emprego, então verifique se é possível convertê-lo em individual sem perder a antiguidade [f1]."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Quando ocorre uma doença coberta, a conta é dividida em camadas [f1][f2]:"
+        },
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "**Franquia**: os primeiros gastos você paga integralmente. Em muitas apólices mexicanas ela se aplica a cada doença ou acidente; em outras, como nos EUA, é anual [f2]." },
+            { "texto": "**Coparticipação** (cosseguro): do que passa da franquia você paga uma porcentagem (frequentemente 10 % ou 20 %) e a seguradora o resto [f1]." },
+            { "texto": "**Teto de coparticipação** (ou limite de gasto do próprio bolso): quando a sua coparticipação chega a esse máximo, a seguradora paga 100 % do restante [f1][f2]." },
+            { "texto": "**Importância segurada**: é o máximo que a seguradora pagará por doença ou por ano; o que passar disso volta a ser seu." }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "O cálculo detalhado, com fórmula e gráfico, está em [[deducible-y-coaseguro|Franquia e coparticipação]]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Cláusula", "O que verificar"],
+          "filas": [
+            ["Rede hospitalar ou nível", "Em quais hospitais vale; ir a um de nível mais alto pode aumentar a sua coparticipação ou não ter cobertura."],
+            ["Pagamento direto ou reembolso", "Com pagamento direto a seguradora paga o hospital; com reembolso você paga e depois devolvem o que corresponde."],
+            ["Períodos de carência", "Tempo entre a contratação e a cobertura de certas doenças (por exemplo, parto ou algumas cirurgias programadas)."],
+            ["Doenças preexistentes", "Doenças que você tinha antes de contratar: costumam ser excluídas ou cobertas após um prazo; declará-las com sinceridade evita que recusem um sinistro [f5]."],
+            ["Tabela de honorários", "O máximo pago a cada médico por procedimento; se o seu cobrar mais, você paga a diferença."],
+            ["Exclusões", "Estética, tratamentos experimentais, lesões por esportes de alto risco, entre outras, conforme a apólice."],
+            ["Renovação", "Se é vitalícia ou garantida, e como o prêmio sobe com a idade."]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "O **prêmio** depende sobretudo da idade, do sexo, da região, do nível dos hospitais, da importância segurada, da franquia e da coparticipação: aumentar a franquia baixa o prêmio, porque você absorve os gastos pequenos [f5]."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Uma cirurgia de grande porte ou uma internação em UTI num hospital particular podem custar mais do que vários anos de poupança; sem seguro, essa conta sai do seu patrimônio ou de novas dívidas.",
+            "Contratá-lo **jovem e saudável** importa: o prêmio é menor, não há doenças preexistentes a excluir e a antiguidade conta para os períodos de carência.",
+            "A sua parte (franquia mais teto de coparticipação) deve caber na sua [[fondo-de-emergencia|reserva de emergência]]: se não couber, o seguro não protege você por completo.",
+            "**Conforme o país**, o prêmio pode reduzir impostos. No México, os prêmios de seguros de despesas médicas são dedução pessoal na declaração anual (LISR, art. 151) [f4]; veja [[deducciones-personales|deduções pessoais]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Sua apólice tem franquia de 20.000, coparticipação de 10 % e teto de coparticipação de 50.000. Uma apendicite com cirurgia custa 150.000. Quanto você paga?",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Franquia: você paga os primeiros 20.000.", "tex": "150.000 - 20.000 = 130.000 \\text{ restantes}" },
+        { "texto": "Coparticipação: 10 % do restante; não chega ao teto de 50.000.", "tex": "0{,}10 \\cdot 130.000 = 13.000" },
+        { "texto": "Você paga 20.000 + 13.000 = 33.000; a seguradora, 117.000." }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "«Com o seguro não pago nada.» Você paga a franquia e a coparticipação, e o que passar da importância segurada ou da tabela.",
+            "«Contrato quando ficar doente.» O que já foi diagnosticado é preexistente e costuma ficar de fora; além disso, há períodos de carência.",
+            "«Despesas médicas menores me protege do que é grave.» Cobre o rotineiro; para uma internação longa você precisa de despesas médicas maiores.",
+            "«O do meu trabalho basta para sempre.» Ele se perde ao mudar de emprego e a importância segurada pode ser baixa."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "nota",
+          "texto": "Coberturas, termos e regras fiscais mudam conforme o país e a apólice. O que obriga é o que dizem as condições gerais; no México você pode compará-las e apresentar reclamações na CONDUSEF, o órgão mexicano de defesa do usuário de serviços financeiros [f1]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Anotar o prêmio",
+    "texto": "Registre em Finanças, na aba Gastos, o prêmio do seu seguro de despesas médicas e a renovação, e confira se a sua reserva cobre franquia mais teto de coparticipação."
+  },
+  "comprueba": [
+    {
+      "p": "Que seguro protege melhor diante de uma internação de vários dias?",
+      "o": ["Despesas médicas menores", "Despesas médicas maiores", "Acidentes pessoais"],
+      "c": 1,
+      "x": "Despesas médicas maiores é feito para o que é caro e grave; os outros cobrem o rotineiro ou só acidentes."
+    },
+    {
+      "p": "Se você aumenta a franquia da apólice, o que costuma acontecer com o prêmio?",
+      "o": ["Sobe", "Baixa", "Não muda"],
+      "c": 1,
+      "x": "Você absorve mais gastos pequenos; a seguradora espera pagar menos e cobra menos."
+    },
+    {
+      "p": "Você é diagnosticado com diabetes e depois contrata o seguro. O que é provável?",
+      "o": ["Que a cubra desde o primeiro dia", "Que seja tratada como preexistente e fique excluída ou com carência", "Que a cubra em dobro"],
+      "c": 1,
+      "x": "O que foi diagnosticado antes da contratação é preexistente; escondê-lo pode anular o sinistro."
+    },
+    {
+      "p": "Franquia 10.000, coparticipação 10 %, teto 30.000. Uma conta de 1.000.000. Quanto você paga?",
+      "o": ["40.000", "109.000", "10.000"],
+      "c": 0,
+      "x": "10.000 de franquia mais a coparticipação, que seria 99.000, mas para no teto de 30.000."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "error", "texto": "Contratar o seguro de despesas médicas quando você já foi diagnosticado: chega tarde." },
+    { "tipo": "dato", "texto": "O teto de coparticipação é o número que mais protege você numa conta milionária." },
+    { "tipo": "mito", "texto": "«Com seguro não pago nada no hospital»: franquia e coparticipação dizem outra coisa." }
+  ]
+}

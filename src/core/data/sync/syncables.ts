@@ -173,6 +173,8 @@ export const TABLAS_SYNC: string[] = [
   'archivosNube',
   // Museo: «Mi colección».
   'coleccionMuseo',
+  // Biblioteca: entradas de fábrica guardadas.
+  'guardadasEnciclopedia',
   // Binarios del Studio: viaja SOLO la fila con copia en la nube (`nube`) y
   // nunca el blob (ver `CAMPOS_LOCALES` y `esFilaLocal`). Las carpetas de
   // pistas viajan siempre: son pocas filas de texto.
@@ -528,6 +530,7 @@ export const CLAVES_UNICAS: Record<string, string[]> = {
   categoriasWeb: ['clave'],
   // Una obra guardada por clave: guardarla en dos dispositivos no la duplica.
   coleccionMuseo: ['clave'],
+  guardadasEnciclopedia: ['entradaId'],
   portadasViaje: ['pais'],
   portadasLugar: ['lugarId'],
   temasArbol: ['temaId'],

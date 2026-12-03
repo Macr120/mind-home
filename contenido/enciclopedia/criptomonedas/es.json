@@ -1,0 +1,214 @@
+{
+  "titulo": "Criptomonedas",
+  "esencial": "Las criptomonedas son activos digitales registrados en una red descentralizada (una cadena de bloques) en lugar de en un banco. No las emite ni respalda un banco central y su precio depende solo de lo que otros estén dispuestos a pagar, por lo que es muy volátil; además conllevan riesgos de fraude, robo, pérdida de claves y cambios de regulación.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Bitcoin, la primera, se describió en 2008 como un sistema de «efectivo electrónico» que permite pagar de persona a persona sin un intermediario financiero: los participantes de la red mantienen en común un registro de todas las transacciones y se ponen de acuerdo sobre cuál es el válido [f1]. Después surgieron miles de criptoactivos con fines distintos."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Término",
+            "Significado"
+          ],
+          "filas": [
+            [
+              "Cadena de bloques (*blockchain*)",
+              "Registro público de transacciones agrupadas en bloques encadenados con criptografía, copiado en muchos computadores [f1]."
+            ],
+            [
+              "Mecanismo de consenso",
+              "La regla con que la red decide qué bloque es válido: prueba de trabajo (minería, con gran gasto de energía) o prueba de participación, entre otras [f2]."
+            ],
+            [
+              "Billetera (*wallet*)",
+              "Programa o dispositivo que guarda las claves privadas que permiten mover tus criptoactivos."
+            ],
+            [
+              "Clave privada",
+              "El secreto que demuestra que eres el dueño. Quien la tiene controla los fondos; si se pierde, no hay forma de recuperarlos."
+            ],
+            [
+              "Plataforma de intercambio (*exchange*)",
+              "Empresa que compra, vende y a menudo custodia criptoactivos por ti."
+            ],
+            [
+              "*Stablecoin*",
+              "Criptoactivo que busca mantener un valor fijo frente a una moneda, respaldado por reservas o por algoritmos; su estabilidad depende de que ese respaldo exista y funcione [f4]."
+            ]
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "cartera-papel.png",
+          "alt": "Hoja impresa con dos códigos QR: a la izquierda una dirección marcada «SHARE» y a la derecha una clave privada marcada «SECRET».",
+          "pie": "Una cartera en papel de ejemplo: la dirección (izquierda) se comparte para recibir; la clave privada (derecha) es la que permite gastar y no debe verla nadie."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Cuando envías un criptoactivo, firmas la operación con tu clave privada y la difundes a la red. Los validadores la incluyen en un bloque y, una vez aceptado, cambiarla es muy costoso: la operación es prácticamente **irreversible** [f1]. No hay un banco que pueda cancelar un pago equivocado o fraudulento."
+        },
+        {
+          "t": "p",
+          "texto": "Su precio no se apoya en flujos como los dividendos de una [[acciones|acción]] o los intereses de un [[bonos-y-renta-fija|bono]]: sale de la oferta y la demanda, de la confianza en la red y de la especulación. Por eso sube y baja con mucha más fuerza que las monedas o las acciones. El Banco de Pagos Internacionales señaló en 2018 que, como dinero, tienen problemas de escalabilidad, consumo de energía y estabilidad de valor [f2]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Riesgo",
+            "Qué significa"
+          ],
+          "filas": [
+            [
+              "Volatilidad",
+              "El precio puede subir o bajar con fuerza, de forma impredecible y en pocas horas; puedes perder toda la inversión [f4]."
+            ],
+            [
+              "Fraude",
+              "Proyectos falsos, esquemas piramidales, falsos asesores y estafas románticas usan las criptomonedas por ser rápidas e irreversibles [f3] [f4]."
+            ],
+            [
+              "Custodia",
+              "Si una plataforma quiebra, es hackeada o cierra, puedes perder lo depositado; muchas no ofrecen las protecciones de un banco o de una casa de bolsa regulada [f4]."
+            ],
+            [
+              "Pérdida de claves",
+              "Sin la clave privada o la frase de recuperación, los fondos quedan inaccesibles para siempre."
+            ],
+            [
+              "Regulación",
+              "Las reglas cambian de país a país y con el tiempo; algunas actividades están restringidas o prohibidas."
+            ],
+            [
+              "Liquidez",
+              "Muchos criptoactivos se negocian menos que las acciones o los bonos, y los pequeños son blanco de esquemas para inflar y desplomar su precio [f4]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**No son dinero de curso legal en la mayoría de los países** y no están respaldados por un banco central, a diferencia del dinero que estudia [[del-trueque-al-dinero|del trueque al dinero]]. En México, el Banco de México solo permite a bancos e instituciones de tecnología financiera operar con activos virtuales en operaciones internas autorizadas, sin trasladar su riesgo a los clientes [f5].",
+            "**Su lugar en una cartera es una cuestión de [[riesgo-y-rendimiento|riesgo]]**: quien decide tenerlas suele limitar la cantidad a lo que podría perder por completo sin afectar sus metas, según su [[perfil-de-inversionista|perfil]].",
+            "**No sustituyen a la [[diversificacion|diversificación]]**: muchos criptoactivos tienden a subir y bajar juntos.",
+            "**Hay usos reales y debates abiertos**: pagos internacionales, refugio en países con [[hiperinflacion|hiperinflación]] o controles de cambio, y contratos programables; también críticas por su consumo de energía y su uso en actividades ilícitas [f2].",
+            "**Tienen costos**: diferenciales de compra y venta, comisiones de la plataforma y de la red (ver [[comisiones-de-inversion|comisiones de inversión]]), y las ganancias pueden causar impuestos según el país."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "Lo que pasa en realidad"
+          ],
+          "filas": [
+            [
+              "«Son anónimas»",
+              "La mayoría de las cadenas son públicas: cada movimiento queda registrado y puede rastrearse, y las plataformas reguladas piden identificación."
+            ],
+            [
+              "«Lo que está en la cadena de bloques es seguro»",
+              "La cadena puede ser robusta, pero los robos ocurren en plataformas, billeteras y por engaños al usuario."
+            ],
+            [
+              "«Una stablecoin no puede perder valor»",
+              "Algunas han perdido su paridad y otras han colapsado [f4]."
+            ],
+            [
+              "«Si subió mucho antes, volverá a subir»",
+              "El rendimiento pasado no garantiza el futuro, y muchos proyectos desaparecieron."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "nota",
+          "texto": "Nadie que ofrezca rendimientos garantizados por «invertir en cripto» por ti es una oportunidad legítima; esa es una de las señales de fraude más citadas por los reguladores [f3] [f4]. Esta entrada es educativa: no recomienda comprar ni vender ningún criptoactivo."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Ver criptos en el Despacho",
+    "texto": "En Mercados · Cripto sigue el precio de algunas criptomonedas durante unas semanas y fíjate cuánto varían comparadas con las divisas."
+  },
+  "comprueba": [
+    {
+      "p": "Envías una criptomoneda a una dirección equivocada. ¿Qué suele pasar?",
+      "o": [
+        "El banco la devuelve",
+        "Es prácticamente irreversible",
+        "Se cancela sola a las 24 horas"
+      ],
+      "c": 1,
+      "x": "No hay intermediario que pueda revertir una operación ya confirmada en la cadena."
+    },
+    {
+      "p": "¿De qué depende el precio de una criptomoneda como bitcoin?",
+      "o": [
+        "De sus dividendos",
+        "De la oferta y la demanda",
+        "Del banco central"
+      ],
+      "c": 1,
+      "x": "No genera flujos ni lo respalda un banco central: vale lo que otros pagan por él."
+    },
+    {
+      "p": "Pierdes la clave privada y la frase de recuperación de tu billetera. ¿Qué pasa con los fondos?",
+      "o": [
+        "La red te los devuelve",
+        "Quedan inaccesibles",
+        "Pasan a la plataforma"
+      ],
+      "c": 1,
+      "x": "Quien controla la clave controla los fondos; sin ella no hay forma de moverlos."
+    },
+    {
+      "p": "Alguien ofrece duplicar tu dinero en un mes «invirtiendo en cripto» por ti. ¿Qué es lo más probable?",
+      "o": [
+        "Una oportunidad",
+        "Un fraude",
+        "Un producto regulado"
+      ],
+      "c": 1,
+      "x": "Los rendimientos garantizados y rápidos son la señal de fraude más citada por los reguladores."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "mito",
+      "texto": "«Las criptomonedas son anónimas»: casi todas dejan un rastro público."
+    },
+    {
+      "tipo": "dato",
+      "texto": "Si pierdes tu clave privada, nadie en el mundo puede devolverte tus criptomonedas."
+    },
+    {
+      "tipo": "error",
+      "texto": "Mandar dinero a un «asesor cripto» que promete duplicarlo en un mes."
+    }
+  ]
+}

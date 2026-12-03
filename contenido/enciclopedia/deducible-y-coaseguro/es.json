@@ -1,0 +1,156 @@
+{
+  "titulo": "Deducible y coaseguro",
+  "esencial": "El deducible es la cantidad fija que pagas tú antes de que el seguro empiece a pagar; el coaseguro es el porcentaje que sigues pagando de lo que excede el deducible, normalmente hasta un tope. Juntos determinan cuánto te cuesta de verdad un siniestro.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Son las formas en que un [[que-es-un-seguro|seguro]] reparte la pérdida entre la aseguradora y tú. Existen para que los gastos pequeños no se reclamen (reclamar cuesta) y para que siempre te importe evitar el siniestro (riesgo moral) [f3]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Término", "Qué es", "Dónde se ve más"],
+          "filas": [
+            ["**Deducible**", "Monto fijo (o porcentaje del valor del bien) que pagas tú en cada siniestro o cada año, antes de que pague el seguro [f1][f2].", "Gastos médicos, auto, hogar."],
+            ["**Coaseguro**", "Porcentaje de los gastos, después del deducible, que te toca pagar a ti; por ejemplo 10 % [f1].", "Gastos médicos; sismo en hogar."],
+            ["**Tope de coaseguro**", "Lo máximo que pagarás por coaseguro; por encima, la aseguradora paga el 100 % [f1].", "Gastos médicos."],
+            ["**Copago**", "Cantidad fija por servicio (por ejemplo, por consulta), en lugar de un porcentaje [f2].", "Planes con red médica."],
+            ["**Límite de gasto de bolsillo**", "En EE. UU., el máximo anual que pagas sumando deducible, coaseguro y copagos [f2].", "Seguros médicos de EE. UU."]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Los nombres cambian según el país: en EE. UU. «coinsurance» es tu porcentaje y el «out-of-pocket maximum» incluye el deducible [f2]; en México el tope de coaseguro suele aplicarse solo al coaseguro, sin incluir el deducible [f1]. Lee cómo lo define tu póliza."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Ante un gasto cubierto $g$, primero pagas el deducible $D$ (o todo el gasto, si es menor). De lo que sobra pagas el porcentaje de coaseguro $c$, pero nunca más del tope $T$. La aseguradora paga el resto, hasta la suma asegurada."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": { "var": "g", "nombre": "Gasto cubierto", "desde": 0, "hasta": 1000000 },
+          "y": { "nombre": "Pago" },
+          "series": [
+            { "expr": "min(g, D) + min(c * max(g - D, 0), T)", "nombre": "Pagas tú" },
+            { "expr": "g - (min(g, D) + min(c * max(g - D, 0), T))", "nombre": "Paga la aseguradora" }
+          ],
+          "parametros": [
+            { "var": "D", "nombre": "Deducible", "min": 0, "max": 100000, "paso": 1000, "valor": 20000 },
+            { "var": "c", "nombre": "Coaseguro", "min": 0, "max": 0.3, "paso": 0.01, "valor": 0.1, "formato": "%" },
+            { "var": "T", "nombre": "Tope de coaseguro", "min": 0, "max": 200000, "paso": 5000, "valor": 50000 }
+          ],
+          "pie": "Tu pago sube rápido hasta el deducible, después más despacio (solo el coaseguro) y se vuelve plano al llegar al tope: a partir de ahí, cada peso extra lo paga la aseguradora."
+        },
+        {
+          "t": "p",
+          "texto": "**Tres zonas.** Mientras el gasto es menor que el deducible, el seguro no paga nada. En la zona intermedia, compartes cada peso según el coaseguro. Pasado el tope, tu pago ya no crece: por eso el tope es lo que de verdad te protege en una cuenta catastrófica."
+        },
+        {
+          "t": "p",
+          "texto": "**El intercambio con la prima.** Un deducible o un coaseguro más altos bajan la prima, porque la aseguradora espera pagar menos; a cambio, cargas más riesgo tú [f3]. Conviene elegir el deducible más alto que puedas pagar sin problema desde tu [[fondo-de-emergencia|fondo de emergencia]]."
+        },
+        {
+          "t": "p",
+          "texto": "**En seguros de daños** ([[seguro-de-auto|auto]], [[seguro-de-hogar|hogar]]) el deducible suele ser un porcentaje del valor asegurado del bien; en sismo y otros riesgos catastróficos pueden aplicarse a la vez deducible y coaseguro [f3]. En la responsabilidad civil frente a terceros normalmente no hay deducible."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "P = \\min(g, D) + \\min\\big(c \\cdot \\max(g - D, 0),\\ T\\big)",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$P$: lo que pagas tú por el siniestro.",
+            "$g$: gasto cubierto (lo que la póliza reconoce, según tabuladores y exclusiones).",
+            "$D$: deducible.",
+            "$c$: coaseguro, en decimal (10 % = 0,10).",
+            "$T$: tope de coaseguro.",
+            "La aseguradora paga $g - P$, sin pasar de la suma asegurada; lo que la rebase también es tuyo."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Póliza de gastos médicos con deducible de 20 000, coaseguro de 10 % y tope de coaseguro de 50 000. ¿Cuánto pagas si la cuenta es de 100 000? ¿Y si es de 1 000 000?",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Cuenta de 100 000: deducible más 10 % del resto, que no llega al tope.", "tex": "P = 20\\,000 + 0{,}10 \\cdot 80\\,000 = 28\\,000" },
+        { "texto": "Cuenta de 1 000 000: el coaseguro serían 98 000, pero se detiene en el tope.", "tex": "P = 20\\,000 + \\min(98\\,000,\\ 50\\,000) = 70\\,000" },
+        { "texto": "Con una cuenta diez veces mayor pagas solo 2,5 veces más: el seguro absorbe 930 000 en el segundo caso." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Tu peor caso por siniestro es **deducible + tope de coaseguro** (si el gasto no rebasa la suma asegurada). Esa cifra debe caber en tu ahorro; si no, la cobertura tiene un hueco. Ve cómo se aplica en el [[seguro-de-gastos-medicos|seguro de gastos médicos]].",
+            "Comparar pólizas solo por la prima engaña: dos seguros con la misma prima pueden diferir en decenas de miles de pesos de gasto propio.",
+            "Si casi nunca reclamas gastos pequeños, un deducible alto suele ahorrarte dinero a lo largo de los años; si tienes un padecimiento crónico con gastos constantes, quizá no.",
+            "Lo que pagas de deducible y coaseguro en gastos médicos puede ser, según el país, deducible de impuestos; en México, los pagos médicos y hospitalarios con factura lo son dentro de los límites de las [[deducciones-personales|deducciones personales]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "«Deducible y coaseguro son lo mismo.» Uno es un monto fijo al inicio; el otro, un porcentaje de lo que sigue.",
+            "«Sin tope de coaseguro da igual.» Sin tope, un 10 % de una cuenta de varios millones sigue siendo una fortuna.",
+            "«El deducible se paga una vez al año.» Depende de la póliza: en muchas se paga por cada padecimiento o por cada siniestro [f1]."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Calcular mi fondo",
+    "texto": "En las calculadoras financieras del Despacho, usa la de fondo de emergencia y comprueba que cubra el deducible más el tope de coaseguro de tus seguros."
+  },
+  "comprueba": [
+    {
+      "p": "Deducible 10 000, coaseguro 20 %, sin tope. Gasto de 60 000. ¿Cuánto pagas?",
+      "o": ["12 000", "20 000", "22 000"],
+      "c": 1,
+      "x": "10 000 + 20 % de 50 000 = 10 000 + 10 000 = 20 000."
+    },
+    {
+      "p": "¿Qué elemento limita tu pago en una cuenta muy grande?",
+      "o": ["El deducible", "El tope de coaseguro", "La prima"],
+      "c": 1,
+      "x": "Una vez alcanzado el tope, la aseguradora paga el 100 % del resto, hasta la suma asegurada."
+    },
+    {
+      "p": "Un gasto de 5 000 con un deducible de 15 000. ¿Cuánto paga la aseguradora?",
+      "o": ["Nada", "5 000", "La mitad"],
+      "c": 0,
+      "x": "El gasto no alcanza el deducible: lo pagas tú completo."
+    },
+    {
+      "p": "Si eliges un deducible más alto, ¿qué esperas?",
+      "o": ["Prima más alta y menos gasto propio", "Prima más baja y más gasto propio en cada siniestro", "Ningún cambio"],
+      "c": 1,
+      "x": "Asumes más riesgo y la aseguradora te cobra menos por ello."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Con tope de coaseguro, una cuenta diez veces mayor puede costarte solo 2,5 veces más." },
+    { "tipo": "error", "texto": "Elegir el seguro por la prima sin mirar deducible ni tope de coaseguro." },
+    { "tipo": "pregunta", "texto": "¿Cuál es el máximo que te puede costar a ti una hospitalización con seguro?" }
+  ]
+}

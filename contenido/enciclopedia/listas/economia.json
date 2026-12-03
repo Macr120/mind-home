@@ -1,0 +1,199 @@
+{
+  "eco-presupuesto": [
+    ["presupuesto-personal", "Presupuesto personal"],
+    ["regla-50-30-20", "La regla 50/30/20"],
+    ["registrar-los-gastos", "Registrar los gastos"],
+    ["gastos-fijos-y-variables", "Gastos fijos y variables"],
+    ["fondo-de-emergencia", "Fondo de emergencia"],
+    ["metas-de-ahorro", "Metas de ahorro"],
+    ["gastos-hormiga", "Gastos hormiga"],
+    ["ahorro-automatico", "Ahorro automático"],
+    ["finanzas-en-pareja-y-familia", "Finanzas en pareja y en familia"],
+    ["presupuesto-con-ingresos-variables", "Presupuesto con ingresos variables"]
+  ],
+  "eco-inversion": [
+    ["interes-compuesto", "Interés compuesto"],
+    ["rendimiento-real-e-inflacion", "Rendimiento real e inflación"],
+    ["riesgo-y-rendimiento", "Riesgo y rendimiento"],
+    ["diversificacion", "Diversificación"],
+    ["perfil-de-inversionista", "Perfil de inversionista"],
+    ["acciones", "Acciones"],
+    ["bonos-y-renta-fija", "Bonos y renta fija"],
+    ["fondos-de-inversion", "Fondos de inversión"],
+    ["fondos-indexados-y-etf", "Fondos indexados y ETF"],
+    ["bienes-raices-como-inversion", "Bienes raíces como inversión"],
+    ["criptomonedas", "Criptomonedas"],
+    ["comisiones-de-inversion", "Comisiones de inversión"],
+    ["horizonte-de-inversion", "Horizonte de inversión"]
+  ],
+  "eco-credito": [
+    ["como-funciona-un-credito", "Cómo funciona un crédito"],
+    ["tasa-de-interes-y-costo-total", "Tasa de interés y costo total del crédito"],
+    ["tarjeta-de-credito", "Tarjeta de crédito"],
+    ["pago-minimo", "El pago mínimo"],
+    ["historial-crediticio", "Historial crediticio"],
+    ["prestamos-personales", "Préstamos personales"],
+    ["credito-automotriz", "Crédito automotriz"],
+    ["metodo-bola-de-nieve", "Salir de deudas: método bola de nieve"],
+    ["metodo-avalancha", "Salir de deudas: método avalancha"],
+    ["consolidar-deudas", "Consolidar deudas"],
+    ["creditos-abusivos", "Créditos abusivos y préstamos informales"]
+  ],
+  "eco-seguros": [
+    ["que-es-un-seguro", "Qué es un seguro"],
+    ["seguro-de-gastos-medicos", "Seguro de gastos médicos"],
+    ["seguro-de-vida", "Seguro de vida"],
+    ["seguro-de-auto", "Seguro de auto"],
+    ["seguro-de-hogar", "Seguro de hogar"],
+    ["deducible-y-coaseguro", "Deducible y coaseguro"],
+    ["sistemas-de-pensiones", "Sistemas de pensiones"],
+    ["ahorro-para-el-retiro", "Ahorro para el retiro"],
+    ["cuanto-ahorrar-para-el-retiro", "Cuánto ahorrar para el retiro"]
+  ],
+  "eco-vivienda": [
+    ["rentar-o-comprar", "¿Rentar o comprar?"],
+    ["contrato-de-arrendamiento", "Contrato de arrendamiento"],
+    ["deposito-fiador-y-aval", "Depósito, fiador y aval"],
+    ["credito-hipotecario", "Crédito hipotecario"],
+    ["enganche-y-gastos-de-compra", "Enganche y gastos de compra"],
+    ["avaluo-y-escrituras", "Avalúo y escrituras"],
+    ["predial-y-mantenimiento", "Impuesto predial y cuotas de mantenimiento"]
+  ],
+  "soc-micro": [
+    ["que-es-la-economia", "Qué es la economía"],
+    ["escasez-y-costo-de-oportunidad", "Escasez y costo de oportunidad"],
+    ["oferta-y-demanda", "Oferta y demanda"],
+    ["precio-de-equilibrio", "Precio de equilibrio"],
+    ["elasticidad", "Elasticidad"],
+    ["competencia-y-monopolio", "Competencia y monopolio"],
+    ["incentivos", "Incentivos"],
+    ["fallas-de-mercado", "Fallas de mercado"],
+    ["economia-del-comportamiento", "Economía del comportamiento"]
+  ],
+  "soc-macro": [
+    ["pib", "El producto interno bruto (PIB)"],
+    ["inflacion", "Inflación"],
+    ["desempleo", "Desempleo"],
+    ["banco-central-y-tasas", "El banco central y las tasas de interés"],
+    ["politica-fiscal", "Política fiscal"],
+    ["deuda-publica", "Deuda pública"],
+    ["ciclos-economicos", "Ciclos económicos"],
+    ["tipo-de-cambio", "Tipo de cambio"],
+    ["desigualdad-del-ingreso", "Desigualdad del ingreso"]
+  ],
+  "soc-comercio": [
+    ["por-que-comercian-los-paises", "Por qué comercian los países"],
+    ["ventaja-comparativa", "Ventaja comparativa"],
+    ["aranceles-y-proteccionismo", "Aranceles y proteccionismo"],
+    ["tratados-de-libre-comercio", "Tratados de libre comercio"],
+    ["cadenas-globales-de-valor", "Cadenas globales de valor"],
+    ["balanza-comercial", "Balanza comercial"],
+    ["globalizacion", "Globalización"]
+  ],
+  "eco-historia-eco": [
+    ["del-trueque-al-dinero", "Del trueque al dinero"],
+    ["capitalismo", "Capitalismo"],
+    ["socialismo-y-economia-planificada", "Socialismo y economía planificada"],
+    ["economia-de-la-revolucion-industrial", "La economía de la Revolución industrial"],
+    ["gran-depresion", "La Gran Depresión"],
+    ["crisis-financiera-de-2008", "La crisis financiera de 2008"],
+    ["hiperinflacion", "Hiperinflación"]
+  ],
+  "eco-emprender": [
+    ["idea-de-negocio", "Encontrar una idea de negocio"],
+    ["validar-una-idea", "Validar una idea"],
+    ["modelo-de-negocio", "Modelo de negocio"],
+    ["plan-de-negocio", "Plan de negocio"],
+    ["primeros-clientes", "Conseguir los primeros clientes"],
+    ["punto-de-equilibrio", "Punto de equilibrio"],
+    ["formas-legales-de-empresa", "Formas legales de una empresa"],
+    ["financiamiento-para-emprender", "Financiamiento para emprender"]
+  ],
+  "eco-contabilidad": [
+    ["contabilidad-basica", "Contabilidad básica"],
+    ["balance-general", "Balance general"],
+    ["estado-de-resultados", "Estado de resultados"],
+    ["flujo-de-efectivo", "Flujo de efectivo"],
+    ["costos-fijos-y-variables", "Costos fijos y variables"],
+    ["margen-de-ganancia", "Margen de ganancia"],
+    ["facturacion", "Facturación"]
+  ],
+  "eco-marketing": [
+    ["publico-objetivo", "Público objetivo"],
+    ["propuesta-de-valor", "Propuesta de valor"],
+    ["marca", "Construir una marca"],
+    ["fijar-precios", "Fijar precios"],
+    ["canales-de-venta", "Canales de venta"],
+    ["marketing-digital", "Marketing digital"],
+    ["redes-sociales-para-negocios", "Redes sociales para negocios"],
+    ["tecnicas-de-venta", "Técnicas de venta"],
+    ["servicio-al-cliente", "Servicio al cliente"]
+  ],
+  "eco-carrera": [
+    ["elegir-una-carrera", "Elegir una carrera"],
+    ["curriculum", "El currículum"],
+    ["carta-de-presentacion", "Carta de presentación"],
+    ["entrevista-de-trabajo", "La entrevista de trabajo"],
+    ["negociar-el-salario", "Negociar el salario"],
+    ["trabajo-remoto", "Trabajo remoto"],
+    ["trabajo-independiente", "Trabajo independiente y freelance"],
+    ["habilidades-blandas", "Habilidades blandas"],
+    ["liderazgo", "Liderazgo"],
+    ["cambiar-de-trabajo", "Cambiar de trabajo"]
+  ],
+  "eco-contratos": [
+    ["que-es-un-contrato", "Qué es un contrato"],
+    ["elementos-de-un-contrato", "Elementos de un contrato"],
+    ["clausulas-abusivas", "Cláusulas abusivas"],
+    ["antes-de-firmar", "Antes de firmar un contrato"],
+    ["incumplimiento-de-contrato", "Incumplimiento de contrato"],
+    ["contratos-digitales", "Contratos digitales"]
+  ],
+  "eco-consumidor": [
+    ["derechos-del-consumidor", "Los derechos del consumidor"],
+    ["garantias", "Garantías"],
+    ["devoluciones", "Devoluciones y cambios"],
+    ["presentar-una-queja", "Presentar una queja"],
+    ["compras-en-linea", "Compras en línea"],
+    ["publicidad-enganosa", "Publicidad engañosa"],
+    ["proteccion-de-datos-personales", "Protección de datos personales"]
+  ],
+  "eco-laboral": [
+    ["contrato-de-trabajo", "El contrato de trabajo"],
+    ["jornada-laboral", "Jornada laboral y horas extra"],
+    ["salario-minimo", "Salario mínimo"],
+    ["prestaciones-laborales", "Prestaciones laborales"],
+    ["vacaciones-y-descansos", "Vacaciones y días de descanso"],
+    ["despido-e-indemnizacion", "Despido e indemnización"],
+    ["acoso-laboral", "Acoso laboral"],
+    ["seguridad-social", "Seguridad social"],
+    ["sindicatos", "Sindicatos"]
+  ],
+  "eco-familia": [
+    ["matrimonio-y-regimen-de-bienes", "Matrimonio y régimen de bienes"],
+    ["divorcio", "Divorcio"],
+    ["pension-alimenticia", "Pensión alimenticia"],
+    ["custodia", "Custodia de los hijos"],
+    ["testamento", "El testamento"],
+    ["herencia-sin-testamento", "Herencia sin testamento"],
+    ["adopcion", "Adopción"]
+  ],
+  "eco-impuestos": [
+    ["para-que-sirven-los-impuestos", "Para qué sirven los impuestos"],
+    ["impuesto-sobre-la-renta", "Impuesto sobre la renta"],
+    ["impuesto-al-valor-agregado", "Impuesto al valor agregado (IVA)"],
+    ["declaracion-anual", "La declaración anual"],
+    ["deducciones-personales", "Deducciones personales"],
+    ["impuestos-del-trabajo-independiente", "Impuestos del trabajo independiente"],
+    ["evasion-y-elusion", "Evasión y elusión fiscal"]
+  ],
+  "eco-tramites": [
+    ["identificacion-oficial", "Identificación oficial"],
+    ["acta-de-nacimiento", "Acta de nacimiento"],
+    ["pasaporte", "Sacar el pasaporte"],
+    ["licencia-de-conducir", "Licencia de conducir"],
+    ["poder-notarial", "Poder notarial"],
+    ["que-hace-un-notario", "Qué hace un notario"],
+    ["tramites-en-linea", "Trámites en línea"]
+  ]
+}

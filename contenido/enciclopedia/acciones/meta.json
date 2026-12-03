@@ -1,0 +1,50 @@
+{
+  "id": "acciones",
+  "codigo": "8.1.16",
+  "temaId": "eco-inversion",
+  "plantilla": "concepto",
+  "cuartos": [
+    {
+      "plantillaId": "despacho",
+      "seccion": "acciones"
+    }
+  ],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    {
+      "id": "f1",
+      "titulo": "Stocks - FAQs",
+      "autor": "U.S. Securities and Exchange Commission (Investor.gov)",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks"
+    },
+    {
+      "id": "f2",
+      "titulo": "How Stock Markets Work",
+      "autor": "U.S. Securities and Exchange Commission (Investor.gov)",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work"
+    },
+    {
+      "id": "f3",
+      "titulo": "Stocks",
+      "autor": "FINRA",
+      "url": "https://www.finra.org/investors/investing/investment-products/stocks"
+    },
+    {
+      "id": "f4",
+      "titulo": "The Rate of Return on Everything, 1870–2015 (NBER Working Paper 24112)",
+      "autor": "Jordà, Knoll, Kuvshinov, Schularick y Taylor",
+      "url": "https://www.nber.org/papers/w24112"
+    }
+  ],
+  "imagenes": [
+    {
+      "archivo": "bmv.jpg",
+      "autor": "Juan Carlos Fonseca Mata",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Bolsa_Mexicana_de_Valores_y_Edificio_Reforma_265_-_Paseo_de_la_Reforma,_Ciudad_de_M%C3%A9xico.jpg"
+    }
+  ],
+  "revisada": "2026-12-02",
+  "version": 1
+}

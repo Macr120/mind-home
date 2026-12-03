@@ -1,0 +1,17 @@
+{
+  "id": "regla-50-30-20",
+  "codigo": "8.1.02",
+  "temaId": "eco-presupuesto",
+  "plantilla": "concepto",
+  "cuartos": [{ "plantillaId": "despacho", "seccion": "flujo" }],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    { "id": "f1", "titulo": "All Your Worth: The Ultimate Lifetime Money Plan", "autor": "Elizabeth Warren y Amelia Warren Tyagi (Free Press)", "anio": 2005 },
+    { "id": "f2", "titulo": "Encuesta Nacional de Ingresos y Gastos de los Hogares (ENIGH) 2024, comunicado de prensa 112/25", "autor": "INEGI", "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/enigh/ENIGH2024.docx" },
+    { "id": "f3", "titulo": "Your Money, Your Goals toolkit", "autor": "Consumer Financial Protection Bureau (CFPB)", "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/" }
+  ],
+  "imagenes": [],
+  "revisada": "2026-12-02",
+  "version": 1
+}

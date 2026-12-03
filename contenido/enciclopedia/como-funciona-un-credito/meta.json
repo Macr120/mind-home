@@ -1,0 +1,18 @@
+{
+  "id": "como-funciona-un-credito",
+  "codigo": "8.1.24",
+  "temaId": "eco-credito",
+  "plantilla": "concepto",
+  "cuartos": [{ "plantillaId": "despacho", "seccion": "deuda" }],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    { "id": "f1", "titulo": "What are personal installment loans?", "autor": "Consumer Financial Protection Bureau (CFPB)", "url": "https://www.consumerfinance.gov/ask-cfpb/what-are-personal-installment-loans-en-2114/" },
+    { "id": "f2", "titulo": "Calculadora del Costo Anual Total (CAT): explicaciones", "autor": "Banco de México", "url": "https://www.banxico.org.mx/CAT/Explicaciones.html" },
+    { "id": "f3", "titulo": "Principles of Corporate Finance, cap. 2: valor del dinero en el tiempo (anualidades)", "autor": "Brealey, Myers y Allen", "anio": 2020 },
+    { "id": "f4", "titulo": "What is a credit report?", "autor": "Consumer Financial Protection Bureau (CFPB)", "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-report-en-309/" }
+  ],
+  "imagenes": [],
+  "revisada": "2026-12-02",
+  "version": 1
+}

@@ -1,0 +1,216 @@
+{
+  "titulo": "Kreditkarte",
+  "esencial": "Eine Kreditkarte ist ein revolvierender Kreditrahmen: Die Bank bezahlt deine Einkäufe, und du zahlst ihr das Geld später zurück. Begleichst du jeden Monat den Gesamtbetrag vor dem Fälligkeitsdatum, zahlst du keine Zinsen; lässt du einen Saldo stehen, erzeugt er hohe Zinsen, die sich anhäufen.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Sie ist ein Zahlungsmittel, das an einen revolvierenden [[como-funciona-un-credito|Kredit]] gebunden ist: Du hast ein **Kreditlimit**, jeder Einkauf verbraucht einen Teil davon, und jede Zahlung gibt ihn wieder frei [f1]. Anders als bei der Debitkarte gibst du nicht dein eigenes Geld aus, sondern geliehenes."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Begriff",
+            "Bedeutung"
+          ],
+          "filas": [
+            [
+              "Limit oder Kreditrahmen",
+              "Das Höchste, was du gleichzeitig schulden kannst."
+            ],
+            [
+              "Abrechnungsstichtag",
+              "Der Tag, an dem der Zeitraum abgeschlossen und deine Abrechnung erstellt wird."
+            ],
+            [
+              "Fälligkeitsdatum",
+              "Bis wann du den Betrag des Zeitraums ohne Aufschläge zahlen kannst; es liegt einige Tage nach dem Stichtag."
+            ],
+            [
+              "Zinsfreier Zahlungsbetrag",
+              "Was du zahlen musst, um keine Zinsen zu zahlen: normalerweise die Summe der Einkäufe des Zeitraums plus die fälligen Raten."
+            ],
+            [
+              "Mindestzahlung",
+              "Das Minimum, um nicht in Verzug zu sein; sie lässt einen Saldo stehen, der Zinsen erzeugt. Siehe [[pago-minimo|die Mindestzahlung]] [f2]."
+            ],
+            [
+              "Zinssatz und CAT",
+              "Der Jahreszins auf den revolvierenden Saldo und die jährlichen Gesamtkosten, die ihn mitsamt Gebühren zusammenfassen [f3]."
+            ],
+            [
+              "Jahresgebühr",
+              "Jährliche Gebühr für den Besitz der Karte; manche verlangen sie nicht oder erlassen sie."
+            ],
+            [
+              "Bargeldabhebung",
+              "Mit der Karte Geld am Automaten abheben: kostet meist eine Gebühr und Zinsen ab dem ersten Tag."
+            ]
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "tarjeta.png",
+          "alt": "Schema der Vorderseite einer Bankkarte mit ihren von 1 bis 8 nummerierten Elementen.",
+          "pie": "Vorderseite einer Karte: 1, ausgebende Bank; 2, Chip; 3, Hologramm; 4, Nummer; 5, Logo des Zahlungsnetzwerks; 6, Ablaufdatum; 7, Name des Karteninhabers; 8, kontaktloses Bezahlen."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "Während des Zeitraums kaufst du ein; die Beträge addieren sich zu deinem Saldo."
+            },
+            {
+              "texto": "Am Abrechnungsstichtag erstellt die Bank deine Abrechnung mit dem Saldo, der Mindestzahlung und dem zinsfreien Zahlungsbetrag."
+            },
+            {
+              "texto": "Zahlst du den Gesamtbetrag des Zeitraums vor dem Fälligkeitsdatum, hast du das Geld der Bank einige Wochen kostenlos genutzt: Auf diese Einkäufe fallen keine Zinsen an [f1]."
+            },
+            {
+              "texto": "Zahlst du weniger, ist der verbleibende Betrag **revolvierender Saldo** und erzeugt tägliche oder monatliche Zinsen zum Satz der Karte, auf die in vielen Ländern zusätzlich Steuer anfällt (in Mexiko Mehrwertsteuer, IVA, auf die Zinsen) [f2]."
+            },
+            {
+              "texto": "Was du nicht zahlst, wird dem Saldo zugeschlagen, und die Zinsen des nächsten Monats werden auf eine größere Basis berechnet: [[interes-compuesto|Zinseszins]] gegen dich."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Zinsfreie Ratenzahlung (in Mexiko „meses sin intereses“, MSI)**: Du teilst einen Einkauf in gleiche Monatsraten ohne Zinsen auf. Jede Rate geht in deinen zinsfreien Zahlungsbetrag ein; deckst du sie nicht, kann die Bank Zinsen auf den Saldo berechnen. Mehrere MSI gleichzeitig binden dein Einkommen künftiger Monate, auch wenn sie keine Zinsen kosten."
+        },
+        {
+          "t": "p",
+          "texto": "**Auslastung des Rahmens**: Einen hohen Anteil deines Limits zu schulden verschlechtert deine Bonität; im FICO-Modell der USA macht „was du schuldest“, einschließlich dieses Anteils, 30 % der Punktzahl aus und die Zahlungshistorie 35 % [f4]. Siehe [[historial-crediticio|Kreditgeschichte]]."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Deine Karte hat ein Limit von 30.000. Im Monat kaufst du damit für 8.000 ein. Zum Stichtag werden 8.000 als zinsfreier Zahlungsbetrag und 375 als Mindestzahlung verlangt. Der Zinssatz beträgt 42 % pro Jahr (3,5 % pro Monat) plus 16 % Mehrwertsteuer auf die Zinsen. Was passiert im nächsten Monat jeweils?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Du zahlst die 8.000 vor dem Fälligkeitsdatum: Es fallen keine Zinsen an; du hast deine Einkäufe einige Wochen kostenlos finanziert."
+        },
+        {
+          "texto": "Du zahlst nur 375: Es bleiben 7.625 revolvierender Saldo. Ungefährer Zins im nächsten Monat:",
+          "tex": "7\\,625 \\cdot 0{,}035 \\cdot 1{,}16 \\approx 309{,}58"
+        },
+        {
+          "texto": "Von deiner nächsten Zahlung gehen etwa 310 für Zinsen und Mehrwertsteuer drauf, bevor auch nur ein Peso des Saldos getilgt ist, und jeder neue Einkauf kommt noch obendrauf."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Richtig genutzt ist sie kostenlos und nützlich**: Sie schützt besser als Bargeld vor nicht autorisierten Abbuchungen, eignet sich für Online-Käufe und baut eine Kreditgeschichte auf.",
+            "**Falsch genutzt gehört sie zu den teuersten Schulden**: Ihr Zinssatz ist meist höher als der eines Privatkredits oder eines besicherten Kredits; vergleiche anhand der CAT [f3] und von [[tasa-de-interes-y-costo-total|Zinssatz und Gesamtkosten]].",
+            "**Faustregel**: Wenn du diesen Monat nicht den Gesamtbetrag zahlen kannst, kauf es nicht mit der Karte, außer im Notfall.",
+            "**Hast du bereits einen Saldo angehäuft**, ordne die Rückzahlung deiner Schulden (zum Beispiel mit der [[metodo-avalancha|Lawinenmethode]]) und prüfe, ob du sie zu einem niedrigeren Zinssatz [[consolidar-deudas|umschulden]] kannst."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Annahme",
+            "Was tatsächlich passiert"
+          ],
+          "filas": [
+            [
+              "„Wenn ich die Mindestzahlung leiste, ist alles in Ordnung“",
+              "Du bist nicht in Verzug, aber der Saldo erzeugt Zinsen, und die Tilgung kann Jahre dauern [f2]."
+            ],
+            [
+              "„Ein kleiner Restsaldo verbessert meine Bonität“",
+              "Eine Kreditgeschichte baut man auf, indem man die Karte nutzt und pünktlich zahlt; ein Restsaldo lässt dich nur Zinsen zahlen."
+            ],
+            [
+              "„Das Limit, das ich bekommen habe, ist das, was ich ausgeben kann“",
+              "Das Limit ist, was die Bank dir leiht, nicht was dein Budget verkraftet."
+            ],
+            [
+              "„Mit der Kreditkarte Bargeld abzuheben ist wie mit der Debitkarte am Automaten“",
+              "Es kostet meist eine Gebühr und Zinsen ab dem Tag der Abhebung."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Meine Karte im Bereich Finanzen erfassen",
+    "texto": "Hat deine Karte einen Saldo, erfasse sie im Schuldenplan des Bereichs Finanzen und trage jede Zahlung ein, um zu sehen, wie viel noch fehlt."
+  },
+  "comprueba": [
+    {
+      "p": "Welche Zahlung vermeidet Zinsen auf die Einkäufe des Zeitraums?",
+      "o": [
+        "Die Mindestzahlung",
+        "Der zinsfreie Zahlungsbetrag",
+        "Jede Zahlung vor dem Stichtag"
+      ],
+      "c": 1,
+      "x": "Er deckt den Gesamtbetrag des Zeitraums; die Mindestzahlung lässt einen Saldo stehen, der Zinsen erzeugt."
+    },
+    {
+      "p": "Du kaufst für 5.000 ein und zahlst den Gesamtbetrag vor dem Fälligkeitsdatum. Wie viel Zinsen zahlst du?",
+      "o": [
+        "Null",
+        "3,5 % von 5.000",
+        "Das hängt von der CAT ab"
+      ],
+      "c": 0,
+      "x": "Begleichst du den Zeitraum rechtzeitig, gibt es keinen revolvierenden Saldo, auf den Zinsen anfallen könnten."
+    },
+    {
+      "p": "Warum wächst die Kartenschuld schnell, wenn du nur wenig zahlst?",
+      "o": [
+        "Weil die Bank das Limit erhöht",
+        "Weil nicht gezahlte Zinsen dem Saldo zugeschlagen werden",
+        "Weil die Jahresgebühr jeden Monat berechnet wird"
+      ],
+      "c": 1,
+      "x": "Der Zins des nächsten Monats wird auf einen Saldo berechnet, der frühere Zinsen bereits enthält."
+    },
+    {
+      "p": "Du hast 4 Einkäufe in zinsfreien Raten laufen. Welches Risiko gehst du ein?",
+      "o": [
+        "Keines: Sie kosten keine Zinsen",
+        "Dein künftiges Einkommen zu binden und keinen Spielraum mehr zu haben",
+        "Dass doppelte Mehrwertsteuer berechnet wird"
+      ],
+      "c": 1,
+      "x": "Auch ohne Zinsen summieren sich die Raten und verringern, was dir jeden Monat bleibt."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "mito",
+      "texto": "„Ein Restsaldo auf der Karte verbessert deine Kreditgeschichte“: falsch, du zahlst nur Zinsen."
+    },
+    {
+      "tipo": "dato",
+      "texto": "Wenn du den Gesamtbetrag vor dem Fälligkeitsdatum zahlst, leiht dir die Karte einige Wochen lang kostenlos Geld."
+    },
+    {
+      "tipo": "error",
+      "texto": "Mit der Kreditkarte Bargeld abheben: Gebühr und Zinsen ab dem ersten Tag."
+    }
+  ]
+}

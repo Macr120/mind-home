@@ -1,0 +1,130 @@
+{
+  "titulo": "Entrada e custos de compra",
+  "esencial": "A **entrada** é a parte do preço do imóvel que você paga com o seu dinheiro; o crédito cobre o resto. À parte estão os **custos de compra** (impostos, notário, registro, avaliação e comissões), que quase nunca são financiados: no México, os notariais ficam entre 6 % e 8 % do valor, segundo a CONDUSEF. Você precisa juntar os dois e não ficar sem colchão financeiro.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Um banco ou instituto raramente empresta 100 % do valor do imóvel. A parte que ele financia se chama **cota de financiamento**; a que você põe, **entrada**: se a cota é de 80 %, a entrada é de 20 %. A entrada não é um gasto: fica como patrimônio seu dentro da casa. Já os custos de compra são pagos uma vez e não são recuperados [f5]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Custo", "O que é", "Quem normalmente paga"],
+          "filas": [
+            ["Imposto sobre a aquisição do imóvel", "Imposto local sobre a compra; no México, o ISAI, com alíquota fixada por cada estado ou município.", "O comprador."],
+            ["Honorários do notário", "Por revisar a operação, redigir a escritura e tramitá-la. Veja [[que-hace-un-notario|o que faz um notário]].", "O comprador, salvo acordo."],
+            ["Taxas de registro", "Por registrar a compra (e a hipoteca) no registro de imóveis.", "O comprador."],
+            ["Avaliação", "Laudo do valor do imóvel que o crédito exige. Veja [[avaluo-y-escrituras|avaliação e escritura]].", "O comprador."],
+            ["Comissão de abertura e outros encargos do crédito", "O que a instituição cobra para conceder o crédito: abertura, análise, primeiros prêmios de seguros.", "O comprador."],
+            ["Imposto sobre o ganho da venda", "No México, o ISR (imposto de renda) do vendedor, que pode ser isento se for a moradia dele, com limites.", "O vendedor."]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "No México, a CONDUSEF, o órgão de defesa do usuário de serviços financeiros, estima os custos notariais —honorários, ISAI e registros— entre 6 % e 8 % do valor do imóvel [f1]. Os números exatos dependem do estado, do valor e da instituição: peça um orçamento por escrito ao notário e ao banco."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "O **dinheiro de que você precisa** no dia da assinatura é a entrada mais os custos de compra; convém somar uma margem para mudança, reparos iniciais e móveis, e não mexer na sua [[fondo-de-emergencia|reserva de emergência]]:"
+        },
+        {
+          "t": "p",
+          "texto": "$\\text{Dinheiro} = V \\cdot (e + g) + \\text{margem}$, em que $V$ é o valor do imóvel, $e$ a porcentagem de entrada e $g$ a de custos de compra."
+        },
+        {
+          "t": "p",
+          "texto": "O desembolso inicial muda muito de uma instituição para outra. Num exemplo de 2026 com o simulador da CONDUSEF, para um imóvel de 2.000.000 com 20 % de entrada em 15 anos, o desembolso inicial ia de 400.000 num banco a 553.916 em outro, embora este último tivesse a prestação mais baixa [f2][f3]. Compare as duas coisas, não só uma."
+        },
+        {
+          "t": "p",
+          "texto": "**Mais entrada** significa um crédito menor: a prestação cai, os juros totais caem e às vezes a taxa melhora. **Menos entrada** permite comprar antes e conservar liquidez, mas encarece o [[credito-hipotecario|crédito hipotecário]]. A uma taxa de 10,5 % e 20 anos, cada 100.000 de entrada adicional reduz a prestação em cerca de 998 e os juros totais em cerca de 139.611."
+        },
+        {
+          "t": "nota",
+          "texto": "Conforme o país, existem apoios para a entrada. No México, o saldo da subconta de habitação do Infonavit, que o empregador forma com 5 % do salário, pode ser aplicado ao crédito como parte do pagamento [f4]; o Fovissste tem um esquema parecido para servidores públicos."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Você quer um imóvel de 2.000.000. Calcula custos de compra de 7 % (dentro da faixa da CONDUSEF) e um crédito a 10,5 % em 20 anos. Compare dar 10 % ou 20 % de entrada.",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Custos de compra nos dois casos:", "tex": "2.000.000 \\times 0{,}07 = 140.000" },
+        { "texto": "Entrada de 10 %: dinheiro = 200.000 + 140.000 = 340.000; crédito de 1.800.000 → prestação ≈ 17.970,84; juros totais ≈ 2.513.001." },
+        { "texto": "Entrada de 20 %: dinheiro = 400.000 + 140.000 = 540.000; crédito de 1.600.000 → prestação ≈ 15.974,08; juros totais ≈ 2.233.779." },
+        { "texto": "Juntar 200.000 a mais economiza uns 1.997 por mês e uns 279.222 de juros em 20 anos. Se juntá-los levasse vários anos de aluguel, compare com [[rentar-o-comprar|alugar ou comprar]]." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Esquecer os custos de compra deixa muitas compras pela metade**: com 7 %, num imóvel de 2.000.000 são 140.000 que o crédito não cobre.",
+            "**A entrada é uma meta de poupança grande e com data**: divida-a em aportes mensais. Veja [[metas-de-ahorro|metas de poupança]] e [[ahorro-automatico|poupança automática]].",
+            "**Uma boa entrada reduz o risco**: se os preços caírem, é menos provável que você deva mais do que a casa vale.",
+            "**Liquidez depois de comprar**: ficar sem poupança justamente ao estrear dívidas e gastos de dono (imposto predial, condomínio, reparos) é a situação mais frágil."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Ideia", "O que acontece na realidade"],
+          "filas": [
+            ["«Tendo a entrada, já posso comprar.»", "Faltam os custos de compra, que no México costumam ser de 6 % a 8 % do valor só na parte notarial [f1]."],
+            ["«A entrada é dinheiro perdido.»", "É capital seu dentro do imóvel; o que não se recupera são os custos de compra e os juros."],
+            ["«Sempre vale a pena a menor entrada.»", "Você conserva liquidez, mas paga mais juros; o ideal depende do seu colchão financeiro e da taxa."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Criar a meta em Finanças",
+    "texto": "Na aba Poupança, crie uma meta com a entrada mais os custos de compra e a data em que você quer comprar; você verá quanto separar por mês."
+  },
+  "comprueba": [
+    {
+      "p": "O banco financia 85 % do valor do imóvel. Que porcentagem é a sua entrada?",
+      "o": ["85 %", "15 %", "Depende do notário"],
+      "c": 1,
+      "x": "A entrada é o que a cota de financiamento não cobre: 100 % − 85 % = 15 %."
+    },
+    {
+      "p": "Qual destes pagamentos NÃO é recuperado ao comprar um imóvel?",
+      "o": ["A entrada", "Os custos notariais", "A amortização do principal"],
+      "c": 1,
+      "x": "A entrada e o principal pago ficam como patrimônio; os custos notariais são pagos e não voltam."
+    },
+    {
+      "p": "Imóvel de 1.500.000, entrada de 10 % e custos de compra de 7 %. De quanto dinheiro você precisa no mínimo?",
+      "o": ["150.000", "255.000", "105.000"],
+      "c": 1,
+      "x": "150.000 de entrada mais 105.000 de custos: 1.500.000 × 0,17 = 255.000, sem contar a margem."
+    },
+    {
+      "p": "Dois bancos: um tem prestação menor, o outro menor desembolso inicial. O que você faz?",
+      "o": ["Escolho sempre a menor prestação", "Comparo as duas coisas e o pagamento total com o dinheiro que tenho", "Escolho o de menor desembolso sem olhar mais nada"],
+      "c": 1,
+      "x": "No simulador da CONDUSEF, o banco com menor prestação pedia quase 154.000 a mais no início: é preciso olhar tudo."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "error", "texto": "Juntar só a entrada e esquecer os custos de compra: no México, entre 6 % e 8 % do valor." },
+    { "tipo": "dato", "texto": "Para a mesma casa, o desembolso inicial variou de 400.000 a quase 554.000 conforme o banco." },
+    { "tipo": "pregunta", "texto": "Quanto você economiza em juros dando 20 % de entrada em vez de 10 %?" }
+  ]
+}

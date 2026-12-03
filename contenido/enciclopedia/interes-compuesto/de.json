@@ -1,0 +1,258 @@
+{
+  "titulo": "Zinseszins",
+  "esencial": "Zinsen, die auf das Anfangskapital plus die bereits angesammelten Zinsen berechnet werden: Jede Periode verzinst sich eine größere Basis, deshalb wächst der Saldo exponentiell und nicht geradlinig.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Der Zins ist der Preis des Geldes über die Zeit: das, was der Verleihende verlangt und der Leihende bezahlt. Beim **einfachen** Zins bringt nur das Anfangskapital Zinsen. Beim **Zinseszins** werden die Zinsen jeder Periode zum Kapital addiert (sie werden *kapitalisiert*) und bringen von da an ebenfalls Zinsen [f2]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Begriff",
+            "Bedeutung"
+          ],
+          "filas": [
+            [
+              "Anfangskapital ($C_0$)",
+              "Der Betrag, mit dem du beginnst."
+            ],
+            [
+              "Zinssatz ($r$)",
+              "Der Prozentsatz, der pro Periode gezahlt wird, als Dezimalzahl (7 % = 0,07)."
+            ],
+            [
+              "Periode ($n$)",
+              "Wie oft die Zinsen gutgeschrieben werden: Jahre, Monate, Tage."
+            ],
+            [
+              "Zinsgutschrift",
+              "Der Zeitpunkt, an dem die Zinsen dem Kapital zugeschlagen werden."
+            ],
+            [
+              "Effektiver Jahreszins",
+              "Der gleichwertige Jahreszins, der sich ergibt, wenn mehrmals im Jahr verzinst wird; damit lassen sich Produkte vergleichen."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "In jeder Periode wird der Saldo mit $(1 + r)$ multipliziert. Nach $n$ Perioden ist das Kapital $C_n = C_0(1+r)^n$ wert [f2]. Da die Zeit im Exponenten steht, beschleunigt sich das Wachstum: Die letzten Jahre tragen viel mehr bei als die ersten."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "n",
+            "nombre": "Jahre",
+            "desde": 0,
+            "hasta": 40
+          },
+          "y": {
+            "nombre": "Kapital"
+          },
+          "series": [
+            {
+              "expr": "C*(1+r)^n",
+              "nombre": "Zinseszins"
+            },
+            {
+              "expr": "C*(1+r*n)",
+              "nombre": "Einfacher Zins"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "r",
+              "nombre": "Jahreszins",
+              "min": 0,
+              "max": 0.15,
+              "paso": 0.005,
+              "valor": 0.07,
+              "formato": "%"
+            },
+            {
+              "var": "C",
+              "nombre": "Anfangskapital",
+              "min": 1000,
+              "max": 100000,
+              "paso": 1000,
+              "valor": 10000
+            }
+          ],
+          "pie": "Verschiebe den Zinssatz: Beim einfachen Zins neigt sich die Gerade nur; beim Zinseszins schießt die Kurve nach oben, und der Abstand zwischen beiden wächst jedes Jahr."
+        },
+        {
+          "t": "p",
+          "texto": "Schreibt die Bank die Zinsen $m$-mal im Jahr zu einem nominalen Jahreszins $r$ gut, lautet die Formel $C_t = C_0(1+r/m)^{mt}$. Je häufiger verzinst wird, desto größer das Ergebnis, aber mit einer Obergrenze: der stetigen Verzinsung, $C_t = C_0 e^{rt}$ [f2]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Verzinsung bei 10 % nominal",
+            "Effektiver Jahreszins"
+          ],
+          "filas": [
+            [
+              "Jährlich",
+              "10,00 %"
+            ],
+            [
+              "Monatlich",
+              "10,47 %"
+            ],
+            [
+              "Täglich",
+              "10,52 %"
+            ],
+            [
+              "Stetig",
+              "10,52 %"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**72er-Regel**: Geld verdoppelt sich in etwa $72 / (\\text{Zinssatz in \\%})$ Perioden. Bei 7 % im Jahr sind das $72/7 \\approx 10{,}3$ Jahre; der exakte Wert ist $\\ln 2 / \\ln 1{,}07 \\approx 10{,}24$ Jahre. Die Näherung ist zwischen 4 % und 12 % gut."
+        },
+        {
+          "t": "p",
+          "texto": "Es funktioniert genauso gegen dich: Bei einer Schuld werden unbezahlte Zinsen dem Saldo zugeschlagen und erzeugen neue Zinsen. Deshalb kann es Jahre dauern, eine [[tarjeta-de-credito|Kreditkarte]] abzubezahlen, auf die nur die [[pago-minimo|Mindestzahlung]] geleistet wird."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "C_n = C_0\\,(1+r)^n",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$C_n$: Kapital am Ende der Periode $n$.",
+            "$C_0$: Anfangskapital.",
+            "$r$: Zinssatz pro Periode, als Dezimalzahl.",
+            "$n$: Anzahl der Perioden.",
+            "Um nach der Zeit aufzulösen: $n = \\ln(C_n/C_0) / \\ln(1+r)$."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Du legst 10.000 zu 7 % im Jahr für 10 Jahre an, ohne die Zinsen abzuheben. Wie viel hast du am Ende, und wie viel hättest du mit einfachem Zins?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Zinseszins: Wende die Formel an.",
+          "tex": "C_{10} = 10\\,000 \\cdot 1{,}07^{10} = 10\\,000 \\cdot 1{,}96715 \\approx 19\\,671{,}51"
+        },
+        {
+          "texto": "Einfacher Zins: Die Zinsen betragen jedes Jahr immer 700.",
+          "tex": "10\\,000 + 10 \\cdot 700 = 17\\,000"
+        },
+        {
+          "texto": "Die Differenz, 2.671,51, sind Zinsen, die aus früheren Zinsen entstanden sind."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Die Zeit wiegt mehr als der Betrag**: Früher mit dem Sparen anzufangen ist meist wichtiger, als später mehr einzuzahlen, weil es dem Exponenten mehr Perioden gibt [f1].",
+            "**Auch Gebühren verzinsen sich**: Eine [[comisiones-de-inversion|jährliche Gebühr]] von 1 % wird jedes Jahr vom bereits gewachsenen Saldo abgezogen, und ihre kumulierte Wirkung über Jahrzehnte ist groß.",
+            "**Teure Schulden werden zum Schneeball**: [[metodo-avalancha|Zuerst die mit dem höchsten Zinssatz zu tilgen]] verringert den Betrag, der sich gegen dich verzinst.",
+            "**Wer Produkte vergleicht, muss auf den effektiven Jahreszins schauen**, nicht auf den Nominalzins, denn die Häufigkeit der Zinsgutschrift verändert das Ergebnis."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Die Formel setzt einen konstanten Zinssatz voraus und dass alles wieder angelegt wird. Bei echten Geldanlagen schwankt die Rendite von Jahr zu Jahr und kann negativ sein: Der Zinseszins beschreibt den geometrischen Durchschnitt, er garantiert kein Ergebnis."
+        },
+        {
+          "t": "p",
+          "texto": "Für deine Kaufkraft zählt der **reale** Zins, also nach Abzug der [[inflacion|Inflation]]: $(1+i)/(1+\\pi) - 1$, wobei $i$ der Nominalzins und $\\pi$ die Inflation ist [f3]. Bei 5 % Zinsen und 6 % Inflation verlierst du Kaufkraft, obwohl der Saldo steigt."
+        },
+        {
+          "t": "nota",
+          "texto": "Steuern auf Erträge senken den effektiven Zinssatz; sie richten sich nach dem Recht des jeweiligen Landes."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Im Zimmer Finanzen berechnen",
+    "texto": "Probiere es mit deinen eigenen Ersparnissen und deinem Zinssatz in den Finanzrechnern im Zimmer Finanzen aus."
+  },
+  "comprueba": [
+    {
+      "p": "Du legst 1.000 zu 10 % mit jährlichem Zinseszins an. Wie viel hast du nach 2 Jahren?",
+      "o": [
+        "1.200",
+        "1.210",
+        "1.100"
+      ],
+      "c": 1,
+      "x": "Im ersten Jahr verdienst du 100; im zweiten 10 % von 1.100, also 110: 1.000 · 1,1² = 1.210."
+    },
+    {
+      "p": "Wie lange dauert es nach der 72er-Regel, bis sich Geld bei 6 % im Jahr verdoppelt?",
+      "o": [
+        "6 Jahre",
+        "12 Jahre",
+        "72 Jahre"
+      ],
+      "c": 1,
+      "x": "72 / 6 = 12 Jahre; der exakte Wert ist ln 2 / ln 1,06 ≈ 11,9."
+    },
+    {
+      "p": "Welche Verzinsung bringt bei gleichem Nominalzins am Jahresende am meisten?",
+      "o": [
+        "Jährlich",
+        "Monatlich",
+        "Täglich"
+      ],
+      "c": 2,
+      "x": "Je öfter die Zinsen dem Kapital zugeschlagen werden, desto höher der effektive Zinssatz."
+    },
+    {
+      "p": "Deine Ersparnisse bringen 5 % und die Inflation liegt bei 6 %. Was passiert mit deiner Kaufkraft?",
+      "o": [
+        "Sie steigt um 5 %",
+        "Sie bleibt gleich",
+        "Sie sinkt"
+      ],
+      "c": 2,
+      "x": "Der reale Zins ist (1,05 / 1,06) − 1 ≈ −0,94 %: Der Saldo wächst, aber du kannst dir weniger dafür kaufen."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Bei 7 % im Jahr verdoppelt sich dein Geld in etwa 10 Jahren, ohne dass du etwas tust."
+    },
+    {
+      "tipo": "error",
+      "texto": "Nur die Mindestzahlung der Kreditkarte zu leisten: Der Zinseszins arbeitet gegen dich."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Was bringt mehr: 10 Jahre ab 25 zu sparen oder 30 Jahre ab 35?"
+    }
+  ]
+}

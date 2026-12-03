@@ -319,6 +319,16 @@ export async function guardarObraPropia(clave: string, pieza: unknown): Promise<
   else await coleccionMuseoRepo.add({ clave, pieza, creadoEn: new Date().toISOString() })
 }
 
+// Biblioteca: entradas de fábrica guardadas en «mi enciclopedia».
+export const guardadasEnciclopediaRepo = createRepository(db.guardadasEnciclopedia, 'creadoEn')
+
+/** Guarda o quita una entrada de fábrica de «mi enciclopedia». */
+export async function alternarGuardadaEnciclopedia(entradaId: string): Promise<void> {
+  const fila = await db.guardadasEnciclopedia.where('entradaId').equals(entradaId).first()
+  if (fila?.id != null) await guardadasEnciclopediaRepo.remove(fila.id)
+  else await guardadasEnciclopediaRepo.add({ entradaId, creadoEn: new Date().toISOString() })
+}
+
 /** Mensajes de una charla de idiomas, del más antiguo al más nuevo. */
 export function useMensajesConversacionIdioma(conversacionId: number | null) {
   return useLiveQuery(async () => {

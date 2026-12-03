@@ -1,0 +1,193 @@
+{
+  "titulo": "Aktien",
+  "esencial": "Eine Aktie ist ein kleiner Anteil am Eigentum eines Unternehmens. Du gewinnst, wenn das Unternehmen Dividenden ausschüttet oder der Aktienkurs steigt, und verlierst, wenn er fällt; im schlimmsten Fall, wenn das Unternehmen pleitegeht, kannst du alles verlieren, was du darin angelegt hast.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Wenn ein Unternehmen sein Kapital in Aktien aufteilt und sie verkauft, steht jede Aktie für einen Bruchteil des Unternehmens: seine Gewinne, sein Vermögen und, bei Stammaktien, einen Teil der Stimmrechte in der Hauptversammlung [f1]. Anders als bei einem Darlehen gibt es keinen zugesagten Betrag: Der Aktionär ist Eigentümer und teilt Erfolg oder Misserfolg."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Begriff",
+            "Bedeutung"
+          ],
+          "filas": [
+            [
+              "Stammaktie",
+              "Gewährt Stimmrecht und Anspruch auf Dividenden, wenn das Unternehmen beschließt, welche auszuschütten [f1]."
+            ],
+            [
+              "Vorzugsaktie",
+              "Erhält Dividenden meist vor den Stammaktien und hat bei einer Liquidation Vorrang, ist aber normalerweise ohne Stimmrecht [f1] [f3]."
+            ],
+            [
+              "Dividende",
+              "Teil des Gewinns, den das Unternehmen an seine Aktionäre ausschüttet. Sie ist nicht verpflichtend."
+            ],
+            [
+              "Kursgewinn",
+              "Die Differenz zwischen Verkaufs- und Kaufpreis."
+            ],
+            [
+              "Börse",
+              "Organisierter Markt, an dem Aktien gekauft und verkauft werden; in Mexiko sind das die BMV und die BIVA."
+            ],
+            [
+              "Aktienindex",
+              "Durchschnitt der Kurse einer Gruppe von Aktien, der als Barometer des Marktes dient."
+            ],
+            [
+              "Broker",
+              "Zugelassener Vermittler, über den du kaufst und verkaufst."
+            ]
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "bmv.jpg",
+          "alt": "Gläserne Wolkenkratzer an einer baumbestandenen Allee; davor ein niedriges Gebäude mit einer Glaskuppel.",
+          "pie": "Die mexikanische Börse (Bolsa Mexicana de Valores), die Glaskuppel zu Füßen der Wolkenkratzer am Paseo de la Reforma in Mexiko-Stadt."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Ein Unternehmen verkauft neue Aktien am **Primärmarkt**, etwa bei einem Börsengang, um sich Geld zu beschaffen, ohne sich zu verschulden. Danach wechseln diese Aktien am **Sekundärmarkt**, der Börse, zwischen Anlegern den Besitzer, ohne dass das Geld an das Unternehmen geht [f2]."
+        },
+        {
+          "t": "p",
+          "texto": "Der Kurs bildet sich durch Angebot und Nachfrage: Er steigt, wenn es zum aktuellen Preis mehr Käufer als Verkäufer gibt, und fällt im umgekehrten Fall [f2]. Dahinter stehen die Erwartungen der Anleger an die künftigen Gewinne des Unternehmens, die Zinsen und die allgemeine Marktstimmung; deshalb kann sich der Kurs stark bewegen, auch wenn sich am Unternehmen nichts geändert hat."
+        },
+        {
+          "t": "p",
+          "texto": "Die Gesamtrendite einer Aktie in einem Zeitraum addiert beide Gewinnquellen: $R = (P_1 - P_0 + D)/P_0$, wobei $P_0$ der Kaufpreis, $P_1$ der Preis am Ende und $D$ die erhaltenen Dividenden sind. Beispiel: Du kaufst zu 200, erhältst 6 Dividende, und nach einem Jahr ist sie 214 wert: $R = (214 - 200 + 6)/200 = 10$ %."
+        },
+        {
+          "t": "p",
+          "texto": "Geht das Unternehmen pleite, werden zuerst die Gläubiger (Banken, Anleiheinhaber) bezahlt, danach die Vorzugsaktionäre und zuletzt die Stammaktionäre, die meist leer ausgehen [f1]. Im Gegenzug ist die Haftung des Aktionärs auf das beschränkt, was er angelegt hat: Er haftet nicht für die Schulden des Unternehmens."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Sie waren die Quelle langfristigen Wachstums**: In 16 Industrieländern brachten Aktien zwischen 1870 und 2015 im Schnitt etwa 7 % reale Rendite pro Jahr, weit mehr als Anleihen, aber mit starken und häufigen Einbrüchen [f4]. Siehe [[riesgo-y-rendimiento|Risiko und Rendite]].",
+            "**Eine einzelne Aktie ist eine konzentrierte Wette**: Das spezifische Risiko eines Unternehmens sinkt durch [[diversificacion|Diversifikation]], und am einfachsten diversifiziert man in Aktien über [[fondos-indexados-y-etf|Indexfonds und ETF]].",
+            "**Der kurzfristige Kurs hängt vom Zyklus ab**: Aktien leiden in den Rezessionen der [[ciclos-economicos|Konjunkturzyklen]]; in der [[gran-depresion|Großen Depression]] brauchte der US-Markt Jahrzehnte, um seinen Höchststand wieder zu erreichen. Deshalb sind sie Geld mit langem [[horizonte-de-inversion|Anlagehorizont]] vorbehalten.",
+            "**Gewinne werden je nach Land besteuert**: Für Dividenden und Kursgewinne gelten bei der [[impuesto-sobre-la-renta|Einkommensteuer]] oft eigene Regeln.",
+            "**Aktien aus anderen Ländern bringen zusätzlich [[tipo-de-cambio|Währungsrisiko]] mit sich**."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Annahme",
+            "Was tatsächlich passiert"
+          ],
+          "filas": [
+            [
+              "„Ein gutes Unternehmen ist eine gute Anlage“",
+              "Es kommt auf den Preis an, den du zahlst: Ein hervorragendes Unternehmen, sehr teuer gekauft, kann jahrelang wenig bringen."
+            ],
+            [
+              "„Wenn sie schon gefallen ist, ist sie billig“",
+              "Dass der Kurs gefallen ist, sagt nichts über ihren Wert; er kann weiter fallen."
+            ],
+            [
+              "„Aktien mit hoher Dividende sind sicher“",
+              "Die Dividende kann gekürzt werden, und eine hohe Dividendenrendite zeigt manchmal, dass der Kurs wegen Problemen gefallen ist."
+            ],
+            [
+              "„Ich kann erraten, wann ich ein- und aussteigen muss“",
+              "Kurzfristige Bewegungen sind sehr schwer vorherzusagen; schon wenige verpasste gute Tage verändern das Ergebnis stark."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Die historischen Zahlen stammen überwiegend aus Ländern, die wohlhabend geworden sind; es gab Märkte, die verschwunden sind oder Generationen brauchten, um sich zu erholen. Misstraue Empfehlungen für „Aktien, die steigen werden“ in sozialen Netzwerken oder Nachrichten: Die Kursmanipulation kleiner Aktien ist ein bekannter Betrug."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Aktien in Finanzen ansehen",
+    "texto": "Verfolge unter Märkte · Aktien den Kurs der Aktien oder Indizes, die dich interessieren, und beobachte, wie stark sie sich in einem Monat bewegen."
+  },
+  "comprueba": [
+    {
+      "p": "Du kaufst eine Aktie zu 100, erhältst 3 Dividende und verkaufst sie nach einem Jahr zu 97. Wie hoch war deine Gesamtrendite?",
+      "o": [
+        "−3 %",
+        "0 %",
+        "3 %"
+      ],
+      "c": 1,
+      "x": "(97 − 100 + 3) / 100 = 0: Die Dividende hat den Kursrückgang ausgeglichen."
+    },
+    {
+      "p": "Wenn du an der Börse eine Aktie von einem anderen Anleger kaufst, wer bekommt dein Geld?",
+      "o": [
+        "Das Unternehmen",
+        "Der Anleger, der sie dir verkauft",
+        "Die Börse"
+      ],
+      "c": 1,
+      "x": "Am Sekundärmarkt geht das Geld an den Verkäufer; das Unternehmen erhält es nur, wenn es neue Aktien ausgibt."
+    },
+    {
+      "p": "In welcher Reihenfolge wird bezahlt, wenn das Unternehmen pleitegeht?",
+      "o": [
+        "Zuerst die Stammaktionäre",
+        "Gläubiger, dann Vorzugsaktionäre und zuletzt Stammaktionäre",
+        "Alle gleich"
+      ],
+      "c": 1,
+      "x": "Die Stammaktionäre kommen zuletzt dran und gehen meist leer aus, verlieren aber nicht mehr, als sie angelegt haben."
+    },
+    {
+      "p": "Warum sind Aktien meist langfristigen Zielen vorbehalten?",
+      "o": [
+        "Weil man sie nicht vorher verkaufen kann",
+        "Weil sie stark fallen und Jahre brauchen können, um sich zu erholen",
+        "Weil kurzfristig mehr Steuern anfallen"
+      ],
+      "c": 1,
+      "x": "Ihre durchschnittliche Rendite ist hoch, aber über kurze Zeiträume kann das Ergebnis stark negativ sein."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Wenn du eine Aktie an der Börse kaufst, geht dein Geld nicht an das Unternehmen, sondern an einen anderen Anleger."
+    },
+    {
+      "tipo": "mito",
+      "texto": "„Wenn sie schon gefallen ist, ist sie billig“: Der Kurs von gestern sagt nicht, was sie heute wert ist."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Wenn ein Unternehmen pleitegeht, wer bekommt zuerst sein Geld und wer zuletzt?"
+    }
+  ]
+}

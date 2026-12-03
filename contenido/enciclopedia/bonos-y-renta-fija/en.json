@@ -1,0 +1,248 @@
+{
+  "titulo": "Bonds and fixed income",
+  "esencial": "A bond is a loan you make to a government or a company: it pays you agreed interest and returns your principal on a fixed date. It is \"fixed income\" because the payments are set from the start, but its price changes when interest rates rise or fall, and there is a risk that the issuer won't pay.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Whoever issues a bond borrows money from many investors at once. In exchange, it promises to pay periodic interest (the **coupon**) and to return the **face value** at **maturity** [f1]. Buying a bond makes you a creditor, not an owner: unlike [[acciones|stocks]], you don't share in the issuer's profits, but you are paid before shareholders if it goes bankrupt."
+        },
+        {
+          "t": "imagen",
+          "archivo": "cupones-bono.jpg",
+          "alt": "Printed paper coupons from 1905, each for two dollars, with a serial number and the signature of a streetcar company's treasurer.",
+          "pie": "Coupons from a 1905 bond: the holder clipped one on each date and cashed it at the bank. That is where the word \"coupon\" for a bond's interest comes from."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Term",
+            "Meaning"
+          ],
+          "filas": [
+            [
+              "Issuer",
+              "The borrower: a government (sovereign debt), a state or municipality, or a company (corporate debt)."
+            ],
+            [
+              "Face value",
+              "The amount repaid at maturity; the coupon is calculated on it."
+            ],
+            [
+              "Coupon",
+              "The interest the bond pays, as a percentage of face value, every year or half-year."
+            ],
+            [
+              "Maturity or term",
+              "The date on which the face value is repaid."
+            ],
+            [
+              "Zero-coupon bond",
+              "Pays no coupons: it is bought at a discount and the full face value is received at maturity. Mexican CETES (federal treasury certificates) work this way."
+            ],
+            [
+              "Yield to maturity",
+              "The rate you earn if you buy at the current price and hold the bond to the end, collecting everything [f4]."
+            ],
+            [
+              "Credit rating",
+              "An agency's opinion on how likely the issuer is to pay [f2]."
+            ],
+            [
+              "Inflation-indexed bond",
+              "Its face value is adjusted for inflation; in Mexico, UDIBONOS."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "A bond's price is the present value of the payments it promises, discounted at the rate the market demands today. That's why **price and interest rates move in opposite directions**: if rates rise, old bonds with a lower coupon are worth less; if they fall, they're worth more [f1] [f2]."
+        },
+        {
+          "t": "p",
+          "texto": "The effect grows with the term: a bond that pays for 30 years stays tied to its coupon for a long time, and its price reacts more. That sensitivity is measured by **duration** [f4]."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "k",
+            "nombre": "Market rate (% per year)",
+            "desde": 1,
+            "hasta": 15
+          },
+          "y": {
+            "nombre": "Price per 100 of face value"
+          },
+          "series": [
+            {
+              "expr": "100*(c*(1-(1+k/100)^-2)/(k/100)+(1+k/100)^-2)",
+              "nombre": "2-year bond"
+            },
+            {
+              "expr": "100*(c*(1-(1+k/100)^-10)/(k/100)+(1+k/100)^-10)",
+              "nombre": "10-year bond"
+            },
+            {
+              "expr": "100*(c*(1-(1+k/100)^-30)/(k/100)+(1+k/100)^-30)",
+              "nombre": "30-year bond"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "c",
+              "nombre": "Annual coupon",
+              "min": 0,
+              "max": 0.12,
+              "paso": 0.005,
+              "valor": 0.05,
+              "formato": "%"
+            }
+          ],
+          "pie": "The three curves cross at 100 when the market rate equals the coupon. The longer the term, the steeper the curve: the more the price gains or loses with each change in rates."
+        },
+        {
+          "t": "p",
+          "texto": "With a 5% annual coupon, if the market rate rises to 6%, the 2-year bond falls from 100 to about 98.2; the 10-year one, to about 92.6; and the 30-year one, to about 86.2. If you hold the bond to maturity and the issuer pays, you receive what was agreed anyway: the price loss only becomes real if you sell early."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Risk",
+            "How it affects you"
+          ],
+          "filas": [
+            [
+              "Interest rate",
+              "If rates rise, the price falls; the longer the term, the more it falls [f2]."
+            ],
+            [
+              "Credit or default",
+              "The issuer may pay late or stop paying; those with worse ratings pay more interest to compensate [f2]."
+            ],
+            [
+              "Inflation",
+              "A fixed coupon loses purchasing power if [[inflacion|inflation]] rises; see [[rendimiento-real-e-inflacion|real return]]."
+            ],
+            [
+              "Liquidity",
+              "Some bonds trade rarely, and selling them early can be costly."
+            ],
+            [
+              "Reinvestment",
+              "When you collect coupons or the bond matures, you may only be able to reinvest at lower rates."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "P = \\sum_{t=1}^{T} \\frac{C}{(1+y)^t} + \\frac{VN}{(1+y)^T}",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$P$: the bond's price today.",
+            "$C$: the coupon for each period (in money).",
+            "$VN$: face value (*valor nominal*) repaid at maturity.",
+            "$y$: the yield the market demands per period.",
+            "$T$: number of periods until maturity.",
+            "If $y$ equals the coupon rate, $P = VN$; if $y$ is higher, the bond trades at a discount; if it's lower, at a premium [f4]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**They give a portfolio stability**: their known payments cushion stock market drops, although they don't always move in the opposite direction. They are the classic component of [[diversificacion|diversification]] across asset classes.",
+            "**They suit goals with a date**: a bond that matures when you need the money gives you a known amount at that moment, if the issuer pays.",
+            "**They reflect [[banco-central-y-tasas|central bank]] policy**: when it raises or lowers its rate, bond yields usually move in the same direction.",
+            "**They finance governments**: a large part of [[deuda-publica|public debt]] is placed as bonds bought by banks, pension funds and individuals.",
+            "**With little money you can access them through funds**: debt [[fondos-de-inversion|mutual funds]] pool many bonds, although then there is no longer a fixed maturity date."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "\"Fixed income\" doesn't mean \"risk-free\": the price varies before maturity and the issuer can default [f3]. A government bond in its own currency is usually considered the lowest default risk in that country, but it doesn't protect against inflation unless it is indexed. Yields and taxation depend on the country."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Record it in my net worth",
+    "texto": "In Net worth · Assets, record your bonds or your debt fund with its annual rate to see how your net worth changes."
+  },
+  "comprueba": [
+    {
+      "p": "You have a bond with a 5% coupon and market rates rise to 7%. What happens to its price?",
+      "o": [
+        "It rises",
+        "It falls",
+        "It doesn't change"
+      ],
+      "c": 1,
+      "x": "No one would pay 100 for a bond yielding 5% if new ones yield 7%: its price falls until the yields match."
+    },
+    {
+      "p": "Which bond loses more of its price if rates rise by one point?",
+      "o": [
+        "The 2-year one",
+        "The 30-year one",
+        "They lose the same"
+      ],
+      "c": 1,
+      "x": "The longer the term, the longer the duration: the price is more sensitive to rate changes."
+    },
+    {
+      "p": "You bought a bond at 100 and its price fell to 92. You hold it to maturity and the issuer pays. What do you receive at the end?",
+      "o": [
+        "92",
+        "The face value, 100, plus the coupons",
+        "Nothing"
+      ],
+      "c": 1,
+      "x": "The price loss only becomes real if you sell early; at maturity the issuer repays the face value."
+    },
+    {
+      "p": "Why does a bond from a company with a low rating pay more interest?",
+      "o": [
+        "Because the company is bigger",
+        "To compensate for a higher risk of default",
+        "Because the law requires it"
+      ],
+      "c": 1,
+      "x": "Investors demand a premium for the risk of not being paid."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "If rates rise from 5% to 6%, a 30-year bond can lose about 14% of its price."
+    },
+    {
+      "tipo": "mito",
+      "texto": "\"Fixed income means risk-free\": its price falls too."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Why do bonds fall when interest rates rise?"
+    }
+  ]
+}

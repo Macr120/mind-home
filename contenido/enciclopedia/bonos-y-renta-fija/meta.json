@@ -1,0 +1,50 @@
+{
+  "id": "bonos-y-renta-fija",
+  "codigo": "8.1.17",
+  "temaId": "eco-inversion",
+  "plantilla": "concepto",
+  "cuartos": [
+    {
+      "plantillaId": "despacho",
+      "seccion": "patrimonio"
+    }
+  ],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    {
+      "id": "f1",
+      "titulo": "Bonds - FAQs",
+      "autor": "U.S. Securities and Exchange Commission (Investor.gov)",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/bonds"
+    },
+    {
+      "id": "f2",
+      "titulo": "Bonds",
+      "autor": "FINRA",
+      "url": "https://www.finra.org/investors/investing/investment-products/bonds"
+    },
+    {
+      "id": "f3",
+      "titulo": "Guía informativa de la CNMV: Qué debe saber de… renta fija",
+      "autor": "Comisión Nacional del Mercado de Valores (CNMV)",
+      "url": "https://www.cnmv.es/DocPortal/Publicaciones/Guias/Guia_RentaFija.pdf"
+    },
+    {
+      "id": "f4",
+      "titulo": "Investments",
+      "autor": "Bodie, Kane y Marcus",
+      "anio": 2021
+    }
+  ],
+  "imagenes": [
+    {
+      "archivo": "cupones-bono.jpg",
+      "autor": "Autor desconocido",
+      "licencia": "PD",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Bond_coupons_for_Hornell_Traction_Company.jpg"
+    }
+  ],
+  "revisada": "2026-12-02",
+  "version": 1
+}

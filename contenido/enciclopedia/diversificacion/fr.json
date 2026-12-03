@@ -1,0 +1,237 @@
+{
+  "titulo": "Diversification",
+  "esencial": "Diversifier, c'est répartir son argent entre des placements qui ne montent ni ne baissent en même temps, pour que le mauvais résultat de l'un pèse peu sur l'ensemble. Cela réduit le risque sans forcément baisser le rendement espéré, mais n'élimine pas le risque que tout le marché chute.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "C'est le « ne mets pas tous tes œufs dans le même panier » traduit en chiffres. Un portefeuille diversifié combine des placements différents —entreprises, secteurs, pays, types d'actifs— pour que leurs hauts et leurs bas se compensent en partie [f3]. L'idée a été formalisée par Harry Markowitz en 1952 : le risque d'un portefeuille n'est pas la moyenne du risque de ses éléments, car il dépend de la façon dont ils évoluent les uns par rapport aux autres [f1]."
+        },
+        {
+          "t": "imagen",
+          "archivo": "frontera-eficiente.png",
+          "alt": "Graphique avec le rendement espéré sur l'axe vertical et l'écart type sur l'axe horizontal ; plusieurs points isolés et une courbe qui les enveloppe par le haut.",
+          "pie": "La frontière efficiente de Markowitz (légendes en anglais). Les points sont des placements isolés ; la courbe, les meilleures combinaisons possibles : plus de rendement pour chaque niveau de risque."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Niveau",
+            "Exemple de répartition"
+          ],
+          "filas": [
+            [
+              "Au sein d'une classe d'actifs",
+              "Beaucoup d'entreprises au lieu d'une seule ; des obligations de plusieurs émetteurs."
+            ],
+            [
+              "Entre classes d'actifs",
+              "Actions, obligations, liquidités, immobilier. C'est ce qu'on appelle l'**allocation d'actifs** [f2]."
+            ],
+            [
+              "Géographique et par devise",
+              "Marchés de plusieurs pays, en tenant compte du [[tipo-de-cambio|taux de change]]."
+            ],
+            [
+              "Dans le temps",
+              "Investir à plusieurs dates au lieu de tout d'un coup (cela réduit le risque d'entrer à un mauvais moment)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "La clé est la **corrélation** ($\\rho$), qui va de −1 à 1 et mesure à quel point deux placements évoluent ensemble. Avec $\\rho = 1$, ils montent et baissent de la même façon et les combiner ne sert à rien ; avec $\\rho$ inférieur à 1, leurs hauts et leurs bas s'annulent en partie ; avec $\\rho$ négatif, ils tendent à évoluer en sens contraire [f4]."
+        },
+        {
+          "t": "p",
+          "texto": "Dans un cas simple —$n$ placements de même poids, de même volatilité $\\sigma$ et de même corrélation $\\rho$ entre chaque paire— la volatilité du portefeuille est $\\sigma_p = \\sigma\\sqrt{1/n + (1-1/n)\\rho}$. Quand $n$ augmente, le premier terme s'efface et il reste un plancher : $\\sigma\\sqrt{\\rho}$ [f4]."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "n",
+            "nombre": "Nombre de placements",
+            "desde": 1,
+            "hasta": 50
+          },
+          "y": {
+            "nombre": "Volatilité du portefeuille (%)"
+          },
+          "series": [
+            {
+              "expr": "100*s*sqrt(1/n+(1-1/n)*q)",
+              "nombre": "Portefeuille réparti à parts égales"
+            },
+            {
+              "expr": "100*s*sqrt(q)",
+              "nombre": "Plancher : risque de marché"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "s",
+              "nombre": "Volatilité de chaque placement",
+              "min": 0.1,
+              "max": 0.6,
+              "paso": 0.01,
+              "valor": 0.3,
+              "formato": "%"
+            },
+            {
+              "var": "q",
+              "nombre": "Corrélation entre eux",
+              "min": 0,
+              "max": 1,
+              "paso": 0.05,
+              "valor": 0.3
+            }
+          ],
+          "pie": "L'essentiel de la réduction vient avec les premiers placements. Monte la corrélation jusqu'à 1 : la courbe devient plate et répartir n'aide plus."
+        },
+        {
+          "t": "p",
+          "texto": "Avec les valeurs de départ (volatilité de 30 % et corrélation de 0,3), une seule action a 30 % de volatilité ; dix, environ 18,2 % ; vingt, environ 17,4 % ; et le plancher est de 16,4 %. La partie qui ne s'en va pas est le **risque systématique** ou de marché ; celle qui s'en va est le **risque spécifique** de chaque entreprise [f4]."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Tu as 100 000 en actions d'une seule entreprise et l'entreprise fait faillite. Que se passerait-il si tu les avais répartis à parts égales entre 25 entreprises ?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Concentré : tu perds ce que tu avais investi dans cette entreprise.",
+          "tex": "100\\,000 \\to 0"
+        },
+        {
+          "texto": "Réparti : chaque entreprise pèse 4 % ; la faillite de l'une te coûte 4 000, et les 24 autres suivent leur cours.",
+          "tex": "100\\,000 / 25 = 4\\,000"
+        },
+        {
+          "texto": "La diversification n'empêche pas la faillite, mais fait qu'un seul coup ne décide pas de ton résultat."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**C'est ce qui ressemble le plus à une amélioration gratuite** : éliminer le risque spécifique n'exige pas de renoncer au rendement espéré, car le marché ne paie pas de prime pour un risque qu'on peut éliminer [f4]. Plus dans [[riesgo-y-rendimiento|risque et rendement]].",
+            "**Les fonds la rendent accessible** : avec peu d'argent, un [[fondos-de-inversion|fonds d'investissement]] ou un [[fondos-indexados-y-etf|fonds indiciel ou ETF]] te donne des centaines d'entreprises d'un coup.",
+            "**L'allocation d'actifs domine le résultat à long terme** et s'ajuste à ton [[horizonte-de-inversion|horizon]] et à ta tolérance au risque [f2].",
+            "**Le rééquilibrage la maintient** : avec le temps, ce qui monte le plus pèse davantage ; revenir périodiquement aux pourcentages choisis évite que le portefeuille se concentre tout seul [f2]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idée",
+            "Ce qui se passe en réalité"
+          ],
+          "filas": [
+            [
+              "« J'ai cinq fonds, je suis diversifié »",
+              "Si les cinq investissent dans les mêmes grandes entreprises d'un pays, tu es concentré, avec plus de frais."
+            ],
+            [
+              "« Diversifier me protège de toute chute »",
+              "Pas du risque de marché : lors de la [[crisis-financiera-de-2008|crise de 2008]], presque toutes les actions ont baissé en même temps, et les corrélations ont tendance à augmenter pendant les crises."
+            ],
+            [
+              "« Ma maison et mon travail ne comptent pas »",
+              "Si, ils comptent : si tu travailles dans une entreprise et que tu as aussi presque tout investi dans ses actions, une mauvaise année te frappe deux fois. Il en va de même si tout est placé dans l'[[bienes-raices-como-inversion|immobilier]] d'une seule ville."
+            ],
+            [
+              "« Plus d'éléments, c'est toujours mieux »",
+              "Au-delà de quelques dizaines de placements bien répartis, en ajouter ne réduit presque plus le risque et peut ajouter des coûts."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Les corrélations et les volatilités s'estiment avec des données passées et changent avec le temps ; la formule de l'exemple est une simplification pédagogique. Diversifier ne garantit pas de gains et ne protège pas contre les pertes dans un marché baissier [f2]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Voir mon patrimoine",
+    "texto": "Dans Patrimoine net · Actifs, note tes placements séparément et regarde quelle part de ton argent dépend d'une seule chose."
+  },
+  "comprueba": [
+    {
+      "p": "Deux placements ont une corrélation de 1. Combien de risque t'enlève le fait de les combiner ?",
+      "o": [
+        "Beaucoup",
+        "Aucun",
+        "La moitié"
+      ],
+      "c": 1,
+      "x": "Avec une corrélation de 1, ils évoluent exactement de la même façon : leurs hauts et leurs bas ne se compensent pas."
+    },
+    {
+      "p": "Quel risque subsiste même si tu as des centaines d'entreprises ?",
+      "o": [
+        "Le risque spécifique de chaque entreprise",
+        "Le risque de marché ou systématique",
+        "Aucun"
+      ],
+      "c": 1,
+      "x": "Le risque spécifique se dilue ; celui qui touche tout le marché en même temps demeure."
+    },
+    {
+      "p": "Tu travailles dans une entreprise et tu as presque toute ton épargne dans ses actions. Quel est le problème ?",
+      "o": [
+        "Aucun, tu la connais bien",
+        "Si l'entreprise va mal, tu perds ton emploi et ton épargne en même temps",
+        "Seulement un problème fiscal"
+      ],
+      "c": 1,
+      "x": "Ton revenu et ton placement dépendent du même risque : c'est une double concentration."
+    },
+    {
+      "p": "Que fait le rééquilibrage d'un portefeuille ?",
+      "o": [
+        "Tout vendre chaque année",
+        "Revenir aux pourcentages que tu as choisis",
+        "Acheter ce qui a le plus monté"
+      ],
+      "c": 1,
+      "x": "Il corrige le poids gagné par les éléments qui ont le plus monté et maintient le risque choisi."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Avec 25 entreprises à parts égales, la faillite de l'une ne te coûte que 4 % du total."
+    },
+    {
+      "tipo": "error",
+      "texto": "Avoir cinq fonds qui achètent les mêmes entreprises et se croire diversifié."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Pourquoi avoir cent actions ne t'a-t-il pas sauvé en 2008 ?"
+    }
+  ]
+}

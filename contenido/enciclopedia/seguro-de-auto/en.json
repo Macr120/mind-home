@@ -1,0 +1,209 @@
+{
+  "titulo": "Car insurance",
+  "esencial": "Car insurance pays for the damage you cause to other people and their property with your vehicle (liability) and, depending on the coverage you choose, also damage to your own car, its theft and the medical expenses of its occupants. Liability is the part that matters most and, depending on the country, the part the law requires.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "It is a [[que-es-un-seguro|property and casualty insurance]] bought per vehicle and for a period (usually a year). It bundles several coverages that can be combined into packages [f1][f4]:"
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Coverage",
+            "What it pays"
+          ],
+          "filas": [
+            [
+              "**Liability**",
+              "Damage you cause to third parties: their property (another car, a wall) and their persons (injuries, death). It includes your defense if you are sued."
+            ],
+            [
+              "**Medical payments for occupants**",
+              "Medical care for the driver and passengers of your car after an accident."
+            ],
+            [
+              "**Physical damage**",
+              "Repairing your car after a collision, rollover, fire, natural disasters, broken glass."
+            ],
+            [
+              "**Total theft**",
+              "The value of your car if it is stolen and not recovered."
+            ],
+            [
+              "**Legal and roadside assistance**",
+              "A lawyer and bail after an accident; towing, jump-starts, tire changes, fuel."
+            ]
+          ]
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Typical package",
+            "Includes"
+          ],
+          "filas": [
+            [
+              "Liability only",
+              "Liability (sometimes with medical payments and assistance)."
+            ],
+            [
+              "Limited",
+              "Liability + total theft + medical payments and assistance."
+            ],
+            [
+              "Comprehensive",
+              "Limited + physical damage to your car."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**Depending on the country, part of it is mandatory.** In many countries the law requires at least liability insurance to drive. In Mexico, article 63 Bis of the Federal Roads, Bridges and Motor Transport Law requires insurance covering damage to third parties to drive on federal highways, and article 74 Bis sets fines for anyone driving without it [f2][f1]; several states also require it on their streets."
+        },
+        {
+          "t": "p",
+          "texto": "**The value you are paid** for theft or a total loss depends on what the policy says [f1]:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Market value**: what your car is worth on the market on the day of the loss, according to price guides; it drops every year.",
+            "**Invoice value**: what you paid, usually only during the first year or first few years; it costs more.",
+            "**Agreed value**: an amount set when you buy the policy, common for vintage or collector cars."
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "For physical damage and theft you pay a **deductible**, almost always expressed as a percentage of the car's value; for liability to third parties there is usually no deductible. See [[deducible-y-coaseguro|Deductible and coinsurance]]."
+        },
+        {
+          "t": "p",
+          "texto": "**The premium** depends on the model and its value, the use (personal, ride-hailing, cargo), the postal code (thefts and crashes in the area), the driver's age and record, and the chosen deductible [f4]."
+        },
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "After an accident, get to safety, turn on your hazard lights and don't move the car if anyone is injured, unless the authorities ask you to."
+            },
+            {
+              "texto": "Call the insurer with your policy number and wait for the adjuster; don't sign agreements or accept blame before that."
+            },
+            {
+              "texto": "The adjuster writes up the report and determines who is responsible; you get a referral to the repair shop or the doctor."
+            },
+            {
+              "texto": "You pay the applicable deductible at the repair shop or dealership."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Liability is the critical coverage**: hitting a pedestrian and causing serious injury or death can cost far more than the whole car, and without insurance that debt is yours.",
+            "Insuring damage to your own car is a question of how much you could replace: on a cheap, old car it may not pay off; on a new or financed one, it does.",
+            "If you buy with an [[credito-automotriz|auto loan]], the lender usually requires comprehensive coverage for the whole loan.",
+            "Comparing quotes with **the same coverages, limits and deductibles** keeps you from choosing on price alone [f1].",
+            "The premium is one more [[gastos-fijos-y-variables|fixed expense]] of the car, along with fuel, vehicle taxes or fees (depending on the country) and maintenance: add them up before deciding which car you can afford to keep."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "\"Comprehensive coverage covers everything.\" It has exclusions: driving drunk, without a valid license or for undeclared uses (for example, as a ride-hailing driver) can leave you without coverage [f1].",
+            "\"If my car is stolen they'll give me what I paid.\" With market value they pay what it's worth today, minus the deductible.",
+            "\"With the mandatory insurance I'm covered.\" The legal minimum covers third parties up to a certain amount, not your car and not necessarily all the damage you cause.",
+            "\"I'll settle it on the street and that's it.\" Without reporting it to the insurer you can lose coverage for whatever comes up later."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "nota",
+          "texto": "Mandatory coverages, minimum amounts and fines depend on the country and, in Mexico, also on the state and on updates to the UMA, the reference unit used for fines [f2]. AMIS, the Mexican Association of Insurance Companies, publishes market information [f3] and CONDUSEF, the financial consumer protection agency, handles complaints [f1]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Record the car insurance",
+    "texto": "Record your car insurance premium in Finance's Expenses as a fixed annual or monthly expense, so it is in your budget before you renew."
+  },
+  "comprueba": [
+    {
+      "p": "Which coverage pays if you hit a pedestrian?",
+      "o": [
+        "Physical damage",
+        "Liability",
+        "Total theft"
+      ],
+      "c": 1,
+      "x": "Liability covers damage to third parties, to their property and their persons."
+    },
+    {
+      "p": "What sets comprehensive coverage apart from limited coverage?",
+      "o": [
+        "Comprehensive adds physical damage to your own car",
+        "Comprehensive doesn't include liability",
+        "They are the same"
+      ],
+      "c": 0,
+      "x": "Limited covers liability and total theft; comprehensive adds damage to your vehicle."
+    },
+    {
+      "p": "A car insured at market value that you bought 4 years ago is stolen. What do you get?",
+      "o": [
+        "The invoice price",
+        "Its market value today, minus the deductible",
+        "A new car"
+      ],
+      "c": 1,
+      "x": "Market value is the value on the day of the loss, and the deductible is subtracted for theft."
+    },
+    {
+      "p": "Your old car is worth very little. Which coverage is still key?",
+      "o": [
+        "Physical damage",
+        "Liability",
+        "None"
+      ],
+      "c": 1,
+      "x": "The damage you can cause to others doesn't depend on your car's value."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "In Mexico, driving on a federal highway without liability insurance can cost you a fine."
+    },
+    {
+      "tipo": "mito",
+      "texto": "\"With comprehensive coverage I'm covered for everything\": there are exclusions that leave you on your own."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Is it worth insuring a car that's worth little against collisions?"
+    }
+  ]
+}

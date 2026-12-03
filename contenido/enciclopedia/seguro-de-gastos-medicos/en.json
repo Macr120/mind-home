@@ -1,0 +1,230 @@
+{
+  "titulo": "Health insurance",
+  "esencial": "It is insurance that pays for hospital, surgery, doctors and medicine when you have a covered illness or accident, in exchange for a premium. You first pay the deductible and then a percentage (coinsurance) up to a cap; the insurer pays the rest up to the sum insured.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "It is a [[que-es-un-seguro|personal insurance]] that protects your money from the costs of medical care. Depending on the country, it exists alongside a public system (in Mexico, IMSS, ISSSTE or IMSS-Bienestar, the public health institutions [f3]) or is the main way to access health care, as in the United States [f2]. There are two main variants:"
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Type",
+            "What it covers",
+            "What it's for"
+          ],
+          "filas": [
+            [
+              "**Major medical expenses** (SGMM in Mexico)",
+              "Hospitalization, surgery, intensive care, expensive treatments (cancer, transplants), fees and medicine during the condition.",
+              "Keeping a serious illness from ruining you. It is the most important one."
+            ],
+            [
+              "**Minor medical expenses**",
+              "Routine visits, tests and medicine, sometimes with a network of doctors and a fixed copay.",
+              "Convenience and prevention; it offers little protection against catastrophic costs."
+            ],
+            [
+              "**Personal accident**",
+              "Only injuries from accidents and, sometimes, compensation for loss of limbs or death.",
+              "A cheap add-on; it doesn't cover illnesses."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "It can be **individual or family**, which you buy yourself, or **group**, provided by your employer as a [[prestaciones-laborales|benefit]]; group coverage usually ends when you leave the job, so check whether it can be converted to an individual policy without losing seniority [f1]."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "When a covered condition occurs, the bill is split in layers [f1][f2]:"
+        },
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Deductible**: you pay the first expenses in full. In many Mexican policies it applies to each illness or accident; in others, as in the U.S., it is annual [f2]."
+            },
+            {
+              "texto": "**Coinsurance**: of what exceeds the deductible you pay a percentage (often 10% or 20%) and the insurer pays the rest [f1]."
+            },
+            {
+              "texto": "**Coinsurance cap** (or out-of-pocket limit): once your coinsurance reaches that maximum, the insurer pays 100% of the rest [f1][f2]."
+            },
+            {
+              "texto": "**Sum insured**: the most the insurer will pay per condition or per year; anything above it is yours again."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "The detailed calculation, with a formula and a chart, is in [[deducible-y-coaseguro|Deductible and coinsurance]]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Clause",
+            "What to check"
+          ],
+          "filas": [
+            [
+              "Hospital network or tier",
+              "Which hospitals it applies to; going to a higher-tier one can raise your coinsurance or not be covered."
+            ],
+            [
+              "Direct billing or reimbursement",
+              "With direct billing the insurer pays the hospital; with reimbursement you pay and are then paid back what is due."
+            ],
+            [
+              "Waiting periods",
+              "Time from when you buy the policy until certain conditions are covered (for example childbirth or some scheduled surgeries)."
+            ],
+            [
+              "Pre-existing conditions",
+              "Illnesses you had before buying: they are usually excluded or covered after a period; declaring them truthfully keeps a claim from being denied [f5]."
+            ],
+            [
+              "Fee schedule",
+              "The most paid to each doctor per procedure; if yours charges more, you pay the difference."
+            ],
+            [
+              "Exclusions",
+              "Cosmetic procedures, experimental treatments, injuries from high-risk sports, among others, depending on the policy."
+            ],
+            [
+              "Renewal",
+              "Whether it is lifelong or guaranteed, and how the premium rises with age."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "The **premium** depends mainly on age, sex, area, hospital tier, sum insured, deductible and coinsurance: raising the deductible lowers the premium, because you absorb the small expenses [f5]."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Major surgery or intensive care in a private hospital can cost more than several years of savings; without insurance, that bill comes out of your wealth or from new debt.",
+            "Buying it **young and healthy** matters: the premium is lower, there are no pre-existing conditions to exclude and seniority counts toward waiting periods.",
+            "Your share (deductible plus coinsurance cap) should fit in your [[fondo-de-emergencia|emergency fund]]: otherwise the insurance doesn't fully protect you.",
+            "**Depending on the country**, the premium can lower your taxes. In Mexico, health insurance premiums are a personal deduction on the annual tax return (Income Tax Law, LISR, art. 151) [f4]; see [[deducciones-personales|personal deductions]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Your policy has a 20,000 deductible, 10% coinsurance and a 50,000 coinsurance cap. An appendicitis with surgery costs 150,000. How much do you pay?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Deductible: you pay the first 20,000.",
+          "tex": "150{,}000 - 20{,}000 = 130{,}000 \\text{ remaining}"
+        },
+        {
+          "texto": "Coinsurance: 10% of the remainder; it doesn't reach the 50,000 cap.",
+          "tex": "0.10 \\cdot 130{,}000 = 13{,}000"
+        },
+        {
+          "texto": "You pay 20,000 + 13,000 = 33,000; the insurer, 117,000."
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "\"With insurance I don't pay anything.\" You pay the deductible and coinsurance, plus anything above the sum insured or the fee schedule.",
+            "\"I'll buy it when I get sick.\" Anything already diagnosed is a pre-existing condition and is usually left out; there are also waiting periods.",
+            "\"Minor medical coverage protects me from serious illness.\" It covers routine care; for a long hospital stay you need major medical coverage.",
+            "\"My employer's plan is enough forever.\" You lose it when you change jobs and its sum insured may be low."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "nota",
+          "texto": "Coverage, terms and tax rules vary by country and policy. What is binding is what the general terms say; in Mexico you can compare them and file complaints with CONDUSEF, the financial consumer protection agency [f1]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Record the premium",
+    "texto": "Record your health insurance premium and its renewal in Finance's Expenses, and check that your fund covers the deductible plus the coinsurance cap."
+  },
+  "comprueba": [
+    {
+      "p": "Which insurance best protects you against a hospital stay of several days?",
+      "o": [
+        "Minor medical expenses",
+        "Major medical expenses",
+        "Personal accident"
+      ],
+      "c": 1,
+      "x": "Major medical expenses is made for what is expensive and serious; the others cover routine care or only accidents."
+    },
+    {
+      "p": "If you raise your policy's deductible, what usually happens to the premium?",
+      "o": [
+        "It goes up",
+        "It goes down",
+        "It doesn't change"
+      ],
+      "c": 1,
+      "x": "You absorb more small expenses yourself; the insurer expects to pay less and charges less."
+    },
+    {
+      "p": "You are diagnosed with diabetes and then buy insurance. What is likely?",
+      "o": [
+        "It is covered from day one",
+        "It is treated as pre-existing and excluded or subject to a wait",
+        "It is covered twice over"
+      ],
+      "c": 1,
+      "x": "What was diagnosed before buying is pre-existing; hiding it can void the claim."
+    },
+    {
+      "p": "Deductible 10,000, coinsurance 10%, cap 30,000. A bill of 1,000,000. How much do you pay?",
+      "o": [
+        "40,000",
+        "109,000",
+        "10,000"
+      ],
+      "c": 0,
+      "x": "10,000 deductible plus the coinsurance, which would be 99,000 but stops at the 30,000 cap."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "error",
+      "texto": "Buying health insurance after you've already been diagnosed: it comes too late."
+    },
+    {
+      "tipo": "dato",
+      "texto": "The coinsurance cap is the number that protects you most on a million-peso bill."
+    },
+    {
+      "tipo": "mito",
+      "texto": "\"With insurance I pay nothing at the hospital\": the deductible and coinsurance say otherwise."
+    }
+  ]
+}

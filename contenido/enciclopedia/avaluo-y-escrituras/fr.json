@@ -1,0 +1,244 @@
+{
+  "titulo": "Expertise et acte de vente",
+  "esencial": "Pour qu'un logement t'appartienne légalement, il faut formaliser l'achat dans un **acte authentique** devant notaire et l'inscrire au **registre public de la propriété** ; s'il y a un crédit, on réalise d'abord une **expertise**, le rapport d'un expert agréé sur la valeur du bien. Le notaire vérifie que le vendeur est bien le propriétaire et qu'il n'y a ni dettes ni charges.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Que le logement soit à ton nom en toute sécurité : avec une valeur justifiée, sans mauvaises surprises liées à des dettes antérieures et avec la propriété inscrite, car la vente d'un bien immobilier n'est opposable aux tiers qu'une fois enregistrée [f2]. Au Mexique, la vente d'un bien immobilier exige une forme particulière et, sauf pour les biens de très faible valeur, doit se faire par acte authentique [f2]. Les détails changent **selon le pays** ; on prend ici le Mexique comme exemple."
+        },
+        {
+          "t": "imagen",
+          "archivo": "registro-publico.jpg",
+          "alt": "Grande salle d'un bureau public aux murs couverts de fresques colorées, avec beaucoup de personnes faisant la queue entre des cordons de séparation.",
+          "pie": "Un registre public de la propriété au Mexique : y inscrire l'acte est ce qui rend l'achat opposable aux tiers."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Document",
+            "Ce que c'est"
+          ],
+          "filas": [
+            [
+              "Expertise",
+              "Rapport d'un expert immobilier qui estime la valeur vénale du bien à partir de ventes comparables, de son coût de remplacement et, le cas échéant, de son loyer. Au Mexique, pour les crédits au logement, elle suit les règles de la Sociedad Hipotecaria Federal (organisme public de crédit immobilier) et a une validité administrative de six mois [f1]."
+            ],
+            [
+              "Acte authentique",
+              "Document rédigé par le notaire, signé par les parties devant lui et conservé dans ses minutes. Voir [[que-hace-un-notario|ce que fait un notaire]]."
+            ],
+            [
+              "Expédition",
+              "La copie certifiée de l'acte que reçoit l'acheteur, avec les références d'inscription au registre."
+            ],
+            [
+              "Certificat d'absence de charges",
+              "Attestation du registre public indiquant qui est le propriétaire et si le bien est grevé d'hypothèques, de saisies ou d'autres charges."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Pièce d'identité officielle en cours de validité, justificatif de domicile et données fiscales de l'acheteur et du vendeur.",
+            "Acte de mariage et régime matrimonial de la personne mariée : il détermine si le conjoint doit signer et au nom de qui sera la maison. Voir [[matrimonio-y-regimen-de-bienes|mariage et régime matrimonial]].",
+            "Acte antérieur du vendeur (son titre de propriété) et, s'il vend par l'intermédiaire d'une autre personne, la [[poder-notarial|procuration notariée]] en vigueur.",
+            "Avis de taxe foncière et factures d'eau payés ou attestations d'absence de dette ; en copropriété, attestation d'absence d'impayés de charges. Voir [[predial-y-mantenimiento|taxe foncière et entretien]].",
+            "L'expertise, s'il y a un crédit ou si l'administration fiscale locale l'exige.",
+            "Si tu achètes à crédit, la lettre d'accord ou les instructions de l'établissement.",
+            "L'argent pour le prix et les frais : impôts, honoraires, droits d'inscription. Voir [[enganche-y-gastos-de-compra|apport et frais d'acquisition]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Ne verse ni réservation ni acompte sans avoir vu l'acte de propriété du vendeur et un certificat d'absence de charges récent.",
+            "Paie par virement sur un compte au nom du vendeur ou du notaire, jamais en liquide ni à des tiers, et conserve le justificatif.",
+            "Vérifie auprès de la chambre des notaires ou de l'autorité de ton État que le notaire est en fonctions.",
+            "Méfie-toi des prix très inférieurs au marché, des vendeurs pressés et de quiconque vend « avec une procuration » que tu ne peux pas vérifier.",
+            "Pour les ventes sur plan et les achats auprès de promoteurs, au Mexique le contrat doit respecter la norme NOM-247-SE-2021 et être enregistré auprès de la Profeco, l'organisme de protection des consommateurs [f3].",
+            "Lis le projet d'acte avant de signer : noms, surface, prix, limites de la propriété et modalités de paiement doivent correspondre à ce qui a été convenu."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "Choisis un notaire. En général, c'est l'acheteur qui le choisit ; s'il y a un crédit, il doit être accepté par l'établissement. Demande par écrit son devis de frais et d'impôts."
+            },
+            {
+              "texto": "Demande l'expertise à un cabinet d'expertise agréé (s'il y a un crédit, l'établissement t'indique lesquels). L'expert visite le bien, le mesure, examine son état et le compare à des ventes similaires [f1]."
+            },
+            {
+              "texto": "Remets les documents au notaire. Il demande au registre public le certificat d'absence de charges et vérifie que la taxe foncière, l'eau et, le cas échéant, les charges de copropriété sont à jour."
+            },
+            {
+              "texto": "Le notaire calcule les impôts et droits : l'impôt local sur l'acquisition du bien (au Mexique, l'ISAI), les droits d'inscription et, côté vendeur, l'ISR (impôt sur le revenu) sur la vente, dont il peut être exonéré s'il s'agit de sa résidence principale et que le prix ne dépasse pas 700 000 UDIS [f4]."
+            },
+            {
+              "texto": "Relis le projet d'acte et fais corriger toute erreur avant la signature."
+            },
+            {
+              "texto": "Signe l'acte devant le notaire avec le vendeur (et son conjoint, si nécessaire) et, s'il y a un crédit, avec l'établissement, qui signe aussi l'hypothèque. C'est à ce moment que le prix est payé."
+            },
+            {
+              "texto": "Le notaire verse les impôts et présente l'acte pour inscription au registre public de la propriété."
+            },
+            {
+              "texto": "Reçois l'expédition inscrite ; cela peut prendre des semaines ou des mois selon l'État. Conserve-la en lieu sûr, avec une copie numérique."
+            },
+            {
+              "texto": "Fais passer à ton nom le compte de la taxe foncière et de l'eau auprès de ta municipalité, si le notaire ne l'a pas fait."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Erreur",
+            "Ce qui se passe",
+            "Comment l'éviter"
+          ],
+          "filas": [
+            [
+              "Acheter par contrat sous seing privé sans passer d'acte authentique",
+              "L'achat n'est pas opposable aux tiers ; le vendeur pourrait revendre le bien ou l'un de ses créanciers saisir la maison [f2].",
+              "Acte devant notaire et inscription au registre."
+            ],
+            [
+              "Ne pas vérifier les charges",
+              "Tu hérites d'une hypothèque ou d'une saisie de l'ancien propriétaire.",
+              "Certificat d'absence de charges récent avant de payer."
+            ],
+            [
+              "Ignorer le régime matrimonial du vendeur",
+              "Le conjoint qui n'a pas signé peut contester la vente.",
+              "Vérifier l'acte de mariage et que signe qui doit signer."
+            ],
+            [
+              "Expertise périmée",
+              "Le crédit prend du retard et il faut en payer une autre.",
+              "Signer pendant les six mois de validité [f1]."
+            ],
+            [
+              "Oublier les frais",
+              "L'argent manque le jour de la signature.",
+              "Devis écrit du notaire ; au Mexique, les frais de notaire représentent généralement 6 % à 8 % de la valeur [f5]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Avec un crédit immobilier** : l'acte comprend la vente et le contrat d'hypothèque ; l'expertise est obligatoire. Voir [[credito-hipotecario|crédit immobilier]].",
+            "**Succession** : il n'y a pas de vente ; le bien passe aux héritiers par une procédure judiciaire ou une procédure successorale notariée, qui se termine aussi par un acte et une inscription. Rédiger un [[testamento|testament]] simplifie cette étape.",
+            "**Donation entre membres de la famille** : elle exige aussi un acte et des impôts propres, selon l'État.",
+            "**Logement irrégulier** : sans acte antérieur, on ne peut pas établir d'acte à ton nom avant de le régulariser ; renseigne-toi auprès de la municipalité sur les programmes de régularisation."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Tu as l'expédition de l'acte avec le cachet et les références d'inscription du registre public.",
+            "Un certificat du registre t'indique comme propriétaire (et, le cas échéant, l'hypothèque au profit de ta banque).",
+            "L'avis de taxe foncière est désormais à ton nom.",
+            "Quand tu auras fini de rembourser le crédit, demande la mainlevée de l'hypothèque, qui se fait aussi devant notaire et s'inscrit au registre."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Noter le logement dans l'espace Finances",
+    "texto": "Enregistre la maison dans Patrimoine comme actif, avec sa valeur d'expertise et la date de l'acte."
+  },
+  "comprueba": [
+    {
+      "p": "Tu as acheté par contrat sous seing privé et n'as jamais passé d'acte authentique. Quel est le principal risque ?",
+      "o": [
+        "Aucun, le contrat suffit",
+        "L'achat n'est pas opposable aux tiers tant qu'il n'est pas inscrit",
+        "Tu paies seulement plus de taxe foncière"
+      ],
+      "c": 1,
+      "x": "Sans inscription, la vente ne produit pas d'effets envers les tiers : un autre acheteur ou un créancier du vendeur peuvent te porter préjudice."
+    },
+    {
+      "p": "Quel document t'indique si la maison est grevée d'une hypothèque ou d'une saisie de l'ancien propriétaire ?",
+      "o": [
+        "L'expertise",
+        "Le certificat d'absence de charges",
+        "L'avis de taxe foncière"
+      ],
+      "c": 1,
+      "x": "Il est délivré par le registre public de la propriété et indique les charges inscrites sur le bien."
+    },
+    {
+      "p": "À quoi sert l'expertise lors d'un achat à crédit ?",
+      "o": [
+        "À fixer le prix que le vendeur doit accepter",
+        "À ce que l'établissement sache combien vaut la garantie et combien il peut prêter",
+        "À calculer le loyer"
+      ],
+      "c": 1,
+      "x": "Le crédit se calcule sur la valeur du logement ; l'expertise la justifie par une méthode technique."
+    },
+    {
+      "p": "Le vendeur est marié sous le régime de la communauté et son conjoint ne signe pas. Que peut-il se passer ?",
+      "o": [
+        "Rien",
+        "Le conjoint peut contester la vente",
+        "La vente devient moins chère"
+      ],
+      "c": 1,
+      "x": "Si le bien appartient aux deux, les deux doivent consentir ; c'est pourquoi le notaire vérifie le régime matrimonial."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "error",
+      "texto": "Acheter une maison « par contrat sous seing privé » et ne jamais passer l'acte authentique."
+    },
+    {
+      "tipo": "dato",
+      "texto": "Au Mexique, une expertise pour un crédit au logement a une validité administrative de six mois."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Sais-tu quel document révèle si la maison que tu vas acheter cache une hypothèque ?"
+    }
+  ]
+}

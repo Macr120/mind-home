@@ -1,0 +1,245 @@
+{
+  "titulo": "Risk and return",
+  "esencial": "In investing, a higher expected return almost always comes with more risk: more variation in outcomes and a greater chance of losing. No one can legitimately offer a high return with no risk.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**Return** is what an investment gains (or loses) over a period, as a percentage: interest, dividends or rent plus the change in price. **Risk** is the uncertainty about that outcome: the possibility that the return will be lower than expected, even negative, and of losing part or all of what you invested [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "The two are linked because investors demand a reward for accepting uncertainty. If two investments promise the same and one is more uncertain, nobody buys the uncertain one until its price falls enough for its expected return to rise. That extra reward is called the **risk premium** [f5]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Type of risk",
+            "What it is"
+          ],
+          "filas": [
+            [
+              "Market",
+              "Prices falling because of the economy, interest rates or investor sentiment; it affects almost everything at once."
+            ],
+            [
+              "Credit or default",
+              "Whoever owes you (a company, a government) failing to pay the interest or the principal."
+            ],
+            [
+              "Liquidity",
+              "Not being able to sell quickly without accepting a much lower price."
+            ],
+            [
+              "Inflation",
+              "[[inflacion|Inflation]] eating up the return [f1]."
+            ],
+            [
+              "Currency",
+              "An investment in another currency losing value when converted, because of the [[tipo-de-cambio|exchange rate]]."
+            ],
+            [
+              "Concentration",
+              "Having a lot in a single company, sector or country."
+            ],
+            [
+              "Fraud or counterparty",
+              "The intermediary or the \"opportunity\" not being what they claim."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "A common way to measure market risk is **volatility**: the standard deviation of returns. If an investment returns 7% a year on average with 18% volatility, in a typical year (about two out of three, if returns were normal) its result falls between −11% and 25% [f5]. Volatility doesn't tell the whole story: it doesn't measure default or fraud risk, and extreme drops are more frequent than a normal curve predicts."
+        },
+        {
+          "t": "p",
+          "texto": "Historical figures show the pattern. In 16 advanced economies between 1870 and 2015, the average annual real return was around 1% on short-term government instruments, 2.5% on bonds and close to 7% on stocks and housing, with stocks far more volatile [f3]. These are century-and-a-half averages in rich countries: they don't predict what will happen to your investment."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Asset class (1870–2015)",
+            "Average annual real return",
+            "Year-to-year variation"
+          ],
+          "filas": [
+            [
+              "Short-term government",
+              "≈ 1%",
+              "Low, but not zero"
+            ],
+            [
+              "Government bonds",
+              "≈ 2.5%",
+              "Medium"
+            ],
+            [
+              "Stocks",
+              "≈ 7%",
+              "High"
+            ],
+            [
+              "Housing",
+              "≈ 7%",
+              "Lower than stocks"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Losses weigh more than they seem, because they are recovered from a smaller base. If you lose a fraction $L$, getting back to where you started requires a rise of $L/(1-L)$: losing 20% requires gaining 25%, and losing 50% requires gaining 100%."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "L",
+            "nombre": "Loss (%)",
+            "desde": 0,
+            "hasta": 80
+          },
+          "y": {
+            "nombre": "Rise needed (%)"
+          },
+          "series": [
+            {
+              "expr": "100*L/(100-L)",
+              "nombre": "Rise to recover"
+            },
+            {
+              "expr": "L",
+              "nombre": "Size of the loss"
+            }
+          ],
+          "parametros": [],
+          "pie": "The two lines move further and further apart: an 80% drop requires multiplying what you have left by five (a 400% rise)."
+        },
+        {
+          "t": "p",
+          "texto": "For the same reason, volatility reduces compound growth: a year of +50% followed by one of −50% averages 0%, but turns 100 into 75. The return that actually accumulates is the geometric average, always less than or equal to the arithmetic one."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Choosing how much risk to take is the central decision**: it depends on your time frame, your situation and your tolerance, that is, on your [[perfil-de-inversionista|investor profile]] and your [[horizonte-de-inversion|horizon]].",
+            "**Some risk can be removed for free**: concentration risk is reduced through [[diversificacion|diversification]] without giving up expected return; market risk doesn't go away.",
+            "**Before taking on market risk, cover the basics**: an [[fondo-de-emergencia|emergency fund]] keeps you from selling at the worst moment.",
+            "**Promises of high returns with little or no risk are the classic sign of fraud**, as in Ponzi schemes [f4] [f2]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "What actually happens"
+          ],
+          "filas": [
+            [
+              "\"More risk guarantees more profit\"",
+              "It guarantees more *uncertainty*. The extra return is expected on average and over the long term, not certain: in any given period it may turn out worse."
+            ],
+            [
+              "\"Safe investments have no risk\"",
+              "An instrument with no price risk still carries inflation risk: its real return can be negative."
+            ],
+            [
+              "\"If it has already fallen a lot, it can't fall any further\"",
+              "A stock that fell 50% can fall another 50%. In [[crisis-financiera-de-2008|2008]] many did."
+            ],
+            [
+              "\"A loss doesn't count until I sell\"",
+              "The market value has already dropped; not selling avoids *locking in* the loss, it doesn't erase it."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "The risk-return relationship describes the market average, not every investment: there are very risky investments with a low or negative expected return (for example, betting on a single company without information, or products with high fees). Historical data depend on the country and the period [f3]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Review my investment goals",
+    "texto": "In Goals · Savings/Investing, try the same goal in the simulator with a low rate and with a high one, and think about how likely each one is."
+  },
+  "comprueba": [
+    {
+      "p": "You lose 50% of an investment. How much does what you have left need to rise to get back to the start?",
+      "o": [
+        "50%",
+        "100%",
+        "75%"
+      ],
+      "c": 1,
+      "x": "You have 50 left; to get back to 100 it has to double: L/(1−L) = 0.5/0.5 = 100%."
+    },
+    {
+      "p": "Someone offers you a guaranteed 5% a month with \"no risk\". What does the risk-return relationship tell you?",
+      "o": [
+        "It's a good opportunity",
+        "It's a typical sign of fraud",
+        "It's normal in the stock market"
+      ],
+      "c": 1,
+      "x": "High, steady returns with no risk are the classic sign of Ponzi schemes."
+    },
+    {
+      "p": "Which risk can be reduced without sacrificing expected return?",
+      "o": [
+        "Concentration risk, by diversifying",
+        "Market risk",
+        "Inflation risk"
+      ],
+      "c": 0,
+      "x": "The risk specific to one company or sector is diluted by spreading out; the risk of the whole market is not."
+    },
+    {
+      "p": "One year you gain 50% and the next you lose 50%. What does 100 become?",
+      "o": [
+        "100",
+        "75",
+        "125"
+      ],
+      "c": 1,
+      "x": "100 · 1.5 = 150; 150 · 0.5 = 75. Volatility subtracts from compound growth."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "If you lose half your money, you need to gain 100% just to break even."
+    },
+    {
+      "tipo": "mito",
+      "texto": "\"Gaining 50% and losing 50% means breaking even\": in fact you lose a quarter."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Why can no honest person promise you a high return with no risk?"
+    }
+  ]
+}

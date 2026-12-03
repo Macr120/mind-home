@@ -1,0 +1,237 @@
+{
+  "titulo": "Épargne automatique",
+  "esencial": "Programme un virement récurrent, le jour même où tu es payé, de ton compte de salaire vers un compte d'épargne séparé. Ainsi l'épargne part avant que tu puisses la dépenser (« se payer en premier ») et ne dépend pas de ta volonté chaque mois.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Que l'épargne soit ce qui se passe **si tu ne fais rien**, au lieu de quelque chose que tu dois décider à chaque paie. L'inertie, qui joue d'habitude contre toi, travaille en ta faveur : quand une entreprise aux États-Unis a inscrit par défaut ses nouveaux salariés à son plan de retraite, la participation a atteint 86 %, contre 37 % chez ceux qui devaient s'inscrire eux-mêmes, et beaucoup ont gardé la cotisation prédéfinie [f2]."
+        },
+        {
+          "t": "p",
+          "texto": "C'est une application directe de l'[[economia-del-comportamiento|économie comportementale]] : décider une fois, quand tu es tranquille, protège l'épargne des décisions du quotidien. Le CFPB (l'agence américaine de protection des consommateurs en matière financière) recommande d'automatiser des virements comme l'une des façons de constituer le [[fondo-de-emergencia|fonds d'urgence]] [f1]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Le compte sur lequel tu es payé, avec accès à l'appli ou à la banque en ligne officielle.",
+            "Un compte ou sous-compte d'épargne séparé, dans un établissement réglementé. De préférence sans carte de débit associée, pour qu'il ne soit pas trop facile de le dépenser.",
+            "Ta date de paie et un montant ou un pourcentage qui tienne dans ton [[presupuesto-personal|budget]].",
+            "Si ton employeur le permet, la possibilité de répartir le versement du salaire entre deux comptes [f1]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Programme le virement **après** l'arrivée de ta paie et surveille le solde du compte d'origine : s'il ne suffit pas, tu peux générer des frais ou un découvert [f1].",
+            "Configure-le toi-même dans l'appli ou le portail officiel de ta banque ; aucune personne légitime ne te demandera tes identifiants ni tes codes pour le faire à ta place.",
+            "Place l'épargne dans des établissements réglementés : au Mexique, l'IPAB (l'organisme public de garantie des dépôts) protège les dépôts bancaires jusqu'à 400 000 UDIS (unités de compte indexées sur l'inflation) par personne et par banque [f4].",
+            "Avant de souscrire un produit d'épargne programmée, vérifie s'il facture des frais ou pénalise les retraits anticipés ; ton fonds d'urgence doit pouvoir être retiré sans pénalité.",
+            "Garde toujours la possibilité de suspendre ou d'annuler le virement si ta situation change."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Décide combien.** Un pourcentage du revenu net est plus facile à faire évoluer qu'un montant fixe. Si tu pars de zéro, un petit montant que tu ne remarques pas vaut mieux qu'un gros que tu annules au deuxième mois ; la [[regla-50-30-20|règle des 50/30/20]] suggère d'atteindre 20 % entre épargne et dettes."
+            },
+            {
+              "texto": "**Décide où.** Un compte par objectif : d'abord le fonds d'urgence, puis tes [[metas-de-ahorro|objectifs]]. Nomme chaque sous-compte selon son but."
+            },
+            {
+              "texto": "**Choisis la date** : le jour même de la paie ou le jour ouvré suivant. Si tu es payé tous les quinze jours, programme un virement à chaque paie."
+            },
+            {
+              "texto": "**Programme-le** dans la banque en ligne comme virement permanent, ou demande à ton employeur de répartir le versement du salaire [f1]."
+            },
+            {
+              "texto": "**Ajuste le budget** : ce qui reste sur le compte de salaire est ce dont tu disposes pour le mois. Ne compte pas sur l'épargne pour tes dépenses."
+            },
+            {
+              "texto": "**Fais-la augmenter toute seule.** Engage-toi aujourd'hui à augmenter le pourcentage à chaque augmentation de salaire. Avec ce dispositif (« Save More Tomorrow », « Épargner plus demain »), les participants d'une étude sont passés d'une épargne moyenne de 3,5 % de leur salaire à 13,6 % en 40 mois [f3]."
+            },
+            {
+              "texto": "**Fais le point tous les six mois** ou quand ton revenu change : montant, destination, et si tu as atteint un objectif pour rediriger le virement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Erreur",
+            "Ce qui se passe",
+            "Comment l'éviter"
+          ],
+          "filas": [
+            [
+              "Le programmer avant le jour de paie",
+              "Solde insuffisant, rejet ou frais.",
+              "Place-le le jour de paie ou le jour ouvré suivant."
+            ],
+            [
+              "Commencer avec un montant qui ne tient pas",
+              "Au bout de deux mois, tu retires l'argent ou tu annules.",
+              "Commence bas et augmente à chaque hausse de salaire."
+            ],
+            [
+              "Épargne et dépenses sur le même compte",
+              "L'« épargne » se dépense sans que tu t'en rendes compte.",
+              "Compte séparé, idéalement sans carte."
+            ],
+            [
+              "Automatiser et oublier pour toujours",
+              "Des objectifs atteints qui continuent de recevoir de l'argent, ou des montants devenus trop faibles.",
+              "Bilan tous les six mois."
+            ],
+            [
+              "Puiser dans l'épargne pour les dépenses courantes",
+              "L'habitude se casse et le fonds ne grossit jamais.",
+              "Si tu retires chaque mois, le montant est trop élevé : baisse-le, ne le retire pas."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Forme",
+            "Comment elle fonctionne",
+            "Remarque"
+          ],
+          "filas": [
+            [
+              "Virement permanent",
+              "Ta banque transfère un montant fixe à la date que tu choisis.",
+              "La plus courante ; elle se modifie depuis l'appli."
+            ],
+            [
+              "Salaire réparti",
+              "Ton employeur verse directement une partie sur le compte d'épargne [f1].",
+              "Tous les employeurs ne le proposent pas."
+            ],
+            [
+              "Arrondi",
+              "Chaque achat par carte de débit est arrondi et la différence va à l'épargne.",
+              "Utile pour commencer ; donne en général de petits montants."
+            ],
+            [
+              "Versements volontaires pour la retraite",
+              "Mettre en place un prélèvement périodique vers ton compte retraite, selon ce que permet le système de ton pays.",
+              "Voir [[ahorro-para-el-retiro|épargne retraite]] ; vérifie les règles de retrait anticipé."
+            ],
+            [
+              "Inscription automatique par l'employeur",
+              "Le plan de l'entreprise t'inscrit par défaut et tu peux en sortir [f2].",
+              "Courant dans certains pays ; vérifie le pourcentage qu'on t'attribue."
+            ]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Si ton revenu change beaucoup d'un mois à l'autre, automatise un montant bas et sûr et complète à la main les bons mois ; voir [[presupuesto-con-ingresos-variables|budget avec des revenus variables]]."
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Le virement apparaît dans tes opérations à chaque période sans que tu aies rien à faire.",
+            "Cela fait trois mois ou plus que tu ne retires pas d'argent de l'épargne pour des dépenses courantes.",
+            "Le solde du compte d'épargne augmente au rythme prévu (versement × périodes, plus les rendements).",
+            "Tu sais à quelle date tu feras la prochaine hausse du pourcentage."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Noter mes versements dans Finances",
+    "texto": "Dans Objectifs › Épargne/Investissement, crée l'objectif vers lequel va ton virement et note chaque versement pour voir combien il manque et quand tu y arrives."
+  },
+  "comprueba": [
+    {
+      "p": "Quel jour vaut-il mieux programmer le virement automatique ?",
+      "o": [
+        "Cinq jours avant la paie",
+        "Le jour de paie ou le jour ouvré suivant",
+        "Le dernier jour du mois, avec ce qui reste"
+      ],
+      "c": 1,
+      "x": "Ainsi l'argent est déjà arrivé et l'épargne part avant que tu la dépenses."
+    },
+    {
+      "p": "Dans l'étude de Madrian et Shea, qu'est-ce qui a fait augmenter la participation au plan de retraite ?",
+      "o": [
+        "Une prime en espèces",
+        "Inscrire les salariés par défaut, avec la possibilité d'en sortir",
+        "Une conférence d'éducation financière"
+      ],
+      "c": 1,
+      "x": "Avec l'inscription automatique, 86 % ont participé, contre 37 % quand il fallait s'inscrire soi-même."
+    },
+    {
+      "p": "Chaque mois, tu finis par puiser dans l'épargne pour boucler la fin du mois. Qu'ajustes-tu ?",
+      "o": [
+        "Je baisse le montant automatique à un niveau qui tient",
+        "J'annule l'épargne",
+        "Je continue ainsi : c'est normal"
+      ],
+      "c": 0,
+      "x": "Un montant plus faible qu'on respecte construit plus qu'un gros qu'on défait chaque mois."
+    },
+    {
+      "p": "Quelle idée utilise le dispositif « Épargner plus demain » ?",
+      "o": [
+        "Épargner d'un coup toute l'augmentation de salaire",
+        "S'engager aujourd'hui à augmenter le pourcentage à chaque future augmentation",
+        "N'épargner qu'en décembre"
+      ],
+      "c": 1,
+      "x": "Augmenter l'épargne quand le salaire augmente évite d'avoir l'impression que le revenu disponible baisse."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "L'inscription par défaut a fait passer la participation à un plan d'épargne de 37 % à 86 %."
+    },
+    {
+      "tipo": "mito",
+      "texto": "« Pour épargner, il faut de la volonté » : il faut un virement programmé."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Et si ton épargne augmentait toute seule chaque fois que ton salaire augmente ?"
+    }
+  ]
+}

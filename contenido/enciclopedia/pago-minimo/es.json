@@ -1,0 +1,145 @@
+{
+  "titulo": "El pago mínimo",
+  "esencial": "El pago mínimo es la cantidad más baja que tu tarjeta acepta para considerarte al corriente; no es lo que conviene pagar. Cubre los intereses del mes y apenas una pequeña parte del saldo, así que pagar solo el mínimo puede alargar una deuda durante años y multiplicar lo que pagas.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "En cada estado de cuenta de una [[tarjeta-de-credito|tarjeta de crédito]] aparecen al menos dos cifras: el **pago para no generar intereses** y el **pago mínimo**. El mínimo es lo que debes cubrir para que tu crédito se considere al corriente, es decir, para no caer en atraso ni en intereses moratorios [f1]. Todo lo que quede sin pagar sigue generando intereses ordinarios."
+        },
+        {
+          "t": "p",
+          "texto": "Muchos países regulan cómo se calcula para que cada pago reduzca algo del saldo. En **México**, Banco de México fija la fórmula desde 2011: el pago mínimo es el **mayor** de dos montos [f1]:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**a)** el 1,5 % del saldo revolvente al corte (sin contar intereses ni IVA del periodo) **más** los intereses del periodo con su IVA;",
+            "**b)** el 1,25 % del límite de la línea de crédito.",
+            "Si el resultado es mayor que el saldo, se cobra el saldo. El banco puede pedir un mínimo mayor, nunca menor [f1]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Con la parte a) de la fórmula, el pago cubre exactamente los intereses del mes (con su IVA) y abona el 1,5 % del saldo. Si no haces compras nuevas, cada mes tu deuda queda en el 98,5 % de la anterior: $S_n = S_0 \\cdot 0{,}985^n$, sea cual sea la tasa. La tasa no cambia la velocidad con que baja el saldo, pero sí cuánto pagas en intereses mientras tanto."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": { "var": "n", "nombre": "Meses", "desde": 0, "hasta": 120 },
+          "y": { "nombre": "Saldo de la tarjeta" },
+          "series": [
+            { "expr": "20000*0.985^n", "nombre": "Solo el pago mínimo (1,5 % + intereses)" },
+            { "expr": "max(0, 20000*(1+1.16*r/12)^n - F*((1+1.16*r/12)^n - 1)/(1.16*r/12))", "nombre": "Pago fijo cada mes" }
+          ],
+          "parametros": [
+            { "var": "F", "nombre": "Pago fijo mensual", "min": 1200, "max": 4000, "paso": 100, "valor": 1500 },
+            { "var": "r", "nombre": "Tasa anual (más IVA de 16 %)", "min": 0.2, "max": 0.6, "paso": 0.01, "valor": 0.42, "formato": "%" }
+          ],
+          "pie": "Saldo inicial de 20 000 sin compras nuevas. La curva del mínimo no incluye el piso del 1,25 % del límite, que en la práctica acorta su cola final. El pago fijo debe ser al menos el mínimo del primer mes; si no, el banco exige el mínimo."
+        },
+        {
+          "t": "p",
+          "texto": "La parte b) actúa como piso: cuando el saldo ya es pequeño, el 1,25 % del límite supera a la parte a) y el pago deja de bajar, lo que termina la deuda antes de lo que daría la curva de arriba. Aun así, el proceso es lento porque durante años casi todo el pago se va en intereses: es el [[interes-compuesto|interés compuesto]] trabajando en tu contra."
+        },
+        {
+          "t": "nota",
+          "texto": "En EE. UU. la ley CARD de 2009 obliga a que el estado de cuenta muestre cuánto tardarías en saldar el saldo actual si solo cubres el mínimo y cuánto tendrías que pagar al mes para saldarlo en 3 años [f2]. En México, el estado de cuenta también presenta el pago mínimo junto al pago para no generar intereses. Compáralos cada mes."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Debes 20 000 en una tarjeta con límite de 30 000, tasa de 42 % anual (3,5 % mensual) más IVA de 16 % sobre los intereses, y dejas de usarla. ¿Cuánto tardas y cuánto pagas en intereses según cómo pagues?",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Forma de pagar", "Primer pago", "Meses hasta saldar", "Intereses e IVA pagados"],
+          "filas": [
+            ["Solo el mínimo", "1 112", "105 (casi 9 años)", "41 479"],
+            ["Fijo de 1 200", "1 200", "29", "14 050"],
+            ["Fijo de 1 500", "1 500", "20", "9 385"],
+            ["Fijo de 2 000", "2 000", "14", "6 180"]
+          ]
+        }
+      ],
+      "pasos": [
+        { "texto": "Primer pago mínimo, parte a): 1,5 % del saldo más intereses con IVA.", "tex": "0{,}015 \\cdot 20\\,000 + 20\\,000 \\cdot 0{,}035 \\cdot 1{,}16 = 300 + 812 = 1\\,112" },
+        { "texto": "Parte b): 1,25 % de 30 000 = 375. Como 1 112 es mayor, el mínimo es 1 112." },
+        { "texto": "Mes a mes el saldo baja 1,5 % y el mínimo baja con él; hacia el mes 73, con un saldo de unos 6 737, el piso de 375 pasa a mandar y la deuda termina en el mes 105. Los pagos fijos se calcularon con la misma tasa e IVA." },
+        { "texto": "Pagando solo el mínimo terminas pagando más del doble de lo que debías: 20 000 de capital y 41 479 de intereses e IVA." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Paga el mínimo solo como último recurso** y por poco tiempo: evita el atraso, que es peor (moratorios y daño a tu [[historial-crediticio|historial crediticio]]).",
+            "**Fija un pago mensual mayor y constante**: aunque el mínimo baje cada mes, mantener tu pago acelera mucho la salida.",
+            "**Deja de cargar compras nuevas** a la tarjeta que estás pagando; si no, el saldo nunca baja.",
+            "**Si tienes varias tarjetas**, paga el mínimo en todas y el resto a una sola, según el [[metodo-avalancha|método avalancha]] o el [[metodo-bola-de-nieve|método bola de nieve]].",
+            "**Compara el costo** con el CAT de la tarjeta [f3] y la [[tasa-de-interes-y-costo-total|tasa y costo total]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Idea", "Lo que pasa en realidad"],
+          "filas": [
+            ["«Si pago el mínimo no me cobran intereses»", "Te cobran intereses sobre todo el saldo que quede; el mínimo solo evita el atraso."],
+            ["«El mínimo está pensado para que liquides en un plazo razonable»", "Garantiza que algo del saldo baje cada mes, pero con 1,5 % mensual el saldo tarda años en acabarse [f1]."],
+            ["«Si el mínimo bajó, ya debo poco»", "Baja porque el saldo bajó un poco; la deuda sigue ahí."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Planear mis pagos en el Despacho",
+    "texto": "Registra el saldo de tu tarjeta en el plan de deudas del Despacho, fija un pago mensual mayor que el mínimo y ve anotándolo."
+  },
+  "comprueba": [
+    {
+      "p": "Según la fórmula de Banco de México, ¿cuál es el pago mínimo?",
+      "o": ["Siempre el 1,25 % del límite", "El mayor entre (1,5 % del saldo + intereses con IVA) y el 1,25 % del límite", "Lo que decida el cliente"],
+      "c": 1,
+      "x": "Se calculan las dos partes y se cobra la mayor; el banco puede pedir más, nunca menos."
+    },
+    {
+      "p": "Pagando solo la parte a) del mínimo y sin compras nuevas, ¿cuánto baja tu saldo cada mes?",
+      "o": ["El 1,5 % del saldo", "Lo que marque la tasa", "La mitad del pago"],
+      "c": 0,
+      "x": "El pago cubre los intereses con IVA y el 1,5 % del saldo; solo ese 1,5 % reduce la deuda."
+    },
+    {
+      "p": "Debes 20 000 al 42 % anual. ¿Qué te ahorra más intereses?",
+      "o": ["Pagar el mínimo, que va bajando", "Pagar 1 500 fijos cada mes", "Pagar el mínimo y abonar el resto al final"],
+      "c": 1,
+      "x": "Con 1 500 fijos terminas en 20 meses y pagas unos 9 385 de intereses, frente a más de 41 000 con el mínimo."
+    },
+    {
+      "p": "Tu pago mínimo bajó de 1 112 a 900. ¿Qué significa?",
+      "o": ["Que el banco te bajó la tasa", "Que el saldo bajó un poco y el mínimo se ajustó", "Que ya casi terminas"],
+      "c": 1,
+      "x": "El mínimo se recalcula sobre el saldo de cada corte; si mantienes tu pago, sales más rápido."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Una deuda de 20 000 pagando solo el mínimo puede tardar casi 9 años y costarte más de 41 000 en intereses." },
+    { "tipo": "error", "texto": "Pagar el mínimo y seguir comprando con la misma tarjeta." },
+    { "tipo": "mito", "texto": "«Si pago el mínimo no me cobran intereses»." }
+  ]
+}

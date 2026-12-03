@@ -1,0 +1,154 @@
+{
+  "titulo": "Seguro de vida",
+  "esencial": "Um seguro de vida paga uma quantia em dinheiro às pessoas que você indica (beneficiários) se você morrer enquanto ele estiver em vigor. Serve para que quem depende da sua renda possa pagar dívidas e continuar vivendo; se ninguém depende de você, normalmente você precisa pouco ou nada dele.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "É um [[que-es-un-seguro|seguro de pessoas]]: em troca de um prêmio, a seguradora se compromete a pagar a **importância segurada** aos seus **beneficiários** quando você falecer. Não repõe um bem perdido, e sim a renda e o sustento que sua família deixa de receber [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Tipo", "Como funciona", "Custo e uso"],
+          "filas": [
+            ["**Temporário** (a prazo)", "Cobre só um período (1, 10, 20 anos ou até certa idade). Se você estiver vivo ao final, não paga nada.", "O mais barato por cada peso de proteção. Ideal enquanto há filhos pequenos ou dívidas."],
+            ["**Vitalício** (vida inteira)", "Cobre a vida toda; acumula um valor de resgate que você pode sacar ou usar se cancelar.", "Prêmio muito mais alto. Útil para despesas finais ou planejamento sucessório."],
+            ["**Dotal**", "Paga se você morrer durante o prazo ou, se sobreviver, entrega a quantia ao final.", "Mistura proteção e poupança; a poupança costuma render menos do que investir separadamente."],
+            ["**Com investimento** (universal, unit-linked)", "Parte do prêmio é investida; o valor depende dos mercados.", "Mais flexível e complexo; verifique taxas e garantias."]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Muitos empregadores oferecem um **seguro de vida em grupo** como [[prestaciones-laborales|benefício]], quase sempre de alguns meses ou anos de salário, que termina quando você sai do emprego [f1]."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "O prêmio depende da probabilidade de morrer durante a vigência: sua **idade**, sua **saúde**, se você fuma, sua ocupação e esportes de risco, além da importância segurada e do prazo. Por isso a seguradora aplica um questionário e, para valores altos, exames médicos; mentir nele pode levar à recusa do pagamento [f1]."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Beneficiários**: você os indica e pode trocá-los quando quiser. Coloque-os com nome completo e porcentagem; se não houver beneficiário válido, a quantia passa ao espólio e pode demorar num inventário judicial (veja [[herencia-sin-testamento|herança sem testamento]]).",
+            "**Menores de idade**: conforme o país, não podem receber diretamente; costuma ser necessário um tutor ou um fideicomisso. Vale a pena prever isso junto com o seu [[testamento|testamento]].",
+            "**Exclusões típicas**: o suicídio durante um período inicial (no México costuma ser os dois primeiros anos) e informações falsas na contratação [f2].",
+            "**Coberturas adicionais**: morte acidental (paga em dobro), invalidez total e permanente (paga a você ou isenta de prêmios), doenças graves."
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Quando alguém falece, o beneficiário apresenta a certidão de óbito, a apólice ou os dados dela e um documento de identidade. Se você acha que é beneficiário e não tem a apólice, no México a CONDUSEF, o órgão mexicano de defesa do usuário de serviços financeiros, oferece um serviço gratuito, o **SIAB-Vida**, para consultar se uma pessoa falecida indicou você em algum seguro de vida [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "S = D + G + I_a \\cdot n - A",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Uma forma simples de estimar de quanta importância segurada você precisa é o **método das necessidades** [f1]:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "$S$: importância segurada necessária.",
+            "$D$: dívidas que ficariam (as que já têm seguro próprio, como muitos créditos hipotecários, não entram na conta).",
+            "$G$: despesas finais e metas fixas (funeral, estudos dos filhos).",
+            "$I_a \\cdot n$: a renda anual que sua família precisa de você, pelos anos em que vai precisar.",
+            "$A$: o que já existe: poupança, outros seguros, o do seu emprego.",
+            "É uma estimativa simples: ignora os rendimentos de investir a quantia e a [[inflacion|inflação]], que em prazos longos se compensam em parte."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Você ganha 15.000 por mês e sua família precisaria dessa renda por 10 anos. Há uma dívida de 300.000 sem seguro, você prevê 60.000 de despesas finais e já tem 200.000 entre poupança e o seguro do emprego. Que importância segurada procurar?",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Renda que é preciso repor.", "tex": "15.000 \\cdot 12 \\cdot 10 = 1.800.000" },
+        { "texto": "Some as necessidades e subtraia o que já existe.", "tex": "S = 300.000 + 60.000 + 1.800.000 - 200.000 = 1.960.000" },
+        { "texto": "Um seguro temporário de 10 ou 20 anos de uns 2 milhões cobre essa necessidade enquanto ela durar." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Se sua família depende da sua renda, sua morte seria para ela a perda rara, mas impagável, que o seguro existe para cobrir.",
+            "Se ninguém depende de você e você não tem dívidas que deixaria para outros, a prioridade costuma ser outra: [[fondo-de-emergencia|reserva de emergência]], [[seguro-de-gastos-medicos|despesas médicas]] e aposentadoria.",
+            "A necessidade muda com a vida: cresce quando você se casa, tem filhos ou contrata um financiamento imobiliário, e diminui quando os filhos ficam independentes e as dívidas são pagas. Revise-a a cada mudança.",
+            "**Comprar temporário e investir a diferença** é uma alternativa aos seguros com poupança que vale comparar: separa a proteção da poupança e deixa as taxas à vista [f1]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "«Solteiros sem filhos precisam dele do mesmo jeito.» Se ninguém depende da sua renda, o benefício é pequeno.",
+            "«O seguro do trabalho é suficiente.» Costuma cobrir poucos anos de salário e desaparece se você mudar de emprego.",
+            "«O testamento decide quem recebe o seguro.» Em geral, vale a indicação de beneficiários da apólice; mantenha-a atualizada [f2].",
+            "«Um seguro com poupança é sempre melhor porque “você recupera o seu dinheiro”.» Você o recupera em troca de prêmios muito mais altos; compare com temporário mais investimento."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "nota",
+          "texto": "Regras sobre beneficiários menores, impostos sobre a importância segurada e prazos de exclusão variam conforme o país e a apólice. No México, a CONDUSEF orienta e recebe reclamações sobre seguros de vida [f2]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Ver meu patrimônio",
+    "texto": "Em Finanças, na aba Patrimônio líquido, revise suas dívidas e sua poupança: são o D e o A do cálculo da importância segurada."
+  },
+  "comprueba": [
+    {
+      "p": "Que tipo de seguro de vida dá mais proteção por cada peso de prêmio?",
+      "o": ["Vitalício", "Temporário", "Dotal"],
+      "c": 1,
+      "x": "O temporário só cobre um prazo e não acumula poupança; por isso seu prêmio é o mais baixo."
+    },
+    {
+      "p": "Quem mais precisa de um seguro de vida?",
+      "o": ["Uma pessoa sozinha e sem dívidas", "Quem sustenta filhos pequenos com o salário", "Um aposentado sem dependentes"],
+      "c": 1,
+      "x": "O seguro de vida repõe a renda da qual outros dependem."
+    },
+    {
+      "p": "Se na apólice não há beneficiário válido, o que costuma acontecer com a importância segurada?",
+      "o": ["Fica com a seguradora", "Passa ao espólio do segurado", "É dividida entre os vizinhos"],
+      "c": 1,
+      "x": "Passa a fazer parte da herança e é repartida por testamento ou pela lei, o que pode demorar."
+    },
+    {
+      "p": "Necessidades de 2.000.000 e você já tem 500.000 em poupança e seguros. Que importância segurada falta?",
+      "o": ["2.500.000", "1.500.000", "500.000"],
+      "c": 1,
+      "x": "Subtrai-se o que já existe: 2.000.000 − 500.000."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "pregunta", "texto": "Você precisa de seguro de vida se ninguém depende do seu salário?" },
+    { "tipo": "error", "texto": "Esquecer de atualizar os beneficiários depois de um divórcio ou de ter filhos." },
+    { "tipo": "dato", "texto": "No México dá para consultar de graça na CONDUSEF se alguém deixou você como beneficiário de um seguro de vida." }
+  ]
+}

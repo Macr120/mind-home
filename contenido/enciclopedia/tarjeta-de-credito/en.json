@@ -1,0 +1,216 @@
+{
+  "titulo": "Credit card",
+  "esencial": "A credit card is a revolving line of credit: the bank pays for your purchases and you pay it back later. If you pay the full balance before the due date each month you pay no interest; if you leave a balance, that balance generates high interest that builds up.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "It is a means of payment tied to a revolving [[como-funciona-un-credito|loan]]: you have a **credit limit**, each purchase uses it up and each payment frees it to be used again [f1]. Unlike a debit card, you are not spending your own money but borrowed money."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Term",
+            "Meaning"
+          ],
+          "filas": [
+            [
+              "Credit limit or credit line",
+              "The most you can owe at once."
+            ],
+            [
+              "Statement closing date",
+              "The day the period closes and your statement is calculated."
+            ],
+            [
+              "Payment due date",
+              "The deadline to pay for the period without penalties; it comes a few days after the closing date."
+            ],
+            [
+              "Payment to avoid interest",
+              "What you must pay to avoid paying interest: usually the total of the period's purchases plus any installments coming due."
+            ],
+            [
+              "Minimum payment",
+              "The least you must pay to stay current; it leaves a balance that generates interest. See [[pago-minimo|the minimum payment]] [f2]."
+            ],
+            [
+              "Rate and CAT",
+              "The annual rate on the revolving balance and the total annual cost that sums it up with fees [f3]."
+            ],
+            [
+              "Annual fee",
+              "A yearly fee for having the card; some don't charge it or waive it."
+            ],
+            [
+              "Cash advance",
+              "Withdrawing money from an ATM with the card: it usually charges a fee and interest from day one."
+            ]
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "tarjeta.png",
+          "alt": "Diagram of the front of a bank card with its elements numbered 1 to 8.",
+          "pie": "Front of a card: 1, issuing bank; 2, chip; 3, hologram; 4, number; 5, payment network logo; 6, expiration date; 7, cardholder name; 8, contactless payment."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "During the period you make purchases; they are added to your balance."
+            },
+            {
+              "texto": "On the closing date the bank issues your statement with the balance, the minimum payment and the payment to avoid interest."
+            },
+            {
+              "texto": "If you pay the period's total before the due date, you used the bank's money for a few weeks for free: there is no interest on those purchases [f1]."
+            },
+            {
+              "texto": "If you pay less, the remaining balance is a **revolving balance** and generates daily or monthly interest at the card's rate, which in many countries also carries tax (in Mexico, IVA, the value-added tax, on the interest) [f2]."
+            },
+            {
+              "texto": "What you don't pay is added to the balance and the next month's interest is calculated on a larger base: [[interes-compuesto|compound interest]] working against you."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Interest-free installments (meses sin intereses, MSI)**: you split a purchase into equal monthly installments with no interest. Each installment goes into your payment to avoid interest; if you don't cover it, the bank may charge interest on the balance. Several MSI plans at once commit your income for future months even though they cost no interest."
+        },
+        {
+          "t": "p",
+          "texto": "**Credit utilization**: owing a high proportion of your limit hurts your credit score; in the US FICO model, \"amounts owed\", including that proportion, makes up 30% of the score and payment history 35% [f4]. See [[historial-crediticio|credit history]]."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Your card has a 30,000 limit. During the month you spend 8,000 on it. At the closing date you are asked for 8,000 as the payment to avoid interest and 375 as the minimum payment. The rate is 42% a year (3.5% a month) plus 16% IVA on the interest. What happens in each case the following month?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "You pay the 8,000 before the due date: no interest; you financed your purchases for free for a few weeks."
+        },
+        {
+          "texto": "You pay only 375: 7,625 remains as a revolving balance. Approximate interest for the following month:",
+          "tex": "7{,}625 \\cdot 0.035 \\cdot 1.16 \\approx 309.58"
+        },
+        {
+          "texto": "Of your next payment, about 310 goes to interest and IVA before a single peso of the balance is reduced, and any new purchase is added on top."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Used well, it is free and useful**: it protects against unauthorized charges better than cash, works for online purchases and builds a credit history.",
+            "**Used badly, it is one of the most expensive debts**: its rate is usually higher than that of a personal loan or a secured loan; compare with the CAT [f3] and the [[tasa-de-interes-y-costo-total|rate and total cost]].",
+            "**Rule of thumb**: if you can't pay the full amount this month, don't buy it with the card, except in an emergency.",
+            "**If you have already built up a balance**, put your debt payments in order (for example with the [[metodo-avalancha|avalanche method]]) and consider [[consolidar-deudas|consolidating]] at a lower rate."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "What actually happens"
+          ],
+          "filas": [
+            [
+              "“If I pay the minimum, I'm fine”",
+              "You are current, but the balance generates interest and can take years to pay off [f2]."
+            ],
+            [
+              "“Leaving a small balance raises my score”",
+              "What builds a history is using the card and paying on time; leaving a balance only makes you pay interest."
+            ],
+            [
+              "“The limit they gave me is what I can spend”",
+              "The limit is what the bank lends you, not what your budget can handle."
+            ],
+            [
+              "“Taking cash with the credit card is like using the ATM with debit”",
+              "It usually charges a fee and interest from the day of the withdrawal."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Record my card in Finance",
+    "texto": "If your card has a balance, record it in Finance's debt plan and log each payment to see how much is left."
+  },
+  "comprueba": [
+    {
+      "p": "Which payment avoids interest on the period's purchases?",
+      "o": [
+        "The minimum payment",
+        "The payment to avoid interest",
+        "Any payment before the closing date"
+      ],
+      "c": 1,
+      "x": "It covers the period's total; the minimum leaves a balance that generates interest."
+    },
+    {
+      "p": "You spend 5,000 and pay the full amount before the due date. How much interest do you pay?",
+      "o": [
+        "Zero",
+        "3.5% of 5,000",
+        "It depends on the CAT"
+      ],
+      "c": 0,
+      "x": "If you pay off the period on time, there is no revolving balance to charge interest on."
+    },
+    {
+      "p": "Why does credit card debt grow fast if you pay only a little?",
+      "o": [
+        "Because the bank raises the limit",
+        "Because unpaid interest is added to the balance",
+        "Because they charge the annual fee every month"
+      ],
+      "c": 1,
+      "x": "The next month's interest is calculated on a balance that already includes earlier interest."
+    },
+    {
+      "p": "You have 4 purchases on interest-free installments. What risk do you run?",
+      "o": [
+        "None: they cost no interest",
+        "Committing your future income and being left with no margin",
+        "Being charged double IVA"
+      ],
+      "c": 1,
+      "x": "Even if they charge no interest, the installments add up and reduce what you have left each month."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "mito",
+      "texto": "“Leaving a balance on your card improves your credit history”: false, you only pay interest."
+    },
+    {
+      "tipo": "dato",
+      "texto": "If you pay the full amount before the due date, the card lends to you for free for a few weeks."
+    },
+    {
+      "tipo": "error",
+      "texto": "Taking out cash with your credit card: a fee and interest from day one."
+    }
+  ]
+}

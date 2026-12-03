@@ -1,0 +1,50 @@
+{
+  "id": "diversificacion",
+  "codigo": "8.1.14",
+  "temaId": "eco-inversion",
+  "plantilla": "concepto",
+  "cuartos": [
+    {
+      "plantillaId": "despacho",
+      "seccion": "patrimonio"
+    }
+  ],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    {
+      "id": "f1",
+      "titulo": "Portfolio Selection (The Journal of Finance, vol. 7, n.º 1)",
+      "autor": "Harry Markowitz",
+      "anio": 1952
+    },
+    {
+      "id": "f2",
+      "titulo": "Asset Allocation and Diversification",
+      "autor": "U.S. Securities and Exchange Commission (Investor.gov)",
+      "url": "https://www.investor.gov/introduction-investing/getting-started/asset-allocation"
+    },
+    {
+      "id": "f3",
+      "titulo": "Diversification",
+      "autor": "U.S. Securities and Exchange Commission (Investor.gov)",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/diversification"
+    },
+    {
+      "id": "f4",
+      "titulo": "Investments",
+      "autor": "Bodie, Kane y Marcus",
+      "anio": 2021
+    }
+  ],
+  "imagenes": [
+    {
+      "archivo": "frontera-eficiente.png",
+      "autor": "G2010a (reconstrucción en SVG: PJ Geest)",
+      "licencia": "PD",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Markowitz_frontier.svg"
+    }
+  ],
+  "revisada": "2026-12-02",
+  "version": 1
+}

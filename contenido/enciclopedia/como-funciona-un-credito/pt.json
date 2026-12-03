@@ -1,0 +1,155 @@
+{
+  "titulo": "Como funciona um crédito",
+  "esencial": "Um crédito é dinheiro que alguém empresta a você hoje em troca de que você o devolva no futuro, em um prazo combinado e com um custo: os juros e as tarifas. Cada pagamento cobre primeiro os juros do período, e o restante reduz o que você deve (o principal).",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Um crédito é um contrato entre um **credor** (banco, financeira, cooperativa, loja ou pessoa) e um **devedor**. O credor entrega dinheiro ou um bem e o devedor se obriga a devolvê-lo com o seu custo nas datas combinadas. Ele permite antecipar uma compra ou cobrir uma necessidade, mas compromete sua renda futura: o que você pagar de crédito amanhã já não poderá gastar nem poupar."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Termo", "Significado"],
+          "filas": [
+            ["Principal", "O valor emprestado; o que você ainda deve dele se chama **saldo devedor**."],
+            ["Taxa de juros", "O preço do empréstimo, em porcentagem por período. Ver [[tasa-de-interes-y-costo-total|taxa de juros e custo total]]."],
+            ["Prazo", "O tempo para devolvê-lo, normalmente em meses."],
+            ["Parcela ou prestação", "O que você paga a cada período: uma parte são juros e outra é amortização do principal."],
+            ["Tarifas e seguros", "Cobranças além dos juros (abertura, anuidade, seguro de vida ou de danos) que aumentam o custo real [f2]."],
+            ["Garantia", "Um bem ou uma pessoa que respalda o pagamento: a casa em uma hipoteca, o carro em um financiamento de veículo, um fiador."],
+            ["CAT", "No México, o Custo Anual Total: uma porcentagem anual que soma juros, tarifas e seguros para comparar créditos [f2]."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Há duas grandes famílias. No crédito **de parcelas fixas** (ou a prazo), você recebe todo o dinheiro no início e o devolve em parcelas iguais durante um prazo fechado: empréstimos pessoais, financiamentos de veículos, hipotecas [f1]. No crédito **rotativo** você tem uma linha de crédito que usa, paga e volta a usar; paga juros apenas sobre o que deve no fechamento se não quitar tudo: é o caso do [[tarjeta-de-credito|cartão de crédito]]."
+        },
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "**Solicitação**: você informa seus dados e sua renda e autoriza a consulta do seu [[historial-crediticio|histórico de crédito]] [f4]." },
+            { "texto": "**Avaliação**: o credor estima sua capacidade de pagamento (quanto sobra depois dos seus gastos e outras dívidas) e seu risco; com isso decide se empresta, quanto e a que taxa." },
+            { "texto": "**Contrato**: fixa valor, taxa, prazo, tarifas, seguros, datas de pagamento, multas e o que acontece se você pagar antes. Leia-o [[antes-de-firmar|antes de assinar]]." },
+            { "texto": "**Liberação**: você recebe o dinheiro ou o bem." },
+            { "texto": "**Pagamentos**: a cada período, os juros são calculados sobre o saldo, seu pagamento os cobre e o restante reduz o principal." },
+            { "texto": "**Quitação**: ao pagar o último centavo, peça o termo de quitação ou a declaração de inexistência de débito e confira se o seu histórico reflete isso." }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Nos créditos de parcelas fixas, a parcela costuma ser calculada pela **tabela Price** (sistema francês): a mesma prestação durante todo o prazo. No início o saldo é grande, então quase toda a parcela vai para os juros; à medida que o saldo cai, os juros caem e a amortização do principal aumenta [f3]. Por isso, os pagamentos antecipados do principal economizam mais no início do prazo."
+        },
+        {
+          "t": "p",
+          "texto": "Se você não paga em dia, são gerados **juros de mora** e tarifas por atraso, e os juros não pagos podem ser somados ao saldo e gerar, por sua vez, novos juros: são os [[interes-compuesto|juros compostos]] trabalhando contra você."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "C = P\\,\\dfrac{i}{1-(1+i)^{-n}}",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$C$: parcela fixa por período.",
+            "$P$: valor emprestado.",
+            "$i$: taxa por período em decimal (a nominal anual dividida por 12 se você paga todo mês).",
+            "$n$: número de pagamentos.",
+            "Juros de um período: $\\text{saldo} \\times i$; amortização do principal: $C - \\text{saldo} \\times i$ [f3]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Você pega 100.000 emprestados em 24 meses a uma taxa de 24 % ao ano (2 % ao mês), sem tarifas. Quanto você paga por mês, quanto no total e como se dividem os primeiros pagamentos?",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Mês", "Juros", "Amortização", "Saldo final"],
+          "filas": [
+            ["1", "2.000,00", "3.287,11", "96.712,89"],
+            ["2", "1.934,26", "3.352,85", "93.360,04"],
+            ["3", "1.867,20", "3.419,91", "89.940,13"]
+          ]
+        }
+      ],
+      "pasos": [
+        { "texto": "Parcela pela fórmula da tabela Price.", "tex": "C = 100.000 \\cdot \\frac{0{,}02}{1-1{,}02^{-24}} \\approx 5.287{,}11" },
+        { "texto": "Total pago e juros.", "tex": "24 \\cdot 5.287{,}11 = 126.890{,}63 \\;\\Rightarrow\\; \\text{juros} = 26.890{,}63" },
+        { "texto": "Mês 1: os juros são 2 % de 100.000 = 2.000; o restante da parcela, 3.287,11, reduz o saldo. A cada mês os juros caem e a amortização sobe (tabela)." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Um crédito saudável** financia algo que dura mais que a dívida ou que gera renda (uma casa, estudos, uma ferramenta de trabalho) e cuja parcela cabe no seu [[presupuesto-personal|orçamento]].",
+            "**Um crédito caro para o consumo do dia a dia** faz você pagar mais pela mesma coisa e reduz sua margem para imprevistos; ter uma [[fondo-de-emergencia|reserva de emergência]] evita pedir emprestado em uma urgência.",
+            "**Compare pelo custo total**, não pela parcela: alongar o prazo reduz a parcela, mas aumenta os juros [f2].",
+            "**Pagar em dia constrói histórico**, e um bom histórico barateia os créditos futuros [f4]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Ideia", "O que acontece na realidade"],
+          "filas": [
+            ["«Se a parcela cabe no bolso, o crédito é bom»", "Uma parcela baixa pode esconder um prazo longo e um custo total muito alto."],
+            ["«A taxa é todo o custo»", "Tarifas e seguros também contam; por isso existe o CAT [f2]."],
+            ["«Pagar antes não adianta: os juros já estão calculados»", "Na tabela Price os juros são calculados sobre o saldo; se você amortiza o principal, os juros futuros caem. Veja no seu contrato se há multa por pagamento antecipado."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Anotar minha dívida em Finanças",
+    "texto": "Registre cada crédito com seu saldo e vá anotando os pagamentos no plano de dívidas de Finanças para ver o principal diminuir."
+  },
+  "comprueba": [
+    {
+      "p": "Em um crédito com parcela fixa, quando se pagam mais juros dentro da parcela?",
+      "o": ["No início do prazo", "Na metade", "No final"],
+      "c": 0,
+      "x": "Os juros são calculados sobre o saldo, que é maior no início; por isso as primeiras parcelas são quase só juros."
+    },
+    {
+      "p": "Você deve 50.000 a 2 % ao mês. Quanto de juros é gerado neste mês?",
+      "o": ["100", "1.000", "2.000"],
+      "c": 1,
+      "x": "50.000 × 0,02 = 1.000; o que você pagar acima disso reduz o principal."
+    },
+    {
+      "p": "O que distingue um crédito rotativo?",
+      "o": ["É pago de uma só vez", "Você pode usar, pagar e voltar a usar a linha", "Não cobra juros"],
+      "c": 1,
+      "x": "Como em um cartão de crédito: a linha é liberada à medida que você paga."
+    },
+    {
+      "p": "Dois créditos têm a mesma taxa, mas um cobra tarifa de abertura e seguro. Qual sai mais caro?",
+      "o": ["São iguais", "O que cobra tarifa e seguro", "Depende só do prazo"],
+      "c": 1,
+      "x": "As cobranças extras aumentam o custo total; o CAT as inclui para que você possa compará-las."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Em um empréstimo de 100.000 a 24 % ao ano, no primeiro mês 2.000 do seu pagamento são puro juro." },
+    { "tipo": "error", "texto": "Escolher um crédito só porque a parcela «cabe no bolso»." },
+    { "tipo": "pregunta", "texto": "Por que amortizar o principal no início economiza mais do que fazê-lo no final?" }
+  ]
+}

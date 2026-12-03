@@ -1,0 +1,145 @@
+{
+  "titulo": "O pagamento mínimo",
+  "esencial": "O pagamento mínimo é o menor valor que o seu cartão aceita para considerar você em dia; não é o que convém pagar. Ele cobre os juros do mês e apenas uma pequena parte do saldo, então pagar só o mínimo pode prolongar uma dívida por anos e multiplicar o que você paga.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Em cada fatura de um [[tarjeta-de-credito|cartão de crédito]] aparecem pelo menos dois valores: o **pagamento para não gerar juros** e o **pagamento mínimo**. O mínimo é o que você precisa cobrir para que o seu crédito seja considerado em dia, ou seja, para não cair em atraso nem em juros de mora [f1]. Tudo o que ficar sem pagar continua gerando juros remuneratórios."
+        },
+        {
+          "t": "p",
+          "texto": "Muitos países regulam como ele é calculado para que cada pagamento reduza algo do saldo. No **México**, o Banco do México fixa a fórmula desde 2011: o pagamento mínimo é o **maior** de dois valores [f1]:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**a)** 1,5 % do saldo rotativo no fechamento (sem contar juros nem IVA do período) **mais** os juros do período com seu IVA;",
+            "**b)** 1,25 % do limite da linha de crédito.",
+            "Se o resultado for maior que o saldo, cobra-se o saldo. O banco pode pedir um mínimo maior, nunca menor [f1]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Com a parte a) da fórmula, o pagamento cobre exatamente os juros do mês (com seu IVA) e amortiza 1,5 % do saldo. Se você não faz compras novas, a cada mês sua dívida fica em 98,5 % da anterior: $S_n = S_0 \\cdot 0{,}985^n$, qualquer que seja a taxa. A taxa não muda a velocidade com que o saldo cai, mas muda quanto você paga de juros enquanto isso."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": { "var": "n", "nombre": "Meses", "desde": 0, "hasta": 120 },
+          "y": { "nombre": "Saldo do cartão" },
+          "series": [
+            { "expr": "20000*0.985^n", "nombre": "Só o pagamento mínimo (1,5 % + juros)" },
+            { "expr": "max(0, 20000*(1+1.16*r/12)^n - F*((1+1.16*r/12)^n - 1)/(1.16*r/12))", "nombre": "Pagamento fixo todo mês" }
+          ],
+          "parametros": [
+            { "var": "F", "nombre": "Pagamento fixo mensal", "min": 1200, "max": 4000, "paso": 100, "valor": 1500 },
+            { "var": "r", "nombre": "Taxa anual (mais IVA de 16 %)", "min": 0.2, "max": 0.6, "paso": 0.01, "valor": 0.42, "formato": "%" }
+          ],
+          "pie": "Saldo inicial de 20.000 sem compras novas. A curva do mínimo não inclui o piso de 1,25 % do limite, que na prática encurta sua cauda final. O pagamento fixo deve ser pelo menos o mínimo do primeiro mês; caso contrário, o banco exige o mínimo."
+        },
+        {
+          "t": "p",
+          "texto": "A parte b) funciona como piso: quando o saldo já é pequeno, 1,25 % do limite supera a parte a) e o pagamento para de cair, o que encerra a dívida antes do que daria a curva acima. Mesmo assim, o processo é lento, porque durante anos quase todo o pagamento vai para os juros: são os [[interes-compuesto|juros compostos]] trabalhando contra você."
+        },
+        {
+          "t": "nota",
+          "texto": "Nos EUA, a lei CARD de 2009 obriga a fatura a mostrar quanto tempo você levaria para quitar o saldo atual se cobrir só o mínimo e quanto precisaria pagar por mês para quitá-lo em 3 anos [f2]. No México, a fatura também apresenta o pagamento mínimo ao lado do pagamento para não gerar juros. Compare-os todo mês."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Você deve 20.000 em um cartão com limite de 30.000, taxa de 42 % ao ano (3,5 % ao mês) mais IVA de 16 % sobre os juros, e para de usá-lo. Quanto tempo você leva e quanto paga de juros de acordo com a forma de pagar?",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Forma de pagar", "Primeiro pagamento", "Meses até quitar", "Juros e IVA pagos"],
+          "filas": [
+            ["Só o mínimo", "1.112", "105 (quase 9 anos)", "41.479"],
+            ["Fixo de 1.200", "1.200", "29", "14.050"],
+            ["Fixo de 1.500", "1.500", "20", "9.385"],
+            ["Fixo de 2.000", "2.000", "14", "6.180"]
+          ]
+        }
+      ],
+      "pasos": [
+        { "texto": "Primeiro pagamento mínimo, parte a): 1,5 % do saldo mais juros com IVA.", "tex": "0{,}015 \\cdot 20.000 + 20.000 \\cdot 0{,}035 \\cdot 1{,}16 = 300 + 812 = 1.112" },
+        { "texto": "Parte b): 1,25 % de 30.000 = 375. Como 1.112 é maior, o mínimo é 1.112." },
+        { "texto": "Mês a mês o saldo cai 1,5 % e o mínimo cai junto; por volta do mês 73, com um saldo de cerca de 6.737, o piso de 375 passa a prevalecer e a dívida termina no mês 105. Os pagamentos fixos foram calculados com a mesma taxa e o mesmo IVA." },
+        { "texto": "Pagando só o mínimo, você acaba pagando mais que o dobro do que devia: 20.000 de principal e 41.479 de juros e IVA." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Pague o mínimo só como último recurso** e por pouco tempo: ele evita o atraso, que é pior (juros de mora e dano ao seu [[historial-crediticio|histórico de crédito]]).",
+            "**Defina um pagamento mensal maior e constante**: mesmo que o mínimo caia todo mês, manter o seu pagamento acelera muito a saída.",
+            "**Pare de lançar compras novas** no cartão que você está pagando; caso contrário, o saldo nunca cai.",
+            "**Se você tem vários cartões**, pague o mínimo em todos e o restante em um só, segundo o [[metodo-avalancha|método avalanche]] ou o [[metodo-bola-de-nieve|método bola de neve]].",
+            "**Compare o custo** com o CAT do cartão [f3] e com a [[tasa-de-interes-y-costo-total|taxa e custo total]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Ideia", "O que acontece na realidade"],
+          "filas": [
+            ["«Se eu pagar o mínimo, não me cobram juros»", "Cobram juros sobre todo o saldo que sobrar; o mínimo só evita o atraso."],
+            ["«O mínimo foi pensado para você quitar em um prazo razoável»", "Ele garante que algo do saldo caia todo mês, mas com 1,5 % ao mês o saldo leva anos para acabar [f1]."],
+            ["«Se o mínimo caiu, já devo pouco»", "Ele cai porque o saldo caiu um pouco; a dívida continua lá."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Planejar meus pagamentos em Finanças",
+    "texto": "Registre o saldo do seu cartão no plano de dívidas de Finanças, defina um pagamento mensal maior que o mínimo e vá anotando-o."
+  },
+  "comprueba": [
+    {
+      "p": "Segundo a fórmula do Banco do México, qual é o pagamento mínimo?",
+      "o": ["Sempre 1,25 % do limite", "O maior entre (1,5 % do saldo + juros com IVA) e 1,25 % do limite", "O que o cliente decidir"],
+      "c": 1,
+      "x": "As duas partes são calculadas e cobra-se a maior; o banco pode pedir mais, nunca menos."
+    },
+    {
+      "p": "Pagando só a parte a) do mínimo e sem compras novas, quanto o seu saldo cai por mês?",
+      "o": ["1,5 % do saldo", "O que a taxa determinar", "Metade do pagamento"],
+      "c": 0,
+      "x": "O pagamento cobre os juros com IVA e 1,5 % do saldo; só esse 1,5 % reduz a dívida."
+    },
+    {
+      "p": "Você deve 20.000 a 42 % ao ano. O que economiza mais juros?",
+      "o": ["Pagar o mínimo, que vai caindo", "Pagar 1.500 fixos todo mês", "Pagar o mínimo e quitar o restante no final"],
+      "c": 1,
+      "x": "Com 1.500 fixos você termina em 20 meses e paga cerca de 9.385 de juros, contra mais de 41.000 com o mínimo."
+    },
+    {
+      "p": "Seu pagamento mínimo caiu de 1.112 para 900. O que isso significa?",
+      "o": ["Que o banco reduziu sua taxa", "Que o saldo caiu um pouco e o mínimo se ajustou", "Que você está quase terminando"],
+      "c": 1,
+      "x": "O mínimo é recalculado sobre o saldo de cada fechamento; se você mantém o seu pagamento, sai mais rápido."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Uma dívida de 20.000 paga só com o mínimo pode levar quase 9 anos e custar mais de 41.000 em juros." },
+    { "tipo": "error", "texto": "Pagar o mínimo e continuar comprando com o mesmo cartão." },
+    { "tipo": "mito", "texto": "«Se eu pagar o mínimo, não me cobram juros»." }
+  ]
+}

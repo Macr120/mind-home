@@ -1,0 +1,213 @@
+{
+  "titulo": "Wohngebäude- und Hausratversicherung",
+  "esencial": "Die Hausversicherung (Wohngebäude- und Hausratversicherung) zahlt Reparatur oder Ersatz deiner Wohnung und ihres Inhalts, wenn sie durch Brand, Naturereignisse, Einbruchdiebstahl oder andere gedeckte Risiken beschädigt werden, und schließt meist die Haftpflicht für Schäden ein, die du anderen zufügst. Wohnst du zur Miete, kannst du nur deinen Hausrat und deine Haftpflicht versichern.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Sie ist eine [[que-es-un-seguro|Schadenversicherung]], die dein Vermögen zu Hause schützt. Sie ist aus Bausteinen zusammengesetzt, und jeder hat seine eigene Versicherungssumme [f1][f2]:"
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Baustein",
+            "Was er abdeckt",
+            "Für wen"
+          ],
+          "filas": [
+            [
+              "**Gebäude**",
+              "Mauern, Dächer, fest eingebaute Installationen (Strom, Wasser, Gas), Ausbau.",
+              "Den Eigentümer der Wohnung."
+            ],
+            [
+              "**Hausrat**",
+              "Möbel, Kleidung, Haushaltsgeräte, elektronische Geräte.",
+              "Eigentümer oder Mieter."
+            ],
+            [
+              "**Privathaftpflicht**",
+              "Schäden, die du, deine Familie oder deine Haustiere Dritten zufügen (ein Wasserschaden beim Nachbarn unter dir, ein Hundebiss).",
+              "Alle."
+            ],
+            [
+              "**Einbruchdiebstahl und Raub**",
+              "Gegenstände, die mit Gewalt oder durch Aufbrechen gestohlen werden; Schmuck und Bargeld haben meist niedrige Grenzen.",
+              "Eigentümer oder Mieter."
+            ],
+            [
+              "**Mehrkosten**",
+              "Hotel oder vorübergehende Miete, wenn das Haus durch einen gedeckten Schaden unbewohnbar wird.",
+              "Alle."
+            ],
+            [
+              "**Glas, Elektronik**",
+              "Glasbruch; Elektroschäden an Geräten.",
+              "Optional."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Wohnst du zur Miete, versichert der Eigentümer das Gebäude; du versicherst deine Sachen und deine Haftpflicht. Prüfe deinen [[contrato-de-arrendamiento|Mietvertrag]]: Manche verlangen vom Mieter eine Haftpflichtpolice [f3]."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**Gedeckte Risiken.** Die Grundlage sind meist Feuer, Blitzschlag und Explosion. Weitere Risiken werden hinzugefügt und haben eigene Regeln [f1][f2]:"
+        },
+        {
+          "t": "imagen",
+          "archivo": "casa-incendio.jpg",
+          "alt": "Verkohlte Überreste eines Holzhauses nach einem Brand, mit gelbem Band abgesperrt; im Vordergrund ein Pfosten mit der Nummer 81.",
+          "pie": "Was nach einem Brand von einem Wohnhaus übrig bleibt. Ohne Versicherung trägt der Eigentümer den Verlust und den Wiederaufbau."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Wetterereignisse**: Hurrikan, Überschwemmung, Hagel. In Risikogebieten können sie sehr teuer werden oder besondere Selbstbehalte haben.",
+            "**Erdbeben und Vulkanausbruch**: fast immer eine eigene Deckung mit eigenem Selbstbehalt und eigener Kostenbeteiligung, ausgedrückt als Prozentsatz der Versicherungssumme.",
+            "**Leitungswasserschäden**: plötzliche Rohrbrüche; Feuchtigkeit durch mangelnde Instandhaltung ist ausgeschlossen."
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Wie viel versichern.** Das Gebäude wird zu seinem **Wiederaufbauwert** versichert (was es kosten würde, es neu zu bauen), nicht zum Marktpreis, der das Grundstück einschließt. Der Hausrat kann zum **Neuwert** (was ein gleichwertiger neuer Gegenstand kostet) oder zum **Zeitwert** (abzüglich Abnutzung) entschädigt werden; der Neuwert kostet mehr und zahlt mehr [f1][f3]."
+        },
+        {
+          "t": "p",
+          "texto": "**Unterversicherung.** Versicherst du für weniger, als etwas wert ist, wenden viele Policen die **Proportionalregel** an: Der Schaden wird in demselben Verhältnis ersetzt, in dem der Gegenstand versichert ist [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Fall",
+            "Wiederaufbauwert",
+            "Versicherungssumme",
+            "Schaden",
+            "Zahlung (vor Selbstbehalt)"
+          ],
+          "filas": [
+            [
+              "Richtig versichert",
+              "1.000.000",
+              "1.000.000",
+              "200.000",
+              "200.000"
+            ],
+            [
+              "Unterversicherung zu 60 %",
+              "1.000.000",
+              "600.000",
+              "200.000",
+              "200.000 × 0,6 = 120.000"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Für viele Familien ist die Wohnung der wertvollste Besitz: Ein Brand oder ein Erdbeben ohne Versicherung kann Jahre an Vermögensaufbau auslöschen, und die Hypothek für ein zerstörtes Haus läuft trotzdem weiter.",
+            "Kaufst du mit einem [[credito-hipotecario|Hypothekenkredit]], verlangt der Kreditgeber meist für die gesamte Laufzeit eine Gebäudeversicherung; sie deckt meist nur das Gebäude, nicht deinen Hausrat und nicht deine Haftpflicht [f2].",
+            "Eine Inventarliste mit Fotos und Rechnungen deiner Sachen erleichtert die Schadenregulierung sehr und hilft, die Versicherungssumme für den Hausrat festzulegen.",
+            "Wohnst du in einer Eigentumswohnanlage, deckt die Police des Gebäudes (falls vorhanden) die Gemeinschaftsflächen, nicht deine Wohnung innen; frag bei der Verwaltung nach."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "„Ich versichere mein Haus zu dem, was es mich gekostet hat.“ Der Preis enthält das Grundstück, das weder brennt noch einstürzt; versichere die Kosten des Wiederaufbaus.",
+            "„Die Versicherung zur Hypothek deckt alles.“ Normalerweise nur das Gebäude, und zugunsten der Bank.",
+            "„Als Mieter brauche ich keine Versicherung.“ Das Gebäude gehört dir nicht, aber deine Sachen und deine Haftung gegenüber Vermieter und Nachbarn schon.",
+            "„Erdbeben ist inbegriffen.“ In vielen Policen ist es eine Zusatzdeckung mit eigenem Selbstbehalt."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "nota",
+          "texto": "Katastrophendeckungen, ihre Selbstbehalte und ihre Verfügbarkeit hängen von Land und Region ab. In Mexiko berät die CONDUSEF, die Verbraucherschutzbehörde für Finanzdienstleistungen, zu Hausversicherungen [f2], und die AMIS, der Branchenverband der Versicherer, veröffentlicht Marktdaten [f4]. Lies die Allgemeinen Versicherungsbedingungen vor der Unterschrift, wie du es [[antes-de-firmar|bei jedem Vertrag]] tun würdest."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Meine Vermögenswerte ansehen",
+    "texto": "Trag unter Vermögen im Bereich Finanzen deine Wohnung und den Wert deines Hausrats ein: So siehst du, wie viel du versichern müsstest."
+  },
+  "comprueba": [
+    {
+      "p": "Zu welchem Wert solltest du das Gebäude versichern?",
+      "o": [
+        "Zu seinem Verkaufspreis mit Grundstück",
+        "Zu dem, was der Wiederaufbau kosten würde",
+        "Zum amtlichen Katasterwert"
+      ],
+      "c": 1,
+      "x": "Das Grundstück wird bei einem Schaden nicht zerstört; ersetzt werden muss das Gebäude."
+    },
+    {
+      "p": "Der Wiederaufbauwert deines Hauses beträgt 1.000.000, und du hast es für 500.000 versichert. Wie viel bekommst du bei einem Schaden von 100.000 mit Proportionalregel vor Selbstbehalt?",
+      "o": [
+        "100.000",
+        "50.000",
+        "Nichts"
+      ],
+      "c": 1,
+      "x": "Es ist zu 50 % versichert: Du bekommst 50 % des Schadens."
+    },
+    {
+      "p": "Du mietest eine Wohnung. Was solltest du versichern?",
+      "o": [
+        "Das Gebäude",
+        "Deinen Hausrat und deine Haftpflicht",
+        "Nichts, es gehört dem Eigentümer"
+      ],
+      "c": 1,
+      "x": "Das Gebäude versichert der Eigentümer; deines sind deine Sachen und die Schäden, die du verursachen kannst."
+    },
+    {
+      "p": "Was unterscheidet beim Hausrat den Neuwert vom Zeitwert?",
+      "o": [
+        "Beim Neuwert wird die Abnutzung abgezogen",
+        "Der Neuwert zahlt, was ein gleichwertiger neuer Gegenstand kostet",
+        "Sie sind dasselbe"
+      ],
+      "c": 1,
+      "x": "Beim Zeitwert wird die Abnutzung abgezogen; mit dem Neuwert kannst du einen neuen Gegenstand kaufen."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "error",
+      "texto": "Dein Haus zum Verkaufspreis versichern: Du zahlst dafür, das Grundstück zu versichern."
+    },
+    {
+      "tipo": "dato",
+      "texto": "Versicherst du dein Haus zur Hälfte seines Werts, bekommst du womöglich nur die Hälfte jedes Schadens."
+    },
+    {
+      "tipo": "mito",
+      "texto": "„Als Mieter brauche ich keine Hausversicherung“: Deine Sachen und deine Haftung sagen das Gegenteil."
+    }
+  ]
+}

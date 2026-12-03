@@ -1,0 +1,193 @@
+{
+  "titulo": "Actions",
+  "esencial": "Une action est une petite part de la propriété d'une entreprise. Tu gagnes si l'entreprise distribue des dividendes ou si le cours de l'action monte, et tu perds s'il baisse ; dans le pire des cas, si l'entreprise fait faillite, tu peux perdre tout ce que tu y as investi.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Quand une entreprise divise son capital en actions et les vend, chaque action représente une fraction de l'entreprise : ses bénéfices, ses biens et, pour les actions ordinaires, une part des voix à l'assemblée des actionnaires [f1]. Contrairement à un prêt, il n'y a pas de montant promis : l'actionnaire est propriétaire et partage le succès ou l'échec."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Terme",
+            "Signification"
+          ],
+          "filas": [
+            [
+              "Action ordinaire",
+              "Donne droit de vote et droit aux dividendes si l'entreprise décide d'en distribuer [f1]."
+            ],
+            [
+              "Action de préférence",
+              "Reçoit en général ses dividendes avant les ordinaires et est prioritaire en cas de liquidation, mais normalement sans droit de vote [f1] [f3]."
+            ],
+            [
+              "Dividende",
+              "Part des bénéfices que l'entreprise distribue à ses actionnaires. Il n'est pas obligatoire."
+            ],
+            [
+              "Plus-value",
+              "La différence entre le prix de vente et le prix d'achat."
+            ],
+            [
+              "Bourse des valeurs",
+              "Marché organisé où l'on achète et vend des actions ; au Mexique opèrent la BMV et BIVA."
+            ],
+            [
+              "Indice boursier",
+              "Moyenne des cours d'un groupe d'actions qui sert de baromètre du marché."
+            ],
+            [
+              "Société de bourse ou courtier",
+              "Intermédiaire agréé par lequel tu achètes et vends."
+            ]
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "bmv.jpg",
+          "alt": "Gratte-ciel de verre sur une avenue arborée ; à leur pied, un bâtiment bas avec une coupole de verre.",
+          "pie": "La Bourse mexicaine des valeurs, la coupole de verre au pied des gratte-ciel du Paseo de la Reforma, à Mexico."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Une entreprise vend des actions nouvelles sur le **marché primaire**, par exemple lors d'une introduction en Bourse, pour obtenir de l'argent sans s'endetter. Ensuite, ces actions changent de mains entre investisseurs sur le **marché secondaire**, la Bourse, sans que l'argent aille à l'entreprise [f2]."
+        },
+        {
+          "t": "p",
+          "texto": "Le cours se forme par l'offre et la demande : il monte quand il y a plus d'acheteurs que de vendeurs au cours actuel et baisse dans le cas contraire [f2]. Derrière, il y a ce que les investisseurs attendent des bénéfices futurs de l'entreprise, les taux d'intérêt et le moral général du marché ; c'est pourquoi le cours peut beaucoup bouger même si l'entreprise n'a pas changé."
+        },
+        {
+          "t": "p",
+          "texto": "Le rendement total d'une action sur une période additionne les deux sources de gain : $R = (P_1 - P_0 + D)/P_0$, où $P_0$ est le prix d'achat, $P_1$ le prix à la fin et $D$ les dividendes perçus. Exemple : tu achètes à 200, tu touches 6 de dividende et au bout d'un an elle vaut 214 : $R = (214 - 200 + 6)/200 = 10$ %."
+        },
+        {
+          "t": "p",
+          "texto": "Si l'entreprise fait faillite, on paie d'abord les créanciers (banques, détenteurs d'obligations), puis les actionnaires de préférence et en dernier les ordinaires, qui se retrouvent souvent sans rien [f1]. En contrepartie, la responsabilité de l'actionnaire se limite à ce qu'il a investi : il ne répond pas des dettes de l'entreprise."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Elles ont été la source de croissance à long terme** : dans 16 économies avancées entre 1870 et 2015, les actions ont rapporté en moyenne environ 7 % réels par an, bien au-dessus des obligations, mais avec des chutes fortes et fréquentes [f4]. Voir [[riesgo-y-rendimiento|risque et rendement]].",
+            "**Une seule action est un pari concentré** : le risque spécifique d'une entreprise se réduit par la [[diversificacion|diversification]], et la façon la plus simple de diversifier en actions passe par les [[fondos-indexados-y-etf|fonds indiciels et ETF]].",
+            "**Le cours à court terme dépend du cycle** : les actions souffrent lors des récessions des [[ciclos-economicos|cycles économiques]] ; pendant la [[gran-depresion|Grande Dépression]], le marché américain a mis des décennies à retrouver son plus haut. C'est pourquoi on les réserve à l'argent dont l'[[horizonte-de-inversion|horizon]] est long.",
+            "**Les gains sont imposés selon le pays** : dividendes et plus-values ont souvent leurs propres règles au sein de l'[[impuesto-sobre-la-renta|impôt sur le revenu]].",
+            "**Les actions d'autres pays ajoutent un risque de [[tipo-de-cambio|change]]**."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idée",
+            "Ce qui se passe en réalité"
+          ],
+          "filas": [
+            [
+              "« Une bonne entreprise est un bon placement »",
+              "Cela dépend du prix que tu paies : une excellente entreprise achetée très cher peut rapporter peu pendant des années."
+            ],
+            [
+              "« Si elle a déjà baissé, elle est bon marché »",
+              "Que le cours ait chuté ne dit rien de sa valeur ; il peut continuer à chuter."
+            ],
+            [
+              "« Les actions à dividende élevé sont sûres »",
+              "Le dividende peut être réduit, et un dividende élevé reflète parfois une chute du cours due à des problèmes."
+            ],
+            [
+              "« Je peux deviner quand entrer et sortir »",
+              "Les mouvements à court terme sont très difficiles à prévoir ; rater quelques bons jours change beaucoup le résultat."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Les chiffres historiques viennent de pays qui, pour la plupart, ont prospéré ; certains marchés ont disparu ou ont mis des générations à se redresser. Méfie-toi des recommandations d'« actions qui vont monter » sur les réseaux sociaux ou dans des messages : la manipulation des cours de petites actions est une fraude connue."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Voir les actions dans Finances",
+    "texto": "Dans Marchés · Actions, suis le cours des actions ou des indices qui t'intéressent et observe de combien ils bougent en un mois."
+  },
+  "comprueba": [
+    {
+      "p": "Tu achètes une action à 100, tu touches 3 de dividende et au bout d'un an tu la vends à 97. Quel a été ton rendement total ?",
+      "o": [
+        "−3 %",
+        "0 %",
+        "3 %"
+      ],
+      "c": 1,
+      "x": "(97 − 100 + 3) / 100 = 0 : le dividende a compensé la baisse du cours."
+    },
+    {
+      "p": "Quand tu achètes en Bourse une action à un autre investisseur, qui reçoit ton argent ?",
+      "o": [
+        "L'entreprise",
+        "L'investisseur qui te la vend",
+        "La Bourse"
+      ],
+      "c": 1,
+      "x": "Sur le marché secondaire, l'argent va au vendeur ; l'entreprise ne le reçoit que lorsqu'elle émet de nouvelles actions."
+    },
+    {
+      "p": "Si l'entreprise fait faillite, dans quel ordre paie-t-on ?",
+      "o": [
+        "Les actionnaires ordinaires d'abord",
+        "Les créanciers, puis les actionnaires de préférence et enfin les ordinaires",
+        "Tout le monde à égalité"
+      ],
+      "c": 1,
+      "x": "Les actionnaires ordinaires sont payés en dernier et se retrouvent souvent sans rien, mais ils ne perdent pas plus que ce qu'ils ont investi."
+    },
+    {
+      "p": "Pourquoi réserve-t-on généralement les actions aux objectifs à long terme ?",
+      "o": [
+        "Parce qu'on ne peut pas les vendre avant",
+        "Parce qu'elles peuvent beaucoup chuter et mettre des années à se redresser",
+        "Parce qu'elles paient plus d'impôts à court terme"
+      ],
+      "c": 1,
+      "x": "Leur rendement moyen est élevé, mais sur de courtes périodes le résultat peut être très négatif."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Quand tu achètes une action en Bourse, ton argent ne va pas à l'entreprise, mais à un autre investisseur."
+    },
+    {
+      "tipo": "mito",
+      "texto": "« Si elle a déjà baissé, elle est bon marché » : le cours d'hier ne dit pas ce qu'elle vaut aujourd'hui."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Si une entreprise fait faillite, qui est payé en premier et qui en dernier ?"
+    }
+  ]
+}

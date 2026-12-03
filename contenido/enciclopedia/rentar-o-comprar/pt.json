@@ -1,0 +1,168 @@
+{
+  "titulo": "Alugar ou comprar?",
+  "esencial": "Não há uma resposta universal: convém comparar o que você **não recupera** em cada opção (aluguel versus juros, impostos, manutenção, custos de compra e o que a sua entrada deixaria de render). Comprar costuma sair melhor quanto mais tempo você ficar e quanto mais o imóvel se valorizar; alugar, quando você vai ficar pouco tempo ou o aluguel é barato em relação ao preço.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Alugar e comprar são duas maneiras de pagar pelo mesmo serviço: ter onde morar. O erro mais comum é comparar o aluguel com a prestação de um [[credito-hipotecario|crédito hipotecário]]. Essa comparação deixa de fora quase tudo: a entrada, os custos de compra, o imposto predial, a manutenção e o que o seu dinheiro renderia se não estivesse investido na casa [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "A comparação correta soma, em cada opção, os **custos não recuperáveis**: o que você paga e não volta para você nem como patrimônio."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Item", "Se você aluga", "Se você compra"],
+          "filas": [
+            ["Na entrada", "Depósito-caução, que é recuperado na saída se não houver dívidas nem danos.", "Entrada (continua sendo sua, dentro da casa) mais custos de compra: cartório, impostos, avaliação e comissões, que não são recuperados."],
+            ["Todo mês", "O aluguel inteiro é custo.", "A prestação se divide: os juros são custo; a amortização do principal é poupança que fica no imóvel."],
+            ["Todo ano", "Quase nada além do aluguel.", "[[predial-y-mantenimiento|Imposto predial, taxas de condomínio]], reparos e seguros."],
+            ["Custo de oportunidade", "O dinheiro que você não pôs de entrada pode ser investido e render.", "A entrada deixa de render em outro investimento."],
+            ["Na saída", "Aviso e entrega conforme o [[contrato-de-arrendamiento|contrato]].", "Vender custa (comissões, impostos) e pode levar meses."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "A cada ano, o custo não recuperável de ser dono é aproximadamente: juros do financiamento + imposto predial, manutenção e seguros + rendimento que você deixa de ganhar com o seu capital − valorização do imóvel. O de alugar é, sobretudo, o aluguel. Quem tiver o menor custo não recuperável ao longo do tempo em que vai morar ali sai ganhando [f1][f3]."
+        },
+        {
+          "t": "p",
+          "texto": "O gráfico compara o **patrimônio** de duas pessoas com o mesmo orçamento durante os 20 anos de um financiamento. Tudo está expresso por cada 100 do preço do imóvel. Quem compra paga 20 de entrada e 6 de custos de compra, toma emprestados 80 por 20 anos e gasta 1,5 por ano em imposto predial e manutenção; o seu patrimônio é o valor da casa menos o que ainda deve. Quem aluga investe esses mesmos 26 no início e, a cada ano, a diferença entre o que o comprador pagaria e o seu aluguel, que sobe com uma inflação suposta de 3,5 %; o seu patrimônio é o que tem investido."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": { "var": "t", "nombre": "Anos", "desde": 0, "hasta": 20 },
+          "y": { "nombre": "Patrimônio (preço do imóvel = 100)" },
+          "series": [
+            { "expr": "100*(1+g)^t - 80*((1+h)^20 - (1+h)^t)/((1+h)^20 - 1)", "nombre": "Compra" },
+            { "expr": "26*(1+r)^t + (80*h/(1-(1+h)^(-20)) + 1.5)*((1+r)^t - 1)/r - 100*k*((1+r)^t - 1.035^t)/(r - 0.035)", "nombre": "Aluga e investe a diferença" }
+          ],
+          "parametros": [
+            { "var": "g", "nombre": "Valorização anual do imóvel", "min": 0, "max": 0.08, "paso": 0.005, "valor": 0.045, "formato": "%" },
+            { "var": "k", "nombre": "Aluguel anual (% do preço)", "min": 0.03, "max": 0.08, "paso": 0.005, "valor": 0.055, "formato": "%" },
+            { "var": "h", "nombre": "Taxa do financiamento", "min": 0.06, "max": 0.15, "paso": 0.005, "valor": 0.1, "formato": "%" },
+            { "var": "r", "nombre": "Rendimento de investir", "min": 0.04, "max": 0.12, "paso": 0.005, "valor": 0.06, "formato": "%" }
+          ],
+          "pie": "No início, quem aluga está na frente, porque o comprador perdeu os custos de compra. Com o tempo, a valorização e a dívida que se amortiza empurram o comprador. Aumente a valorização ou o aluguel e a compra passa à frente mais cedo; aumente a taxa do financiamento ou o rendimento de investir e o aluguel ganha terreno."
+        },
+        {
+          "t": "p",
+          "texto": "A linha do comprador fica abaixo nos primeiros anos por causa dos custos de compra e porque a prestação, no início, é quase toda juros. Por isso o **tempo que você pretende ficar** pesa tanto: se você vai se mudar em poucos anos, raramente dá tempo de recuperar o que custa comprar e vender."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Pesa a favor de comprar", "Pesa a favor de alugar"],
+          "filas": [
+            ["Você pretende ficar muitos anos na mesma cidade e região.", "Você pode se mudar logo por trabalho, estudos ou família."],
+            ["Os aluguéis da região são altos em relação aos preços de venda.", "Os preços de venda são altos em relação aos aluguéis."],
+            ["Você consegue uma taxa de financiamento baixa e estável.", "As taxas de financiamento imobiliário estão altas."],
+            ["Você tem a entrada, os custos de compra e uma reserva à parte.", "Comprar deixaria a sua casa sem colchão financeiro."],
+            ["Renda estável que suporta a prestação e os custos fixos.", "Renda variável ou incerta."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Com os valores iniciais do gráfico (valorização de 4,5 %, aluguel anual de 5,5 % do preço, financiamento a 10 % e 6 % de rendimento ao investir), quem tem mais patrimônio aos 5, 15 e 20 anos?",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Ano 0: o comprador entregou 26, mas 6 foram custos de compra; o seu patrimônio é a casa (100) menos a dívida (80): 20. Quem aluga tem os 26 investidos." },
+        { "texto": "Prestação anual do comprador sobre 80 em 20 anos a 10 %:", "tex": "A = \\frac{80 \\cdot 0{,}10}{1-1{,}10^{-20}} \\approx 9{,}40" },
+        { "texto": "Ano 5: comprador ≈ 53,1; quem aluga ≈ 63,1. O aluguel está na frente." },
+        { "texto": "Ano 15: comprador ≈ 157,9; quem aluga ≈ 157,3. Praticamente empatam." },
+        { "texto": "Ano 20: comprador ≈ 241,2 (a casa já paga); quem aluga ≈ 216,4. Com essas suposições, comprar ganha se você ficar mais de uns 15 anos. Para um imóvel de 2.000.000, multiplique por 20.000." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**É a maior decisão financeira de muitas famílias**: compromete uma parte importante da renda por décadas.",
+            "**Comprar concentra o patrimônio num só bem**, numa só cidade: é o contrário da diversificação. Veja [[bienes-raices-como-inversion|imóveis como investimento]].",
+            "**A entrada tem custo de oportunidade**: o que você deixa de ganhar com esse dinheiro é um custo real, mesmo que não saia do seu bolso [f3]. Veja [[escasez-y-costo-de-oportunidad|custo de oportunidade]].",
+            "**Alugar dá flexibilidade**; comprar dá estabilidade e liberdade para modificar o imóvel. As duas coisas valem dinheiro, embora não apareçam no gráfico.",
+            "**Antes de comprar**, convém ter juntado a [[enganche-y-gastos-de-compra|entrada e os custos de compra]] sem mexer na [[fondo-de-emergencia|reserva de emergência]], e comparar financiamentos com o simulador oficial do seu país (no México, o da CONDUSEF, o órgão de defesa do usuário de serviços financeiros) [f2]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "O modelo do gráfico supõe taxas constantes, ignora impostos, a comissão na venda e os reparos grandes, e dá como certo que quem aluga **de fato investe** a diferença todo ano. Se essa diferença for gasta, a vantagem de alugar desaparece. A valorização não é garantida: os preços dos imóveis também caem, como na [[crisis-financiera-de-2008|crise financeira de 2008]]."
+        },
+        {
+          "t": "p",
+          "texto": "Tudo é medido em pesos de cada ano. Para comparar em poder de compra real é preciso descontar a inflação; no México, o Banco de México tem como meta uma inflação anual de 3 %, com um intervalo de ±1 ponto [f4]."
+        },
+        {
+          "t": "nota",
+          "texto": "Conforme o país, mudam as regras que alteram o resultado: créditos habitacionais para trabalhadores (no México, Infonavit e Fovissste, os fundos públicos de habitação), dedução fiscal dos juros do financiamento, impostos na compra e na venda e proteção legal do inquilino. Esta entrada é educativa, não uma recomendação pessoal."
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Ideia", "O que acontece na realidade"],
+          "filas": [
+            ["«Alugar é jogar dinheiro fora.»", "Alugar é pagar por um serviço. Comprar também tem dinheiro que não volta: juros, imposto predial, manutenção, custos de compra e o rendimento perdido da entrada."],
+            ["«Se a prestação custa o mesmo que o aluguel, vale a pena comprar.»", "Essa comparação esquece a entrada, os custos de compra e os custos anuais do dono."],
+            ["«Uma casa sempre se valoriza.»", "Pode subir menos que a inflação, estagnar ou cair, conforme a região e o ciclo econômico."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Simular em Finanças",
+    "texto": "Na Projeção, projete o seu patrimônio com o aluguel ou com a prestação, o imposto predial e a manutenção como gastos, e compare os dois cenários."
+  },
+  "comprueba": [
+    {
+      "p": "Que parte da prestação de um crédito hipotecário é um custo não recuperável?",
+      "o": ["A prestação inteira", "Os juros", "A amortização do principal"],
+      "c": 1,
+      "x": "A amortização do principal reduz a sua dívida e fica como patrimônio no imóvel; os juros são o custo do dinheiro emprestado."
+    },
+    {
+      "p": "Você pretende se mudar de cidade em dois anos. Segundo o modelo, o que costuma ser melhor?",
+      "o": ["Comprar, porque a casa se valoriza", "Alugar, porque não dá tempo de recuperar os custos de compra", "Tanto faz"],
+      "c": 1,
+      "x": "Os custos de comprar (e de vender) se perdem no início; é preciso tempo para que a valorização e a amortização os compensem."
+    },
+    {
+      "p": "No gráfico, você aumenta o rendimento de investir de 6 % para 9 %. O que acontece?",
+      "o": ["Melhora a opção de alugar", "Melhora a opção de comprar", "Nada muda"],
+      "c": 0,
+      "x": "Um rendimento maior aumenta o custo de oportunidade da entrada e faz crescer mais o que quem aluga investe."
+    },
+    {
+      "p": "Por que a comparação do modelo exige que quem aluga invista a diferença?",
+      "o": ["Porque a lei exige", "Porque, se a gastar, não acumula patrimônio e a vantagem de alugar desaparece", "Porque o aluguel é dedutível"],
+      "c": 1,
+      "x": "O comprador poupa à força ao amortizar a dívida; quem aluga só acumula se investir com disciplina."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "mito", "texto": "«Alugar é jogar dinheiro fora»: comprar também tem custos que nunca voltam." },
+    { "tipo": "dato", "texto": "Com suposições razoáveis, comprar pode levar uns 15 anos para superar alugar e investir a diferença." },
+    { "tipo": "error", "texto": "Comparar o aluguel com a prestação e esquecer a entrada, o cartório, o imposto predial e a manutenção." }
+  ]
+}

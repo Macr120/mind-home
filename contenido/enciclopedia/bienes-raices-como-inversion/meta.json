@@ -1,0 +1,18 @@
+{
+  "id": "bienes-raices-como-inversion",
+  "codigo": "8.1.20",
+  "temaId": "eco-inversion",
+  "plantilla": "concepto",
+  "cuartos": [{ "plantillaId": "despacho", "seccion": "patrimonio" }],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    { "id": "f1", "titulo": "The Rate of Return on Everything, 1870–2015 (NBER Working Paper 24112)", "autor": "Jordà, Knoll, Kuvshinov, Schularick y Taylor", "url": "https://www.nber.org/papers/w24112" },
+    { "id": "f2", "titulo": "The Rate of Return on Everything (NBER Reporter, 2018, n.º 4)", "autor": "Alan M. Taylor", "url": "https://www.nber.org/reporter/2018number4/rate-return-everything" },
+    { "id": "f3", "titulo": "Real Estate Investment Trusts (REITs)", "autor": "U.S. Securities and Exchange Commission (Investor.gov)", "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/real-estate-investment-trusts-reits" },
+    { "id": "f4", "titulo": "Investments", "autor": "Bodie, Kane y Marcus", "anio": 2021 }
+  ],
+  "imagenes": [],
+  "revisada": "2026-12-02",
+  "version": 1
+}

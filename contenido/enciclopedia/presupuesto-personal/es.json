@@ -1,0 +1,255 @@
+{
+  "titulo": "Presupuesto personal",
+  "esencial": "Es un plan que reparte por adelantado el ingreso de un periodo (casi siempre el mes) entre gastos, ahorro y pago de deudas; al terminar el periodo se compara con lo que de verdad se gastó y se corrige.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Un presupuesto mira **hacia adelante**: decide cuánto irá a cada destino antes de gastarlo. El [[registrar-los-gastos|registro de gastos]] mira **hacia atrás**: anota lo que ya pasó. Se necesitan los dos: sin registro el presupuesto es una adivinanza, y sin presupuesto el registro solo cuenta lo que se fue [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Componente",
+            "Qué incluye"
+          ],
+          "filas": [
+            [
+              "Ingreso neto",
+              "Lo que de verdad recibes: sueldo después de impuestos y descuentos, más otros ingresos (rentas, apoyos, trabajos extra)."
+            ],
+            [
+              "Gastos fijos",
+              "Los que se repiten con el mismo monto: renta o hipoteca, colegiaturas, suscripciones, pagos a plazos. Ver [[gastos-fijos-y-variables|gastos fijos y variables]]."
+            ],
+            [
+              "Gastos variables",
+              "Los que cambian de un mes a otro: comida, transporte, salidas, ropa."
+            ],
+            [
+              "Ahorro",
+              "Lo que apartas para el [[fondo-de-emergencia|fondo de emergencia]] y para tus metas."
+            ],
+            [
+              "Pago de deudas",
+              "Lo que abonas a créditos y tarjetas, además del mínimo si puedes."
+            ],
+            [
+              "Balance",
+              "Lo que queda: ingreso menos todo lo anterior. Planeado, debe ser cero o positivo."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Todo presupuesto parte de una identidad contable: $\\text{Balance} = \\text{Ingreso neto} - \\text{Gastos} - \\text{Ahorro} - \\text{Pagos de deuda}$. Si el balance planeado sale negativo, el plan ya está roto antes de empezar: hay que subir el ingreso o recortar algún renglón."
+        },
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Estima el ingreso neto del periodo.** Si varía, usa un mes bajo y no el promedio (ver [[presupuesto-con-ingresos-variables|presupuesto con ingresos variables]])."
+            },
+            {
+              "texto": "**Asigna cada destino.** Primero lo obligatorio (fijos esenciales y mínimos de deuda), luego el ahorro y al final lo discrecional."
+            },
+            {
+              "texto": "**Registra lo que gastas** por categoría durante el periodo [f4]."
+            },
+            {
+              "texto": "**Compara y ajusta.** Al cerrar el mes, revisa en qué categorías te pasaste y por qué, y corrige el plan del mes siguiente."
+            }
+          ]
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Método",
+            "Cómo reparte",
+            "Para quién va bien"
+          ],
+          "filas": [
+            [
+              "Por categorías",
+              "Un tope para cada rubro (comida, transporte, ocio…).",
+              "Quien quiere detalle y ya registra sus gastos."
+            ],
+            [
+              "Base cero",
+              "Asigna cada peso del ingreso hasta que el balance planeado es exactamente 0.",
+              "Quien quiere control total; exige más tiempo."
+            ],
+            [
+              "[[regla-50-30-20|Regla 50/30/20]]",
+              "50 % necesidades, 30 % deseos, 20 % ahorro y deudas.",
+              "Quien empieza y quiere una guía simple."
+            ],
+            [
+              "Sobres o apartados",
+              "Separa físicamente el dinero de cada rubro (efectivo o subcuentas).",
+              "Quien gasta de más con tarjeta."
+            ],
+            [
+              "Págate primero",
+              "Aparta el ahorro el día de cobro y vive con el resto. Ver [[ahorro-automatico|ahorro automático]].",
+              "Quien no ahorra porque «nunca sobra»."
+            ]
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "sobres.jpg",
+          "alt": "Manos que meten billetes en sobres de plástico de una carpeta de argollas; uno de los sobres tiene la etiqueta «Vacation».",
+          "pie": "El método de los sobres: el efectivo de cada categoría va en su propio sobre (aquí, el de vacaciones) y al vaciarse se acaba el gasto de ese rubro."
+        },
+        {
+          "t": "p",
+          "texto": "Funciona en buena parte por cómo pensamos el dinero: la gente reparte su gasto en «cuentas mentales» por categoría, y un tope por categoría frena el gasto en ella aunque el ingreso total no cambie [f3]. Es la economía del comportamiento a tu favor."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Ganas 18 000 netos al mes. Planeas: fijos 9 000 (renta, servicios, transporte, celular), variables 5 400, ahorro 2 000 y pago de deuda 1 000. Al cerrar el mes, los variables fueron 6 300. ¿Qué balance planeaste y cuál obtuviste?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Balance planeado.",
+          "tex": "18\\,000 - 9\\,000 - 5\\,400 - 2\\,000 - 1\\,000 = 600"
+        },
+        {
+          "texto": "Balance real: los variables subieron 900.",
+          "tex": "18\\,000 - 9\\,000 - 6\\,300 - 2\\,000 - 1\\,000 = -300"
+        },
+        {
+          "texto": "Faltan 300. Si no se corrige, saldrán de la tarjeta o del ahorro. Toca ver qué categoría variable se desbordó y ajustar su tope o el gasto del mes siguiente."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Pocos llevan control.** En México, el 53,2 % de los adultos hacía algún registro de sus ingresos y gastos en 2023, y solo el 32,8 % dijo cumplir con él [f2].",
+            "**Evita que el faltante acabe en deuda cara**: lo que no cuadra suele terminar en la [[tarjeta-de-credito|tarjeta de crédito]], que cobra intereses sobre intereses.",
+            "**Convierte metas en cuotas**: sabes cuánto puedes apartar cada mes y en cuánto tiempo llegas.",
+            "**Saca a la luz las fugas**: muchas personas descubren al registrar que gastan en pequeñas cosas que suman y no coinciden con sus prioridades [f4]. Ver [[gastos-hormiga|gastos hormiga]].",
+            "**Reduce la incertidumbre**: saber qué viene en el mes baja el estrés de los imprevistos y deja ver con tiempo si un mes viene apretado."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "Lo que pasa en realidad"
+          ],
+          "filas": [
+            [
+              "«Presupuestar es para quien gana mucho»",
+              "Con poco margen el presupuesto importa más: un error de 500 pesos pesa más sobre un ingreso pequeño."
+            ],
+            [
+              "«Si no me sobra, no puedo ahorrar»",
+              "Si el ahorro es lo que sobra, casi nunca sobra. Se asigna al principio, como un gasto fijo."
+            ],
+            [
+              "«Un presupuesto es para siempre»",
+              "Se revisa cada mes y cambia cuando cambian el ingreso, [[finanzas-en-pareja-y-familia|la familia]] o las metas."
+            ],
+            [
+              "«Si un mes me paso, ya no sirve»",
+              "Desviarse es normal; el valor está en ver dónde y corregir el mes siguiente."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Un presupuesto es una estimación: no prevé lo imprevisto, por eso necesita un fondo de emergencia detrás. Los gastos que llegan una vez al año (seguro, predial, inscripciones) rompen el mes en que caen si no se reparten: divide su monto entre 12 y apártalo cada mes."
+        },
+        {
+          "t": "nota",
+          "texto": "El presupuesto ordena el dinero que tienes; no sustituye a subir el ingreso cuando los gastos esenciales ya no caben en él."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Abrir el Flujo del Despacho",
+    "texto": "Escribe tu presupuesto mensual en Flujo › Balance y compáralo con tus gastos por categoría del periodo."
+  },
+  "comprueba": [
+    {
+      "p": "¿Qué diferencia hay entre presupuesto y registro de gastos?",
+      "o": [
+        "Son lo mismo con otro nombre",
+        "El presupuesto planea antes; el registro anota después",
+        "El registro solo sirve a empresas"
+      ],
+      "c": 1,
+      "x": "El presupuesto asigna el dinero antes de gastarlo; el registro anota lo que ya se gastó, y sirve para corregir el plan."
+    },
+    {
+      "p": "Ingreso neto 12 000; gastos 9 500; ahorro 1 500; deudas 1 500. ¿Qué indica el balance planeado?",
+      "o": [
+        "Que sobran 500",
+        "Que el plan cuadra justo",
+        "Que faltan 500 antes de empezar"
+      ],
+      "c": 2,
+      "x": "12 000 − 9 500 − 1 500 − 1 500 = −500: hay que recortar algún renglón o subir el ingreso."
+    },
+    {
+      "p": "En un presupuesto base cero, ¿cuánto vale el balance planeado?",
+      "o": [
+        "Cero, porque cada peso tiene destino",
+        "Lo que sobre al final del mes",
+        "El 20 % del ingreso"
+      ],
+      "c": 0,
+      "x": "Base cero significa asignar todo el ingreso (incluido el ahorro) hasta que no quede dinero sin destino."
+    },
+    {
+      "p": "El seguro del auto se paga una vez al año. ¿Cómo entra en un presupuesto mensual?",
+      "o": [
+        "Solo en el mes en que se paga",
+        "Se divide entre 12 y se aparta cada mes",
+        "No entra: es un imprevisto"
+      ],
+      "c": 1,
+      "x": "Prorratear los gastos anuales evita que el mes del pago se desborde."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "En México solo el 32,8 % de los adultos dice cumplir con su registro de gastos."
+    },
+    {
+      "tipo": "mito",
+      "texto": "«Ahorro lo que me sobra»: por eso nunca sobra."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "¿Sabes cuánto gastaste el mes pasado en comida fuera de casa, sin mirar el banco?"
+    }
+  ]
+}

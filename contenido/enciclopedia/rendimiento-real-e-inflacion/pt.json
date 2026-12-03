@@ -1,0 +1,249 @@
+{
+  "titulo": "Rentabilidade real e inflação",
+  "esencial": "A rentabilidade real é o quanto o seu poder de compra realmente cresce: a rentabilidade nominal descontada a inflação. É calculada como $(1+i)/(1+\\pi) - 1$; se a inflação supera a taxa, você perde mesmo que o saldo suba.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Um investimento rende em pesos (ou na moeda que for), mas o que importa para você é quantas coisas poderá comprar com esse dinheiro. A **rentabilidade nominal** é a porcentagem que o saldo cresce; a **rentabilidade real** é a porcentagem que o seu poder de compra cresce, descontada a [[inflacion|inflação]] [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Termo",
+            "Significado"
+          ],
+          "filas": [
+            [
+              "Rentabilidade nominal ($i$)",
+              "Quanto o saldo cresce em um ano, em porcentagem. É a taxa que o banco ou o fundo anuncia."
+            ],
+            [
+              "Inflação ($\\pi$)",
+              "Quanto os preços sobem em média em um ano. No México, quem a mede é o INEGI, o instituto nacional de estatística, com o INPC, o índice nacional de preços ao consumidor [f3]."
+            ],
+            [
+              "Rentabilidade real ($r$)",
+              "Quanto o seu poder de compra cresce: a nominal descontada a inflação."
+            ],
+            [
+              "Inflação esperada",
+              "A que se prevê para os próximos meses; com ela se calcula a rentabilidade real *antes* de investir."
+            ],
+            [
+              "Risco de inflação",
+              "A possibilidade de que a inflação devore a rentabilidade de um investimento [f4]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Se você investe $C$ a uma taxa nominal $i$, depois de um ano tem $C(1+i)$. Mas os preços subiram por um fator $(1+\\pi)$, então em dinheiro de hoje isso equivale a $C(1+i)/(1+\\pi)$. O crescimento real é essa razão menos um: a **equação de Fisher** [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "Para taxas pequenas usa-se a aproximação $r \\approx i - \\pi$. É cômoda, mas exagera o resultado quando as taxas são altas: com 30 % nominal e 25 % de inflação a subtração dá 5 %, e o valor exato é $1{,}30/1{,}25 - 1 = 4$ %."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "n",
+            "nombre": "Anos",
+            "desde": 0,
+            "hasta": 30
+          },
+          "y": {
+            "nombre": "Valor"
+          },
+          "series": [
+            {
+              "expr": "C*(1+i)^n",
+              "nombre": "Saldo nominal"
+            },
+            {
+              "expr": "C*((1+i)/(1+p))^n",
+              "nombre": "Saldo em dinheiro de hoje"
+            },
+            {
+              "expr": "C",
+              "nombre": "O que você investiu"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "i",
+              "nombre": "Rentabilidade nominal",
+              "min": 0,
+              "max": 0.2,
+              "paso": 0.005,
+              "valor": 0.07,
+              "formato": "%"
+            },
+            {
+              "var": "p",
+              "nombre": "Inflação",
+              "min": 0,
+              "max": 0.2,
+              "paso": 0.005,
+              "valor": 0.05,
+              "formato": "%"
+            },
+            {
+              "var": "C",
+              "nombre": "Capital inicial",
+              "min": 1000,
+              "max": 100000,
+              "paso": 1000,
+              "valor": 10000
+            }
+          ],
+          "pie": "Aumente a inflação até igualar a rentabilidade nominal: o saldo continua crescendo, mas a curva em dinheiro de hoje fica plana. Se passar dela, cai abaixo do que você investiu."
+        },
+        {
+          "t": "p",
+          "texto": "Os **impostos** são cobrados sobre a rentabilidade nominal, não sobre a real, então também tiram poder de compra. Exemplo: você rende 10 %, paga um imposto hipotético de 20 % sobre esse ganho e a inflação é de 4 %. Sobram 8 % nominais e uma real de $1{,}08/1{,}04 - 1 \\approx 3{,}8$ %, não os 5,8 % que dariam 10 % e 4 % sem imposto. As alíquotas reais de cada [[impuesto-sobre-la-renta|imposto de renda]] dependem do país."
+        },
+        {
+          "t": "p",
+          "texto": "No México, os produtos bancários de poupança e investimento informam a **GAT nominal** e a **GAT real** (*Ganancia Anual Total*, o ganho anual total); a real desconta a inflação esperada e pode ser negativa quando a nominal é menor que essa inflação. O Banco de México oferece uma calculadora oficial [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "r = \\frac{1+i}{1+\\pi} - 1",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$r$: rentabilidade real do período, em decimal.",
+            "$i$: rentabilidade nominal do período.",
+            "$\\pi$: inflação do mesmo período.",
+            "Aproximação para taxas baixas: $r \\approx i - \\pi$.",
+            "Para vários anos, compõe-se igual aos [[interes-compuesto|juros compostos]]: $C_n^{\\text{real}} = C_0\\,[(1+i)/(1+\\pi)]^n$."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Você tem 50.000 numa conta que paga 6 % ao ano. A inflação do ano foi de 4,5 %. Quanto você realmente ganhou?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Saldo nominal no fim do ano.",
+          "tex": "50.000 \\cdot 1{,}06 = 53.000"
+        },
+        {
+          "texto": "Rentabilidade real com a equação de Fisher.",
+          "tex": "r = 1{,}06 / 1{,}045 - 1 \\approx 1{,}44\\,\\%"
+        },
+        {
+          "texto": "Em dinheiro do começo do ano, seus 53.000 equivalem a uns 50.718: você ganhou uns 718 de poder de compra, não 3.000.",
+          "tex": "53.000 / 1{,}045 \\approx 50.718"
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Guardar dinheiro parado não é neutro**: com inflação positiva, o dinheiro imóvel perde poder de compra todo ano. Mesmo assim, a [[fondo-de-emergencia|reserva de emergência]] é mantida com liquidez de propósito: o trabalho dela é estar disponível, não render.",
+            "**Comparar investimentos exige a mesma linguagem**: uma taxa de 11 % num país com 9 % de inflação rende menos em termos reais que 5 % onde a inflação é de 2 %.",
+            "**As metas de longo prazo se planejam em dinheiro de hoje**: se você quer ter «o que hoje são 100.000» daqui a 15 anos, vai precisar de mais pesos nominais.",
+            "**Juros reais negativos** ocorrem quando a inflação supera as taxas de juros; elas são fixadas em parte pelo [[banco-central-y-tasas|banco central]] e afetam sobretudo quem poupa em instrumentos de taxa prefixada, como os [[bonos-y-renta-fija|títulos]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "A inflação oficial é uma média de uma cesta de bens [f3]; a sua inflação pessoal pode ser maior ou menor conforme aquilo em que você gasta (aluguel, mensalidades escolares, alimentos). Além disso, a rentabilidade real calculada ao investir usa a inflação *esperada*: a efetiva só se conhece depois."
+        },
+        {
+          "t": "nota",
+          "texto": "Em episódios de [[hiperinflacion|hiperinflação]] a aproximação $i - \\pi$ deixa de servir por completo; use sempre a fórmula exata."
+        },
+        {
+          "t": "imagen",
+          "archivo": "billetes-zimbabue.jpg",
+          "alt": "Leque de cédulas do Zimbábue de 2008 com valores de dez até cem bilhões de dólares.",
+          "pie": "Cédulas do Zimbábue de 2008, durante a sua hiperinflação: em questão de meses foi preciso imprimir valores de cem bilhões."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Simular em Finanças",
+    "texto": "Em Patrimônio · Projeção escreva a inflação que você supõe e ative «Ver em dinheiro de hoje» para ver o seu patrimônio futuro em poder de compra atual."
+  },
+  "comprueba": [
+    {
+      "p": "Seu investimento rende 8 % e a inflação é de 8 %. O que acontece com o seu poder de compra?",
+      "o": [
+        "Sobe 8 %",
+        "Fica igual",
+        "Cai 8 %"
+      ],
+      "c": 1,
+      "x": "(1,08 / 1,08) − 1 = 0: o saldo cresce, mas os preços crescem igual."
+    },
+    {
+      "p": "Com 30 % nominal e 25 % de inflação, qual é a rentabilidade real exata?",
+      "o": [
+        "5 %",
+        "4 %",
+        "55 %"
+      ],
+      "c": 1,
+      "x": "1,30 / 1,25 − 1 = 0,04. A subtração simples (5 %) superestima quando as taxas são altas."
+    },
+    {
+      "p": "Sobre qual rentabilidade normalmente são cobrados os impostos sobre investimentos?",
+      "o": [
+        "Sobre a real",
+        "Sobre a nominal",
+        "Sobre a inflação"
+      ],
+      "c": 1,
+      "x": "São cobrados sobre o ganho em pesos, então podem deixar a rentabilidade real muito abaixo da nominal."
+    },
+    {
+      "p": "Um banco anuncia GAT nominal de 4 % e GAT real negativa. O que isso significa?",
+      "o": [
+        "Que você vai perder pesos",
+        "Que a inflação esperada supera os 4 %",
+        "Que é um erro do banco"
+      ],
+      "c": 1,
+      "x": "O saldo vai crescer em pesos, mas espera-se que os preços subam mais do que isso."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Se o seu dinheiro rende 6 % e a inflação é de 4,5 %, você só ganha de verdade 1,44 %."
+    },
+    {
+      "tipo": "mito",
+      "texto": "«Se o saldo sobe, estou ganhando»: não se a inflação sobe mais rápido."
+    },
+    {
+      "tipo": "error",
+      "texto": "Subtrair a inflação da taxa quando as duas são altas: com 30 % e 25 % você não ganha 5 %, mas 4 %."
+    }
+  ]
+}

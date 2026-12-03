@@ -1,0 +1,217 @@
+{
+  "titulo": "Fixkosten und variable Kosten",
+  "esencial": "Fixkosten wiederholen sich in jedem Zeitraum mit demselben Betrag (Miete, Schulgebühren, Kreditrate); variable Kosten ändern sich je nachdem, was du verbrauchst (Essen, Verkehr, Freizeit). Sie zu unterscheiden zeigt dir, welcher Teil deiner Ausgaben gebunden ist und welchen du diesen Monat bewegen kannst.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Es ist eine Art, die Ausgaben eines Haushalts danach einzuteilen, **wie sie sich über die Zeit verhalten**. Eine Fixausgabe kommt mit bekanntem Datum und Betrag; eine variable hängt von deinen Entscheidungen und den Umständen des Monats ab. Dazwischen gibt es eine dritte Gruppe, die man nicht vergessen sollte: die **periodischen** Ausgaben, die fix sind, aber nicht monatlich anfallen."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Art",
+            "Wie sie sich verhält",
+            "Beispiele"
+          ],
+          "filas": [
+            [
+              "Fix",
+              "Gleicher Betrag, gleiches Datum, jeden Monat.",
+              "Miete oder Hypothek, Schulgebühren, Handytarif, Internet, Autorate, Abos."
+            ],
+            [
+              "Variabel",
+              "Der Betrag ändert sich mit Nutzung oder Entscheidung.",
+              "Supermarkt, Essen außer Haus, Benzin, Taxis und Fahrdienst-Apps, Kleidung, Ausgehen."
+            ],
+            [
+              "Teilvariabel",
+              "Ein fester Teil und ein verbrauchsabhängiger.",
+              "Strom, Wasser und Gas: Grundgebühr plus dein Verbrauch."
+            ],
+            [
+              "Periodisch",
+              "Fix und vorhersehbar, aber alle 2, 6 oder 12 Monate.",
+              "[[predial-y-mantenimiento|Grundsteuer (predial)]], [[seguro-de-auto|Autoversicherung]], Einschreibegebühren, Kfz-Steuer (tenencia) oder Zulassungsverlängerung (refrendo), zweimonatliche Abrechnungen."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "In einem Unternehmen spricht man von [[costos-fijos-y-variables|fixen und variablen Kosten]], je nachdem, ob sie sich mit der Produktion ändern; im Haushalt ist das Kriterium einfacher: ob sich Betrag und Datum wiederholen oder nicht."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**Fix heißt nicht notwendig.** Das sind zwei verschiedene Fragen: Wiederholt es sich gleich? Und brauche ich es? Kreuzt man sie, ergeben sich vier Felder, die zeigen, wie leicht sich jede Ausgabe kürzen lässt."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "",
+            "Notwendig",
+            "Verzichtbar"
+          ],
+          "filas": [
+            [
+              "**Fix**",
+              "Miete, Schulgebühren, Mindestrate des Kredits. Sie zu senken erfordert eine große Entscheidung (umziehen, neu verhandeln).",
+              "Abos, ein Fitnessstudio, das du nicht nutzt, ein zu großer Datentarif. Mit einem Anruf oder Klick gekündigt."
+            ],
+            [
+              "**Variabel**",
+              "Grundeinkauf im Supermarkt, Weg zur Arbeit, Medikamente. Wird optimiert (Preise, Routen vergleichen), nicht gestrichen.",
+              "Essen außer Haus, Naschereien, Impulskäufe. Das kannst du diesen Monat als Erstes bewegen."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Wenn du einen Monat erfasst, kreise ein, was sich jeden Monat gleich wiederholt: Das sind meist Bedürfnisse oder Verpflichtungen und die Grundlage des Budgets; was du streichen oder verringern könntest, ist meist ein Wunsch [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "Damit periodische Ausgaben den Monat, in den sie fallen, nicht sprengen, macht man aus ihnen eine Monatsrate und legt sie jeden Monat zurück: $\\text{Monatsrate} = \\text{Betrag} / \\text{Monate zwischen den Zahlungen}$. Ein Zahlungskalender mit den Terminen jeder Fixausgabe hilft, dass das Einkommen vor den Abbuchungen eintrifft [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Du zahlst 7.200 im Jahr für die Autoversicherung, 2.400 im Jahr Grundsteuer und alle zwei Monate 900 für Strom. Wie viel musst du im Monat für diese drei Ausgaben zurücklegen?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Jährliche Versicherung.",
+          "tex": "7\\,200 / 12 = 600"
+        },
+        {
+          "texto": "Jährliche Grundsteuer.",
+          "tex": "2\\,400 / 12 = 200"
+        },
+        {
+          "texto": "Zweimonatliche Stromrechnung.",
+          "tex": "900 / 2 = 450"
+        },
+        {
+          "texto": "Monatlich zurückzulegender Gesamtbetrag.",
+          "tex": "600 + 200 + 450 = 1\\,250"
+        },
+        {
+          "texto": "Mit 1.250 im Monat auf einem Unterkonto ist der Versicherungsmonat kein „Unvorhergesehenes“ mehr."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Es zeigt, wie viel Spielraum du wirklich hast.** Fressen die Fixkosten den größten Teil des Einkommens, wird jedes Unvorhergesehene zur Schuld; dann ist die Anpassung strukturell und nicht eine Frage von weniger Kaffee.",
+            "**Es zeigt, wo du zuerst ansetzt.** Verzichtbare variable Kosten bewegst du diesen Monat, verzichtbare Fixkosten mit einem Anruf, notwendige Fixkosten mit langfristigen Entscheidungen.",
+            "**Es bestimmt die Größe des [[fondo-de-emergencia|Notgroschens]]**: Er wird auf das berechnet, was du auch ohne Einkommen zahlen müsstest, vor allem also die notwendigen Fixkosten.",
+            "**Jede neue Fixausgabe ist eine Entscheidung für viele Monate.** Eine Rate von 1.500 über 36 Monate bindet 54.000 deines künftigen Einkommens.",
+            "**Es ordnet die Aufteilung der [[regla-50-30-20|50/30/20-Regel]]**: Die notwendigen Fixkosten sind der Kern der 50 % für Bedürfnisse."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Annahme",
+            "Was tatsächlich passiert"
+          ],
+          "filas": [
+            [
+              "„Fixkosten lassen sich nicht senken“",
+              "Viele schon: Handy- und Internettarife, Versicherungen, Abos und sogar Kreditzinsen lassen sich neu verhandeln oder wechseln."
+            ],
+            [
+              "„Das Variable ist das, was übrig bleibt“",
+              "Supermarkt und Verkehr sind variabel und notwendig; man kann sie nicht mit null budgetieren."
+            ],
+            [
+              "„Periodische Ausgaben sind Unvorhergesehenes“",
+              "Man weiß, wann sie kommen; das Problem ist, nicht rechtzeitig dafür zurückzulegen."
+            ],
+            [
+              "„Für Essen gibt man wenig aus“",
+              "In Mexiko machten Lebensmittel, Getränke und Tabak 2024 37,7 % der monetären Ausgaben der Haushalte aus [f3]: die größte variable Kategorie."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "In Finanzen einordnen",
+    "texto": "Wähle unter Cashflow › Ausgaben beim Hinzufügen einer Bewegung „fix“ oder „variabel“; bei Fixkosten gibst du an, wie oft sie sich wiederholen, und sie werden von selbst eingetragen."
+  },
+  "comprueba": [
+    {
+      "p": "Die Stromrechnung hat eine Grundgebühr und berechnet dann nach Verbrauch. Was für eine Ausgabe ist das?",
+      "o": [
+        "Fix",
+        "Teilvariabel",
+        "Periodisch und verzichtbar"
+      ],
+      "c": 1,
+      "x": "Sie hat einen Teil, der sich nicht ändert, und einen, der vom Verbrauch abhängt."
+    },
+    {
+      "p": "Ein Streaming-Abo, das du kaum nutzt, ist eine Ausgabe, die …",
+      "o": [
+        "fix und verzichtbar ist",
+        "variabel und notwendig ist",
+        "fix und notwendig ist"
+      ],
+      "c": 0,
+      "x": "Sie wiederholt sich mit gleichem Betrag (fix), aber du kannst sie ohne ernste Folgen kündigen (verzichtbar)."
+    },
+    {
+      "p": "Die Schuleinschreibung von 6.000 wird einmal im Jahr bezahlt. Wie viel solltest du im Monat zurücklegen?",
+      "o": [
+        "500",
+        "600",
+        "6.000 im August"
+      ],
+      "c": 0,
+      "x": "6.000 / 12 = 500 im Monat, damit die Zahlung den Monat, in den sie fällt, nicht sprengt."
+    },
+    {
+      "p": "Du musst noch in diesem Monat Geld freimachen. Wo kürzt du am schnellsten?",
+      "o": [
+        "Bei notwendigen Fixkosten wie der Miete",
+        "Bei verzichtbaren variablen Kosten wie Essen außer Haus",
+        "Bei periodischen Ausgaben wie der Versicherung"
+      ],
+      "c": 1,
+      "x": "Verzichtbare variable Kosten hängen von alltäglichen Entscheidungen ab; notwendige Fixkosten erfordern große Veränderungen."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "mito",
+      "texto": "„Fix“ heißt nicht „notwendig“: Dein ungenutztes Fitnessstudio ist fix und verzichtbar."
+    },
+    {
+      "tipo": "error",
+      "texto": "Die jährliche Versicherung als Unvorhergesehenes behandeln: Man legt jeden Monat ein wenig zurück."
+    },
+    {
+      "tipo": "dato",
+      "texto": "Das Essen verschlingt in Mexiko mehr als ein Drittel der Haushaltsausgaben."
+    }
+  ]
+}

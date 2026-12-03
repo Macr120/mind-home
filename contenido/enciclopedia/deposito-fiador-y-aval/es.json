@@ -1,0 +1,112 @@
+{
+  "titulo": "Depósito, fiador y aval",
+  "esencial": "Son garantías para que el arrendador cobre si el inquilino no cumple: el **depósito** es dinero del inquilino que se retiene y se devuelve al final si no hay adeudos ni daños; el **fiador** es una persona que se obliga a pagar si el inquilino no paga; y el **aval**, en sentido estricto, garantiza un pagaré o una letra de cambio, aunque en las rentas se le llama así al fiador.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Quien renta un inmueble corre el riesgo de que el inquilino deje de pagar o lo entregue dañado. Por eso el [[contrato-de-arrendamiento|contrato de arrendamiento]] suele pedir una o varias garantías. Los nombres se usan a la ligera en la vida diaria, pero jurídicamente son figuras distintas, con efectos distintos para quien las da. Los ejemplos legales son de México; las figuras existen con variantes **según el país**."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Garantía", "Qué es", "Quién responde y cómo"],
+          "filas": [
+            ["Depósito en garantía", "Dinero que el inquilino entrega al firmar; el monto lo pacta el contrato (con frecuencia, una renta mensual).", "El arrendador lo retiene y al final descuenta solo adeudos comprobados y daños; el resto se devuelve."],
+            ["Fiador (fianza civil)", "Contrato por el que una persona se compromete con el acreedor a pagar por el deudor si este no lo hace [f1].", "En principio, solo después de reclamar al inquilino y de cobrar con sus bienes (beneficios de orden y excusión), salvo que el fiador renuncie a ellos [f1]."],
+            ["Obligado solidario", "Persona que se obliga junto con el inquilino, como deudor al mismo nivel.", "El arrendador puede cobrarle el total directamente, sin reclamar antes al inquilino."],
+            ["Aval", "Garantía de un título de crédito, como la letra de cambio o el pagaré, que se firma en el propio documento [f2].", "El avalista queda obligado solidariamente con quien garantiza, y su obligación vale aunque la obligación garantizada sea nula [f2]."],
+            ["Fianza de una afianzadora", "Empresa autorizada que, a cambio de una prima, garantiza el pago; en México la regula la Ley de Instituciones de Seguros y de Fianzas [f3].", "Paga la afianzadora y después cobra al inquilino lo que pagó."],
+            ["Póliza jurídica", "Servicio privado que suelen ofrecer inmobiliarias o despachos: investigación del inquilino y asesoría legal.", "Su alcance depende del contrato de servicio: lee qué cubre y qué no antes de aceptarla como sustituto del fiador."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**El depósito.** No es un pago de renta: es dinero tuyo en garantía. Al terminar el contrato, el arrendador revisa el inmueble y descuenta solo lo que deba repararse por daños o adeudos (renta, luz, agua, mantenimiento). El desgaste normal por el uso y el tiempo no se cobra: el inquilino debe devolver el inmueble tal como lo recibió, salvo lo que se deterioró por el tiempo o por causa inevitable [f1]. Si no hubo descripción del estado al entrar, la ley presume que lo recibiste en buen estado [f1]; un inventario con fotos firmado por ambos evita discusiones."
+        },
+        {
+          "t": "p",
+          "texto": "**El fiador.** Su obligación es accesoria: no existe sin una obligación válida del inquilino [f1]. Tiene dos protecciones que el contrato suele pedirle que **renuncie**: el beneficio de **orden** (que primero se reclame al inquilino) y el de **excusión** (que primero se cobre con los bienes del inquilino y solo se le pida a él lo que falte) [f1]. Si el fiador paga, puede cobrarle después al inquilino todo lo que pagó [f1]. En el Código Civil Federal, las garantías de terceros en un arrendamiento terminan al vencer el plazo determinado, salvo que se haya pactado otra cosa [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "En la práctica, muchos arrendadores piden un fiador que tenga un inmueble a su nombre, libre de deudas y en la misma ciudad, porque así pueden embargarlo si hay juicio. Esa exigencia es una costumbre del mercado, no una regla legal general."
+        },
+        {
+          "t": "p",
+          "texto": "**El aval.** Es una figura del derecho de los títulos de crédito: se firma en el pagaré o la letra, con la fórmula «por aval» o con la sola firma cuando no se le puede dar otro significado [f2]. Cuando un contrato de renta pide además pagarés firmados por el inquilino y avalados por un tercero, ese tercero puede ser demandado por la vía rápida de los títulos de crédito. En [[como-funciona-un-credito|créditos]] y préstamos el aval es frecuente."
+        },
+        {
+          "t": "nota",
+          "texto": "Según el país, la ley puede limitar el depósito (por ejemplo, a una o dos rentas), obligar a guardarlo en una cuenta pública o fijar plazos para devolverlo. Revisa la ley de vivienda de tu país o estado."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Ser fiador u obligado solidario es un riesgo real**: puedes ser demandado y tus bienes pueden embargarse por la deuda de otra persona. Firma solo si podrías pagar esa deuda.",
+            "**Lee qué renuncias**: una cláusula que te hace renunciar a los beneficios de orden y excusión te convierte, en la práctica, en deudor directo. Ver [[antes-de-firmar|antes de firmar un contrato]].",
+            "**Pide recibo del depósito** y que el contrato diga cuándo y cómo se devuelve y qué puede descontarse. Si te retienen el depósito sin justificar, es un [[incumplimiento-de-contrato|incumplimiento de contrato]].",
+            "**Exigencias desproporcionadas** (varios depósitos, pagarés por todo el plazo, renuncias a derechos irrenunciables) pueden ser [[clausulas-abusivas|cláusulas abusivas]] o inválidas según la ley local.",
+            "Una fianza de afianzadora no es un [[que-es-un-seguro|seguro]] para el inquilino: si la afianzadora paga, te cobrará a ti."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Idea", "Lo que pasa en realidad"],
+          "filas": [
+            ["«Aval y fiador son lo mismo.»", "El fiador garantiza un contrato y tiene beneficios de orden y excusión; el aval garantiza un título de crédito y responde solidariamente [f1][f2]."],
+            ["«El depósito sirve para pagar el último mes.»", "Solo si el contrato lo permite; si no, el último mes se paga y el depósito se devuelve después de revisar el inmueble."],
+            ["«Ser fiador es solo poner una firma.»", "Es comprometer tu patrimonio: si el inquilino no paga, te pueden reclamar a ti."]
+          ]
+        }
+      ]
+    }
+  ],
+  "comprueba": [
+    {
+      "p": "Entregas el departamento con las paredes algo desgastadas por los años de uso normal. ¿Puede el arrendador descontarlo del depósito?",
+      "o": ["Sí, cualquier desgaste se cobra", "No, el deterioro por el tiempo no se cobra", "Solo si pasó más de un año"],
+      "c": 1,
+      "x": "Debes devolver el inmueble como lo recibiste, salvo lo que se deteriora por el tiempo o por causa inevitable."
+    },
+    {
+      "p": "El fiador NO renunció al beneficio de excusión. Si el inquilino deja de pagar, ¿qué debe hacer primero el arrendador?",
+      "o": ["Cobrar directamente al fiador", "Cobrar con los bienes del inquilino y pedir al fiador solo lo que falte", "Rescindir y olvidarse del adeudo"],
+      "c": 1,
+      "x": "La excusión consiste en aplicar primero los bienes libres del deudor al pago; el fiador responde por lo que no se cubra."
+    },
+    {
+      "p": "¿En qué se diferencia un obligado solidario de un fiador común?",
+      "o": ["El obligado solidario puede ser cobrado directamente por el total", "El obligado solidario solo paga la mitad", "No hay ninguna diferencia"],
+      "c": 0,
+      "x": "Al obligarse al mismo nivel que el deudor, el acreedor puede exigirle todo sin reclamar antes al inquilino."
+    },
+    {
+      "p": "¿Dónde se otorga un aval en sentido estricto?",
+      "o": ["En el contrato de arrendamiento", "En el título de crédito, como un pagaré o una letra de cambio", "Ante el Registro Público de la Propiedad"],
+      "c": 1,
+      "x": "El aval debe constar en el propio título o en una hoja adherida, con la fórmula «por aval» o la firma."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "mito", "texto": "«Aval y fiador son lo mismo»: no, y la diferencia puede costarte tu casa." },
+    { "tipo": "error", "texto": "Firmar como fiador sin leer que renuncias a los beneficios de orden y excusión." },
+    { "tipo": "pregunta", "texto": "¿Te pueden cobrar del depósito el desgaste normal del departamento?" }
+  ]
+}

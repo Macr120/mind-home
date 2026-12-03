@@ -1,0 +1,285 @@
+{
+  "titulo": "Budgeting on a variable income",
+  "esencial": "Build your budget on a prudent base income (that of your low months, not the average), put everything you earn into a buffer account and pay yourself a fixed \"salary\" from it every month; whatever is left over in good months refills the buffer, the emergency fund and your goals.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Living on steady spending even though what you earn goes up and down: commissions, tips, project work, seasons, [[trabajo-independiente|self-employment]] or your own business. A normal monthly [[presupuesto-personal|budget]] assumes an income that repeats; here you have to separate **when the money arrives** from **when it is spent**."
+        },
+        {
+          "t": "p",
+          "texto": "It's not a rare problem: tracking the income and spending of hundreds of US households over a year showed that month-to-month ups and downs, not just the level of income, are a central source of financial insecurity [f3]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Your net income for the last 12 months (statements, invoices, receipts).",
+            "Your list of [[gastos-fijos-y-variables|fixed and variable expenses]], separating needs from dispensables.",
+            "Two accounts: a **buffer** account where everything you earn goes in, and a **spending** account you live on.",
+            "If you're self-employed, knowing which taxes apply to you and how often they're paid."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Set taxes aside when you get paid**, not when you file: the money from a good month feels like yours, but part of it belongs to the tax authority. The percentage depends on your tax regime and country; see [[impuestos-del-trabajo-independiente|taxes on self-employment]].",
+            "**Don't use credit to even out bad months**: the [[tarjeta-de-credito|card]] or quick loans turn a temporary dip into debt with interest; informal or \"gota a gota\" (daily-collection) loans can be [[creditos-abusivos|predatory]] and dangerous.",
+            "**Your emergency fund should be larger** than that of someone on a fixed salary: with a variable income you need a bigger reserve [f2]. Keep it in a regulated, available account.",
+            "Never share your banking credentials with clients or platforms to \"speed up payments\"; get paid through official channels and keep the receipts."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Map 12 months of income** and classify it: regular, irregular, seasonal and one-off [f1]. That shows you what part you can count on and which are your slow months."
+            },
+            {
+              "texto": "**Work out your base income**: the average of your three lowest months of the year, or the lowest month if you want more margin. Don't use the overall average: it leaves you short half the months."
+            },
+            {
+              "texto": "**Build a base budget** that fits that income: needs, minimum debt payments and a small amount of savings. That total will be your monthly \"salary\"."
+            },
+            {
+              "texto": "**Make a tiered list of cuts**, written in advance: what you drop first if a month falls short (outings, subscriptions), and what comes next."
+            },
+            {
+              "texto": "**Every payment goes into the buffer account.** From each payment, first set aside the tax percentage in a sub-account."
+            },
+            {
+              "texto": "**Pay yourself your salary** on the same day each month: a fixed transfer from the buffer account to the spending account. You can automate it (see [[ahorro-automatico|automatic saving]])."
+            },
+            {
+              "texto": "**Set a cap for the buffer**, for example two or three salaries. Anything above it goes, in this order, to completing your [[fondo-de-emergencia|emergency fund]], paying off expensive debt and your goals."
+            },
+            {
+              "texto": "**In a bad month**, the buffer pays the full salary. If the buffer drops below one salary, apply your list of cuts until it recovers."
+            },
+            {
+              "texto": "**Recalculate your base income every three months** with the new data; if your low months improve, raise your salary gradually."
+            }
+          ]
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Month",
+            "Earned",
+            "Salary you pay yourself",
+            "Buffer at month-end"
+          ],
+          "filas": [
+            [
+              "Start",
+              "—",
+              "—",
+              "12,000"
+            ],
+            [
+              "1",
+              "9,000",
+              "12,000",
+              "9,000"
+            ],
+            [
+              "2",
+              "22,000",
+              "12,000",
+              "19,000"
+            ],
+            [
+              "3",
+              "15,000",
+              "12,000",
+              "22,000"
+            ],
+            [
+              "4",
+              "8,000",
+              "12,000",
+              "18,000"
+            ],
+            [
+              "5",
+              "26,000",
+              "12,000",
+              "32,000 → 8,000 to goals → 24,000"
+            ],
+            [
+              "6",
+              "12,000",
+              "12,000",
+              "24,000"
+            ]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Example with a buffer cap of 24,000 (two salaries) and taxes already set aside. Earnings average about 15,300 a month, but the 12,000 salary is paid in full even in month 4, when only 8,000 came in."
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Mistake",
+            "What happens",
+            "How to avoid it"
+          ],
+          "filas": [
+            [
+              "Budgeting on the good month or the average",
+              "You spend at the high level and the low months end in debt.",
+              "Use the base income from your low months."
+            ],
+            [
+              "Spending each month whatever came in that month",
+              "Your standard of living rises and falls with your income, and every dip is a crisis.",
+              "A buffer account and a fixed salary."
+            ],
+            [
+              "Forgetting taxes",
+              "Tax time comes and there's nothing to pay with.",
+              "Set them aside when you get paid, in their own sub-account."
+            ],
+            [
+              "Raising your salary after a good month",
+              "One isolated good month doesn't change your base income.",
+              "Review your salary every quarter with data from the whole year."
+            ],
+            [
+              "No list of cuts",
+              "In the bad month you decide in a hurry and cut the wrong things.",
+              "Write it while you're calm."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Situation",
+            "Adjustment"
+          ],
+          "filas": [
+            [
+              "Base salary plus commissions or tips",
+              "Budget on the base salary; commissions go straight to the buffer and to goals."
+            ],
+            [
+              "Seasonal income (tourism, harvests, year-end)",
+              "Plan the whole year: what you earn in high season must cover the low-season months."
+            ],
+            [
+              "Large, spaced-out payments (projects)",
+              "Divide each payment by the months it has to last before spending it."
+            ],
+            [
+              "Household with one fixed income and one variable income",
+              "Fixed expenses on the stable income; the variable one to the buffer, savings and flexible spending."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Every month you pay yourself the same salary, even if you earned less.",
+            "In the last 12 months you haven't used the card or loans to cover a low month.",
+            "Your buffer is between one and three salaries, and your emergency fund grows with the surpluses.",
+            "When tax time comes, the money is already set aside."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "See my income in Finance",
+    "texto": "In Cash flow › Income, record each payment with its date; compare the months in Balance to find your base income and use it to set your monthly budget."
+  },
+  "comprueba": [
+    {
+      "p": "Your income over the year ranges from 8,000 to 30,000 and the average is 16,000. What figure do you build your base budget on?",
+      "o": [
+        "30,000, the best month",
+        "16,000, the average",
+        "Close to what you earn in your low months"
+      ],
+      "c": 2,
+      "x": "With the average you'd be short of money half the months; the base income protects the slow months."
+    },
+    {
+      "p": "What is the buffer account for?",
+      "o": [
+        "Investing in stocks",
+        "Receiving everything you earn and paying yourself a steady salary",
+        "Paying off the card"
+      ],
+      "c": 1,
+      "x": "It separates when the money arrives from when it is spent."
+    },
+    {
+      "p": "You were paid 40,000 for a project that will take you four months. What do you do?",
+      "o": [
+        "I spend it this month",
+        "I set aside taxes and spread it as a salary over the four months",
+        "I raise my salary to 40,000"
+      ],
+      "c": 1,
+      "x": "A large payment has to support you for the whole time it covers, and part of it belongs to taxes."
+    },
+    {
+      "p": "With a variable income, how should your emergency fund compare with that of someone on a fixed salary?",
+      "o": [
+        "Smaller",
+        "The same",
+        "Larger"
+      ],
+      "c": 2,
+      "x": "With a variable income you need a bigger reserve, because dips are more likely and harder to predict."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "error",
+      "texto": "Building your budget on the good month: that's how freelancers end up in debt."
+    },
+    {
+      "tipo": "dato",
+      "texto": "With a fixed 12,000 salary and a buffer, the month you only earned 8,000 stops being a crisis."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "What if you paid yourself a salary, even though you have no boss?"
+    }
+  ]
+}

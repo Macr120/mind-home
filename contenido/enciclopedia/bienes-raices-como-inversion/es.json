@@ -1,0 +1,132 @@
+{
+  "titulo": "Bienes raíces como inversión",
+  "esencial": "Invertir en bienes raíces es comprar inmuebles —o participaciones en ellos— para obtener rentas y plusvalía. Su rendimiento real se mide descontando todos los costos (compra, impuestos, mantenimiento, meses vacíos, crédito), y a cambio exige mucho capital, es poco líquido y concentra el riesgo.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Un inmueble de inversión genera dinero por dos vías: la **renta** que pagan los inquilinos y la **plusvalía**, el aumento de su valor con el tiempo. La vivienda propia también es un activo, pero no produce renta en efectivo: su beneficio es no pagar alquiler (lo compara [[rentar-o-comprar|¿rentar o comprar?]])."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Forma de invertir", "Qué es", "Rasgos"],
+          "filas": [
+            ["Inmueble directo", "Comprar una casa, departamento, local o terreno para rentarlo o revenderlo.", "Control total; mucho capital, gestión y poca liquidez."],
+            ["Fideicomisos inmobiliarios cotizados", "Vehículos que poseen y rentan inmuebles y reparten la mayor parte de sus ingresos; cotizan en bolsa. En EE. UU. se llaman REIT; en México, FIBRAS [f3].", "Montos pequeños, liquidez de bolsa y diversificación entre muchos inmuebles; su precio se mueve como el de las acciones."],
+            ["Fondos inmobiliarios no cotizados y plataformas de inversión colectiva", "Participaciones en proyectos o carteras de inmuebles.", "Pueden ser difíciles de vender y menos transparentes [f3]."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "La medida básica es el **rendimiento neto de la renta** (*cap rate*): lo que deja el inmueble en un año después de gastos de operación, dividido entre su valor [f4]. A eso se suma o resta el cambio de valor del inmueble."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Concepto anual (ejemplo)", "Monto"],
+          "filas": [
+            ["Precio del departamento", "2 000 000"],
+            ["Renta bruta: 12 000 × 12 meses", "144 000"],
+            ["Un mes vacío al año", "−12 000"],
+            ["[[predial-y-mantenimiento|Predial, cuotas de mantenimiento]] y reparaciones", "−20 000"],
+            ["Seguro y administración", "−8 000"],
+            ["Ingreso neto de operación", "104 000"],
+            ["Rendimiento neto sobre el precio", "5,2 %"]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "El 7,2 % bruto (144 000 / 2 000 000) se reduce a 5,2 % neto, antes de impuestos sobre la renta de arrendamiento, que dependen del país (ver [[impuesto-sobre-la-renta|impuesto sobre la renta]]). Además, el primer año hay que restar los [[enganche-y-gastos-de-compra|gastos de compra]] (impuestos de adquisición, notario, avalúo), que se recuperan solo con años de renta. Las cifras son ilustrativas."
+        },
+        {
+          "t": "p",
+          "texto": "Con un [[credito-hipotecario|crédito hipotecario]] entra el **apalancamiento**: inviertes solo el enganche y el banco pone el resto. Si el inmueble rinde más que la tasa del crédito, la ganancia sobre tu dinero se multiplica; si rinde menos o baja de valor, la pérdida también, y la mensualidad se paga aunque no haya inquilino."
+        },
+        {
+          "t": "p",
+          "texto": "En el largo plazo, un estudio de 16 economías avanzadas entre 1870 y 2015 encontró que la vivienda rindió en promedio alrededor de 7 % real anual sumando rentas y plusvalía, similar a las acciones y con cerca de la mitad de su volatilidad [f1] [f2]. Son índices nacionales y diversificados: un solo inmueble puede salir mucho mejor o mucho peor."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Es la mayor inversión de muchas familias**, así que suele dominar su patrimonio y su riesgo: poca [[diversificacion|diversificación]] si todo está en un inmueble o una ciudad.",
+            "**La renta tiende a ajustarse con la inflación** en el tiempo, lo que protege parte del poder de compra, aunque los contratos fijan la renta por periodos.",
+            "**Es poco líquido**: vender puede tardar meses y cuesta comisiones e impuestos; no sirve como dinero de emergencia.",
+            "**Exige trabajo**: buscar inquilinos, cobrar, reparar y conocer las reglas del [[contrato-de-arrendamiento|contrato de arrendamiento]], o pagar a alguien que lo haga.",
+            "**Los fideicomisos cotizados** permiten exponerse al sector con poco dinero y repartido entre muchos inmuebles [f3]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Idea", "Lo que pasa en realidad"],
+          "filas": [
+            ["«Los inmuebles nunca bajan»", "Sí bajan: en la [[crisis-financiera-de-2008|crisis de 2008]] los precios de la vivienda cayeron con fuerza en varios países y muchos dueños quedaron debiendo más de lo que valía su casa."],
+            ["«La renta es ganancia pura»", "Hay que restar vacíos, mantenimiento, predial, seguros, impuestos y el costo del crédito."],
+            ["«Comprar en preventa siempre gana»", "Añade riesgo de retraso, de cambios en el proyecto o de que no se entregue."],
+            ["«Mi casa es mi mejor inversión»", "Es un activo valioso, pero cuesta mantenerla y no produce ingresos mientras la habitas."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Los rendimientos históricos de la vivienda son difíciles de medir con exactitud (gastos de mantenimiento, rentas imputadas, calidad de los datos) y varían mucho por país, ciudad y época [f1]. Las reglas de impuestos, arrendamiento y crédito dependen del país."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Registrar mis inmuebles",
+    "texto": "En Patrimonio · Activos agrega el inmueble en «Bienes y propiedades» con el porcentaje anual que esperas que suba o baje, y su hipoteca en Pasivos."
+  },
+  "comprueba": [
+    {
+      "p": "Un local vale 1 000 000, se renta en 90 000 al año y sus gastos anuales suman 30 000. ¿Cuál es su rendimiento neto sobre el precio?",
+      "o": ["9 %", "6 %", "3 %"],
+      "c": 1,
+      "x": "(90 000 − 30 000) / 1 000 000 = 6 %."
+    },
+    {
+      "p": "¿Qué hace el apalancamiento con un crédito hipotecario?",
+      "o": ["Elimina el riesgo", "Multiplica la ganancia y también la pérdida sobre tu dinero", "Solo baja los impuestos"],
+      "c": 1,
+      "x": "Inviertes menos dinero propio, así que cualquier cambio de valor pesa más sobre él."
+    },
+    {
+      "p": "¿Por qué un inmueble no sirve como fondo de emergencia?",
+      "o": ["Porque baja de valor", "Porque venderlo tarda y cuesta", "Porque paga impuestos"],
+      "c": 1,
+      "x": "Es poco líquido: no puedes convertirlo en efectivo rápido sin costo."
+    },
+    {
+      "p": "¿Qué ventaja tiene un fideicomiso inmobiliario cotizado (FIBRA o REIT) frente a comprar un departamento?",
+      "o": ["No puede bajar", "Se invierte con poco dinero en muchos inmuebles y se vende en bolsa", "No paga impuestos nunca"],
+      "c": 1,
+      "x": "Diversifica y es líquido, aunque su precio fluctúa como el de las acciones."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Una renta de 7,2 % bruto puede quedar en 5,2 % neto antes de impuestos." },
+    { "tipo": "mito", "texto": "«Los inmuebles nunca bajan»: pregúntale a quien compró en 2006." },
+    { "tipo": "error", "texto": "Calcular la rentabilidad de un departamento sin restar meses vacíos ni mantenimiento." }
+  ]
+}

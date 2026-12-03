@@ -1,0 +1,204 @@
+{
+  "titulo": "Apport personnel et frais d'acquisition",
+  "esencial": "L'**apport** est la part du prix du logement que tu paies avec ton propre argent ; le crédit couvre le reste. À part, il y a les **frais d'acquisition** (impôts, notaire, inscription au registre, expertise et commissions), qui ne sont presque jamais financés : au Mexique, les frais de notaire représentent environ 6 % à 8 % de la valeur, selon la CONDUSEF. Il faut réunir les deux sans te retrouver sans matelas de sécurité.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Une banque ou un organisme prête rarement 100 % de la valeur du logement. La part qu'il finance s'appelle la **quotité de financement** ; celle que tu apportes, l'**apport** : si la quotité est de 80 %, l'apport est de 20 %. L'apport n'est pas une dépense : il reste ton patrimoine, dans la maison. Les frais d'acquisition, en revanche, se paient une fois et ne se récupèrent pas [f5]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Frais",
+            "Ce que c'est",
+            "Qui les paie en général"
+          ],
+          "filas": [
+            [
+              "Impôt sur l'acquisition du bien",
+              "Impôt local sur l'achat ; au Mexique, l'ISAI, dont le taux est fixé par chaque État ou municipalité.",
+              "L'acheteur."
+            ],
+            [
+              "Honoraires du notaire",
+              "Pour vérifier l'opération, rédiger l'acte et effectuer les formalités. Voir [[que-hace-un-notario|ce que fait un notaire]].",
+              "L'acheteur, sauf accord contraire."
+            ],
+            [
+              "Droits d'inscription",
+              "Pour inscrire l'achat (et l'hypothèque) au registre public de la propriété.",
+              "L'acheteur."
+            ],
+            [
+              "Expertise",
+              "Rapport d'estimation de la valeur du logement exigé pour le crédit. Voir [[avaluo-y-escrituras|expertise et acte de vente]].",
+              "L'acheteur."
+            ],
+            [
+              "Frais de dossier et autres frais du crédit",
+              "Ce que facture l'établissement pour accorder le crédit : ouverture, enquête, premières primes d'assurance.",
+              "L'acheteur."
+            ],
+            [
+              "Impôt sur la plus-value de la vente",
+              "Au Mexique, l'ISR (impôt sur le revenu) du vendeur, qui peut être exonéré s'il s'agit de sa résidence principale, dans certaines limites.",
+              "Le vendeur."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Au Mexique, la CONDUSEF, l'organisme de protection des usagers des services financiers, estime les frais de notaire — honoraires, ISAI et inscriptions — entre 6 % et 8 % de la valeur du logement [f1]. Les chiffres exacts dépendent de l'État, de la valeur et de l'établissement : demande un devis écrit au notaire et à la banque."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Les **liquidités dont tu as besoin** le jour de la signature sont l'apport plus les frais d'acquisition ; mieux vaut ajouter une marge pour le déménagement, les premières réparations et les meubles, et ne pas toucher à ton [[fondo-de-emergencia|fonds d'urgence]] :"
+        },
+        {
+          "t": "p",
+          "texto": "$\\text{Liquidités} = V \\cdot (e + g) + \\text{marge}$, où $V$ est la valeur du logement, $e$ le pourcentage d'apport et $g$ celui des frais d'acquisition."
+        },
+        {
+          "t": "p",
+          "texto": "La mise de fonds initiale varie beaucoup d'un établissement à l'autre. Dans un exemple de 2026 avec le simulateur de la CONDUSEF, pour un logement de 2 000 000 avec 20 % d'apport sur 15 ans, la mise de fonds initiale allait de 400 000 dans une banque à 553 916 dans une autre, bien que cette dernière ait la mensualité la plus basse [f2][f3]. Compare les deux, pas seulement l'une."
+        },
+        {
+          "t": "p",
+          "texto": "**Plus d'apport** signifie un crédit plus petit : la mensualité baisse, les intérêts totaux baissent et le taux s'améliore parfois. **Moins d'apport** te permet d'acheter plus tôt et de garder des liquidités, mais rend le [[credito-hipotecario|crédit immobilier]] plus cher. À un taux de 10,5 % sur 20 ans, chaque tranche de 100 000 d'apport supplémentaire réduit la mensualité d'environ 998 et les intérêts totaux d'environ 139 611."
+        },
+        {
+          "t": "nota",
+          "texto": "Selon le pays, il existe des aides pour l'apport. Au Mexique, le solde du sous-compte logement de l'Infonavit, que l'employeur alimente avec 5 % du salaire, peut être affecté au crédit dans le cadre du paiement [f4] ; le Fovissste propose un dispositif similaire pour les agents de l'État."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Tu veux un logement de 2 000 000. Tu comptes 7 % de frais d'acquisition (dans la fourchette de la CONDUSEF) et un crédit à 10,5 % sur 20 ans. Compare un apport de 10 % et de 20 %.",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Frais d'acquisition dans les deux cas :",
+          "tex": "2\\,000\\,000 \\times 0{,}07 = 140\\,000"
+        },
+        {
+          "texto": "Apport de 10 % : liquidités = 200 000 + 140 000 = 340 000 ; crédit de 1 800 000 → mensualité ≈ 17 970,84 ; intérêts totaux ≈ 2 513 001."
+        },
+        {
+          "texto": "Apport de 20 % : liquidités = 400 000 + 140 000 = 540 000 ; crédit de 1 600 000 → mensualité ≈ 15 974,08 ; intérêts totaux ≈ 2 233 779."
+        },
+        {
+          "texto": "Réunir 200 000 de plus économise environ 1 997 par mois et environ 279 222 d'intérêts sur 20 ans. Si les réunir te demandait plusieurs années de loyer, compare avec [[rentar-o-comprar|louer ou acheter]]."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Oublier les frais d'acquisition fait échouer beaucoup d'achats** : à 7 %, pour un logement de 2 000 000, cela fait 140 000 que le crédit ne couvre pas.",
+            "**L'apport est un gros objectif d'épargne avec une échéance** : divise-le en versements mensuels. Voir [[metas-de-ahorro|objectifs d'épargne]] et [[ahorro-automatico|épargne automatique]].",
+            "**Un bon apport réduit le risque** : si les prix baissent, il est moins probable que tu doives plus que ce que vaut la maison.",
+            "**Des liquidités après l'achat** : se retrouver sans épargne au moment même où commencent les dettes et les frais de propriétaire (taxe foncière, charges, réparations) est la situation la plus fragile."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idée",
+            "Ce qui se passe en réalité"
+          ],
+          "filas": [
+            [
+              "« Si j'ai l'apport, je peux acheter. »",
+              "Il manque les frais d'acquisition, qui au Mexique représentent généralement 6 % à 8 % de la valeur rien que pour la partie notariale [f1]."
+            ],
+            [
+              "« L'apport, c'est de l'argent perdu. »",
+              "C'est ton capital, dans le logement ; ce qui ne se récupère pas, ce sont les frais d'acquisition et les intérêts."
+            ],
+            [
+              "« Le plus petit apport est toujours le meilleur choix. »",
+              "Tu gardes des liquidités, mais tu paies plus d'intérêts ; l'idéal dépend de ton matelas de sécurité et du taux."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Créer l'objectif dans l'espace Finances",
+    "texto": "Dans Épargne, crée un objectif avec l'apport plus les frais d'acquisition et la date à laquelle tu veux acheter ; tu verras combien mettre de côté chaque mois."
+  },
+  "comprueba": [
+    {
+      "p": "La banque finance 85 % de la valeur du logement. Quel pourcentage représente ton apport ?",
+      "o": [
+        "85 %",
+        "15 %",
+        "Cela dépend du notaire"
+      ],
+      "c": 1,
+      "x": "L'apport est ce que la quotité de financement ne couvre pas : 100 % − 85 % = 15 %."
+    },
+    {
+      "p": "Lequel de ces paiements NE se récupère PAS lors de l'achat d'un logement ?",
+      "o": [
+        "L'apport",
+        "Les frais de notaire",
+        "Le remboursement du capital"
+      ],
+      "c": 1,
+      "x": "L'apport et le capital remboursé restent du patrimoine ; les frais de notaire se paient et ne reviennent pas."
+    },
+    {
+      "p": "Logement de 1 500 000, apport de 10 % et frais d'acquisition de 7 %. De combien de liquidités as-tu besoin au minimum ?",
+      "o": [
+        "150 000",
+        "255 000",
+        "105 000"
+      ],
+      "c": 1,
+      "x": "150 000 d'apport plus 105 000 de frais : 1 500 000 × 0,17 = 255 000, sans compter la marge."
+    },
+    {
+      "p": "Deux banques : l'une a la mensualité la plus basse, l'autre la mise de fonds initiale la plus basse. Que fais-tu ?",
+      "o": [
+        "Je choisis toujours la mensualité la plus basse",
+        "Je compare les deux ainsi que le total payé avec mes liquidités disponibles",
+        "Je choisis la mise de fonds la plus basse sans regarder le reste"
+      ],
+      "c": 1,
+      "x": "Dans le simulateur de la CONDUSEF, la banque à la mensualité la plus basse demandait près de 154 000 de plus au départ : il faut tout regarder."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "error",
+      "texto": "Réunir seulement l'apport et oublier les frais d'acquisition : au Mexique, entre 6 % et 8 % de la valeur."
+    },
+    {
+      "tipo": "dato",
+      "texto": "Pour la même maison, la mise de fonds initiale variait de 400 000 à près de 554 000 selon la banque."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Combien économises-tu en intérêts en apportant 20 % au lieu de 10 % ?"
+    }
+  ]
+}

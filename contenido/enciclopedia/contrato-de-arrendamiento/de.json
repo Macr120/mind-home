@@ -1,0 +1,217 @@
+{
+  "titulo": "Mietvertrag",
+  "esencial": "Er ist der Vertrag, mit dem der Vermieter dir die zeitweise Nutzung einer Immobilie gegen eine Miete überlässt. Er sollte Miete, Laufzeit, Sicherheit, Zustand der Immobilie und die Pflichten jeder Seite schriftlich festhalten; das Zivilrecht jedes Landes (in Mexiko jedes Bundesstaats) setzt Mindestregeln, die der Vertrag nicht aufheben kann.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Ein Mietverhältnis liegt vor, wenn sich eine Partei verpflichtet, den zeitweisen Gebrauch einer Sache zu überlassen, und die andere, dafür einen bestimmten Preis zu zahlen, die **Miete** [f1]. Er ist ein gegenseitiger und entgeltlicher [[que-es-un-contrato|Vertrag]]: Beide verpflichten sich, und beide erhalten etwas. Er überträgt kein Eigentum: Der Mieter nutzt die Immobilie nur für eine bestimmte Zeit."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Begriff",
+            "Bedeutung"
+          ],
+          "filas": [
+            [
+              "Vermieter",
+              "Wer die Immobilie vermietet; meist der Eigentümer oder jemand, den er dazu ermächtigt hat."
+            ],
+            [
+              "Mieter",
+              "Wer die Immobilie nutzt und die Miete zahlt."
+            ],
+            [
+              "Bürge oder Gesamtschuldner",
+              "Ein Dritter, der haftet, wenn der Mieter nicht zahlt. Siehe [[deposito-fiador-y-aval|Kaution, Bürge und Aval]]."
+            ],
+            [
+              "Mietkaution",
+              "Geld, das der Mieter zu Beginn übergibt, um Rückstände oder Schäden abzudecken; es wird am Ende zurückgegeben, wenn es keine gibt."
+            ],
+            [
+              "Laufzeit",
+              "Wie lange der Vertrag dauert. Nach dem mexikanischen Bundeszivilgesetzbuch (Código Civil Federal) darf die Miete von Wohnraum 10 Jahre nicht überschreiten [f1]."
+            ],
+            [
+              "Untervermietung",
+              "Die Immobilie ganz oder teilweise an jemand anderen vermieten. Ohne Zustimmung des Vermieters ist sie nicht erlaubt [f1]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Die [[elementos-de-un-contrato|Elemente]] jedes Vertrags gelten auch hier, aber für Wohnraum gibt es eigene Regeln, denn es geht darum, wo eine Familie lebt. Sie stehen im Zivilrecht, sind **je nach Land** verschieden und in Mexiko je nach Bundesstaat. Als Beispiel verlangt das Bundeszivilgesetzbuch, dass der Wohnraummietvertrag **schriftlich** geschlossen wird (fehlt die Schriftform, wird dies dem Vermieter angelastet) und mindestens Folgendes enthält [f1]:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "Namen von Vermieter und Mieter.",
+            "Lage und genaue Beschreibung der Immobilie, ihrer Installationen und ihres Zubehörs sowie ihres Zustands.",
+            "Höhe der Miete (in Landeswährung), Zahlungsweise und Zahlungstermin.",
+            "Die Sicherheit, falls es eine gibt.",
+            "Ausdrücklicher Hinweis, dass die Nutzung zu Wohnzwecken erfolgt.",
+            "Die Laufzeit des Vertrags.",
+            "Die zusätzlichen Pflichten, die die Parteien vereinbaren."
+          ]
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Der Vermieter muss",
+            "Der Mieter muss"
+          ],
+          "filas": [
+            [
+              "Die Immobilie in bewohnbarem Zustand übergeben, hygienisch und sicher.",
+              "Die Miete wie vereinbart und fristgerecht zahlen."
+            ],
+            [
+              "Die zur Erhaltung nötigen Reparaturen ausführen.",
+              "Für Schäden haften, die er oder die Menschen, die mit ihm wohnen, schuldhaft verursachen."
+            ],
+            [
+              "Die Nutzung nicht stören, außer bei dringenden Reparaturen, und den ungestörten Gebrauch gewährleisten.",
+              "Sie nur wie vereinbart (zum Wohnen) nutzen und die kleinen Reparaturen des täglichen Gebrauchs ausführen."
+            ],
+            [
+              "Für verborgene Mängel haften, die schon vor der Vermietung bestanden.",
+              "Sie so zurückgeben, wie er sie erhalten hat, abgesehen von der Abnutzung durch die Zeit."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "So legt es zum Beispiel das Bundeszivilgesetzbuch fest [f1]. Weitere Regeln desselben Gesetzbuchs für Wohnraum: Die Mindestdauer beträgt für beide Seiten **ein Jahr**, sofern nichts anderes vereinbart ist; die Miete wird nachträglich monatlich gezahlt, wenn nichts anderes vereinbart wurde; der Vertrag endet weder mit dem Tod des Vermieters noch mit dem des Mieters, und wer mit dem Mieter zusammenlebte, kann ihn fortsetzen; und läuft die Frist ab und bleibt der Mieter ohne Widerspruch wohnen, läuft der Vertrag auf unbestimmte Zeit weiter [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "In **Mexiko-Stadt** darf die Wohnungsmiete seit der Reform von 2024 nur einmal im Jahr steigen, und die Erhöhung darf die von der Banco de México, der Zentralbank, gemeldete [[inflacion|Inflation]] des Vorjahres nicht übersteigen; der Oberste Gerichtshof bestätigte diese Regel 2026, ebenso ein digitales Vertragsregister der Stadtregierung [f2][f3]."
+        },
+        {
+          "t": "imagen",
+          "archivo": "cartel-renta.jpg",
+          "alt": "Metallschild an der Fassade eines Gebäudes mit der spanischen Aufschrift „Arbeitsministerium. Dieses Haus genießt die Vorteile des Gesetzes vom 23. Nov. 1944 und unterliegt der Mietbegrenzung“, über der Hausnummer 517.",
+          "pie": "Schild an einem Gebäude „mit begrenzter Miete“ nach einem Gesetz von 1944: ein historisches Beispiel für Mietpreiskontrolle."
+        },
+        {
+          "t": "p",
+          "texto": "Wie er endet: mit Ablauf der Laufzeit, durch Einigung der Parteien oder durch **Aufhebung**. Der Vermieter kann sie unter anderem wegen Zahlungsverzugs verlangen, wegen Nutzung der Immobilie zu einem anderen Zweck, wegen Untervermietung ohne Erlaubnis oder wegen schwerer Schäden; der Mieter zum Beispiel, wenn der Vermieter die nötigen Reparaturen nicht ausführt [f1]. Siehe [[incumplimiento-de-contrato|Vertragsbruch]]."
+        },
+        {
+          "t": "nota",
+          "texto": "Je nach Land kann das Wohnraummietrecht ganz anders sein: längere Mindestlaufzeiten, Obergrenzen für Kaution oder Mieterhöhungen oder besondere Räumungsverfahren. Prüfe das Recht deines Landes oder Bundesstaats, bevor du unterschreibst."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Er ist dein Beweis**: Im Streitfall zählen das Schriftliche und die Zahlungsbelege mehr als jede mündliche Absprache.",
+            "**Das Übergabeprotokoll schützt deine Kaution**: Hast du die Immobilie ohne Beschreibung ihres Zustands übernommen, vermutet das Gesetz, dass du sie in gutem Zustand erhalten hast [f1]. Notiere und fotografiere beim Einzug alles.",
+            "**Klauseln, die dem Gesetz widersprechen, gelten nicht**: zum Beispiel der Verzicht auf Regeln, die das Gesetz für unverzichtbar erklärt. Siehe [[clausulas-abusivas|missbräuchliche Klauseln]].",
+            "**Ihn vor der Unterschrift zu lesen erspart Überraschungen** bei Erhöhungen, Vertragsstrafen bei vorzeitigem Auszug, der Frage, wer Hausgeld, Grundsteuer oder Reparaturen zahlt, und wie die Kaution zurückgezahlt wird. Siehe [[antes-de-firmar|vor der Unterschrift eines Vertrags]].",
+            "Mietest du über eine Immobilienagentur, die für ihre Dienstleistung Geld verlangt, kannst du dich in Mexiko bei der Profeco, der Verbraucherschutzbehörde, über diese Dienstleistung beschweren; Streitigkeiten zwischen Vermieter und Mieter werden vor den Zivilgerichten oder durch Mediation gelöst [f4]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Vorstellung",
+            "Was das Gesetz sagt (Beispiel: Mexiko)"
+          ],
+          "filas": [
+            [
+              "„Ohne unterschriebenen Vertrag gibt es kein Mietverhältnis.“",
+              "Das Mietverhältnis besteht, wenn es Nutzung und Miete gibt; das Fehlen der Schriftform wird dem Vermieter angelastet [f1]."
+            ],
+            [
+              "„Der Eigentümer darf jederzeit hinein, es ist sein Haus.“",
+              "Solange der Vertrag läuft, muss er den ungestörten Gebrauch gewährleisten und darf ihn nicht stören, außer bei dringenden Reparaturen [f1]."
+            ],
+            [
+              "„Der Vermieter kann die Miete erhöhen, wann er will.“",
+              "Während der Laufzeit gilt die vereinbarte Miete; in Mexiko-Stadt ist die jährliche Erhöhung zudem gedeckelt [f3]."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Miete im Bereich Finanzen eintragen",
+    "texto": "Trag die Miete unter Ausgaben als monatliche Fixkosten ein, um zu sehen, wie viel sie in deinem Budget ausmacht."
+  },
+  "comprueba": [
+    {
+      "p": "Du hast die Wohnung ohne Übergabeprotokoll und ohne Fotos übernommen, und beim Auszug verlangt der Eigentümer Schadenersatz. Was vermutet das mexikanische Recht?",
+      "o": [
+        "Dass du sie in schlechtem Zustand übernommen hast",
+        "Dass du sie in gutem Zustand übernommen hast, solange nichts anderes bewiesen ist",
+        "Nichts: Der Eigentümer muss alles beweisen"
+      ],
+      "c": 1,
+      "x": "Ohne Zustandsbeschreibung wird vermutet, dass du sie in gutem Zustand übernommen hast; deshalb schützt das Übergabeprotokoll auch dich."
+    },
+    {
+      "p": "Wer muss die Reparaturen ausführen, die nötig sind, damit die Wohnung bewohnbar bleibt?",
+      "o": [
+        "Der Mieter",
+        "Der Vermieter",
+        "Wer sie zuerst bemerkt"
+      ],
+      "c": 1,
+      "x": "Der Vermieter muss die Immobilie erhalten; dem Mieter obliegen nur die kleinen Abnutzungen des täglichen Gebrauchs."
+    },
+    {
+      "p": "Die Vertragslaufzeit endet, und du wohnst weiter dort und zahlst, ohne dass jemand widerspricht. Was gilt nach dem Bundeszivilgesetzbuch?",
+      "o": [
+        "Du musst sofort ausziehen",
+        "Der Vertrag läuft auf unbestimmte Zeit weiter",
+        "Er verlängert sich automatisch um ein weiteres Jahr mit freier Erhöhung"
+      ],
+      "c": 1,
+      "x": "Er läuft auf unbestimmte Zeit weiter, und jede Partei kann ihn mit vorheriger Ankündigung beenden."
+    },
+    {
+      "p": "Darfst du ein Zimmer der Wohnung ohne Erlaubnis des Vermieters untervermieten?",
+      "o": [
+        "Ja, wenn du die Miete pünktlich zahlst",
+        "Nein: Seine Zustimmung ist nötig, und ohne sie ist es ein Aufhebungsgrund",
+        "Ja, wenn es weniger als ein Jahr ist"
+      ],
+      "c": 1,
+      "x": "Untervermietung ohne Zustimmung macht dich für Schäden haftbar und erlaubt dem Vermieter, den Vertrag aufzuheben."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "error",
+      "texto": "Beim Einzug kein Übergabeprotokoll mit Fotos machen: Das Gesetz vermutet, dass du alles in gutem Zustand übernommen hast."
+    },
+    {
+      "tipo": "dato",
+      "texto": "In Mexiko-Stadt darf die Wohnungsmiete nicht stärker steigen als die Inflation des Vorjahres."
+    },
+    {
+      "tipo": "mito",
+      "texto": "„Der Eigentümer darf jederzeit hinein“: Das Gesetz verpflichtet ihn, deinen ungestörten Gebrauch zu respektieren."
+    }
+  ]
+}

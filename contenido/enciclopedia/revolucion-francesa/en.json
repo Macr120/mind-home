@@ -1,0 +1,184 @@
+{
+  "titulo": "French Revolution",
+  "esencial": "Between 1789 and 1799 France overthrew absolute monarchy and the society of privileged estates, proclaimed equality before the law and national sovereignty, and went through a radical republic and a European war until Napoleon Bonaparte seized power.",
+  "partes": [
+    {
+      "tipo": "cuandoDonde",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "France, from the summoning of the Estates-General (May 1789) to the coup of 18 Brumaire (9 November 1799). Paris was the political center, but there were peasant uprisings, civil war in the west (the Vendée) and war against almost all of Europe [f1]."
+        }
+      ]
+    },
+    {
+      "tipo": "causas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**A bankrupt state**: wars, especially support for American independence, left a [[deuda-publica|debt]] whose [[interes-compuesto|interest]] consumed a large share of the budget; the nobility and clergy refused to pay taxes to cover it [f1].",
+            "**A society of estates**: the clergy (First Estate) and nobility (Second) enjoyed tax and legal privileges; the Third Estate —bourgeoisie, artisans and peasants, the vast majority— bore the taxes [f1].",
+            "**Economic crisis**: the poor harvest of 1788 sent the price of bread soaring in 1789, the main expense of poor families [f5].",
+            "**Enlightenment ideas**: national sovereignty, separation of powers and natural rights offered a language to challenge absolutism [f1]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "quePaso",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**1789, the end of the Old Regime.** The Third Estate's deputies declared themselves the National Assembly and swore not to disband until France had a constitution (the Tennis Court Oath). The people of Paris stormed the Bastille on 14 July. In August the Assembly abolished feudal privileges and adopted the Declaration of the Rights of Man and of the Citizen [f2]."
+        },
+        {
+          "t": "imagen",
+          "archivo": "toma-bastilla.jpg",
+          "alt": "Painting of the armed crowd storming the Bastille fortress, with cannons and smoke.",
+          "pie": "The storming of the Bastille, 14 July 1789. Anonymous painting."
+        },
+        {
+          "t": "p",
+          "texto": "**1789–1792, constitutional monarchy.** The 1791 Constitution limited the king's power, but Louis XVI tried to flee (Varennes, June 1791) and lost the people's trust. In 1792 war began against Austria and Prussia; in August the Tuileries palace was stormed and in September the Republic was proclaimed [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "**1792–1794, the radical republic.** The Convention tried and executed Louis XVI (21 January 1793). Facing foreign war and internal revolts, the Committee of Public Safety, dominated by Robespierre, imposed the Terror: about 17,000 official death sentences and many more deaths in prison or without trial [f3]. Robespierre fell and was executed in July 1794 (9 Thermidor)."
+        },
+        {
+          "t": "p",
+          "texto": "**1795–1799, the Directory.** A more moderate government of five directors faced instability, economic crisis and coups, and relied more and more on the army. Napoleon Bonaparte overthrew it on 18 Brumaire 1799 [f1]."
+        }
+      ]
+    },
+    {
+      "tipo": "fechasClave",
+      "bloques": [
+        {
+          "t": "linea",
+          "fechas": [
+            {
+              "t": "Opening of the Estates-General",
+              "a": 1789
+            },
+            {
+              "t": "Storming of the Bastille",
+              "a": 1789
+            },
+            {
+              "t": "Declaration of the Rights of Man and of the Citizen",
+              "a": 1789
+            },
+            {
+              "t": "First Constitution and flight to Varennes",
+              "a": 1791
+            },
+            {
+              "t": "Proclamation of the Republic",
+              "a": 1792
+            },
+            {
+              "t": "Execution of Louis XVI",
+              "a": 1793
+            },
+            {
+              "t": "Fall of Robespierre (9 Thermidor)",
+              "a": 1794
+            },
+            {
+              "t": "Coup of 18 Brumaire",
+              "a": 1799
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "consecuencias",
+      "bloques": [
+        {
+          "t": "imagen",
+          "archivo": "declaracion-1789.jpg",
+          "alt": "Painting with the text of the Declaration of the Rights of Man and of the Citizen between two allegorical figures.",
+          "pie": "The 1789 Declaration of the Rights of Man and of the Citizen, painted by Jean-Jacques-François Le Barbier."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**End of privilege**: equality before the law and in taxation; feudal dues disappear [f2].",
+            "**Rights and national sovereignty**: the 1789 Declaration is still in force as part of the French constitution and inspired later bills of rights [f2].",
+            "**A modern, centralized state**: departments, uniform administration, the metric system and, under Napoleon, the 1804 Civil Code [f1].",
+            "**Nationalism and citizen armies**: the revolutionary wars created the idea of the nation in arms and spread revolutionary ideas across Europe [f1].",
+            "**Slavery**: the Convention abolished it in the colonies in 1794; Napoleon restored it in 1802 and it was not finally abolished until 1848 [f1]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "debates",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "The classic Marxist interpretation (Lefebvre, Soboul) saw it as a revolution of the bourgeoisie against the feudal aristocracy [f5]. From the 1960s, \"revisionist\" historians such as Furet challenged that social reading and stressed politics, language and the Revolution's own dynamic, which led from the liberalism of 1789 to the Terror [f4]. Today the roles of women, the peasantry and the colonies are also studied."
+        }
+      ]
+    }
+  ],
+  "comprueba": [
+    {
+      "p": "What problem forced Louis XVI to summon the Estates-General?",
+      "o": [
+        "A foreign invasion",
+        "The bankruptcy of the treasury",
+        "The death of the heir"
+      ],
+      "c": 1,
+      "x": "War debt made higher taxes necessary, and the privileged refused to pay them."
+    },
+    {
+      "p": "What happened on 14 July 1789?",
+      "o": [
+        "The storming of the Bastille",
+        "The execution of the king",
+        "Napoleon's coup"
+      ],
+      "c": 0,
+      "x": "The storming of the Bastille became the symbol of the Revolution's start; it is France's national day."
+    },
+    {
+      "p": "Which period is known as the Terror?",
+      "o": [
+        "1789–1791",
+        "1793–1794",
+        "1795–1799"
+      ],
+      "c": 1,
+      "x": "From 1793 to Robespierre's fall in July 1794."
+    },
+    {
+      "p": "How did the Revolution end, by the usual date?",
+      "o": [
+        "With the Bourbon restoration",
+        "With Napoleon's coup of 18 Brumaire",
+        "With the 1791 Constitution"
+      ],
+      "c": 1,
+      "x": "On 9 November 1799 Bonaparte overthrew the Directory and began the Consulate."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "The 1789 Declaration is still in force today inside the French constitution."
+    },
+    {
+      "tipo": "error",
+      "texto": "The Revolution didn't start as a republic: France stayed a monarchy for three more years."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "How did a revolution for freedom end with an emperor?"
+    }
+  ]
+}

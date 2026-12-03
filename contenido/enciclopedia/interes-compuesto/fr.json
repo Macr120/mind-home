@@ -1,0 +1,258 @@
+{
+  "titulo": "Intérêts composés",
+  "esencial": "Ce sont les intérêts calculés sur le capital initial plus les intérêts déjà accumulés : chaque période rapporte sur une base plus grande, c'est pourquoi le solde croît de façon exponentielle et non en ligne droite.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "L'intérêt est le prix de l'argent dans le temps : ce que facture celui qui prête et ce que paie celui qui emprunte. Avec l'intérêt **simple**, seul le capital initial produit des intérêts. Avec l'intérêt **composé**, les intérêts de chaque période s'ajoutent au capital (ils sont *capitalisés*) et, à partir de ce moment, produisent eux aussi des intérêts [f2]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Terme",
+            "Signification"
+          ],
+          "filas": [
+            [
+              "Capital initial ($C_0$)",
+              "La somme avec laquelle tu commences."
+            ],
+            [
+              "Taux ($r$)",
+              "Le pourcentage payé par période, en décimal (7 % = 0,07)."
+            ],
+            [
+              "Période ($n$)",
+              "Le nombre de capitalisations : années, mois, jours."
+            ],
+            [
+              "Capitalisation",
+              "Le moment où l'intérêt s'ajoute au capital."
+            ],
+            [
+              "Taux annuel effectif (TAEG/TAE)",
+              "Le taux annuel équivalent qui résulte de plusieurs capitalisations dans l'année ; il sert à comparer les produits."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "À chaque période, le solde est multiplié par $(1 + r)$. Après $n$ périodes, le capital vaut $C_n = C_0(1+r)^n$ [f2]. Comme l'exposant est le temps, la croissance s'accélère : les dernières années apportent bien plus que les premières."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "n",
+            "nombre": "Années",
+            "desde": 0,
+            "hasta": 40
+          },
+          "y": {
+            "nombre": "Capital"
+          },
+          "series": [
+            {
+              "expr": "C*(1+r)^n",
+              "nombre": "Intérêts composés"
+            },
+            {
+              "expr": "C*(1+r*n)",
+              "nombre": "Intérêts simples"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "r",
+              "nombre": "Taux annuel",
+              "min": 0,
+              "max": 0.15,
+              "paso": 0.005,
+              "valor": 0.07,
+              "formato": "%"
+            },
+            {
+              "var": "C",
+              "nombre": "Capital initial",
+              "min": 1000,
+              "max": 100000,
+              "paso": 1000,
+              "valor": 10000
+            }
+          ],
+          "pie": "Fais varier le taux : avec l'intérêt simple, la droite ne fait que s'incliner ; avec l'intérêt composé, la courbe s'envole et l'écart entre les deux se creuse chaque année."
+        },
+        {
+          "t": "p",
+          "texto": "Si la banque capitalise $m$ fois par an avec un taux nominal annuel $r$, la formule est $C_t = C_0(1+r/m)^{mt}$. Plus la capitalisation est fréquente, plus le résultat est élevé, avec une limite : la capitalisation continue, $C_t = C_0 e^{rt}$ [f2]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Capitalisation d'un taux nominal de 10 %",
+            "Taux annuel effectif"
+          ],
+          "filas": [
+            [
+              "Annuelle",
+              "10,00 %"
+            ],
+            [
+              "Mensuelle",
+              "10,47 %"
+            ],
+            [
+              "Quotidienne",
+              "10,52 %"
+            ],
+            [
+              "Continue",
+              "10,52 %"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Règle de 72** : l'argent double en environ $72 / (\\text{taux en \\%})$ périodes. À 7 % par an, $72/7 \\approx 10{,}3$ ans ; la valeur exacte est $\\ln 2 / \\ln 1{,}07 \\approx 10{,}24$ ans. L'approximation est bonne entre 4 % et 12 %."
+        },
+        {
+          "t": "p",
+          "texto": "Cela fonctionne de la même façon dans l'autre sens : dans une dette, les intérêts impayés s'ajoutent au solde et produisent de nouveaux intérêts. C'est pourquoi une [[tarjeta-de-credito|carte de crédit]] sur laquelle on ne verse que le [[pago-minimo|paiement minimum]] peut mettre des années à être soldée."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "C_n = C_0\\,(1+r)^n",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$C_n$ : capital à la fin de la période $n$.",
+            "$C_0$ : capital initial.",
+            "$r$ : taux par période, en décimal.",
+            "$n$ : nombre de périodes.",
+            "Pour isoler le temps : $n = \\ln(C_n/C_0) / \\ln(1+r)$."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Tu places 10 000 à 7 % par an pendant 10 ans, sans retirer les intérêts. Combien as-tu à la fin, et combien aurais-tu avec des intérêts simples ?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Intérêts composés : applique la formule.",
+          "tex": "C_{10} = 10\\,000 \\cdot 1{,}07^{10} = 10\\,000 \\cdot 1{,}96715 \\approx 19\\,671{,}51"
+        },
+        {
+          "texto": "Intérêts simples : l'intérêt de chaque année est toujours de 700.",
+          "tex": "10\\,000 + 10 \\cdot 700 = 17\\,000"
+        },
+        {
+          "texto": "La différence, 2 671,51, correspond aux intérêts produits par les intérêts précédents."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Le temps pèse plus que le montant** : commencer à épargner tôt compte généralement plus que verser davantage plus tard, car cela donne plus de périodes à l'exposant [f1].",
+            "**Les frais se composent aussi** : des [[comisiones-de-inversion|frais annuels]] de 1 % sont prélevés chaque année sur un solde qui a déjà grossi, et leur effet cumulé sur des décennies est important.",
+            "**Les dettes chères font boule de neige** : [[metodo-avalancha|rembourser d'abord celles au taux le plus élevé]] réduit le montant qui se compose contre toi.",
+            "**Comparer des produits exige de regarder le taux effectif**, pas le taux nominal, car la fréquence de capitalisation change le résultat."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "La formule suppose un taux constant et que tout est réinvesti. Dans les placements réels, la rentabilité varie d'une année à l'autre et peut être négative : l'intérêt composé décrit la moyenne géométrique, il ne garantit pas un résultat."
+        },
+        {
+          "t": "p",
+          "texto": "Ce qui compte pour ton pouvoir d'achat, c'est le taux **réel**, une fois l'[[inflacion|inflation]] déduite : $(1+i)/(1+\\pi) - 1$, où $i$ est le taux nominal et $\\pi$ l'inflation [f3]. Avec 5 % d'intérêt et 6 % d'inflation, tu perds du pouvoir d'achat même si le solde augmente."
+        },
+        {
+          "t": "nota",
+          "texto": "Les impôts sur les revenus de placement réduisent le taux effectif ; ils se calculent selon la loi de chaque pays."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Le calculer dans Finances",
+    "texto": "Essaie avec ta propre épargne et ton propre taux dans les calculatrices financières de Finances."
+  },
+  "comprueba": [
+    {
+      "p": "Tu places 1 000 à 10 % par an en intérêts composés. Combien as-tu au bout de 2 ans ?",
+      "o": [
+        "1 200",
+        "1 210",
+        "1 100"
+      ],
+      "c": 1,
+      "x": "La première année, tu gagnes 100 ; la deuxième, 10 % de 1 100, soit 110 : 1 000 · 1,1² = 1 210."
+    },
+    {
+      "p": "Selon la règle de 72, en combien de temps l'argent double-t-il à 6 % par an ?",
+      "o": [
+        "6 ans",
+        "12 ans",
+        "72 ans"
+      ],
+      "c": 1,
+      "x": "72 / 6 = 12 ans ; la valeur exacte est ln 2 / ln 1,06 ≈ 11,9."
+    },
+    {
+      "p": "À taux nominal égal, quelle capitalisation rapporte le plus en fin d'année ?",
+      "o": [
+        "Annuelle",
+        "Mensuelle",
+        "Quotidienne"
+      ],
+      "c": 2,
+      "x": "Plus l'intérêt s'ajoute souvent au capital, plus le taux effectif est élevé."
+    },
+    {
+      "p": "Ton épargne rapporte 5 % et l'inflation est de 6 %. Que devient ton pouvoir d'achat ?",
+      "o": [
+        "Il augmente de 5 %",
+        "Il reste le même",
+        "Il baisse"
+      ],
+      "c": 2,
+      "x": "Le taux réel est (1,05 / 1,06) − 1 ≈ −0,94 % : le solde augmente, mais il achète moins."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "À 7 % par an, ton argent double en une dizaine d'années sans que tu fasses quoi que ce soit."
+    },
+    {
+      "tipo": "error",
+      "texto": "Ne payer que le minimum de la carte : les intérêts composés jouent contre toi."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Qu'est-ce qui rapporte le plus : épargner 10 ans à partir de 25 ans, ou 30 ans à partir de 35 ans ?"
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "titulo": "Tracking your expenses",
+  "esencial": "Record every expense with its date, amount and category for at least one full month, including small payments and automatic ones; when the month closes, add up each category and compare it with your budget.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "A faithful picture of where your money goes, which is the raw material of any [[presupuesto-personal|personal budget]]. Tracking a whole month, not just a week or two, lets you see all your income and expenses together, including those that only appear once a month [f1]. This is how many people discover small expenses that add up and don't match their priorities [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "It is an uncommon habit: in Mexico, 53.2% of adults kept some kind of record of their income and expenses in 2023, and only 32.8% felt they stuck to it [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "A single place to write things down: an app (such as Finance's Expenses section), a spreadsheet or a notebook. What matters is that it's always the same one.",
+            "Your bank and card statements for the month, to cross-check what you paid by card or transfer.",
+            "An envelope or a folder on your phone for receipts and proof of payment [f1].",
+            "A short list of categories (8 to 12): housing and utilities, groceries, eating out, transportation, health, education, leisure, clothing, debt, other.",
+            "Five minutes a day or ten at the end of each week."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "If you use a finance app, check what data it asks for and what it does with it before giving it access to your accounts; the CFPB (the US Consumer Financial Protection Bureau) recommends reading its protection tips for digital money apps [f1]. See [[proteccion-de-datos-personales|personal data protection]].",
+            "Never share passwords, PINs or verification codes with an app or a person to \"sync\" your expenses; download apps only from the official store.",
+            "Don't keep photos of both sides of your cards or full account numbers in your expense sheet.",
+            "Checking your transactions every week also helps you spot charges you don't recognize: if one appears, report it to your bank right away."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "Choose your categories and write them down before you start. Few and clear: if you're unsure where something goes, one category is redundant or another is missing."
+            },
+            {
+              "texto": "Record the month's fixed expenses all at once (rent, utilities, tuition, subscriptions, loan payments). Mark each one as fixed (see [[gastos-fijos-y-variables|fixed and variable expenses]])."
+            },
+            {
+              "texto": "Record each variable expense the same day: amount, category and, if it helps, a note (who with, why). Whatever isn't written down at the moment gets forgotten."
+            },
+            {
+              "texto": "Include small cash expenses: the coffee, the tip, the parking. They're the ones that slip away most (see [[gastos-hormiga|small everyday expenses]])."
+            },
+            {
+              "texto": "Every week, cross-check your record with your statements: add whatever you missed and the automatic charges."
+            },
+            {
+              "texto": "When the month closes, add up each category and get the month's total [f1]."
+            },
+            {
+              "texto": "Mark what repeats every month (usually a need or an obligation) and what you could cut (usually a want) [f1]."
+            },
+            {
+              "texto": "Compare with your budget or with the [[regla-50-30-20|50/30/20 rule]] and decide on one or two concrete changes for the next month."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Mistake",
+            "What happens",
+            "How to avoid it"
+          ],
+          "filas": [
+            [
+              "Tracking only card payments",
+              "Cash disappears from the map, and it's usually exactly the small spending.",
+              "Record cash on the spot, or withdraw a fixed amount and record it as \"weekly cash\"."
+            ],
+            [
+              "Too many categories",
+              "Classifying becomes tedious and gets abandoned after two weeks.",
+              "Start with 8–12; split one only if you need to see it separately."
+            ],
+            [
+              "Tracking one week and drawing conclusions",
+              "Monthly and end-of-month payments don't show up.",
+              "Track the full month; if that's hard, start with one or two weeks, but complete the month afterward [f1]."
+            ],
+            [
+              "Forgetting annual expenses",
+              "Insurance, property tax or enrollment fees look like \"surprises\" every year.",
+              "Make a separate list and divide each one by 12."
+            ],
+            [
+              "Tracking without looking",
+              "You write everything down but nothing changes.",
+              "Set aside ten minutes at the end of the month to compare and decide."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Method",
+            "Advantage",
+            "Disadvantage"
+          ],
+          "filas": [
+            [
+              "App or Finance",
+              "Adds up and charts automatically; fixed expenses repeat without re-entering them.",
+              "Depends on your phone and on the discipline to record cash."
+            ],
+            [
+              "Spreadsheet",
+              "Full control over categories and formulas.",
+              "You have to enter data by hand or import statements."
+            ],
+            [
+              "Notebook and receipt envelope",
+              "Needs no technology and forces you to see every expense.",
+              "Adding up and comparing months takes longer."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Your total for the month matches, give or take a little, what left your accounts plus the cash you withdrew.",
+            "You can say without looking how much you spent last month in your three biggest categories.",
+            "You've gone at least one full month with no gaps longer than two or three days.",
+            "Every month you make at least one decision based on what you tracked [f3]."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Track it in Finance",
+    "texto": "In Cash flow › Expenses, add each transaction with its category; mark the recurring ones as fixed and Finance will record them automatically every period."
+  },
+  "comprueba": [
+    {
+      "p": "Why is it better to track a full month rather than a week?",
+      "o": [
+        "Because a week doesn't show monthly payments",
+        "Because banks only issue monthly statements",
+        "There's no difference"
+      ],
+      "c": 0,
+      "x": "Rent, utilities or tuition fall once a month; in a single week they may not appear."
+    },
+    {
+      "p": "You pay almost everything by card and some things in cash. Which expense slips away most easily?",
+      "o": [
+        "Rent",
+        "Small cash payments",
+        "Loan installments"
+      ],
+      "c": 1,
+      "x": "Card payments show up on the statement; cash only exists if you write it down."
+    },
+    {
+      "p": "An app asks for your bank password and the code you got by text message to \"sync\". What do you do?",
+      "o": [
+        "I give them to it: it's for tracking my expenses",
+        "I don't share codes or passwords; I track by hand or with a service authorized by my bank",
+        "I give it just the code"
+      ],
+      "c": 1,
+      "x": "Verification codes and passwords are the keys to your account; whoever has them can move your money."
+    },
+    {
+      "p": "When the month closes, which step turns tracking into an improvement?",
+      "o": [
+        "Keeping the receipts",
+        "Adding up by category, comparing with the plan and deciding on a change",
+        "Deleting what you recorded and starting from scratch"
+      ],
+      "c": 1,
+      "x": "Tracking is useful if it feeds a decision; otherwise it only describes."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "More than half of adults in Mexico say they track their expenses, but only a third actually keep it up."
+    },
+    {
+      "tipo": "error",
+      "texto": "Tracking only what you pay by card: cash is the hole."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "How much did you spend yesterday? If you have to think for more than ten seconds, this video is for you."
+    }
+  ]
+}

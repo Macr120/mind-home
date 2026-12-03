@@ -16,7 +16,7 @@ export default function Aprender({ leccion }: { leccion?: string }) {
       ruta={RUTA_SOCIALES}
       generadores={GEN_SOCIALES}
       contenido={useContenidoSociales()}
-      tituloPilar={t('biblioteca.nodo.sociales', 'Ciencias sociales')}
+      tituloPilar={t('biblioteca.nodo.sociales', 'Sociedad y política')}
       color={COLOR}
       opTutor={OP_TUTOR}
       leccionInicial={leccion}

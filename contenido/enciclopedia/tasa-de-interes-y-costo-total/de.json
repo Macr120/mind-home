@@ -1,0 +1,151 @@
+{
+  "titulo": "Zinssatz und Gesamtkosten eines Kredits",
+  "esencial": "Der Zinssatz ist nur ein Teil des Preises eines Kredits: Die Gesamtkosten umfassen Zinsen, Gebühren und Versicherungen und wachsen mit der Laufzeit. Um Kredite zu vergleichen, nutze eine jährliche Kennzahl, die alles einschließt (die CAT in Mexiko, die APR in den USA, die TAE in Spanien), und den Gesamtbetrag, den du in Pesos zahlen wirst.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Der **Zinssatz** ist der Prozentsatz, den der Gläubiger dafür verlangt, dir für einen Zeitraum Geld zu leihen. Die **Gesamtkosten** des Kredits sind alles, was du über das Erhaltene hinaus zahlst: Zinsen, Gebühren, Pflichtversicherungen und, je nach Land, Steuern auf die Zinsen [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Art des Zinssatzes", "Was er bedeutet"],
+          "filas": [
+            ["Nominaler Jahreszins", "Der angegebene Satz pro Jahr; wird monatlich abgerechnet, ist der Monatszins der Jahreszins geteilt durch 12."],
+            ["Effektiver Jahreszins", "Was ein Jahr tatsächlich kostet, wenn sich die Zeiträume aufzinsen: $(1+r/m)^m - 1$ [f3]."],
+            ["Fest", "Ändert sich während der Laufzeit nicht: Die Rate ist von Anfang an bekannt."],
+            ["Variabel", "Passt sich an einen Referenzzins plus Aufschlag an; die Rate kann steigen, wenn die [[banco-central-y-tasas|Leitzinsen der Zentralbank]] steigen."],
+            ["Ordentlich", "Der Satz, der gilt, solange du pünktlich zahlst."],
+            ["Verzugszins", "Ein höherer Satz, der auf Überfälliges erhoben wird, wenn du in Verzug gerätst."]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**CAT, APR und TAE.** In Mexiko ist die **Costo Anual Total (CAT)**, die jährlichen Gesamtkosten, ein standardisiertes Maß für die Finanzierungskosten in Prozent pro Jahr, das Zinsen, Gebühren, Auslagen und gegebenenfalls Versicherungen einbezieht; sie wird ohne die Mehrwertsteuer (IVA) auf Zinsen und Gebühren berechnet [f1]. In den USA entspricht ihr die **APR** (annual percentage rate), in Spanien die **TAE**. Sie dienen dazu, Produkte mit unterschiedlichen Laufzeiten und Kosten auf derselben Skala zu vergleichen [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Bei einem nominalen Jahreszins von 30 % mit monatlicher Zahlung beträgt der Monatszins 2,5 % und der effektive Jahreszins $1{,}025^{12}-1 \\approx 34{,}49\\,\\%$: Die Zinsen werden wie beim [[interes-compuesto|Zinseszins]] aufgezinst [f3]. Deshalb kosten zwei Kredite mit demselben Nominalzins, aber unterschiedlicher Abrechnungshäufigkeit nicht dasselbe."
+        },
+        {
+          "t": "p",
+          "texto": "Die **Laufzeit** ist der trügerischste Hebel: Eine längere Laufzeit senkt die Monatsrate, aber die Restschuld sinkt langsamer, und du zahlst über mehr Monate Zinsen. Die Grafik zeigt die Gesamtzinsen eines Kredits mit fester Rate je nach Laufzeit."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": { "var": "n", "nombre": "Laufzeit (Monate)", "desde": 6, "hasta": 72 },
+          "y": { "nombre": "Pesos" },
+          "series": [
+            { "expr": "P*(n*(r/12)/(1-(1+r/12)^(-n)) - 1)", "nombre": "Gesamtzinsen" },
+            { "expr": "P + 0*n", "nombre": "Darlehensbetrag" }
+          ],
+          "parametros": [
+            { "var": "r", "nombre": "Jahreszins", "min": 0.05, "max": 0.8, "paso": 0.01, "valor": 0.3, "formato": "%" },
+            { "var": "P", "nombre": "Darlehensbetrag", "min": 10000, "max": 200000, "paso": 5000, "valor": 50000 }
+          ],
+          "pie": "Erhöhe den Zinssatz oder verlängere die Laufzeit: Bei hohen Zinsen und langen Laufzeiten übersteigen die Zinsen schließlich den geliehenen Betrag."
+        },
+        {
+          "t": "p",
+          "texto": "**Wie man die CAT liest.** Sie ist nützlich, um Kredite derselben Art, Höhe und Laufzeit zu vergleichen: Von zwei Angeboten ist das mit der niedrigeren CAT das günstigere. Den Gesamtbetrag in Pesos ersetzt sie nicht: Eine niedrige CAT bei sehr langer Laufzeit kann dich mehr Geld kosten als eine etwas höhere CAT bei kurzer Laufzeit. Die Banco de México, die mexikanische Zentralbank, veröffentlicht CAT-Rechner für Kredite und Karten [f1] [f4]."
+        },
+        {
+          "t": "nota",
+          "texto": "Bei sehr kurzen Laufzeiten schießt der annualisierte Zinssatz in die Höhe, auch wenn die Gebühr klein wirkt: Eine Gebühr von 15 pro 100 bei einem Zwei-Wochen-Darlehen entspricht einer APR von fast 400 % [f2]. Siehe [[creditos-abusivos|Wucherkredite]]."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Du erhältst 50.000 zu 30 % pro Jahr (2,5 % pro Monat) mit fester Rate und ohne Gebühren. Wie viel zahlst du je nach Laufzeit?",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Laufzeit", "Monatsrate", "Gesamtzahlung", "Zinsen"],
+          "filas": [
+            ["12 Monate", "4.874,36", "58.492,28", "8.492,28"],
+            ["24 Monate", "2.795,64", "67.095,38", "17.095,38"],
+            ["36 Monate", "2.122,58", "76.412,84", "26.412,84"],
+            ["48 Monate", "1.800,30", "86.414,39", "36.414,39"],
+            ["60 Monate", "1.617,67", "97.060,19", "47.060,19"]
+          ]
+        }
+      ],
+      "pasos": [
+        { "texto": "Rate bei 24 Monaten mit der Annuitätenformel.", "tex": "C = 50\\,000 \\cdot \\frac{0{,}025}{1-1{,}025^{-24}} \\approx 2\\,795{,}64" },
+        { "texto": "Gesamtbetrag und Zinsen: Multipliziere die Rate mit der Zahl der Zahlungen und ziehe den geliehenen Betrag ab.", "tex": "24 \\cdot 2\\,795{,}64 - 50\\,000 \\approx 17\\,095{,}38" },
+        { "texto": "Der Wechsel von 12 auf 60 Monate senkt die Rate auf ein Drittel, vervielfacht die Zinsen aber um mehr als das Fünffache." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Gut vergleichen spart Geld**: Verlange für jedes Angebot die CAT (oder die APR bzw. TAE) und den Gesamtbetrag, bei gleicher Höhe und Laufzeit [f1].",
+            "**Wähle die kürzeste Laufzeit, deren Rate dir noch erlaubt, deine Ausgaben zu bezahlen und zu sparen**; siehe [[presupuesto-personal|persönliches Budget]].",
+            "**Frag, ob der Zinssatz fest oder variabel ist**: Bei variablem Zins ist deine künftige Rate nicht garantiert.",
+            "**Gebühren wiegen bei kleinen und kurzen Krediten schwerer**, weil sie sich auf weniger Zinsen verteilen."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Die CAT setzt voraus, dass du pünktlich und vertragsgemäß zahlst; sie enthält weder Verzugszinsen noch Mahngebühren, noch die Mehrwertsteuer auf Zinsen und Gebühren [f1]. Bei Kreditkarten hängt sie davon ab, wie viel du vom Rahmen nutzt und ob du den Gesamtbetrag zahlst; sie ist also ein Richtwert, nicht deine genauen Kosten."
+        },
+        {
+          "t": "p",
+          "texto": "Eine Schuld mit festem Zinssatz wird bei [[inflacion|Inflation]] real billiger, weil du Pesos zurückzahlst, die weniger kaufen; aber das macht einen teuren Kredit nicht billig: Es zählt der Zinssatz abzüglich der Inflation und das, was du in Pesos zahlst."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Den Zinssatz im Bereich Finanzen erfassen",
+    "texto": "Trage jede Schuld mit ihrem Zinssatz und ihrer Rate im Schuldenplan des Bereichs Finanzen ein, um zu sehen, welche dich am meisten kostet."
+  },
+  "comprueba": [
+    {
+      "p": "Zwei Kredite über 50.000 mit 24 Monaten: einer mit einer CAT von 35 %, der andere mit 42 %. Welcher kostet weniger?",
+      "o": ["Der mit 35 %", "Der mit 42 %", "Das lässt sich nicht sagen"],
+      "c": 0,
+      "x": "Bei gleicher Höhe und Laufzeit bedeutet die niedrigere CAT geringere Gesamtkosten."
+    },
+    {
+      "p": "Du verlängerst ein Darlehen bei gleichem Zinssatz von 12 auf 60 Monate. Was passiert?",
+      "o": ["Die Rate sinkt und die Zinsen sinken", "Die Rate sinkt und die Zinsen steigen", "Die Rate steigt und die Zinsen sinken"],
+      "c": 1,
+      "x": "Du zahlst monatlich weniger, aber über mehr Monate und auf eine Restschuld, die langsamer sinkt."
+    },
+    {
+      "p": "Welchen effektiven Jahreszins ergibt ein nominaler Jahreszins von 24 % mit monatlicher Abrechnung?",
+      "o": ["Weniger als 24 %", "Genau 24 %", "Mehr als 24 %"],
+      "c": 2,
+      "x": "1,02¹² − 1 ≈ 26,8 %: Die Zinsen jedes Monats erzeugen selbst Zinsen."
+    },
+    {
+      "p": "Was ist in der CAT NICHT enthalten?",
+      "o": ["Die Gebühren", "Die Verzugszinsen bei verspäteter Zahlung", "Die Pflichtversicherungen"],
+      "c": 1,
+      "x": "Die CAT setzt pünktliche Zahlungen voraus; gerätst du in Verzug, steigen die tatsächlichen Kosten über die CAT."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Ein Darlehen über 50.000 mit 60 Monaten zu 30 % kostet dich mehr als 47.000 allein an Zinsen." },
+    { "tipo": "error", "texto": "Den Kredit mit der niedrigsten Monatsrate wählen, ohne auf den Gesamtbetrag zu schauen." },
+    { "tipo": "pregunta", "texto": "Wie kann eine Gebühr von 15 pro 100 einem Jahreszins von fast 400 % entsprechen?" }
+  ]
+}

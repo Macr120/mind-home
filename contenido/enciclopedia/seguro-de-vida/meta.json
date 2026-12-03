@@ -1,0 +1,17 @@
+{
+  "id": "seguro-de-vida",
+  "codigo": "8.1.37",
+  "temaId": "eco-seguros",
+  "plantilla": "concepto",
+  "cuartos": [{ "plantillaId": "despacho", "seccion": "patrimonio" }],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    { "id": "f1", "titulo": "Principles of Risk Management and Insurance", "autor": "George E. Rejda y Michael J. McNamara", "anio": 2020 },
+    { "id": "f2", "titulo": "Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros (seguros de vida y servicio SIAB-Vida)", "autor": "CONDUSEF", "url": "https://www.condusef.gob.mx/" },
+    { "id": "f3", "titulo": "Insurance Information Institute (portal de educación sobre seguros)", "autor": "Insurance Information Institute", "url": "https://www.iii.org/" }
+  ],
+  "imagenes": [],
+  "revisada": "2026-12-02",
+  "version": 1
+}

@@ -1,0 +1,248 @@
+{
+  "titulo": "Anleihen und festverzinsliche Wertpapiere",
+  "esencial": "Eine Anleihe ist ein Darlehen, das du einem Staat oder einem Unternehmen gibst: Es zahlt dir vereinbarte Zinsen und gibt dir das Kapital zu einem festen Termin zurück. Sie gilt als „festverzinslich“, weil die Zahlungen von Anfang an feststehen, aber ihr Kurs ändert sich, wenn die Zinsen steigen oder fallen, und es besteht das Risiko, dass der Emittent nicht zahlt.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Wer eine Anleihe ausgibt, leiht sich gleichzeitig Geld von vielen Anlegern. Im Gegenzug verpflichtet er sich, regelmäßig Zinsen zu zahlen (den **Kupon**) und bei **Fälligkeit** den **Nennwert** zurückzuzahlen [f1]. Mit dem Kauf einer Anleihe wirst du Gläubiger, nicht Eigentümer: Anders als bei [[acciones|Aktien]] bist du nicht am Gewinn des Emittenten beteiligt, wirst aber vor den Aktionären bedient, wenn er pleitegeht."
+        },
+        {
+          "t": "imagen",
+          "archivo": "cupones-bono.jpg",
+          "alt": "Gedruckte Papierkupons von 1905 über je zwei Dollar, mit Seriennummer und der Unterschrift des Schatzmeisters einer Straßenbahngesellschaft.",
+          "pie": "Kupons einer Anleihe von 1905: Der Inhaber schnitt zu jedem Termin einen ab und löste ihn bei der Bank ein. Daher kommt es, dass man die Zinsen einer Anleihe „Kupon“ nennt."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Begriff",
+            "Bedeutung"
+          ],
+          "filas": [
+            [
+              "Emittent",
+              "Wer sich Geld leiht: ein Staat (Staatsanleihen), ein Bundesstaat oder eine Gemeinde oder ein Unternehmen (Unternehmensanleihen)."
+            ],
+            [
+              "Nennwert",
+              "Der Betrag, der bei Fälligkeit zurückgezahlt wird; auf ihn wird der Kupon berechnet."
+            ],
+            [
+              "Kupon",
+              "Der Zins, den die Anleihe zahlt, in Prozent des Nennwerts, jährlich oder halbjährlich."
+            ],
+            [
+              "Fälligkeit oder Laufzeit",
+              "Der Termin, an dem der Nennwert zurückgezahlt wird."
+            ],
+            [
+              "Nullkuponanleihe",
+              "Zahlt keine Kupons: Sie wird mit Abschlag gekauft, und bei Fälligkeit erhält man den vollen Nennwert. Die mexikanischen CETES (kurzfristige Schatzwechsel) funktionieren so."
+            ],
+            [
+              "Rendite bis zur Fälligkeit",
+              "Der Zinssatz, den du erzielst, wenn du zum aktuellen Kurs kaufst und die Anleihe bis zum Ende hältst und alles kassierst [f4]."
+            ],
+            [
+              "Bonitätsbewertung (Rating)",
+              "Einschätzung einer Ratingagentur, wie wahrscheinlich es ist, dass der Emittent zahlt [f2]."
+            ],
+            [
+              "Inflationsindexierte Anleihe",
+              "Ihr Nennwert wird an die Inflation angepasst; in Mexiko sind das die UDIBONOS."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Der Kurs einer Anleihe ist der Barwert der Zahlungen, die sie verspricht, abgezinst mit dem Satz, den der Markt heute verlangt. Deshalb **bewegen sich Kurs und Zinsen in entgegengesetzte Richtungen**: Steigen die Zinsen, sind ältere Anleihen mit niedrigerem Kupon weniger wert; fallen sie, sind sie mehr wert [f1] [f2]."
+        },
+        {
+          "t": "p",
+          "texto": "Der Effekt wächst mit der Laufzeit: Eine Anleihe, die 30 Jahre lang zahlt, ist lange an ihren Kupon gebunden, und ihr Kurs reagiert stärker. Diese Empfindlichkeit misst man mit der **Duration** [f4]."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "k",
+            "nombre": "Marktzins (% pro Jahr)",
+            "desde": 1,
+            "hasta": 15
+          },
+          "y": {
+            "nombre": "Kurs je 100 Nennwert"
+          },
+          "series": [
+            {
+              "expr": "100*(c*(1-(1+k/100)^-2)/(k/100)+(1+k/100)^-2)",
+              "nombre": "Anleihe mit 2 Jahren Laufzeit"
+            },
+            {
+              "expr": "100*(c*(1-(1+k/100)^-10)/(k/100)+(1+k/100)^-10)",
+              "nombre": "Anleihe mit 10 Jahren Laufzeit"
+            },
+            {
+              "expr": "100*(c*(1-(1+k/100)^-30)/(k/100)+(1+k/100)^-30)",
+              "nombre": "Anleihe mit 30 Jahren Laufzeit"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "c",
+              "nombre": "Jährlicher Kupon",
+              "min": 0,
+              "max": 0.12,
+              "paso": 0.005,
+              "valor": 0.05,
+              "formato": "%"
+            }
+          ],
+          "pie": "Die drei Kurven schneiden sich bei 100, wenn der Marktzins dem Kupon entspricht. Je länger die Laufzeit, desto steiler die Kurve: Umso mehr gewinnt oder verliert der Kurs bei jeder Zinsänderung."
+        },
+        {
+          "t": "p",
+          "texto": "Bei einem Kupon von 5 % im Jahr fällt die Anleihe mit 2 Jahren Laufzeit, wenn der Marktzins auf 6 % steigt, von 100 auf etwa 98,2; die mit 10 Jahren auf etwa 92,6 und die mit 30 Jahren auf etwa 86,2. Hältst du die Anleihe bis zur Fälligkeit und zahlt der Emittent, bekommst du trotzdem das Vereinbarte: Der Kursverlust wird nur realisiert, wenn du vorher verkaufst."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Risiko",
+            "Wie es dich trifft"
+          ],
+          "filas": [
+            [
+              "Zinsänderungsrisiko",
+              "Steigen die Zinsen, fällt der Kurs; umso stärker, je länger die Laufzeit [f2]."
+            ],
+            [
+              "Kredit- oder Ausfallrisiko",
+              "Der Emittent kann verspätet oder gar nicht zahlen; Emittenten mit schlechterem Rating zahlen zum Ausgleich höhere Zinsen [f2]."
+            ],
+            [
+              "Inflationsrisiko",
+              "Ein fester Kupon verliert an Kaufkraft, wenn die [[inflacion|Inflation]] steigt; siehe [[rendimiento-real-e-inflacion|Realrendite]]."
+            ],
+            [
+              "Liquiditätsrisiko",
+              "Manche Anleihen werden wenig gehandelt, und ein vorzeitiger Verkauf kann teuer werden."
+            ],
+            [
+              "Wiederanlagerisiko",
+              "Wenn du Kupons erhältst oder die Anleihe fällig wird, kannst du vielleicht nur zu niedrigeren Zinsen wieder anlegen."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "P = \\sum_{t=1}^{T} \\frac{C}{(1+y)^t} + \\frac{VN}{(1+y)^T}",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$P$: heutiger Kurs der Anleihe.",
+            "$C$: Kupon jedes Zeitraums (als Geldbetrag).",
+            "$VN$: Nennwert, der bei Fälligkeit zurückgezahlt wird.",
+            "$y$: Rendite, die der Markt pro Zeitraum verlangt.",
+            "$T$: Anzahl der Zeiträume bis zur Fälligkeit.",
+            "Ist $y$ gleich dem Kuponsatz, gilt $P = VN$; ist $y$ höher, notiert die Anleihe unter pari (mit Abschlag); ist es niedriger, über pari (mit Aufschlag) [f4]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Sie geben einem Portfolio Stabilität**: Ihre bekannten Zahlungen federn Aktieneinbrüche ab, auch wenn sie sich nicht immer gegenläufig bewegen. Sie sind der klassische Baustein der [[diversificacion|Diversifikation]] über Anlageklassen hinweg.",
+            "**Sie eignen sich für Ziele mit Termin**: Eine Anleihe, die fällig wird, wenn du das Geld brauchst, gibt dir zu diesem Zeitpunkt einen bekannten Betrag, sofern der Emittent zahlt.",
+            "**Sie spiegeln die Politik der [[banco-central-y-tasas|Zentralbank]]**: Wenn diese ihren Leitzins anhebt oder senkt, bewegen sich die Anleiherenditen meist in dieselbe Richtung.",
+            "**Sie finanzieren Staaten**: Die [[deuda-publica|Staatsverschuldung]] wird zu einem guten Teil als Anleihen platziert, die Banken, Pensionsfonds und Privatpersonen kaufen.",
+            "**Mit wenig Geld kommt man über Fonds an sie heran**: [[fondos-de-inversion|Rentenfonds]] bündeln viele Anleihen, haben dann allerdings keinen festen Fälligkeitstermin mehr."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "„Festverzinslich“ heißt nicht „risikolos“: Der Kurs schwankt vor der Fälligkeit, und der Emittent kann ausfallen [f3]. Eine Staatsanleihe in eigener Währung gilt meist als die mit dem geringsten Ausfallrisiko des jeweiligen Landes, schützt aber nicht vor Inflation, es sei denn, sie ist indexiert. Renditen und Besteuerung hängen vom Land ab."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "In meinem Vermögen erfassen",
+    "texto": "Erfasse unter Vermögen · Aktiva deine Anleihen oder deinen Rentenfonds mit dem jährlichen Zinssatz, um zu sehen, wie sich dein Vermögen verändert."
+  },
+  "comprueba": [
+    {
+      "p": "Du hast eine Anleihe mit 5 % Kupon, und die Marktzinsen steigen auf 7 %. Was passiert mit ihrem Kurs?",
+      "o": [
+        "Er steigt",
+        "Er fällt",
+        "Er bleibt gleich"
+      ],
+      "c": 1,
+      "x": "Niemand würde 100 für eine Anleihe mit 5 % Rendite zahlen, wenn neue 7 % bringen: Ihr Kurs fällt, bis die Rendite gleichzieht."
+    },
+    {
+      "p": "Welche Anleihe verliert mehr an Kurs, wenn die Zinsen um einen Prozentpunkt steigen?",
+      "o": [
+        "Die mit 2 Jahren Laufzeit",
+        "Die mit 30 Jahren Laufzeit",
+        "Beide verlieren gleich viel"
+      ],
+      "c": 1,
+      "x": "Je länger die Laufzeit, desto höher die Duration: Der Kurs reagiert empfindlicher auf Zinsänderungen."
+    },
+    {
+      "p": "Du hast eine Anleihe zu 100 gekauft, und ihr Kurs ist auf 92 gefallen. Du hältst sie bis zur Fälligkeit, und der Emittent zahlt. Was bekommst du am Ende?",
+      "o": [
+        "92",
+        "Den Nennwert, 100, plus die Kupons",
+        "Nichts"
+      ],
+      "c": 1,
+      "x": "Der Kursverlust wird nur realisiert, wenn du vorher verkaufst; bei Fälligkeit zahlt der Emittent den Nennwert zurück."
+    },
+    {
+      "p": "Warum zahlt die Anleihe eines Unternehmens mit schlechtem Rating höhere Zinsen?",
+      "o": [
+        "Weil das Unternehmen größer ist",
+        "Um ein höheres Ausfallrisiko auszugleichen",
+        "Weil das Gesetz es verlangt"
+      ],
+      "c": 1,
+      "x": "Anleger verlangen eine Prämie für das Risiko, ihr Geld nicht zu bekommen."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Steigen die Zinsen von 5 % auf 6 %, kann eine Anleihe mit 30 Jahren Laufzeit rund 14 % ihres Kurses verlieren."
+    },
+    {
+      "tipo": "mito",
+      "texto": "„Festverzinslich heißt risikolos“: Auch ihr Kurs fällt."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Warum fallen Anleihen, wenn die Zinsen steigen?"
+    }
+  ]
+}

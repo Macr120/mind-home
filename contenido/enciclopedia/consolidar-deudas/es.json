@@ -1,0 +1,159 @@
+{
+  "titulo": "Consolidar deudas",
+  "esencial": "Consolidar es juntar varias deudas en una sola, idealmente con menor tasa: un préstamo nuevo liquida las anteriores y tú pagas una cuota. Conviene solo si el costo total baja (tasa, comisiones y plazo incluidos) y si dejas de usar el crédito que causó las deudas; si no, solo pospones el problema.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Cambiar deudas caras y dispersas (varias [[tarjeta-de-credito|tarjetas de crédito]], créditos de tienda) por una sola deuda con tasa menor, plazo cerrado y una fecha de pago. Bien hecho, pagas menos intereses y sabes cuándo terminas. Mal hecho, una cuota más baja esconde un plazo más largo y un costo total mayor [f1]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "La lista de tus deudas: saldo, tasa, pago mensual, y si cobran penalización por pago anticipado.",
+            "Tu [[presupuesto-personal|presupuesto]], para entender por qué te endeudaste y cuánto puedes pagar al mes [f1].",
+            "Tu [[historial-crediticio|historial crediticio]]: de él depende la tasa que te ofrezcan [f1].",
+            "Al menos dos o tres ofertas por escrito con tasa, CAT, comisiones, plazo y total a pagar [f2]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Desconfía de empresas que cobran por adelantado** prometiendo «consolidar» o «liquidar» tus deudas, o que te piden dejar de pagar a tus acreedores y depositarles a ellos: muchas son empresas de liquidación de deudas y el atraso te genera cargos y daña tu historial [f1].",
+            "**Verifica la institución**: en México, consulta que esté registrada en el SIPRES de la CONDUSEF antes de dar tus datos [f3]. Ver [[creditos-abusivos|créditos abusivos]].",
+            "**Ojo con poner tu casa como garantía**: un crédito con garantía hipotecaria suele tener menor tasa, pero si no pagas puedes perder la vivienda [f1].",
+            "**No firmes por teléfono ni por mensaje** una oferta que no pediste."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "**Atiende la causa**: revisa tu presupuesto; si gastas más de lo que ganas, consolidar solo patea el problema hacia adelante [f1]." },
+            { "texto": "**Pregunta primero a tus acreedores**: algunos aceptan bajar la tasa, quitar comisiones, reestructurar o cambiar la fecha de pago [f1]." },
+            { "texto": "**Cotiza opciones** (ver Variantes) y pide por escrito tasa, CAT, comisiones, plazo y total a pagar de cada una [f2]." },
+            { "texto": "**Compara con tu situación actual al mismo pago mensual**: calcula cuántos meses e intereses te faltan hoy y cuánto pagarías con el nuevo crédito, comisiones incluidas." },
+            { "texto": "**Elige el plazo más corto que puedas pagar**: una cuota menor por plazo más largo puede costar más en total [f1]." },
+            { "texto": "**Liquida las deudas anteriores** (de preferencia que el nuevo acreedor pague directo) y pide a cada una su constancia de saldo cero." },
+            { "texto": "**Deja de usar las tarjetas liquidadas** o baja sus límites; si las vuelves a llenar tendrás las deudas viejas y la nueva." },
+            { "texto": "**Paga puntual y abona a capital** cuando puedas para terminar antes." }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Ejemplo.** Debes 18 000 en una tarjeta al 60 % anual y 12 000 en otra al 48 % (sin IVA ni compras nuevas); el primer mes generan 1 380 de intereses. Puedes pagar 1 677 al mes. Te ofrecen un préstamo de 30 000 al 30 % anual con comisión de apertura de 900 pagada aparte."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Opción", "Pago mensual", "Meses", "Intereses", "Costo total extra"],
+          "filas": [
+            ["Seguir con las tarjetas (avalancha)", "1 677", "36", "28 827", "28 827"],
+            ["Consolidar a 24 meses", "1 677", "24", "10 257", "11 157 (con comisión)"],
+            ["Consolidar a 48 meses", "1 080", "48", "21 849", "22 749 (con comisión)"]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Con el mismo pago, consolidar a 24 meses ahorra unos 17 670 y termina un año antes. Alargar a 48 meses baja la cuota casi 600, pero duplica el costo del préstamo frente a la versión de 24 meses. Cuotas de préstamo calculadas con el sistema francés; las tarjetas, pagando primero la de mayor tasa como en el [[metodo-avalancha|método avalancha]]."
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Error", "Qué pasa", "Cómo evitarlo"],
+          "filas": [
+            ["Volver a usar las tarjetas liquidadas", "Duplicas la deuda: la vieja otra vez y la nueva.", "Guárdalas, bájales el límite o cancélalas."],
+            ["Elegir por la cuota más baja", "El plazo largo sube el costo total [f1].", "Compara el total a pagar al mismo pago mensual."],
+            ["Ignorar comisiones y seguros", "La tasa parece baja pero el CAT no.", "Compara por CAT y total [f2]."],
+            ["Caer en una tasa promocional temporal", "Al terminar la promoción la tasa sube [f1].", "Pregunta la tasa después de la promoción y la fecha."],
+            ["Dejar de pagar mientras «te consolidan»", "Moratorios, cobranza y daño al historial [f1].", "Sigue pagando hasta que tus deudas estén liquidadas de verdad."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Forma", "Cómo es", "Cuidado con"],
+          "filas": [
+            ["Préstamo de consolidación", "Un [[prestamos-personales|préstamo personal]] que paga tus deudas; cuota y plazo fijos.", "Tasas «gancho» temporales y plazos largos [f1]."],
+            ["Transferencia de saldo", "Pasas el saldo a una tarjeta con tasa promocional baja.", "Comisión por transferencia, fin de la promoción y compras nuevas sin periodo de gracia [f1]."],
+            ["Reestructura con tu acreedor", "El mismo acreedor cambia tasa, plazo o cuota.", "Que quede por escrito; puede anotarse en tu historial."],
+            ["Crédito con garantía", "Usas tu casa (u otro bien) para obtener menor tasa.", "Puedes perder el bien; ver [[credito-hipotecario|crédito hipotecario]] [f1]."],
+            ["Asesoría gratuita", "Organismos de protección al consumidor o asesores sin fines de lucro te orientan para negociar.", "Que sea gratuita y no te pida dinero por adelantado."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Tienes por escrito que las deudas anteriores quedaron en cero.",
+            "Pagas una sola cuota y el total que pagarás es menor que el que tenías por delante.",
+            "Las tarjetas liquidadas siguen en cero varios meses después.",
+            "Tu saldo total baja cada mes según la tabla del nuevo crédito."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Comparar en el plan de deudas",
+    "texto": "Registra tus deudas actuales en el plan de deudas del Despacho; si consolidas, márcalas como pagadas y da de alta el nuevo préstamo."
+  },
+  "comprueba": [
+    {
+      "p": "¿Cuándo conviene consolidar?",
+      "o": ["Siempre que la cuota baje", "Cuando el costo total baja y dejas de usar el crédito que generó las deudas", "Cuando una empresa te lo ofrece por teléfono"],
+      "c": 1,
+      "x": "Una cuota menor puede venir de un plazo más largo y costar más en total."
+    },
+    {
+      "p": "En el ejemplo, ¿por qué consolidar a 48 meses cuesta más que a 24?",
+      "o": ["Por la comisión", "Porque pagas intereses durante el doble de meses", "Porque sube la tasa"],
+      "c": 1,
+      "x": "Con la misma tasa, más plazo significa más meses con saldo generando intereses: 21 849 frente a 10 257."
+    },
+    {
+      "p": "Una empresa te pide dejar de pagar a tus bancos y depositarle a ella para «negociar» tus deudas. ¿Qué riesgo hay?",
+      "o": ["Ninguno: es lo normal", "Moratorios, cobranza y daño a tu historial, además de sus comisiones", "Que te bajen demasiado la deuda"],
+      "c": 1,
+      "x": "Mientras no pagas, tus deudas siguen generando cargos y atrasos registrados."
+    },
+    {
+      "p": "Consolidaste tus tarjetas. ¿Qué es lo más importante después?",
+      "o": ["Usar las tarjetas liberadas para compras grandes", "No volver a cargar saldo en ellas", "Pedir otro préstamo"],
+      "c": 1,
+      "x": "Si las vuelves a llenar, tendrás las deudas viejas más la nueva."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Con el mismo pago mensual, consolidar dos tarjetas en un préstamo al 30 % ahorró unos 17 670 en nuestro ejemplo." },
+    { "tipo": "error", "texto": "Consolidar tus tarjetas y volver a llenarlas: ahora tienes el doble de deuda." },
+    { "tipo": "mito", "texto": "«Si la mensualidad baja, ya estoy ahorrando»: no siempre." }
+  ]
+}

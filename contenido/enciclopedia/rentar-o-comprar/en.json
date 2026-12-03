@@ -1,0 +1,303 @@
+{
+  "titulo": "Rent or buy?",
+  "esencial": "There is no universal answer: compare what you **don't get back** with each option (rent versus interest, taxes, maintenance, purchase costs and what your down payment would stop earning). Buying usually comes out ahead the longer you stay and the more the home appreciates; renting, when you will stay only a short time or rent is cheap relative to the price.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Renting and buying are two ways of paying for the same service: having a place to live. The most common mistake is comparing the rent with the monthly payment on a [[credito-hipotecario|mortgage]]. That comparison leaves out almost everything: the down payment, the purchase costs, property tax, maintenance and what your money would earn if it weren't tied up in the house [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "The right comparison adds up, for each option, the **unrecoverable costs**: what you pay that never comes back to you, not even as wealth."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Item",
+            "If you rent",
+            "If you buy"
+          ],
+          "filas": [
+            [
+              "When you move in",
+              "Security deposit, which you get back when you leave if there are no debts or damage.",
+              "Down payment (still yours, inside the house) plus purchase costs: notary, taxes, appraisal and fees, which you don't get back."
+            ],
+            [
+              "Every month",
+              "The whole rent is a cost.",
+              "The payment is split: interest is a cost; the principal payment is savings that stay in the home."
+            ],
+            [
+              "Every year",
+              "Almost nothing apart from the rent.",
+              "[[predial-y-mantenimiento|Property tax, maintenance fees]], repairs and insurance."
+            ],
+            [
+              "Opportunity cost",
+              "The money you didn't put into a down payment can be invested and earn a return.",
+              "The down payment stops earning in another investment."
+            ],
+            [
+              "When you leave",
+              "Notice and handover according to the [[contrato-de-arrendamiento|lease]].",
+              "Selling costs money (commissions, taxes) and can take months."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Each year, the unrecoverable cost of owning is roughly: mortgage interest + property tax, maintenance and insurance + the return you give up on your capital − the home's appreciation. The cost of renting is, above all, the rent. Whoever has the lower unrecoverable cost over the time they will live there comes out ahead [f1][f3]."
+        },
+        {
+          "t": "p",
+          "texto": "The chart compares the **net worth** of two people with the same budget over the 20 years of a mortgage. Everything is expressed per 100 of the home's price. The buyer pays 20 as a down payment and 6 in purchase costs, borrows 80 over 20 years and spends 1.5 a year on property tax and maintenance; their net worth is the value of the house minus what they still owe. The renter invests those same 26 at the start and, each year, the difference between what the buyer would pay and their rent, which rises with an assumed 3.5% inflation; their net worth is what they have invested."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "t",
+            "nombre": "Years",
+            "desde": 0,
+            "hasta": 20
+          },
+          "y": {
+            "nombre": "Net worth (home price = 100)"
+          },
+          "series": [
+            {
+              "expr": "100*(1+g)^t - 80*((1+h)^20 - (1+h)^t)/((1+h)^20 - 1)",
+              "nombre": "Buy"
+            },
+            {
+              "expr": "26*(1+r)^t + (80*h/(1-(1+h)^(-20)) + 1.5)*((1+r)^t - 1)/r - 100*k*((1+r)^t - 1.035^t)/(r - 0.035)",
+              "nombre": "Rent and invest the difference"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "g",
+              "nombre": "Annual home appreciation",
+              "min": 0,
+              "max": 0.08,
+              "paso": 0.005,
+              "valor": 0.045,
+              "formato": "%"
+            },
+            {
+              "var": "k",
+              "nombre": "Annual rent (% of price)",
+              "min": 0.03,
+              "max": 0.08,
+              "paso": 0.005,
+              "valor": 0.055,
+              "formato": "%"
+            },
+            {
+              "var": "h",
+              "nombre": "Mortgage rate",
+              "min": 0.06,
+              "max": 0.15,
+              "paso": 0.005,
+              "valor": 0.1,
+              "formato": "%"
+            },
+            {
+              "var": "r",
+              "nombre": "Investment return",
+              "min": 0.04,
+              "max": 0.12,
+              "paso": 0.005,
+              "valor": 0.06,
+              "formato": "%"
+            }
+          ],
+          "pie": "At first the renter is ahead, because the buyer lost the purchase costs. Over time, appreciation and the debt being paid down push the buyer forward. Raise the appreciation or the rent and buying pulls ahead sooner; raise the mortgage rate or the investment return and renting gains ground."
+        },
+        {
+          "t": "p",
+          "texto": "The buyer's line stays below in the first years because of the purchase costs and because, at the start, the monthly payment is almost all interest. That is why **how long you plan to stay** matters so much: if you will move in a few years, there is rarely time to recover what buying and selling cost."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Tilts toward buying",
+            "Tilts toward renting"
+          ],
+          "filas": [
+            [
+              "You plan to stay many years in the same city and area.",
+              "You may move soon for work, studies or family."
+            ],
+            [
+              "Rents in the area are high relative to sale prices.",
+              "Sale prices are high relative to rents."
+            ],
+            [
+              "You get a low, stable mortgage rate.",
+              "Mortgage rates are high."
+            ],
+            [
+              "You have the down payment, purchase costs and a separate fund.",
+              "Buying would leave your household without a cushion."
+            ],
+            [
+              "Stable income that can carry the monthly payment and fixed costs.",
+              "Variable or uncertain income."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "With the chart's starting values (4.5% appreciation, annual rent of 5.5% of the price, a 10% mortgage and a 6% investment return), who has more net worth at 5, 15 and 20 years?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Year 0: the buyer put in 26, but 6 were purchase costs; their net worth is the house (100) minus the debt (80): 20. The renter has the 26 invested."
+        },
+        {
+          "texto": "The buyer's annual payment on 80 over 20 years at 10%:",
+          "tex": "A = \\frac{80 \\cdot 0.10}{1-1.10^{-20}} \\approx 9.40"
+        },
+        {
+          "texto": "Year 5: buyer ≈ 53.1; renter ≈ 63.1. Renting is ahead."
+        },
+        {
+          "texto": "Year 15: buyer ≈ 157.9; renter ≈ 157.3. They are practically tied."
+        },
+        {
+          "texto": "Year 20: buyer ≈ 241.2 (the house is paid off); renter ≈ 216.4. With these assumptions, buying wins if you stay more than about 15 years. For a 2,000,000 home, multiply by 20,000."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**It is the biggest financial decision for many households**: it commits a large share of income for decades.",
+            "**Buying concentrates wealth in a single asset**, in a single city: the opposite of diversification. See [[bienes-raices-como-inversion|real estate as an investment]].",
+            "**The down payment has an opportunity cost**: what you stop earning on that money is a real cost even if it doesn't come out of your pocket [f3]. See [[escasez-y-costo-de-oportunidad|opportunity cost]].",
+            "**Renting gives flexibility**; buying gives stability and freedom to modify the home. Both are worth money, even though they don't show up in the chart.",
+            "**Before buying** you should have saved the [[enganche-y-gastos-de-compra|down payment and purchase costs]] without touching your [[fondo-de-emergencia|emergency fund]], and compared mortgages with your country's official simulator (in Mexico, the one from CONDUSEF, the financial consumer protection agency) [f2]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "The chart's model assumes constant rates, ignores taxes, the selling commission and major repairs, and takes for granted that the renter **does invest** the difference every year. If that difference is spent, renting's advantage disappears. Appreciation is not guaranteed: home prices also fall, as in the [[crisis-financiera-de-2008|2008 financial crisis]]."
+        },
+        {
+          "t": "p",
+          "texto": "Everything is measured in each year's pesos. To compare in real purchasing power you have to adjust for inflation; in Mexico, the Bank of Mexico targets annual inflation of 3% with a range of ±1 point [f4]."
+        },
+        {
+          "t": "nota",
+          "texto": "Depending on the country, the rules that move the result change: housing loans for workers (in Mexico, Infonavit and Fovissste), tax deductions for mortgage interest, taxes on buying and selling, and legal protection for tenants. This entry is educational, not a personal recommendation."
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "What really happens"
+          ],
+          "filas": [
+            [
+              "\"Renting is throwing money away.\"",
+              "Renting is paying for a service. Buying also has money that never comes back: interest, property tax, maintenance, purchase costs and the lost return on the down payment."
+            ],
+            [
+              "\"If the mortgage payment costs the same as the rent, buying is better.\"",
+              "That comparison forgets the down payment, the purchase costs and the owner's annual costs."
+            ],
+            [
+              "\"A house always goes up in value.\"",
+              "It can rise less than inflation, stagnate or fall, depending on the area and the economic cycle."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Simulate it in Finance",
+    "texto": "In Forecast, project your net worth with the rent or with the mortgage payment, property tax and maintenance as expenses, and compare the two scenarios."
+  },
+  "comprueba": [
+    {
+      "p": "What part of a mortgage payment is an unrecoverable cost?",
+      "o": [
+        "The whole payment",
+        "The interest",
+        "The principal payment"
+      ],
+      "c": 1,
+      "x": "The principal payment reduces your debt and stays as wealth in the home; the interest is the cost of the borrowed money."
+    },
+    {
+      "p": "You plan to move to another city in two years. According to the model, what usually makes sense?",
+      "o": [
+        "Buying, because the house goes up in value",
+        "Renting, because there isn't time to recover the purchase costs",
+        "It makes no difference"
+      ],
+      "c": 1,
+      "x": "The costs of buying (and selling) are lost at the start; it takes time for appreciation and paying down the loan to make up for them."
+    },
+    {
+      "p": "In the chart you raise the investment return from 6% to 9%. What happens?",
+      "o": [
+        "The renting option improves",
+        "The buying option improves",
+        "Nothing changes"
+      ],
+      "c": 0,
+      "x": "A higher return increases the opportunity cost of the down payment and makes the renter's investments grow more."
+    },
+    {
+      "p": "Why does the model's comparison require the renter to invest the difference?",
+      "o": [
+        "Because the law requires it",
+        "Because if they spend it, they don't build wealth and renting's advantage disappears",
+        "Because rent is tax-deductible"
+      ],
+      "c": 1,
+      "x": "The buyer is forced to save by paying down the debt; the renter only builds wealth by investing with discipline."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "mito",
+      "texto": "\"Renting is throwing money away\": buying also has costs that never come back."
+    },
+    {
+      "tipo": "dato",
+      "texto": "With reasonable assumptions, buying can take about 15 years to beat renting and investing the difference."
+    },
+    {
+      "tipo": "error",
+      "texto": "Comparing the rent with the mortgage payment and forgetting the down payment, the notary, property tax and maintenance."
+    }
+  ]
+}

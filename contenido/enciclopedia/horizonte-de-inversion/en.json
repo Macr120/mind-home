@@ -1,0 +1,216 @@
+{
+  "titulo": "Investment horizon",
+  "esencial": "The investment horizon is the time left until you need the money. It is the factor that most determines how much risk you can take: what you will use soon should be in stable investments, and only money that can wait years should be exposed to stock market declines.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "It is the number of months or years you expect to hold an investment before using the money for a specific goal [f1]. Each goal has its own: the [[fondo-de-emergencia|emergency fund]] has a horizon of zero (it may be needed tomorrow), the down payment on a house perhaps three years and [[ahorro-para-el-retiro|retirement]], thirty or more."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Horizon",
+            "Priority",
+            "Investments that usually fit"
+          ],
+          "filas": [
+            [
+              "Short (under 3 years)",
+              "That the money is complete and available.",
+              "Deposits, short-term debt instruments, money market funds."
+            ],
+            [
+              "Medium (3 to 10 years)",
+              "Balance between stability and growth.",
+              "A mix of [[bonos-y-renta-fija|fixed income]] and some equities."
+            ],
+            [
+              "Long (over 10 years)",
+              "Growth above inflation.",
+              "A larger share of stocks, diversified."
+            ]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "The 3- and 10-year cutoffs are rough guides common in financial education; what matters is the logic, not the exact figure."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "A long time frame lets you take more risk for two reasons: there is time for the market to recover from a decline without having to sell at the worst moment, and good and bad years tend to offset each other on average [f1] [f2]."
+        },
+        {
+          "t": "p",
+          "texto": "In a simple model where each year is independent, with mean return $\\mu$ and volatility $\\sigma$, the **average annual** return over $T$ years has a spread of $\\sigma/\\sqrt{T}$: it narrows with time [f3]. With $\\mu = 7$% and $\\sigma = 18$%, the approximate two-standard-deviation range goes from −29% to 43% in one year, but from −1% to 15% average per year over 20 years."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "T",
+            "nombre": "Years invested",
+            "desde": 1,
+            "hasta": 30
+          },
+          "y": {
+            "nombre": "Average annual return (%)"
+          },
+          "series": [
+            {
+              "expr": "100*(m+2*s/sqrt(T))",
+              "nombre": "High scenario"
+            },
+            {
+              "expr": "100*m",
+              "nombre": "Mean return"
+            },
+            {
+              "expr": "100*(m-2*s/sqrt(T))",
+              "nombre": "Low scenario"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "m",
+              "nombre": "Mean annual return",
+              "min": 0,
+              "max": 0.12,
+              "paso": 0.005,
+              "valor": 0.07,
+              "formato": "%"
+            },
+            {
+              "var": "s",
+              "nombre": "Annual volatility",
+              "min": 0.02,
+              "max": 0.35,
+              "paso": 0.01,
+              "valor": 0.18,
+              "formato": "%"
+            }
+          ],
+          "pie": "The fan closes over the years: at one year the result can be very negative; at 20, the annual average almost always ends up positive in this model. Raise the volatility and see how many years it takes for the low scenario to rise above zero."
+        },
+        {
+          "t": "p",
+          "texto": "Be careful about what narrows: it is the **annual average**, not the final amount. In money terms, the difference between a good and a bad scenario over 30 years is huge, because it compounds over many years [f3]. That is why, as the goal approaches, people usually shift gradually into more stable investments: that way a bad year at the end doesn't wipe out what has been built up [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "You are saving 200,000 for the down payment on a house you will buy in 18 months. A friend suggests putting it in stocks \"because they return more\". What happens if the market falls 30% right before the purchase?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Value after the decline.",
+          "tex": "200{,}000 \\cdot 0.70 = 140{,}000"
+        },
+        {
+          "texto": "To get back to 200,000 you need a 43% rise, and you don't have time to wait for it.",
+          "tex": "200{,}000 / 140{,}000 - 1 \\approx 42.9\\,\\%"
+        },
+        {
+          "texto": "With an 18-month horizon, the risk of falling short of the goal weighs more than the expected extra return: a stable instrument fits better."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**It organizes your decisions**: giving a horizon to each of your [[metas-de-ahorro|savings goals]] determines which part of the money can take [[riesgo-y-rendimiento|risk]].",
+            "**It is the basis of the [[perfil-de-inversionista|investor profile]]**, together with your tolerance and your situation [f2].",
+            "**It gives [[interes-compuesto|compound interest]] time**: more years invested multiply the effect of each contribution.",
+            "**It changes with life**: a long horizon becomes short over the years; your [[diversificacion|asset allocation]] should be reviewed accordingly."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "The independent-years model is a simplification: in reality there are long stretches of poor results. Japan's Nikkei index, for example, took more than three decades to regain the peak it reached in 1989. Long-term historical figures favor stocks on average [f4], but a long horizon reduces risk; it does not eliminate it."
+        },
+        {
+          "t": "imagen",
+          "archivo": "nikkei.png",
+          "alt": "Red line chart of the Nikkei 225 index from 1970 to 2025: it rises to almost 39,000 in 1989, falls and does not exceed that level until the mid-2020s.",
+          "pie": "The Nikkei 225 index of the Tokyo Stock Exchange. Anyone who bought at the 1989 peak waited more than three decades to get back to that level."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Put dates on my goals",
+    "texto": "In Goals · Savings/Investing, create each goal with its date; the time until that date is its investment horizon."
+  },
+  "comprueba": [
+    {
+      "p": "What is the investment horizon of the emergency fund?",
+      "o": [
+        "Long",
+        "Practically zero: it may be needed tomorrow",
+        "Medium"
+      ],
+      "c": 1,
+      "x": "Its job is to be available at any moment, so it shouldn't depend on the stock market."
+    },
+    {
+      "p": "In the independent-years model, what narrows as the time frame grows?",
+      "o": [
+        "The difference in money between scenarios",
+        "The spread of the average annual return",
+        "The mean return"
+      ],
+      "c": 1,
+      "x": "The spread of the annual average falls as σ/√T; that of the final balance, in money, does not."
+    },
+    {
+      "p": "You have 18 months left before using your savings. What kind of investment fits best?",
+      "o": [
+        "Stock in a single company",
+        "Stable short-term instruments",
+        "Cryptocurrencies"
+      ],
+      "c": 1,
+      "x": "With little time there is no room to recover from a decline."
+    },
+    {
+      "p": "Why is risk usually reduced as the goal approaches?",
+      "o": [
+        "Because stocks stop paying off",
+        "So that a bad year at the end doesn't wipe out what has been built up",
+        "Because of taxes"
+      ],
+      "c": 1,
+      "x": "At the end there is no longer time to recover, and the balance at stake is the largest."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "error",
+      "texto": "Putting the down payment you'll use next year into the stock market."
+    },
+    {
+      "tipo": "dato",
+      "texto": "If the market falls 30%, you need it to rise 43% just to get back where you were."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "When will you need your money? That answer decides how to invest it."
+    }
+  ]
+}

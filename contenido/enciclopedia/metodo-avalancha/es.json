@@ -1,0 +1,168 @@
+{
+  "titulo": "Salir de deudas: método avalancha",
+  "esencial": "Pagas el mínimo de todas tus deudas y todo el dinero extra a la de tasa de interés más alta; al liquidarla, sumas lo que le pagabas a la siguiente más cara. Con el mismo dinero al mes, es el orden que menos intereses paga y, por lo general, el que termina antes.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Salir de varias deudas pagando la menor cantidad posible de intereses. Cada peso extra va contra la deuda que más interés genera por peso debido, así que reduce primero lo que más rápido crece [f1]. Es la contraparte del [[metodo-bola-de-nieve|método bola de nieve]], que prioriza la deuda más pequeña para ganar motivación."
+        },
+        {
+          "t": "p",
+          "texto": "Su dificultad es psicológica: si la deuda más cara es también grande, puedes pasar muchos meses sin cerrar ninguna cuenta. En experimentos, muchas personas tienden a liquidar primero las deudas pequeñas aunque les cueste más [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "La lista de tus deudas con saldo, **tasa de interés** y pago mínimo de cada una (en tus estados de cuenta o contratos).",
+            "Una forma de comparar tasas en la misma escala: la tasa anual de cada deuda o, en México, su CAT [f3]. Ver [[tasa-de-interes-y-costo-total|tasa de interés y costo total]].",
+            "Tu [[presupuesto-personal|presupuesto]], para fijar el total mensual que destinarás a deudas.",
+            "Un registro de saldos y pagos: el plan de deudas del Despacho o una hoja."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Paga siempre todos los mínimos**: un atraso cuesta moratorios y daña tu [[historial-crediticio|historial crediticio]].",
+            "**Ten un colchón mínimo** antes de acelerar para no volver a la tarjeta ante un imprevisto; ver [[fondo-de-emergencia|fondo de emergencia]].",
+            "**Mantén al corriente lo crítico** (deudas con garantía, pensión alimenticia, impuestos), aunque su tasa sea baja.",
+            "**Si no alcanzas los mínimos**, negocia con tus acreedores o evalúa [[consolidar-deudas|consolidar]]; evita prestamistas de [[creditos-abusivos|créditos abusivos]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "**Deja de usar crédito nuevo** en las deudas que estás pagando." },
+            { "texto": "**Haz la lista** de todas tus deudas y ordénalas de **mayor a menor tasa**. Compara tasas anuales del mismo tipo; si una deuda cobra IVA sobre intereses, su costo real es mayor." },
+            { "texto": "**Fija el total mensual** para deudas; lo que sobre tras los mínimos es tu pago extra." },
+            { "texto": "**Paga el mínimo de todas** y el extra completo a la deuda de tasa más alta [f1]." },
+            { "texto": "**Al liquidarla**, suma todo lo que le pagabas a la siguiente más cara." },
+            { "texto": "**Repite** hasta terminar, manteniendo el total mensual aunque bajen los mínimos." },
+            { "texto": "**Revisa el orden** si cambia una tasa (fin de una promoción, tasa variable) o aparece una deuda nueva." }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Ejemplo** (el mismo que en bola de nieve). Pagas 3 500 al mes; los mínimos suman 2 300 y el extra es 1 200. Mínimos fijos, sin IVA ni compras nuevas; interés mensual = tasa anual / 12 sobre el saldo."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Deuda", "Saldo", "Tasa anual", "Mínimo"],
+          "filas": [
+            ["A · préstamo", "4 000", "30 %", "300"],
+            ["B · tarjeta", "18 000", "65 %", "900"],
+            ["C · crédito de nómina", "30 000", "25 %", "1 100"]
+          ]
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Método", "Orden", "Deudas liquidadas (mes)", "Meses en total", "Intereses pagados"],
+          "filas": [
+            ["Avalancha", "B → A → C", "B: 12 · A: 13 · C: 20", "20", "16 764"],
+            ["Bola de nieve", "A → B → C", "A: 3 · B: 13 · C: 21", "21", "18 023"]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "La avalancha ahorra 1 259 de intereses y un mes, porque ataca primero la tarjeta al 65 %, que genera 975 de interés el primer mes. A cambio, la primera deuda no cae hasta el mes 12. La diferencia crece cuanto más separadas estén las tasas y más grande sea la deuda cara; si las tasas se parecen, ambos métodos dan casi lo mismo."
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Error", "Qué pasa", "Cómo evitarlo"],
+          "filas": [
+            ["Ordenar por la mensualidad o el saldo", "Ya no es avalancha y pagas más intereses.", "Ordena solo por tasa (o CAT)."],
+            ["Comparar una tasa mensual con una anual", "El orden sale mal.", "Pasa todas a tasa anual del mismo tipo."],
+            ["Olvidar las promociones que vencen", "Una deuda a 0 % pasa de pronto a tasa alta.", "Anota la fecha de fin y reordena ese mes."],
+            ["Desanimarte por no cerrar cuentas pronto", "Abandonas el plan.", "Mide el saldo total y los intereses que ya evitaste; si hace falta, usa la variante híbrida."],
+            ["Seguir comprando con la tarjeta cara", "La deuda prioritaria nunca baja.", "Deja de usarla mientras la pagas."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Bola de nieve**: el mismo procedimiento ordenando por saldo; cuesta algo más, pero da victorias tempranas. Ver [[metodo-bola-de-nieve|método bola de nieve]].",
+            "**Híbrida**: si hay una deuda muy pequeña, liquídala primero para quitarte un pago y luego sigue la avalancha.",
+            "**Bajar la tasa de la primera de la lista**: negociar con el acreedor, transferir saldo o [[consolidar-deudas|consolidar]] a una tasa menor ataca el mismo problema desde otro lado.",
+            "La lógica es la del [[interes-compuesto|interés compuesto]]: la deuda de mayor tasa es la que más crece si la dejas."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "El saldo de la deuda más cara baja todos los meses, y el saldo total también.",
+            "Los intereses que pagas cada mes van bajando (revísalos en tus estados de cuenta).",
+            "No hay atrasos en ningún mínimo.",
+            "Liquidas cada deuda en la fecha que calculaste o antes."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Ordenar mis deudas por tasa",
+    "texto": "Registra tus deudas con su tasa en el plan de deudas del Despacho, pon primero la más cara y anota cada pago."
+  },
+  "comprueba": [
+    {
+      "p": "En la avalancha, ¿a qué deuda va el pago extra?",
+      "o": ["A la de menor saldo", "A la de mayor tasa", "A la de mayor mensualidad"],
+      "c": 1,
+      "x": "Se ataca primero la que más interés genera por cada peso debido."
+    },
+    {
+      "p": "Tienes una tarjeta al 60 % con 20 000 y un préstamo al 20 % con 2 000. ¿Cuál va primero en la avalancha?",
+      "o": ["El préstamo, porque es más pequeño", "La tarjeta, porque su tasa es mayor", "Da igual"],
+      "c": 1,
+      "x": "La avalancha ignora el saldo y ordena por tasa; el préstamo iría primero en la bola de nieve."
+    },
+    {
+      "p": "¿Cuándo dan casi el mismo resultado avalancha y bola de nieve?",
+      "o": ["Cuando las tasas de las deudas se parecen", "Cuando las deudas son muy grandes", "Nunca"],
+      "c": 0,
+      "x": "Si todas cuestan parecido, el orden apenas cambia los intereses."
+    },
+    {
+      "p": "Una tarjeta tiene 0 % de promoción que termina en 3 meses y luego cobra 55 %. ¿Qué haces?",
+      "o": ["La ignoro para siempre porque hoy es 0 %", "Anoto la fecha y la reordeno cuando suba la tasa", "La pago primero aunque hoy sea 0 %"],
+      "c": 1,
+      "x": "El orden depende de la tasa vigente; cuando la promoción termine, pasará arriba de la lista."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Con el mismo dinero al mes, atacar primero la deuda más cara ahorró 1 259 en nuestro ejemplo." },
+    { "tipo": "pregunta", "texto": "¿Pagas primero la deuda más pequeña o la más cara? Las matemáticas y la psicología no coinciden." },
+    { "tipo": "error", "texto": "Ordenar tus deudas por la mensualidad en vez de por la tasa." }
+  ]
+}

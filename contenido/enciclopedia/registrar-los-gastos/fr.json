@@ -1,0 +1,226 @@
+{
+  "titulo": "Suivre ses dépenses",
+  "esencial": "Note chaque dépense avec sa date, son montant et sa catégorie pendant au moins un mois complet, y compris les petits paiements et les prélèvements automatiques ; à la clôture du mois, additionne par catégorie et compare avec ton budget.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Une photo fidèle de l'endroit où part ton argent, qui est la matière première de tout [[presupuesto-personal|budget personnel]]. Noter un mois entier, et pas seulement une ou deux semaines, permet de voir tous les revenus et toutes les dépenses ensemble, y compris ceux qui n'apparaissent qu'une fois par mois [f1]. Beaucoup de personnes découvrent ainsi de petites dépenses qui s'additionnent et ne correspondent pas à leurs priorités [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "C'est une habitude peu répandue : au Mexique, 53,2 % des adultes tenaient une forme de suivi de leurs revenus et dépenses en 2023, et seuls 32,8 % estimaient le respecter [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Un seul endroit pour noter : une appli (comme la section Dépenses de Finances), un tableur ou un carnet. L'important est que ce soit toujours le même.",
+            "Tes relevés bancaires et de cartes du mois, pour recouper ce que tu as payé par carte ou par virement.",
+            "Une enveloppe ou un dossier sur le téléphone pour les tickets et justificatifs [f1].",
+            "Une liste courte de catégories (8 à 12) : logement et factures, courses, repas à l'extérieur, transport, santé, éducation, loisirs, vêtements, dettes, divers.",
+            "Cinq minutes par jour ou dix à la fin de chaque semaine."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Si tu utilises une appli de finances, vérifie quelles données elle demande et ce qu'elle en fait avant de lui donner accès à tes comptes ; le CFPB (l'agence américaine de protection des consommateurs en matière financière) recommande de lire ses conseils de protection pour les applis d'argent numérique [f1]. Voir [[proteccion-de-datos-personales|protection des données personnelles]].",
+            "Ne partage jamais de mots de passe, de code PIN ni de codes de vérification avec une appli ou une personne pour « synchroniser » tes dépenses ; télécharge les applis uniquement depuis la boutique officielle.",
+            "Ne garde pas de photos de cartes recto verso ni de numéros de compte complets dans ton fichier de dépenses.",
+            "Vérifier tes opérations chaque semaine sert aussi à repérer des débits que tu ne reconnais pas : si l'un apparaît, signale-le immédiatement à ta banque."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "Choisis tes catégories et écris-les avant de commencer. Peu nombreuses et claires : si tu hésites sur la place d'une dépense, une catégorie est en trop ou il en manque une."
+            },
+            {
+              "texto": "Note d'un seul coup les dépenses fixes du mois (loyer, factures, frais de scolarité, abonnements, remboursements de crédits). Marque chacune comme fixe (voir [[gastos-fijos-y-variables|dépenses fixes et variables]])."
+            },
+            {
+              "texto": "Enregistre chaque dépense variable le jour même : montant, catégorie et, si cela aide, une note (avec qui, pourquoi). Ce qui n'est pas noté sur le moment s'oublie."
+            },
+            {
+              "texto": "Inclus les petites dépenses en espèces : le café, le pourboire, le parking. Ce sont celles qui échappent le plus (voir [[gastos-hormiga|petites dépenses]])."
+            },
+            {
+              "texto": "Chaque semaine, recoupe ton suivi avec les relevés : ajoute ce qui t'a échappé et les prélèvements automatiques."
+            },
+            {
+              "texto": "À la clôture du mois, additionne par catégorie et obtiens le total du mois [f1]."
+            },
+            {
+              "texto": "Marque ce qui se répète chaque mois (en général un besoin ou une obligation) et ce que tu pourrais réduire (en général une envie) [f1]."
+            },
+            {
+              "texto": "Compare avec ton budget ou avec la [[regla-50-30-20|règle des 50/30/20]] et décide d'un ou deux changements concrets pour le mois suivant."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Erreur",
+            "Ce qui se passe",
+            "Comment l'éviter"
+          ],
+          "filas": [
+            [
+              "Ne noter que les paiements par carte",
+              "Les espèces disparaissent de la carte, et ce sont justement souvent les petites dépenses.",
+              "Note les espèces sur le moment, ou retire une somme fixe et enregistre-la comme « espèces de la semaine »."
+            ],
+            [
+              "Trop de catégories",
+              "Classer devient fastidieux et on abandonne au bout de deux semaines.",
+              "Commence avec 8–12 ; n'en divise une que si tu as besoin de la voir à part."
+            ],
+            [
+              "Noter une semaine et en tirer des conclusions",
+              "Les paiements mensuels et ceux de fin de mois n'apparaissent pas.",
+              "Note le mois complet ; si c'est difficile, commence par une ou deux semaines, mais complète le mois ensuite [f1]."
+            ],
+            [
+              "Oublier les dépenses annuelles",
+              "Assurance, taxe foncière ou inscriptions semblent être des « imprévus » chaque année.",
+              "Fais une liste à part et divise chacune par 12."
+            ],
+            [
+              "Noter sans regarder",
+              "Tu notes tout mais rien ne change.",
+              "Réserve dix minutes à la clôture du mois pour comparer et décider."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Méthode",
+            "Avantage",
+            "Inconvénient"
+          ],
+          "filas": [
+            [
+              "Appli ou Finances",
+              "Additionne et fait les graphiques toute seule ; les dépenses fixes se répètent sans les ressaisir.",
+              "Dépend du téléphone et de la régularité pour noter les espèces."
+            ],
+            [
+              "Tableur",
+              "Contrôle total des catégories et des formules.",
+              "Il faut saisir à la main ou importer les relevés."
+            ],
+            [
+              "Carnet et enveloppe à tickets",
+              "Ne demande aucune technologie et oblige à voir chaque dépense.",
+              "Additionner et comparer les mois prend plus de temps."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Ton total du mois correspond, à peu de chose près, à ce qui est sorti de tes comptes plus les espèces que tu as retirées.",
+            "Tu peux dire sans chercher combien tu as dépensé le mois dernier dans tes trois plus grandes catégories.",
+            "Tu as au moins un mois complet sans trous de plus de deux ou trois jours.",
+            "Chaque mois, tu prends au moins une décision à partir de ce que tu as noté [f3]."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Noter dans Finances",
+    "texto": "Dans Trésorerie › Dépenses, ajoute chaque opération avec sa catégorie ; marque comme fixes celles qui se répètent et Finances les notera tout seul à chaque période."
+  },
+  "comprueba": [
+    {
+      "p": "Pourquoi vaut-il mieux noter un mois complet plutôt qu'une semaine ?",
+      "o": [
+        "Parce qu'une semaine ne montre pas les paiements mensuels",
+        "Parce que les banques ne fournissent que des relevés mensuels",
+        "Il n'y a pas de différence"
+      ],
+      "c": 0,
+      "x": "Le loyer, les factures ou les frais de scolarité tombent une fois par mois ; sur une semaine, ils peuvent ne pas apparaître."
+    },
+    {
+      "p": "Tu paies presque tout par carte et un peu en espèces. Quelle dépense t'échappe le plus facilement ?",
+      "o": [
+        "Le loyer",
+        "Les petits paiements en espèces",
+        "Les mensualités du crédit"
+      ],
+      "c": 1,
+      "x": "Les paiements par carte figurent sur le relevé ; les espèces n'existent que si tu les notes."
+    },
+    {
+      "p": "Une appli te demande ton mot de passe bancaire et le code reçu par SMS pour « synchroniser ». Que fais-tu ?",
+      "o": [
+        "Je les lui donne : c'est pour suivre mes dépenses",
+        "Je ne partage ni codes ni mots de passe ; je note à la main ou avec un service autorisé par ma banque",
+        "Je lui donne seulement le code"
+      ],
+      "c": 1,
+      "x": "Les codes de vérification et les mots de passe sont la clé de ton compte ; qui les a peut déplacer ton argent."
+    },
+    {
+      "p": "À la clôture du mois, quelle étape transforme le suivi en amélioration ?",
+      "o": [
+        "Garder les tickets",
+        "Additionner par catégorie, comparer avec le plan et décider d'un changement",
+        "Effacer ce qui a été noté et repartir de zéro"
+      ],
+      "c": 1,
+      "x": "Le suivi est utile s'il nourrit une décision ; sinon, il ne fait que décrire."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Plus de la moitié des adultes au Mexique disent suivre leurs dépenses, mais seul un tiers le fait vraiment."
+    },
+    {
+      "tipo": "error",
+      "texto": "Ne noter que ce que tu paies par carte : les espèces sont le trou."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Combien as-tu dépensé hier ? Si tu dois y réfléchir plus de dix secondes, cette vidéo est pour toi."
+    }
+  ]
+}

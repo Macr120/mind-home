@@ -1,0 +1,284 @@
+{
+  "titulo": "Metas de poupança",
+  "esencial": "Transforme um desejo numa meta com valor, data e propósito; divida o que falta pelos meses que restam para obter uma cota mensal, separe-a assim que receber numa conta à parte e revise o progresso todo mês.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Passar de «quero poupar» a um plano mensurável: quanto, para quê, para quando e quanto por mês. Metas específicas e exigentes, com acompanhamento do progresso, produzem resultados melhores que o vago «vou fazer o que der» [f1]; e decidir de antemão **quando e como** você vai agir («no dia do pagamento, transfiro 1.000») aumenta a probabilidade de cumprir [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "O seu [[presupuesto-personal|orçamento]] ou pelo menos um mês de gastos registrado, para saber quanto você pode separar sem se desequilibrar.",
+            "O preço aproximado da meta (orçamentos, a entrada que o banco pede, o custo da mensalidade escolar).",
+            "Uma conta ou subconta separada para cada meta grande, numa instituição regulada.",
+            "Uma data-limite realista."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Guarde a poupança em instituições autorizadas e supervisionadas. No México, o IPAB, o fundo garantidor de depósitos, protege os depósitos em bancos até 400.000 UDIS por pessoa e por banco [f4]; os esquemas informais (*tandas* entre conhecidos, caixas sem registro, dinheiro em casa) não têm essa proteção.",
+            "Desconfie de quem promete rendimentos altos «garantidos» ou pede para recrutar outras pessoas: é o sinal típico de uma pirâmide financeira.",
+            "Para metas de menos de dois ou três anos, não use investimentos que possam cair justamente antes da data; o [[horizonte-de-inversion|horizonte de investimento]] decide quanto risco cabe.",
+            "Antes de uma meta de consumo, tenha pelo menos o começo da sua [[fondo-de-emergencia|reserva de emergência]]: se não, o primeiro imprevisto devora a meta."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Escreva a meta numa frase completa**: específica, mensurável, alcançável, relevante e com data (o formato SMART que o CFPB usa [f3]). «Juntar 30.000 para a entrada de uma moto antes de 30 de junho de 2028», e não «poupar para uma moto»."
+            },
+            {
+              "texto": "**Calcule o que falta**: valor da meta menos o que você já separou para ela."
+            },
+            {
+              "texto": "**Calcule a cota**: o que falta dividido pelos meses que restam. Se a cota não cabe no seu orçamento, mude a data, reduza o valor ou busque renda extra; não a deixe em «o que der»."
+            },
+            {
+              "texto": "**Ordene suas metas** se tiver várias: primeiro a reserva de emergência, depois as de data próxima ou com custo de não cumprir (entrada, mensalidade escolar), por último as de gosto."
+            },
+            {
+              "texto": "**Decida quando e como você aporta**: um dia fixo (o do pagamento) e um meio fixo (transferência programada). Melhor ainda, automatize (veja [[ahorro-automatico|poupança automática]]) [f2]."
+            },
+            {
+              "texto": "**Separe o dinheiro** numa conta ou subconta com o nome da meta, para não confundi-lo com o gasto diário."
+            },
+            {
+              "texto": "**Registre cada aporte e revise o progresso** todo mês: o acompanhamento é parte do que faz uma meta funcionar [f1]."
+            },
+            {
+              "texto": "**Ajuste sem abandonar**: se num mês você não conseguir, recalcule a cota com os meses que restam em vez de dar a meta por perdida."
+            }
+          ]
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "n",
+            "nombre": "Meses até a data da meta",
+            "desde": 1,
+            "hasta": 60
+          },
+          "y": {
+            "nombre": "Cota mensal"
+          },
+          "series": [
+            {
+              "expr": "M/n",
+              "nombre": "Sem rendimento"
+            },
+            {
+              "expr": "M*(R/12)/((1+R/12)^n-1)",
+              "nombre": "Com rendimento anual R"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "M",
+              "nombre": "Valor que falta",
+              "min": 5000,
+              "max": 200000,
+              "paso": 5000,
+              "valor": 30000
+            },
+            {
+              "var": "R",
+              "nombre": "Rendimento anual",
+              "min": 0.01,
+              "max": 0.12,
+              "paso": 0.005,
+              "valor": 0.07,
+              "formato": "%"
+            }
+          ],
+          "pie": "Alongar o prazo reduz muitíssimo a cota no começo e cada vez menos depois. Em prazos curtos o rendimento quase não muda a cota: o que manda é quanto e por quanto tempo você aporta."
+        },
+        {
+          "t": "nota",
+          "texto": "A curva com rendimento supõe aportes no fim de cada mês e uma taxa constante: $c = M\\,\\frac{r}{(1+r)^n - 1}$ com $r = R/12$. São os [[interes-compuesto|juros compostos]] aplicados a aportes periódicos; na realidade a taxa varia e é preciso descontar a [[inflacion|inflação]]."
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Erro",
+            "O que acontece",
+            "Como evitar"
+          ],
+          "filas": [
+            [
+              "Meta sem valor nem data",
+              "Não há cota nem forma de saber se você vai bem.",
+              "Escreva-a com número e data."
+            ],
+            [
+              "Poupar «o que sobrar»",
+              "No fim do mês raramente sobra.",
+              "Separe a cota no dia do pagamento."
+            ],
+            [
+              "Tudo na mesma conta",
+              "A poupança se mistura com o gasto e vai embora.",
+              "Uma conta ou subconta por meta grande."
+            ],
+            [
+              "Metas demais ao mesmo tempo",
+              "As cotas não cabem e você abandona todas.",
+              "Priorize duas ou três; as outras esperam a vez."
+            ],
+            [
+              "Meta de curto prazo em investimento volátil",
+              "Pode estar em baixa justamente quando você precisa.",
+              "Curto prazo, instrumentos estáveis; longo prazo, mais margem."
+            ],
+            [
+              "Esquecer os custos extras",
+              "A entrada chega, mas faltam as despesas da compra ou o seguro.",
+              "Orce o custo completo; veja [[enganche-y-gastos-de-compra|entrada e despesas de compra]]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Tipo de meta",
+            "Prazo típico",
+            "Onde costuma ser guardada"
+          ],
+          "filas": [
+            [
+              "Reserva de emergência",
+              "O quanto antes",
+              "Conta de poupança com liquidez e regulada."
+            ],
+            [
+              "Compra ou viagem",
+              "Meses a 2 anos",
+              "Conta ou subconta estável; talvez uma aplicação de prazo que vença antes da data."
+            ],
+            [
+              "Entrada de imóvel ou carro",
+              "2 a 5 anos",
+              "Instrumentos estáveis ou de baixo risco que vençam perto da data."
+            ],
+            [
+              "Aposentadoria ou educação dos filhos",
+              "Mais de 10 anos",
+              "Investimento de longo prazo; veja [[ahorro-para-el-retiro|poupança para a aposentadoria]]."
+            ]
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "libreta-ahorro.jpg",
+          "alt": "Caderneta de poupança verde de 1953 de um banco de Allentown, Pensilvânia, ao lado de sua capa.",
+          "pie": "Caderneta de poupança de 1953: cada depósito era anotado à mão. Hoje o aplicativo do banco faz o mesmo, e dar um nome à conta ajuda a não mexer nela."
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Você consegue dizer o valor, a data e a cota de cada meta sem consultá-las.",
+            "O saldo da meta coincide com a soma dos seus aportes (mais rendimentos, se houver).",
+            "Você está há pelo menos três meses seguidos aportando a cota.",
+            "Se você se desviou, recalculou a cota com o que falta e os meses que restam."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Criar uma meta em Finanças",
+    "texto": "Em Metas › Poupança/Investimento crie a meta com seu valor e registre cada aporte; se você a guarda onde rende, informe a taxa para ver o progresso real."
+  },
+  "comprueba": [
+    {
+      "p": "Faltam 24.000 e sua data é daqui a 16 meses. De que cota mensal você precisa, sem contar rendimentos?",
+      "o": [
+        "1.200",
+        "1.500",
+        "2.400"
+      ],
+      "c": 1,
+      "x": "24.000 / 16 = 1.500 por mês."
+    },
+    {
+      "p": "Qual meta está mais bem formulada?",
+      "o": [
+        "Poupar mais este ano",
+        "Juntar 18.000 para um notebook antes de agosto de 2027",
+        "Poupar o que der para o notebook"
+      ],
+      "c": 1,
+      "x": "Tem valor, propósito e data: pode ser convertida em cota e medida."
+    },
+    {
+      "p": "Você precisa do dinheiro em 8 meses para uma viagem. Onde guarda?",
+      "o": [
+        "Em ações, que rendem mais",
+        "Numa conta ou instrumento estável e regulado",
+        "Numa tanda com desconhecidos"
+      ],
+      "c": 1,
+      "x": "Em prazos curtos, o risco de uma queda pesa mais que o rendimento extra."
+    },
+    {
+      "p": "Num mês você não conseguiu aportar. O que faz?",
+      "o": [
+        "Abandono a meta",
+        "Recalculo a cota com o que falta e os meses que restam, ou mudo a data",
+        "Pego um empréstimo para me pôr em dia"
+      ],
+      "c": 1,
+      "x": "Ajustar mantém a meta viva; endividar-se para poupar costuma sair caro."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Decidir «no dia do pagamento transfiro 1.000» funciona melhor que «vou poupar mais»."
+    },
+    {
+      "tipo": "error",
+      "texto": "Guardar o dinheiro das férias do ano que vem em ações."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "A sua meta tem data? Sem data não há cota, e sem cota não há meta."
+    }
+  ]
+}

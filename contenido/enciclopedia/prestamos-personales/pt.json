@@ -1,0 +1,116 @@
+{
+  "titulo": "Empréstimos pessoais",
+  "esencial": "Um empréstimo pessoal dá a você uma quantia de dinheiro de uma só vez, que você devolve em parcelas fixas durante um prazo fechado, quase sempre sem garantia. É mais barato que a dívida rotativa de um cartão, mas mais caro que um crédito com garantia; compare-o pelo custo total e peça-o apenas a instituições registradas.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "É um [[como-funciona-un-credito|crédito]] de parcelas fixas: você pede um valor, recebe-o completo no início e o devolve em parcelas (normalmente mensais) que costumam ser iguais durante todo o prazo [f1]. Não está ligado a uma compra específica: você o usa para o que precisar. Como em geral não tem garantia, o credor cobra uma taxa maior do que em uma hipoteca ou em um financiamento de veículo."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Tipo", "Como é"],
+          "filas": [
+            ["Pessoal bancário", "Concedido por um banco de acordo com a sua renda e o seu histórico."],
+            ["Consignado em folha", "Concedido pelo banco onde você recebe o salário, que desconta a parcela da folha de pagamento; costuma ter taxa menor por esse risco menor."],
+            ["De financeiras e cooperativas", "Entidades não bancárias reguladas; as condições variam muito entre elas."],
+            ["Penhor", "Você deixa um objeto como garantia; se não pagar, você o perde."],
+            ["Por aplicativo ou on-line", "Rápidos e com poucos requisitos; muitos são legais, mas aqui abundam as fraudes e os custos excessivos. Ver [[creditos-abusivos|créditos abusivos]]."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "O credor analisa a sua renda, as suas dívidas e o seu [[historial-crediticio|histórico de crédito]] e, com isso, define valor, taxa e prazo. A parcela é calculada com a fórmula de uma anuidade: $C = P\\,i/(1-(1+i)^{-n})$ [f4]. Além dos juros, pode haver **tarifa de abertura** (às vezes descontada do dinheiro que você recebe), **seguro** de vida ou desemprego e cobranças por atraso; tudo isso entra no CAT, que no México é o número para comparar [f2]."
+        },
+        {
+          "t": "p",
+          "texto": "Antes de assinar, verifique: taxa fixa ou variável, CAT, total a pagar, tarifas, se o seguro é obrigatório e se você pode escolher a seguradora, o que acontece se você atrasar e se pode fazer **pagamentos antecipados** sem multa e abatê-los do principal. Ver [[tasa-de-interes-y-costo-total|taxa de juros e custo total]]."
+        },
+        {
+          "t": "nota",
+          "texto": "No México, você pode confirmar se uma instituição está registrada no SIPRES da CONDUSEF (o órgão mexicano de defesa do consumidor financeiro) antes de lhe passar seus dados ou pedir dinheiro [f3]."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Oferecem a você 30.000 em 24 meses a 36 % ao ano (3 % ao mês), com uma tarifa de abertura de 3 % que é descontada na entrega do dinheiro. Quanto você paga e quanto recebe?",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Parcela mensal.", "tex": "C = 30.000 \\cdot \\frac{0{,}03}{1-1{,}03^{-24}} \\approx 1.771{,}42" },
+        { "texto": "Total pago e juros.", "tex": "24 \\cdot 1.771{,}42 = 42.514{,}14 \\;\\Rightarrow\\; \\text{juros} \\approx 12.514{,}14" },
+        { "texto": "Tarifa: 3 % de 30.000 = 900, então você só recebe 29.100. O custo total é 42.514,14 − 29.100 = 13.414,14: por isso a taxa sozinha subestima o custo, e o CAT, que inclui a tarifa, sai mais alto que os 36 %." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Pode baratear uma dívida cara**: trocar o saldo do cartão por um empréstimo com taxa menor e prazo fechado é a ideia de [[consolidar-deudas|consolidar dívidas]].",
+            "**Não é uma reserva de emergência**: pedir emprestado para imprevistos encarece cada urgência; uma [[fondo-de-emergencia|reserva de emergência]] evita isso.",
+            "**A parcela deve caber com folga**: se, somada às suas outras dívidas, ela deixa você sem margem para gastos e poupança, o empréstimo é grande demais.",
+            "**Melhor um prazo curto**: com a mesma taxa, cada mês extra soma juros."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Ideia", "O que acontece na realidade"],
+          "filas": [
+            ["«Empréstimo sem consulta ao birô = empréstimo fácil e bom»", "Não consultarem o seu histórico costuma ser compensado com taxas e cobranças muito mais altas, ou é sinal de fraude."],
+            ["«Se me cobram adiantado para aprovar, é normal»", "Pedir um depósito prévio para liberar um empréstimo é um sinal típico de fraude."],
+            ["«O seguro do empréstimo é um presente»", "É mais um custo dentro do CAT; pergunte se é obrigatório e quanto custa [f2]."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Registrar o empréstimo em Finanças",
+    "texto": "Anote o empréstimo com seu saldo, taxa e parcela no plano de dívidas de Finanças e registre cada pagamento."
+  },
+  "comprueba": [
+    {
+      "p": "O que distingue um empréstimo pessoal de um cartão de crédito?",
+      "o": ["Você recebe tudo no início e paga em parcelas fixas com prazo fechado", "Não cobra juros", "Você pode voltar a usar o que pagou"],
+      "c": 0,
+      "x": "É um crédito de parcelas fixas; o cartão é rotativo."
+    },
+    {
+      "p": "Dois empréstimos têm a mesma taxa, mas um desconta uma tarifa de abertura. O que acontece com o CAT?",
+      "o": ["É igual", "O da tarifa tem CAT maior", "O da tarifa tem CAT menor"],
+      "c": 1,
+      "x": "Você recebe menos dinheiro e paga o mesmo: o custo real sobe e o CAT reflete isso."
+    },
+    {
+      "p": "Um aplicativo pede um depósito para liberar o seu empréstimo. O que você faz?",
+      "o": ["Pago: é o procedimento", "Desconfio: é um sinal típico de fraude", "Peço que descontem do empréstimo"],
+      "c": 1,
+      "x": "As instituições legítimas não pedem dinheiro adiantado para emprestar; verifique se estão registradas."
+    },
+    {
+      "p": "Por que um empréstimo consignado em folha costuma ter taxa menor?",
+      "o": ["Porque é mais longo", "Porque o banco desconta a parcela do seu salário e o risco é menor", "Porque não tem tarifas"],
+      "c": 1,
+      "x": "Cobrar direto da folha reduz o risco de inadimplência."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Uma tarifa de abertura de 3 % faz um empréstimo custar mais do que diz a sua taxa." },
+    { "tipo": "error", "texto": "Pagar um «depósito para liberar o empréstimo»: é assim que começam muitas fraudes." },
+    { "tipo": "pregunta", "texto": "Empréstimo pessoal ou cartão de crédito: qual compensa mais para uma compra grande?" }
+  ]
+}

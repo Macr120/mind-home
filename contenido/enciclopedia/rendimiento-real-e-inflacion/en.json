@@ -1,0 +1,249 @@
+{
+  "titulo": "Real return and inflation",
+  "esencial": "The real return is how much your purchasing power actually grows: the nominal return after subtracting inflation. It is calculated as $(1+i)/(1+\\pi) - 1$; if inflation exceeds the rate, you lose even though your balance goes up.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "An investment earns in pesos (or whatever the currency is), but what matters to you is how many things you'll be able to buy with that money. The **nominal return** is the percentage by which the balance grows; the **real return** is the percentage by which your purchasing power grows, once [[inflacion|inflation]] is subtracted [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Term",
+            "Meaning"
+          ],
+          "filas": [
+            [
+              "Nominal return ($i$)",
+              "How much the balance grows in a year, as a percentage. It's the rate the bank or the fund advertises."
+            ],
+            [
+              "Inflation ($\\pi$)",
+              "How much prices rise on average in a year. In Mexico it is measured by INEGI (the national statistics institute) with the INPC, the national consumer price index [f3]."
+            ],
+            [
+              "Real return ($r$)",
+              "How much your purchasing power grows: the nominal return after subtracting inflation."
+            ],
+            [
+              "Expected inflation",
+              "The inflation forecast for the coming months; it is used to calculate the real return *before* investing."
+            ],
+            [
+              "Inflation risk",
+              "The possibility that inflation eats up an investment's return [f4]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "If you invest $C$ at a nominal rate $i$, after a year you have $C(1+i)$. But prices rose by a factor of $(1+\\pi)$, so in today's money that is worth $C(1+i)/(1+\\pi)$. Real growth is that ratio minus one: the **Fisher equation** [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "For small rates the approximation $r \\approx i - \\pi$ is used. It is convenient, but it overstates the result when rates are high: with 30% nominal and 25% inflation, the subtraction gives 5%, while the exact value is $1.30/1.25 - 1 = 4$%."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "n",
+            "nombre": "Years",
+            "desde": 0,
+            "hasta": 30
+          },
+          "y": {
+            "nombre": "Value"
+          },
+          "series": [
+            {
+              "expr": "C*(1+i)^n",
+              "nombre": "Nominal balance"
+            },
+            {
+              "expr": "C*((1+i)/(1+p))^n",
+              "nombre": "Balance in today's money"
+            },
+            {
+              "expr": "C",
+              "nombre": "What you invested"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "i",
+              "nombre": "Nominal return",
+              "min": 0,
+              "max": 0.2,
+              "paso": 0.005,
+              "valor": 0.07,
+              "formato": "%"
+            },
+            {
+              "var": "p",
+              "nombre": "Inflation",
+              "min": 0,
+              "max": 0.2,
+              "paso": 0.005,
+              "valor": 0.05,
+              "formato": "%"
+            },
+            {
+              "var": "C",
+              "nombre": "Initial principal",
+              "min": 1000,
+              "max": 100000,
+              "paso": 1000,
+              "valor": 10000
+            }
+          ],
+          "pie": "Raise inflation until it equals the nominal return: the balance keeps growing, but the curve in today's money goes flat. If you go past it, it falls below what you invested."
+        },
+        {
+          "t": "p",
+          "texto": "**Taxes** are charged on the nominal return, not the real one, so they also subtract purchasing power. Example: you earn 10%, pay a hypothetical 20% tax on that gain and inflation is 4%. You're left with 8% nominal and a real return of $1.08/1.04 - 1 \\approx 3.8$%, not the 5.8% that 10% and 4% would give without tax. The actual rates of each [[impuesto-sobre-la-renta|income tax]] depend on the country."
+        },
+        {
+          "t": "p",
+          "texto": "In Mexico, bank savings and investment products report the **nominal GAT** and the **real GAT** (*Ganancia Anual Total*, total annual yield); the real one subtracts expected inflation and can be negative when the nominal one is lower than that inflation. The Bank of Mexico offers an official calculator [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "r = \\frac{1+i}{1+\\pi} - 1",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$r$: real return for the period, as a decimal.",
+            "$i$: nominal return for the period.",
+            "$\\pi$: inflation over the same period.",
+            "Approximation for low rates: $r \\approx i - \\pi$.",
+            "Over several years, it compounds just like [[interes-compuesto|compound interest]]: $C_n^{\\text{real}} = C_0\\,[(1+i)/(1+\\pi)]^n$."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "You have 50,000 in an account that pays 6% a year. Inflation for the year was 4.5%. How much did you really earn?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Nominal balance at the end of the year.",
+          "tex": "50{,}000 \\cdot 1.06 = 53{,}000"
+        },
+        {
+          "texto": "Real return with the Fisher equation.",
+          "tex": "r = 1.06 / 1.045 - 1 \\approx 1.44\\%"
+        },
+        {
+          "texto": "In money from the start of the year, your 53,000 is worth about 50,718: you gained about 718 in purchasing power, not 3,000.",
+          "tex": "53{,}000 / 1.045 \\approx 50{,}718"
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Holding cash isn't neutral**: with positive inflation, idle money loses purchasing power every year. Even so, the [[fondo-de-emergencia|emergency fund]] is kept liquid on purpose: its job is to be available, not to earn.",
+            "**Comparing investments requires the same language**: an 11% rate in a country with 9% inflation earns less in real terms than 5% where inflation is 2%.",
+            "**Long-term goals are planned in today's money**: if you want to have \"what is 100,000 today\" in 15 years, you'll need more nominal pesos.",
+            "**Negative real rates** happen when inflation exceeds interest rates; they are set partly by the [[banco-central-y-tasas|central bank]] and hit hardest those who save in fixed-rate instruments such as [[bonos-y-renta-fija|bonds]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Official inflation is an average over a basket of goods [f3]; your personal inflation may be higher or lower depending on what you spend on (rent, tuition, food). Besides, the real return calculated when you invest uses *expected* inflation: actual inflation is only known afterward."
+        },
+        {
+          "t": "nota",
+          "texto": "In episodes of [[hiperinflacion|hyperinflation]] the approximation $i - \\pi$ stops working altogether; always use the exact formula."
+        },
+        {
+          "t": "imagen",
+          "archivo": "billetes-zimbabue.jpg",
+          "alt": "A fan of 2008 Zimbabwean banknotes in denominations from ten to one hundred billion dollars.",
+          "pie": "Zimbabwean banknotes from 2008, during its hyperinflation: within months, hundred-billion-dollar notes had to be printed."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Simulate it in Finance",
+    "texto": "In Net worth · Simulation, enter the inflation you assume and turn on \"See it in today's money\" to see your future net worth in current purchasing power."
+  },
+  "comprueba": [
+    {
+      "p": "Your investment earns 8% and inflation is 8%. What happens to your purchasing power?",
+      "o": [
+        "It rises 8%",
+        "It stays the same",
+        "It falls 8%"
+      ],
+      "c": 1,
+      "x": "(1.08 / 1.08) − 1 = 0: the balance grows, but prices grow just as much."
+    },
+    {
+      "p": "With 30% nominal and 25% inflation, what is the exact real return?",
+      "o": [
+        "5%",
+        "4%",
+        "55%"
+      ],
+      "c": 1,
+      "x": "1.30 / 1.25 − 1 = 0.04. Simple subtraction (5%) overestimates when rates are high."
+    },
+    {
+      "p": "On which return are investment taxes normally charged?",
+      "o": [
+        "On the real return",
+        "On the nominal return",
+        "On inflation"
+      ],
+      "c": 1,
+      "x": "They are charged on the gain in pesos, so they can leave the real return well below the nominal one."
+    },
+    {
+      "p": "A bank advertises a nominal GAT of 4% and a negative real GAT. What does that mean?",
+      "o": [
+        "That you'll lose pesos",
+        "That expected inflation is above 4%",
+        "That the bank made a mistake"
+      ],
+      "c": 1,
+      "x": "The balance will grow in pesos, but prices are expected to rise by more than that."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "If your money earns 6% and inflation is 4.5%, you really earn only 1.44%."
+    },
+    {
+      "tipo": "mito",
+      "texto": "\"If my balance goes up, I'm making money\": not if inflation rises faster."
+    },
+    {
+      "tipo": "error",
+      "texto": "Subtracting inflation from the rate when both are high: with 30% and 25% you don't earn 5%, but 4%."
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "titulo": "Avalúo y escrituras",
+  "esencial": "Para que una vivienda sea legalmente tuya hace falta formalizar la compra en una **escritura pública** ante notario e inscribirla en el **registro público de la propiedad**; si hay crédito, antes se hace un **avalúo**, el dictamen de un perito autorizado sobre lo que vale el inmueble. El notario revisa que el vendedor sea el dueño y que no haya adeudos ni gravámenes.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Que la vivienda quede a tu nombre de forma segura: con un valor sustentado, sin sorpresas de deudas anteriores y con la propiedad inscrita, porque la venta de un inmueble no surte efectos frente a terceros hasta que se registra [f2]. En México, la compraventa de un inmueble requiere formalidad especial y, salvo casos de muy bajo valor, debe hacerse en escritura pública [f2]. Los detalles cambian **según el país**; aquí se usa México como ejemplo."
+        },
+        {
+          "t": "imagen",
+          "archivo": "registro-publico.jpg",
+          "alt": "Sala amplia de una oficina pública con murales de colores en las paredes y mucha gente formada entre cintas separadoras.",
+          "pie": "Un Registro Público de la Propiedad en México: inscribir la escritura ahí es lo que hace valer la compra frente a terceros."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Documento",
+            "Qué es"
+          ],
+          "filas": [
+            [
+              "Avalúo",
+              "Dictamen de un perito valuador que estima el valor comercial del inmueble con comparables de mercado, su costo de reposición y, si aplica, su renta. En México, para créditos de vivienda, se rige por reglas de la Sociedad Hipotecaria Federal y tiene una vigencia administrativa de seis meses [f1]."
+            ],
+            [
+              "Escritura pública",
+              "Documento que redacta el notario, firman las partes ante él y queda en su protocolo. Ver [[que-hace-un-notario|qué hace un notario]]."
+            ],
+            [
+              "Testimonio",
+              "La copia certificada de la escritura que recibe el comprador, con los datos de inscripción en el registro."
+            ],
+            [
+              "Certificado de libertad de gravámenes",
+              "Constancia del registro público que dice quién es el dueño y si el inmueble tiene hipotecas, embargos u otras cargas."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Identificación oficial vigente, comprobante de domicilio y datos fiscales de comprador y vendedor.",
+            "Acta de matrimonio y régimen de bienes de quien esté casado: define si el cónyuge debe firmar y a nombre de quién queda la casa. Ver [[matrimonio-y-regimen-de-bienes|matrimonio y régimen de bienes]].",
+            "Escritura anterior del vendedor (su título de propiedad) y, si vende por medio de otra persona, el [[poder-notarial|poder notarial]] vigente.",
+            "Boletas de predial y agua pagadas o constancias de no adeudo; si es condominio, constancia de no adeudo de cuotas. Ver [[predial-y-mantenimiento|predial y mantenimiento]].",
+            "El avalúo, si hay crédito o lo pide la autoridad fiscal local.",
+            "Si compras con crédito, la carta de autorización o instrucción de la institución.",
+            "El dinero para el precio y los gastos: impuestos, honorarios, derechos de registro. Ver [[enganche-y-gastos-de-compra|enganche y gastos de compra]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "No entregues dinero de apartado ni anticipos sin haber visto la escritura del vendedor y un certificado de libertad de gravámenes reciente.",
+            "Paga por transferencia a una cuenta a nombre del vendedor o del notario, nunca en efectivo ni a terceros, y conserva el comprobante.",
+            "Verifica que el notario esté en funciones con el colegio de notarios o la autoridad de tu estado.",
+            "Desconfía de precios muy por debajo del mercado, de vendedores con prisa y de quien vende «con poder» sin que puedas comprobarlo.",
+            "En preventas y compras a desarrolladoras, en México el contrato debe cumplir la NOM-247-SE-2021 y estar registrado ante Profeco [f3].",
+            "Lee el proyecto de escritura antes de firmar: nombres, superficie, precio, linderos y forma de pago deben coincidir con lo acordado."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "Elige notario. Normalmente lo elige el comprador; si hay crédito, debe ser uno que acepte la institución. Pide por escrito su presupuesto de gastos e impuestos."
+            },
+            {
+              "texto": "Solicita el avalúo a una unidad de valuación autorizada (si hay crédito, la institución te indica cuáles). El perito visita el inmueble, lo mide, revisa su estado y lo compara con ventas similares [f1]."
+            },
+            {
+              "texto": "Entrega al notario los documentos. Él pide al registro público el certificado de libertad de gravámenes y verifica que el predial, el agua y, en su caso, las cuotas de condominio estén al corriente."
+            },
+            {
+              "texto": "El notario calcula los impuestos y derechos: el impuesto local por adquirir el inmueble (en México, ISAI), los derechos de registro y, del lado del vendedor, el ISR por la venta, del que puede estar exento si es su casa habitación y la contraprestación no supera 700 000 UDIS [f4]."
+            },
+            {
+              "texto": "Revisa el proyecto de escritura y pide que se corrija cualquier error antes de la firma."
+            },
+            {
+              "texto": "Firma la escritura ante el notario junto con el vendedor (y su cónyuge, si hace falta) y, si hay crédito, con la institución, que firma también la hipoteca. En ese momento se paga el precio."
+            },
+            {
+              "texto": "El notario entera los impuestos y presenta la escritura para su inscripción en el registro público de la propiedad."
+            },
+            {
+              "texto": "Recibe el testimonio inscrito; puede tardar semanas o meses según el estado. Guárdalo en un lugar seguro y una copia digital."
+            },
+            {
+              "texto": "Cambia a tu nombre la cuenta del predial y del agua en tu municipio, si el notario no lo hizo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Error",
+            "Qué pasa",
+            "Cómo evitarlo"
+          ],
+          "filas": [
+            [
+              "Comprar con un contrato privado y no escriturar",
+              "La compra no surte efectos frente a terceros; el vendedor podría vender otra vez o un acreedor suyo embargar la casa [f2].",
+              "Escritura ante notario e inscripción en el registro."
+            ],
+            [
+              "No revisar gravámenes",
+              "Heredas una hipoteca o un embargo del dueño anterior.",
+              "Certificado de libertad de gravámenes reciente antes de pagar."
+            ],
+            [
+              "Ignorar el régimen de bienes del vendedor",
+              "El cónyuge que no firmó puede impugnar la venta.",
+              "Revisar el acta de matrimonio y que firme quien deba."
+            ],
+            [
+              "Avalúo vencido",
+              "El crédito se retrasa y hay que pagar otro.",
+              "Firmar dentro de los seis meses de vigencia [f1]."
+            ],
+            [
+              "Olvidar los gastos",
+              "Falta dinero el día de la firma.",
+              "Presupuesto del notario por escrito; en México los gastos notariales suelen ser del 6 % al 8 % del valor [f5]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Con crédito hipotecario**: la escritura incluye la compraventa y el contrato de hipoteca; el avalúo es obligatorio. Ver [[credito-hipotecario|crédito hipotecario]].",
+            "**Herencia**: no hay compraventa; el inmueble pasa a los herederos mediante un juicio o un trámite notarial sucesorio, que termina también en escritura e inscripción. Hacer un [[testamento]] simplifica ese paso.",
+            "**Donación entre familiares**: también requiere escritura e impuestos propios, según el estado.",
+            "**Vivienda irregular**: sin escritura previa no se puede escriturar a tu favor hasta regularizarla; pregunta al municipio por los programas de regularización."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Tienes el testimonio de la escritura con el sello y los datos de inscripción del registro público.",
+            "Un certificado del registro te muestra como propietario (y, si aplica, la hipoteca a favor de tu banco).",
+            "La boleta del predial ya sale a tu nombre.",
+            "Cuando termines de pagar el crédito, pide la cancelación de la hipoteca, que también se hace ante notario y se inscribe."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Anotar la vivienda en el Despacho",
+    "texto": "Registra la casa en Patrimonio como activo con su valor de avalúo y la fecha de la escritura."
+  },
+  "comprueba": [
+    {
+      "p": "Compraste con un contrato privado y nunca escrituraste. ¿Cuál es el riesgo principal?",
+      "o": [
+        "Ninguno, el contrato basta",
+        "La compra no surte efectos frente a terceros hasta inscribirse",
+        "Solo pagas más predial"
+      ],
+      "c": 1,
+      "x": "Sin inscripción, la venta no produce efectos contra terceros: otro comprador o un acreedor del vendedor pueden afectarte."
+    },
+    {
+      "p": "¿Qué documento te dice si la casa tiene una hipoteca o un embargo del dueño anterior?",
+      "o": [
+        "El avalúo",
+        "El certificado de libertad de gravámenes",
+        "La boleta del predial"
+      ],
+      "c": 1,
+      "x": "Lo expide el registro público de la propiedad y muestra las cargas inscritas sobre el inmueble."
+    },
+    {
+      "p": "¿Para qué sirve el avalúo en una compra con crédito?",
+      "o": [
+        "Para fijar el precio que debe aceptar el vendedor",
+        "Para que la institución sepa cuánto vale la garantía y cuánto puede prestar",
+        "Para calcular la renta"
+      ],
+      "c": 1,
+      "x": "El crédito se calcula sobre el valor de la vivienda; el avalúo lo sustenta con un método técnico."
+    },
+    {
+      "p": "El vendedor está casado en sociedad conyugal y su cónyuge no firma. ¿Qué puede pasar?",
+      "o": [
+        "Nada",
+        "El cónyuge puede impugnar la venta",
+        "La venta se vuelve más barata"
+      ],
+      "c": 1,
+      "x": "Si el inmueble es de ambos, ambos deben consentir; por eso el notario revisa el régimen de bienes."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "error",
+      "texto": "Comprar una casa «con contrato privado» y nunca escriturarla."
+    },
+    {
+      "tipo": "dato",
+      "texto": "Un avalúo para crédito de vivienda en México tiene una vigencia administrativa de seis meses."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "¿Sabes qué documento revela si la casa que vas a comprar tiene una hipoteca escondida?"
+    }
+  ]
+}

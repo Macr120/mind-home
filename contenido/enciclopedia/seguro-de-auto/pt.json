@@ -1,0 +1,146 @@
+{
+  "titulo": "Seguro de automóvel",
+  "esencial": "O seguro de automóvel paga os danos que você causa a outras pessoas e aos bens delas com o seu veículo (responsabilidade civil) e, conforme a cobertura escolhida, também os danos ao seu próprio carro, o roubo dele e as despesas médicas dos ocupantes. A responsabilidade civil é a parte que mais importa e, conforme o país, a que a lei exige.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "É um [[que-es-un-seguro|seguro de danos]] contratado por veículo e por um período (normalmente um ano). Reúne várias coberturas que podem ser combinadas em pacotes [f1][f4]:"
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Cobertura", "O que paga"],
+          "filas": [
+            ["**Responsabilidade civil (RC)**", "Danos que você causa a terceiros: aos bens deles (outro carro, um muro) e às pessoas (lesões, morte). Inclui a defesa se processarem você."],
+            ["**Despesas médicas dos ocupantes**", "Atendimento médico do motorista e dos passageiros do seu carro após um acidente."],
+            ["**Danos materiais**", "O conserto do seu carro por colisão, capotamento, incêndio, fenômenos naturais, vidros."],
+            ["**Roubo total**", "O valor do seu carro se ele for roubado e não aparecer."],
+            ["**Assistência jurídica e 24 horas**", "Advogado e fianças após um acidente; guincho, carga de bateria, troca de pneu, combustível."]
+          ]
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Pacote típico", "Inclui"],
+          "filas": [
+            ["Só RC", "Responsabilidade civil (às vezes com despesas médicas e assistência)."],
+            ["Limitada", "RC + roubo total + despesas médicas e assistências."],
+            ["Ampla", "Limitada + danos materiais ao seu carro."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**Conforme o país, uma parte é obrigatória.** Em muitos países a lei exige pelo menos a responsabilidade civil para circular. No México, o artigo 63 Bis da Ley de Caminos, Puentes y Autotransporte Federal exige um seguro que cubra os danos a terceiros para transitar por rodovias federais, e o 74 Bis prevê multas para quem circula sem ele [f2][f1]; além disso, vários estados o exigem em suas ruas."
+        },
+        {
+          "t": "p",
+          "texto": "**O valor pelo qual você é indenizado** em roubo ou perda total depende do que diz a apólice [f1]:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Valor de mercado**: o que o seu carro vale no mercado no dia do sinistro, segundo tabelas de preços; cai a cada ano.",
+            "**Valor de nota fiscal**: o que você pagou, normalmente só durante o primeiro ano ou os primeiros anos; custa mais.",
+            "**Valor determinado**: uma quantia combinada na contratação, comum em carros antigos ou de coleção."
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Em danos materiais e roubo você paga uma **franquia**, quase sempre expressa como porcentagem do valor do carro; na RC perante terceiros normalmente não há franquia. Veja [[deducible-y-coaseguro|Franquia e coparticipação]]."
+        },
+        {
+          "t": "p",
+          "texto": "**O prêmio** depende do modelo e do seu valor, do uso (particular, por aplicativo, de carga), do código postal (roubos e batidas da região), da idade e do histórico do motorista e da franquia escolhida [f4]."
+        },
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "Depois de um acidente, coloque-se em segurança, ligue o pisca-alerta e não mova o carro se houver feridos, a não ser que a autoridade peça." },
+            { "texto": "Ligue para a seguradora com o número da apólice e espere o perito (regulador); não assine acordos nem assuma culpa antes." },
+            { "texto": "O perito faz o relatório e define quem responde; ele entrega a você uma autorização para a oficina ou o médico." },
+            { "texto": "Você paga a franquia correspondente na oficina ou na concessionária." }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**A responsabilidade civil é a cobertura crítica**: um atropelamento com lesões graves ou morte pode custar muito mais do que o carro inteiro, e sem seguro essa dívida é sua.",
+            "Segurar os danos ao seu próprio carro é uma questão de quanto você conseguiria repor: num carro barato e velho pode não compensar; num novo ou financiado, sim.",
+            "Se você compra com [[credito-automotriz|financiamento de veículo]], o financiador costuma exigir cobertura ampla durante todo o contrato.",
+            "Comparar cotações com **as mesmas coberturas, valores e franquias** evita escolher só pelo preço [f1].",
+            "O prêmio é mais um [[gastos-fijos-y-variables|gasto fixo]] do carro, junto com combustível, impostos ou taxas veiculares (conforme o país) e manutenção: some tudo antes de decidir que carro você consegue manter."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "«A cobertura ampla cobre tudo.» Ela tem exclusões: dirigir embriagado, sem carteira de habilitação válida ou em usos não declarados (por exemplo, como motorista de aplicativo) pode deixar você sem cobertura [f1].",
+            "«Se roubarem meu carro, me pagam o que eu paguei.» Com valor de mercado, pagam o que ele vale hoje, menos a franquia.",
+            "«Com o seguro obrigatório estou coberto.» O mínimo legal cobre terceiros até certo valor, não o seu carro nem necessariamente todo o dano que você causar.",
+            "«Faço um acordo na rua e pronto.» Sem avisar a seguradora, você pode perder a cobertura do que aparecer depois."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "nota",
+          "texto": "Coberturas obrigatórias, valores mínimos e multas dependem do país e, no México, também do estado e das atualizações da UMA, a unidade de referência usada para multas [f2]. A AMIS, associação mexicana das seguradoras, publica informações do mercado de seguros [f3] e a CONDUSEF, o órgão mexicano de defesa do usuário de serviços financeiros, atende reclamações [f1]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Anotar o seguro do carro",
+    "texto": "Registre o prêmio do seguro do seu carro em Finanças, na aba Gastos, como gasto fixo anual ou mensal, para tê-lo no orçamento antes de renovar."
+  },
+  "comprueba": [
+    {
+      "p": "Que cobertura paga se você atropelar alguém?",
+      "o": ["Danos materiais", "Responsabilidade civil", "Roubo total"],
+      "c": 1,
+      "x": "A RC cobre os danos a terceiros, aos bens e às pessoas."
+    },
+    {
+      "p": "O que diferencia a cobertura ampla da limitada?",
+      "o": ["A ampla acrescenta danos materiais ao seu próprio carro", "A ampla não inclui RC", "São iguais"],
+      "c": 0,
+      "x": "A limitada cobre RC e roubo total; a ampla soma os danos ao seu veículo."
+    },
+    {
+      "p": "Roubam um carro segurado por valor de mercado que você comprou há 4 anos. O que pagam a você?",
+      "o": ["O preço da nota fiscal", "O valor de mercado hoje, menos a franquia", "Um carro novo"],
+      "c": 1,
+      "x": "O valor de mercado é o do dia do sinistro, e no roubo se desconta a franquia."
+    },
+    {
+      "p": "Seu carro velho vale muito pouco. Que cobertura continua sendo fundamental?",
+      "o": ["Danos materiais", "Responsabilidade civil", "Nenhuma"],
+      "c": 1,
+      "x": "O dano que você pode causar a outros não depende do valor do seu carro."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "No México, circular por rodovia federal sem seguro de responsabilidade civil pode render uma multa." },
+    { "tipo": "mito", "texto": "«Com cobertura ampla estou coberto em tudo»: há exclusões que deixam você sozinho." },
+    { "tipo": "pregunta", "texto": "Vale a pena segurar contra colisão um carro que vale pouco?" }
+  ]
+}

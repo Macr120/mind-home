@@ -1,0 +1,132 @@
+{
+  "entrada": "interes-compuesto",
+  "pilar": "economia",
+  "numero": 1,
+  "casa": "finanzas",
+  "rate": "+25%",
+  "aviso": "Educativo · no es asesoría financiera",
+  "lineas": [
+    {
+      "id": "gancho",
+      "voz": "Este dinero se duplica solo… sin que hagas nada.",
+      "pose": "miniatura",
+      "visual": {
+        "t": "billetes",
+        "texto": "×2",
+        "sub": "sin hacer nada",
+        "en": "duplica"
+      },
+      "sfx": "wow"
+    },
+    {
+      "id": "capital",
+      "voz": "Pon diez mil al siete por ciento anual y no toques los intereses.",
+      "pose": "explica",
+      "visual": {
+        "t": "contador",
+        "hasta": 10000,
+        "etiqueta": "al 7 % anual",
+        "en": "diez"
+      }
+    },
+    {
+      "id": "simple",
+      "voz": "Con interés simple ganas siempre lo mismo: setecientos al año. A los diez años, diecisiete mil.",
+      "pose": "confundido",
+      "visual": {
+        "t": "curva",
+        "modo": "simple"
+      },
+      "titular": "Simple: 17 000"
+    },
+    {
+      "id": "compuesto",
+      "voz": "Con interés compuesto, los intereses se suman al capital y también ganan intereses. A los diez años: diecinueve mil seiscientos setenta y uno.",
+      "pose": "aprueba",
+      "visual": {
+        "t": "curva",
+        "modo": "ambas"
+      },
+      "titular": "Compuesto: 19 671"
+    },
+    {
+      "id": "diferencia",
+      "voz": "Esa diferencia la generaron tus propios intereses.",
+      "pose": "pulgar",
+      "visual": {
+        "t": "contador",
+        "hasta": 2671,
+        "prefijo": "+",
+        "etiqueta": "intereses de tus intereses"
+      },
+      "sfx": "nice"
+    },
+    {
+      "id": "suscribete",
+      "voz": "Como este canal: cada entrada suma. Suscríbete y deja que tu saber se componga.",
+      "pose": "aprueba",
+      "visual": {
+        "t": "suscribete"
+      },
+      "sfx": "nice"
+    },
+    {
+      "id": "regla72",
+      "voz": "Truco: la regla del 72. Divide setenta y dos entre la tasa y sabrás en cuántos años se duplica. Al siete por ciento, unos diez años.",
+      "pose": "explica",
+      "visual": {
+        "t": "titular",
+        "texto": "72 ÷ 7 ≈ 10",
+        "sub": "años para duplicarse",
+        "partes": [
+          {
+            "t": "72",
+            "en": "regla"
+          },
+          {
+            "t": "÷ 7",
+            "en": "siete"
+          },
+          {
+            "t": "≈ 10",
+            "en": "diez"
+          }
+        ]
+      },
+      "titular": "La regla del 72"
+    },
+    {
+      "id": "deuda",
+      "voz": "Ojo: funciona igual en tu contra. Si solo pagas el mínimo de la tarjeta, la deuda también se compone.",
+      "pose": "rechaza",
+      "visual": {
+        "t": "curva",
+        "modo": "deuda",
+        "marca": "mal"
+      },
+      "titular": "Pago mínimo = deuda que crece"
+    },
+    {
+      "id": "cierre",
+      "voz": "Construye tu casa mental o navega la enciclopedia interactiva en MindHaOS. Link en la descripción.",
+      "pose": "pulgar",
+      "visual": {
+        "t": "cierre"
+      }
+    }
+  ],
+  "paquete": {
+    "portada": "¿Tu dinero se duplica solo?",
+    "titulo": "Tu dinero se duplica solo: el interés compuesto en menos de un minuto",
+    "descripcion": "Al 7 % anual, tu dinero se duplica en unos 10 años sin que hagas nada. Así funciona el interés compuesto, el truco de la regla del 72 y por qué también trabaja en tu contra si solo pagas el mínimo de la tarjeta.\n\n📚 La entrada completa, con la fórmula y una gráfica interactiva para jugar con la tasa, en la enciclopedia de MindHaOS: {link}\n🏠 Construye tu casa mental gratis en la web, Android, iPhone y Windows.\n\nEducativo · no es asesoría financiera.",
+    "hashtags": [
+      "#InteresCompuesto",
+      "#FinanzasPersonales",
+      "#Ahorro",
+      "#EducacionFinanciera",
+      "#Inversion",
+      "#MindHaOS",
+      "#Shorts"
+    ]
+  }
+}

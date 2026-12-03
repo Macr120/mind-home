@@ -1,0 +1,148 @@
+{
+  "titulo": "Finanças do casal e da família",
+  "esencial": "Ponham na mesa a renda, as dívidas e as metas de cada um; escolham como juntar o dinheiro (tudo junto, tudo separado ou uma conta conjunta com aportes proporcionais), façam um orçamento comum e revisem-no juntos todo mês. Cada adulto deve manter acesso próprio ao seu dinheiro e às informações.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Regras claras sobre quem paga o quê, quanto se poupa e quem decide cada gasto, para que o dinheiro seja um plano comum e não uma briga recorrente. Num estudo com diários de 100 casais casados, os conflitos por dinheiro não foram os mais frequentes, mas se mostraram mais persistentes, mais problemáticos, mais recorrentes e com mais probabilidade de ficar sem solução que os de outros temas [f1]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "A renda líquida de cada adulto (e se é fixa ou variável).",
+            "A lista de dívidas de cada um: saldo, taxa e pagamento mensal, e o seu histórico de pagamentos.",
+            "Os gastos da casa no último mês, de preferência registrados.",
+            "As metas de cada pessoa e as que vocês querem em comum.",
+            "Uma hora tranquila, sem pressa nem discussões pendentes."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Violência patrimonial**: controlar ou reter a renda do outro, impedi-lo de trabalhar, esconder o dinheiro da família ou deixá-lo sem o necessário não é «organização», é violência. No México, a lei a define como toda ação ou omissão que afeta a sobrevivência econômica da vítima [f2]. Se você a vive, procure orientação nas instituições de atendimento do seu país.",
+            "**Cada adulto mantém o que é seu**: uma conta em seu nome, acesso ao internet banking das contas conjuntas e cópia dos documentos importantes (escrituras, apólices, contratos).",
+            "**As dívidas conjuntas são dos dois**: se você assina como cotitular, avalista ou devedor solidário, responde pela dívida inteira mesmo que não a tenha usado. Leia [[deposito-fiador-y-aval|caução, fiador e aval]] antes de assinar.",
+            "**Nunca compartilhem senhas nem PIN**, nem mesmo entre o casal: para dar acesso existem titulares adicionais e permissões de consulta.",
+            "**Se há dependentes, protejam-nos**: um [[seguro-de-vida|seguro de vida]] e um [[testamento|testamento]] evitam que a morte de quem sustenta a casa deixe a família sem renda nem segurança jurídica."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "**Falem de dinheiro antes de haver um problema.** Contem um ao outro como o dinheiro era administrado nas suas casas, o que preocupa vocês e o que querem: os choques costumam vir de costumes diferentes, não de números." },
+            { "texto": "**Transparência total**: renda, dívidas, histórico de crédito e compromissos (pensão alimentícia, ajuda aos pais). Uma dívida escondida é a surpresa mais cara." },
+            { "texto": "**Escolham um modelo de gestão** (veja as variantes). O mais comum e flexível é uma conta conjunta para os gastos da casa mais uma conta pessoal para cada um." },
+            { "texto": "**Se as rendas são diferentes, contribuam em proporção.** Com rendas de 20.000 e 10.000, e gastos comuns de 18.000, um contribui com 2/3 (12.000) e o outro com 1/3 (6.000); a cada um sobram 8.000 e 4.000, 40 % da sua renda." },
+            { "texto": "**Façam um [[presupuesto-personal|orçamento]] da casa**: gastos comuns por categoria, poupança comum e o que cada um administra livremente sem dar explicações." },
+            { "texto": "**Definam um valor de consulta**: qualquer compra acima dele é conversada antes. Isso evita a maioria das brigas." },
+            { "texto": "**Definam metas compartilhadas** com valor e data, começando pela [[fondo-de-emergencia|reserva de emergência]] da casa; veja [[metas-de-ahorro|metas de poupança]]." },
+            { "texto": "**Revisem juntos uma vez por mês** (20–30 minutos): o que foi gasto, como vão as metas, o que vem no mês seguinte." },
+            { "texto": "**Formalizem o importante**: se vocês se casarem, o [[matrimonio-y-regimen-de-bienes|regime de bens]] decide de quem é o que compram; conforme o país, também mudam os direitos de herança e pensão." },
+            { "texto": "**Incluam os filhos conforme a idade**: uma mesada fixa para que aprendam a decidir e a esperar; envolvê-los em metas da família (as férias) ensina a poupar." }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Erro", "O que acontece", "Como evitar"],
+          "filas": [
+            ["Dividir tudo 50/50 com rendas muito diferentes", "Quem ganha menos fica sem margem e o acordo parece injusto.", "Contribuição proporcional à renda."],
+            ["Só um entender de dinheiro", "Se essa pessoa falta ou o casal se separa, a outra não sabe o que existe nem o que se deve.", "Revisão mensal juntos e acesso dos dois às informações."],
+            ["Esconder dívidas ou compras", "A confiança se rompe e o orçamento deixa de servir.", "Transparência desde o início e valor de consulta."],
+            ["Assinar empréstimos do outro «para ajudar»", "Você responde pela dívida inteira.", "Assinar só o que você poderia pagar sozinho."],
+            ["Falar de dinheiro só na crise", "A conversa já começa em tom de briga.", "Um encontro fixo por mês, com calma."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Modelo", "Como funciona", "Vantagem", "Risco"],
+          "filas": [
+            ["Tudo junto", "Todas as rendas vão para uma conta conjunta; tudo é pago dali.", "Simples; reforça o projeto comum.", "Sem dinheiro próprio, cada gasto é discutido; quem não traz renda pode ficar sem autonomia."],
+            ["Tudo separado", "Cada um paga certas contas com seu dinheiro.", "Autonomia total.", "É difícil ver o panorama completo e poupar em comum."],
+            ["Misto", "Conta conjunta para a casa e as metas, mais contas pessoais.", "Equilibra projeto comum e autonomia.", "Exige combinar quanto cada um põe."]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Quando uma pessoa se dedica ao cuidado dos filhos ou da casa sem salário, o trabalho dela também sustenta o lar: convém que tenha dinheiro próprio e que a poupança para a aposentadoria da família a inclua."
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Os dois conseguem dizer quanto entra, quanto se gasta e quanto se deve na casa.",
+            "Vocês têm um orçamento comum e uma revisão mensal que realmente acontece.",
+            "Cada adulto tem acesso às contas conjuntas e dinheiro próprio do qual não presta contas.",
+            "As discussões por dinheiro são menos frequentes e terminam em acordos concretos."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Montar o orçamento da casa",
+    "texto": "Em Finanças, registrem a renda dos dois em Fluxo › Receitas e os gastos comuns em Fluxo › Gastos; em Balanço, montem juntos o orçamento mensal."
+  },
+  "comprueba": [
+    {
+      "p": "Vocês ganham 30.000 e 15.000 e os gastos comuns são de 27.000. Com contribuição proporcional, quanto põe quem ganha 30.000?",
+      "o": ["13.500", "18.000", "20.000"],
+      "c": 1,
+      "x": "30.000 são 2/3 da renda total (45.000): 2/3 × 27.000 = 18.000."
+    },
+    {
+      "p": "Seu parceiro pede que você assine como avalista do empréstimo dele. O que isso implica?",
+      "o": ["Nada, se você não usar o dinheiro", "Você responde pela dívida inteira se ele não pagar", "Você só responde pela metade"],
+      "c": 1,
+      "x": "O avalista ou devedor solidário pode ser cobrado pelo total."
+    },
+    {
+      "p": "Qual é um sinal de violência patrimonial?",
+      "o": ["Combinar um valor de consulta para compras grandes", "Um impedir o outro de trabalhar ou reter a sua renda", "Ter contas pessoais além da conjunta"],
+      "c": 1,
+      "x": "Controlar ou reter a renda do outro afeta a sua sobrevivência econômica."
+    },
+    {
+      "p": "O que Papp e seus colegas descobriram sobre as brigas por dinheiro no casal?",
+      "o": ["Que são as mais frequentes de todas", "Que são mais recorrentes e ficam mais vezes sem solução", "Que quase não acontecem"],
+      "c": 1,
+      "x": "Não foram as mais frequentes, mas sim mais persistentes, problemáticas e difíceis de resolver."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "As brigas por dinheiro não são as mais frequentes no casal, mas são as que mais se repetem sem solução." },
+    { "tipo": "error", "texto": "Dividir tudo pela metade quando um ganha o dobro do outro." },
+    { "tipo": "pregunta", "texto": "Você sabe quanto seu parceiro deve? E ele sabe quanto você deve?" }
+  ]
+}

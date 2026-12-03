@@ -1,0 +1,126 @@
+{
+  "titulo": "Grundsteuer und Hausgeld",
+  "esencial": "Die **Grundsteuer** (in Mexiko „predial“) ist eine örtliche Steuer, die der Eigentümer einer Immobilie jedes Jahr zahlt und die auf ihren Katasterwert berechnet wird; das **Hausgeld** ist der Beitrag, den jeder Eigentümer in einer Eigentumswohnanlage für die gemeinschaftlichen Kosten leistet. Zusammen mit den Reparaturen an der eigenen Wohnung sind das dauerhafte Kosten des Eigentums, die man schon vor dem Kauf einplanen muss.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**Grundsteuer.** Sie ist eine Steuer auf Grundeigentum. In Mexiko erheben sie die Gemeinden (in Mexiko-Stadt die Stadtregierung): Die Verfassung behält ihnen die Abgaben auf Grundeigentum vor, und die Gemeinderäte schlagen den Landesparlamenten die Tarife und die **Tabellen der Einheitswerte für Boden und Gebäude** vor, die als Bemessungsgrundlage dienen [f1]. Mit diesem Geld werden örtliche Leistungen wie Straßenbeleuchtung, Straßen oder Müllabfuhr bezahlt. Siehe [[para-que-sirven-los-impuestos|wozu Steuern dienen]]."
+        },
+        {
+          "t": "p",
+          "texto": "**Hausgeld.** Wohnst du in einer Eigentumswohnanlage (Wohnhaus oder Siedlung mit Gemeinschaftsflächen), ist jeder Eigentümer Eigentümer seiner Einheit und Miteigentümer des Gemeinschaftseigentums: Aufzüge, Gärten, Sicherheitsdienst, Reinigung, Wasserpumpen. Das Wohnungseigentumsrecht jedes Ortes verpflichtet alle, sich im Verhältnis zu ihrem Anteil an diesen Kosten zu beteiligen, mit den Beiträgen, die die Eigentümerversammlung beschließt [f2]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Posten", "Wer ihn festlegt", "Wie oft", "Wofür"],
+          "filas": [
+            ["Grundsteuer", "Das örtliche Gesetz (Tarife und Katasterwerte)", "Jährlich oder alle zwei Monate, je nach Ort", "Örtliche öffentliche Leistungen."],
+            ["Laufendes Hausgeld", "Die Eigentümerversammlung", "Meist monatlich", "Alltägliche Gemeinschaftskosten: Reinigung, Sicherheitsdienst, Strom der Gemeinschaftsflächen, Verwaltung."],
+            ["Instandhaltungsrücklage", "Die Eigentümerversammlung", "Zusammen mit dem laufenden Hausgeld", "Größere Reparaturen und Ersatz gemeinschaftlicher Anlagen."],
+            ["Sonderumlage", "Die Eigentümerversammlung", "Wenn sie beschlossen wird", "Bauarbeiten oder unvorhergesehene Ausgaben, etwa die Dachabdichtung oder ein neuer Aufzug."],
+            ["Instandhaltung deiner Wohnung", "Du", "Wenn es fällig ist oder etwas kaputtgeht", "Anstrich, Sanitär, Abdichtung, Haushaltsgeräte, Garten."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Die Grundsteuer wird berechnet, indem ein Tarif auf den **Katasterwert** der Immobilie angewendet wird, den die Behörde anhand der Grundstücks- und Gebäudefläche, der Lage und der Bauart aus den Werttabellen ermittelt [f1]. Viele Tarife sind gestaffelt: Je höher der Wert, desto höher der Satz. Die genauen Regeln sind **je nach Land** verschieden und in Mexiko je nach Gemeinde."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Rabatte**: Viele Gemeinden gewähren einen Nachlass auf die Grundsteuer, wenn du das ganze Jahr im Januar oder Februar zahlst, und manche haben Ermäßigungen für Senioren, Rentner oder Menschen mit Behinderung. Erkundige dich bei der Kasse deiner Gemeinde.",
+            "**Säumniszuschläge**: Zahlst du nicht rechtzeitig, häufen sich Inflationsanpassungen, Zuschläge und Bußgelder an, und die Schuld kann aus der Immobilie selbst eingetrieben werden.",
+            "**Beim Verkauf oder bei der Beurkundung** verlangt der Notar, dass Grundsteuer und Wasser bezahlt sind, sodass ein Rückstand das Geschäft aufhält. Siehe [[avaluo-y-escrituras|Wertgutachten und notarielle Urkunden]].",
+            "**Wenn du mietest**, zahlt die Grundsteuer normalerweise der Eigentümer; das Hausgeld hängt davon ab, was im [[contrato-de-arrendamiento|Vertrag]] steht."
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "In einer Eigentumswohnanlage wird das Hausgeld jeder Einheit meist nach ihrem Eigentumsanteil am Ganzen (dem **Miteigentumsanteil**, in Mexiko „indiviso“) oder nach der Gemeinschaftsordnung berechnet. Wer nicht zahlt, erzeugt Rückstände, die der Verwalter eintreiben kann, und in Mexiko-Stadt sieht das Gesetz Wege vor, sie einzufordern [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Du kaufst eine Wohnung: Die jährliche Grundsteuer beträgt 3.600, das Hausgeld 1.200 im Monat, und du willst jedes Jahr 6.000 für Reparaturen an deiner Einheit zurücklegen. Wie viel musst du jeden Monat einplanen?",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Grundsteuer pro Monat:", "tex": "3\\,600 / 12 = 300" },
+        { "texto": "Reparaturen pro Monat:", "tex": "6\\,000 / 12 = 500" },
+        { "texto": "Monatlich insgesamt:", "tex": "300 + 1\\,200 + 500 = 2\\,000" },
+        { "texto": "Das sind 24.000 im Jahr zusätzlich zur Kreditrate. Wenn du die Grundsteuer im Januar mit Rabatt zahlst, leg dieses Geld schon im Vorjahr zurück." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Das sind Kosten, die vergisst, wer Mieten und Kaufen vergleicht**: Der Eigentümer zahlt sie zusätzlich zur Monatsrate [f3]. Siehe [[rentar-o-comprar|Mieten oder kaufen?]].",
+            "**Sie gehören in dein Budget**: Das Hausgeld sind monatliche Fixkosten und die Grundsteuer jährliche, die man am besten auf die Monate verteilt. Siehe [[presupuesto-personal|persönliches Budget]] und [[gastos-fijos-y-variables|fixe und variable Kosten]].",
+            "**Vor dem Kauf in einer Eigentumswohnanlage** frag nach der Höhe des Hausgelds, dem Stand der Instandhaltungsrücklage, den letzten Protokollen und ob Sonderumlagen beschlossen wurden: Ein Gebäude ohne Rücklage kann dir bald eine große Baumaßnahme in Rechnung stellen.",
+            "**Große Reparaturen kommen unangekündigt**: Rücklagen für die Wohnung, getrennt vom [[fondo-de-emergencia|Notgroschen]], und eine [[seguro-de-hogar|Hausversicherung]] verhindern, dass du dich verschulden musst."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Vorstellung", "Was tatsächlich passiert"],
+          "filas": [
+            ["„Wenn kein Bescheid kommt, muss ich keine Grundsteuer zahlen.“", "Die Pflicht besteht auch ohne Bescheid; erkundige dich bei der örtlichen Kasse nach dem Betrag."],
+            ["„Das Hausgeld ist freiwillig.“", "Es ist für alle Wohnungseigentümer Pflicht, auch wenn sie bestimmte Gemeinschaftsflächen nicht nutzen [f2]."],
+            ["„Ein abbezahltes Haus kostet nichts mehr.“", "Es kostet weiterhin Grundsteuer, Instandhaltung, Versicherungen und Reparaturen, solange du Eigentümer bist [f3]."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Im Bereich Finanzen hinzufügen",
+    "texto": "Erfasse unter Ausgaben das Hausgeld als monatliche Fixkosten und die Grundsteuer als jährliche Ausgabe, damit dein Budget beides berücksichtigt."
+  },
+  "comprueba": [
+    {
+      "p": "Wer erhebt in Mexiko die Grundsteuer?",
+      "o": ["Der Bund (SAT, die Steuerbehörde)", "Die Gemeinde (bzw. in Mexiko-Stadt die Stadtregierung)", "Die Bank, die die Hypothek vergeben hat"],
+      "c": 1,
+      "x": "Die Verfassung behält den Gemeinden die Abgaben auf Grundeigentum vor."
+    },
+    {
+      "p": "Auf welche Grundlage wird die Grundsteuer normalerweise berechnet?",
+      "o": ["Auf den Katasterwert der Immobilie", "Auf dein Jahreseinkommen", "Auf die Miete, die du einnimmst"],
+      "c": 0,
+      "x": "Ein Tarif wird auf den Katasterwert angewendet, der sich aus den Werttabellen für Boden und Gebäude ergibt."
+    },
+    {
+      "p": "Du wohnst in einer Eigentumswohnanlage und nutzt den gemeinsamen Fitnessraum nicht. Darfst du den Anteil des Hausgelds dafür einbehalten?",
+      "o": ["Ja, ich zahle nur, was ich nutze", "Nein, das Hausgeld beschließt die Versammlung, und es ist für alle Pflicht", "Nur wenn ich es schriftlich ankündige"],
+      "c": 1,
+      "x": "Die Gemeinschaftskosten werden nach ihrem Anteil auf alle Wohnungseigentümer verteilt, ob sie die Einrichtungen nutzen oder nicht."
+    },
+    {
+      "p": "Grundsteuer von 4.800 im Jahr und Hausgeld von 900 im Monat. Wie viel musst du monatlich für beides einplanen?",
+      "o": ["1.300", "900", "5.700"],
+      "c": 0,
+      "x": "4.800 / 12 = 400; 400 + 900 = 1.300."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "mito", "texto": "„Ein abbezahltes Haus kostet nichts mehr“: Grundsteuer und Instandhaltung kommen jedes Jahr wieder." },
+    { "tipo": "error", "texto": "In einer Eigentumswohnanlage kaufen, ohne zu fragen, wie viel in der Instandhaltungsrücklage ist." },
+    { "tipo": "dato", "texto": "In Mexiko erhebt die Grundsteuer die Gemeinde, nicht der SAT, und viele gewähren Rabatt, wenn du im Januar zahlst." }
+  ]
+}

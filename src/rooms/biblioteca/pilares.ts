@@ -40,6 +40,17 @@ export const PILARES: PilarConocimiento[] = [
     descripcion: 'Preguntas fundamentales sobre la realidad, el conocimiento y la conducta, y las tradiciones religiosas.',
     ramas: [
       {
+        id: 'fil-historia',
+        titulo: 'Historia del pensamiento',
+        temas: [
+          { id: 'fil-antigua', titulo: 'Filosofía antigua', descripcion: 'Presocráticos, Sócrates, Platón, Aristóteles y helenismo.' },
+          { id: 'fil-medieval', titulo: 'Filosofía medieval', descripcion: 'Fe y razón: Agustín, Tomás de Aquino, Averroes y Maimónides.' },
+          { id: 'fil-moderna', titulo: 'Filosofía moderna', descripcion: 'Racionalismo, empirismo, Ilustración y Kant.' },
+          { id: 'fil-contemporanea', titulo: 'Filosofía contemporánea', descripcion: 'Existencialismo, fenomenología, filosofía analítica y posmodernidad.' },
+          { id: 'fil-oriental', titulo: 'Pensamiento oriental', descripcion: 'Confucio, Laozi y las filosofías del budismo y el hinduismo.' },
+        ],
+      },
+      {
         id: 'fil-metafisica',
         titulo: 'Metafísica y ontología',
         temas: [
@@ -55,14 +66,16 @@ export const PILARES: PilarConocimiento[] = [
           { id: 'fil-conocimiento', titulo: 'Teoría del conocimiento', descripcion: 'Justificación, verdad y creencia.' },
           { id: 'fil-ciencia-fil', titulo: 'Filosofía de la ciencia', descripcion: 'Método, paradigmas y demarcación.' },
           { id: 'fil-escepticismo', titulo: 'Escepticismo', descripcion: 'Límites de lo que podemos saber.' },
+          { id: 'fil-lenguaje', titulo: 'Filosofía del lenguaje', descripcion: 'Significado, referencia y actos de habla.' },
         ],
       },
       {
         id: 'fil-etica',
-        titulo: 'Ética y política filosófica',
+        titulo: 'Ética, estética y política',
         temas: [
           { id: 'fil-moral', titulo: 'Teorías morales', descripcion: 'Deontología, utilitarismo, virtud.' },
           { id: 'fil-justicia', titulo: 'Justicia social', descripcion: 'Equidad, derechos y bien común.' },
+          { id: 'fil-estetica', titulo: 'Estética', descripcion: 'La belleza, el arte y el gusto.' },
           { id: 'fil-bioetica', titulo: 'Bioética', descripcion: 'Vida, medicina y tecnología aplicada.' },
         ],
       },
@@ -72,6 +85,7 @@ export const PILARES: PilarConocimiento[] = [
         temas: [
           { id: 'hum-comparada', titulo: 'Religiones comparadas', descripcion: 'Tradiciones, textos y prácticas.' },
           { id: 'hum-mito', titulo: 'Mitología', descripcion: 'Narrativas fundacionales y arquetipos.' },
+          { id: 'hum-espiritualidad', titulo: 'Espiritualidad y meditación', descripcion: 'Oración, contemplación y meditación en las tradiciones.' },
         ],
       },
     ],
@@ -82,6 +96,18 @@ export const PILARES: PilarConocimiento[] = [
     icon: '🧩',
     descripcion: 'Cognición, emoción, desarrollo y bienestar psicológico.',
     ramas: [
+      {
+        id: 'psi-practica',
+        titulo: 'Psicología práctica',
+        temas: [
+          { id: 'psi-emociones', titulo: 'Emociones', descripcion: 'Qué son, para qué sirven y cómo regularlas.' },
+          { id: 'psi-habitos', titulo: 'Hábitos y motivación', descripcion: 'Cómo se forman, se mantienen y se cambian.' },
+          { id: 'psi-productividad', titulo: 'Productividad y gestión del tiempo', descripcion: 'Prioridades, planificación y enfoque.' },
+          { id: 'psi-decisiones', titulo: 'Toma de decisiones', descripcion: 'Sesgos, atajos mentales y métodos para decidir mejor.' },
+          { id: 'psi-relaciones', titulo: 'Relaciones', descripcion: 'Comunicación, vínculos y manejo de conflictos.' },
+          { id: 'psi-estres', titulo: 'Estrés y resiliencia', descripcion: 'Cómo responde el cuerpo al estrés y cómo recuperarse.' },
+        ],
+      },
       {
         id: 'psi-cognitiva',
         titulo: 'Psicología cognitiva',
@@ -116,6 +142,17 @@ export const PILARES: PilarConocimiento[] = [
     icon: '🔢',
     descripcion: 'Estructuras abstractas, razonamiento formal y modelos cuantitativos.',
     ramas: [
+      {
+        id: 'mat-basicas',
+        titulo: 'Matemáticas básicas',
+        temas: [
+          { id: 'mat-aritmetica', titulo: 'Aritmética', descripcion: 'Operaciones, divisibilidad y tipos de números.' },
+          { id: 'mat-porcentajes', titulo: 'Fracciones, porcentajes y proporciones', descripcion: 'Partes de un todo, razones y regla de tres.' },
+          { id: 'mat-algebra-elem', titulo: 'Álgebra elemental', descripcion: 'Expresiones, ecuaciones y funciones básicas.' },
+          { id: 'mat-geo-elem', titulo: 'Geometría elemental y trigonometría', descripcion: 'Figuras, áreas, volúmenes y triángulos.' },
+          { id: 'mat-historia', titulo: 'Historia de las matemáticas', descripcion: 'Cómo se inventaron los números, el cero y el cálculo.' },
+        ],
+      },
       {
         id: 'mat-puras',
         titulo: 'Matemáticas puras',
@@ -158,15 +195,20 @@ export const PILARES: PilarConocimiento[] = [
           { id: 'nat-cuantica', titulo: 'Física cuántica', descripcion: 'Partículas, ondas y probabilidad.' },
           { id: 'nat-relatividad', titulo: 'Relatividad', descripcion: 'Espacio-tiempo y cosmología.' },
           { id: 'nat-termodinamica', titulo: 'Termodinámica', descripcion: 'Calor, entropía y equilibrio.' },
+          { id: 'nat-electromag', titulo: 'Electromagnetismo', descripcion: 'Carga, corriente, campos e inducción.' },
+          { id: 'nat-ondas', titulo: 'Ondas, luz y sonido', descripcion: 'Vibraciones, óptica y acústica.' },
+          { id: 'nat-nuclear', titulo: 'Física nuclear y de partículas', descripcion: 'El núcleo, la radiactividad y las partículas elementales.' },
         ],
       },
       {
         id: 'nat-quimica',
         titulo: 'Química',
         temas: [
+          { id: 'nat-quim-general', titulo: 'Química general', descripcion: 'Átomo, tabla periódica, enlaces y reacciones.' },
           { id: 'nat-org', titulo: 'Química orgánica', descripcion: 'Carbono, biomoléculas y reacciones.' },
           { id: 'nat-inorg', titulo: 'Química inorgánica', descripcion: 'Elementos, enlaces y materiales.' },
           { id: 'nat-fisicoquim', titulo: 'Fisicoquímica', descripcion: 'Energía en reacciones y equilibrio.' },
+          { id: 'nat-bioquimica', titulo: 'Bioquímica', descripcion: 'Las moléculas de la vida y el metabolismo.' },
         ],
       },
       {
@@ -211,6 +253,7 @@ export const PILARES: PilarConocimiento[] = [
           { id: 'tie-meteorologia', titulo: 'Meteorología', descripcion: 'Tiempo, presión y precipitación.' },
           { id: 'tie-climatologia', titulo: 'Climatología', descripcion: 'Patrones a largo plazo y cambio climático.' },
           { id: 'tie-oceanos', titulo: 'Oceanografía', descripcion: 'Corrientes, mares y costas.' },
+          { id: 'tie-hidrologia', titulo: 'Hidrología', descripcion: 'Ríos, lagos, acuíferos y el ciclo del agua.' },
         ],
       },
       {
@@ -227,7 +270,17 @@ export const PILARES: PilarConocimiento[] = [
         temas: [
           { id: 'tie-sistema-solar', titulo: 'Sistema solar', descripcion: 'Sol, planetas, lunas y sus movimientos.' },
           { id: 'tie-estrellas', titulo: 'Estrellas y galaxias', descripcion: 'Vida de las estrellas y estructura del universo.' },
+          { id: 'tie-cosmologia', titulo: 'Cosmología y exploración espacial', descripcion: 'El origen del universo, las misiones y los satélites.' },
           { id: 'tie-cielo', titulo: 'Observar el cielo', descripcion: 'Constelaciones, fases y eclipses a simple vista.' },
+        ],
+      },
+      {
+        id: 'tie-ambiente',
+        titulo: 'Medio ambiente',
+        temas: [
+          { id: 'tie-cambio-clima', titulo: 'Cambio climático', descripcion: 'Causas, efectos y cómo responder.' },
+          { id: 'tie-biodiversidad', titulo: 'Biodiversidad y conservación', descripcion: 'Especies, ecosistemas y áreas protegidas.' },
+          { id: 'tie-contaminacion', titulo: 'Contaminación y residuos', descripcion: 'Aire, agua, suelo y reciclaje.' },
         ],
       },
     ],
@@ -250,6 +303,8 @@ export const PILARES: PilarConocimiento[] = [
         id: 'sal-clinica',
         titulo: 'Medicina clínica',
         temas: [
+          { id: 'sal-enfermedades', titulo: 'Enfermedades comunes', descripcion: 'Síntomas, cuidados en casa y cuándo ir al médico.' },
+          { id: 'sal-primeros', titulo: 'Primeros auxilios', descripcion: 'Qué hacer en una emergencia hasta que llegue ayuda.' },
           { id: 'sal-patologia', titulo: 'Patología', descripcion: 'Enfermedad, diagnóstico y causas.' },
           { id: 'sal-farmacologia', titulo: 'Farmacología', descripcion: 'Fármacos, dosis y efectos.' },
           { id: 'sal-salud-pub', titulo: 'Salud pública', descripcion: 'Epidemiología, vacunas y políticas.' },
@@ -261,6 +316,7 @@ export const PILARES: PilarConocimiento[] = [
         temas: [
           { id: 'sal-nutricion', titulo: 'Nutrición clínica', descripcion: 'Dietas, metabolismo y micronutrientes.' },
           { id: 'sal-prevencion', titulo: 'Medicina preventiva', descripcion: 'Hábitos, cribado y longevidad.' },
+          { id: 'sal-sexual', titulo: 'Salud sexual y reproductiva', descripcion: 'Anticoncepción, infecciones de transmisión sexual y embarazo.' },
           { id: 'sal-sueno', titulo: 'Sueño y descanso', descripcion: 'Ciclos del sueño, higiene y recuperación.' },
         ],
       },
@@ -278,6 +334,7 @@ export const PILARES: PilarConocimiento[] = [
         temas: [
           { id: 'sal-entrenamiento', titulo: 'Entrenamiento', descripcion: 'Fuerza, resistencia, movilidad y progresión.' },
           { id: 'sal-deportes', titulo: 'Deportes', descripcion: 'Reglas, técnica y táctica de cada disciplina.' },
+          { id: 'sal-movilidad', titulo: 'Movilidad y flexibilidad', descripcion: 'Estiramientos, postura y yoga.' },
         ],
       },
     ],
@@ -292,9 +349,12 @@ export const PILARES: PilarConocimiento[] = [
         id: 'tec-informatica',
         titulo: 'Informática',
         temas: [
+          { id: 'tec-programacion', titulo: 'Programación', descripcion: 'Lenguajes, lógica y primeros programas.' },
           { id: 'tec-algoritmos', titulo: 'Algoritmos y estructuras', descripcion: 'Eficiencia, datos y diseño.' },
           { id: 'tec-ia', titulo: 'Inteligencia artificial', descripcion: 'Aprendizaje automático y ética de IA.' },
           { id: 'tec-redes', titulo: 'Redes y sistemas', descripcion: 'Internet, seguridad y distribución.' },
+          { id: 'tec-ciberseguridad', titulo: 'Ciberseguridad', descripcion: 'Contraseñas, fraudes en línea y privacidad.' },
+          { id: 'tec-ofimatica', titulo: 'Ofimática y hojas de cálculo', descripcion: 'Documentos, presentaciones y hojas de cálculo.' },
           { id: 'tec-digital', titulo: 'Vida digital', descripcion: 'Seguridad, contraseñas, respaldos y privacidad.' },
         ],
       },
@@ -304,6 +364,7 @@ export const PILARES: PilarConocimiento[] = [
         temas: [
           { id: 'tec-mecanica', titulo: 'Ingeniería mecánica', descripcion: 'Máquinas, materiales y manufactura.' },
           { id: 'tec-electrica', titulo: 'Ingeniería eléctrica', descripcion: 'Circuitos, energía y electrónica.' },
+          { id: 'tec-electronica', titulo: 'Electrónica', descripcion: 'Componentes, circuitos y microcontroladores.' },
           { id: 'tec-civil', titulo: 'Ingeniería civil', descripcion: 'Infraestructura, hidráulica y estructuras.' },
         ],
       },
@@ -324,6 +385,14 @@ export const PILARES: PilarConocimiento[] = [
           { id: 'tec-fabricacion', titulo: 'Carpintería y fabricación', descripcion: 'Herramientas, madera, metal y proyectos.' },
         ],
       },
+      {
+        id: 'tec-campo',
+        titulo: 'Campo',
+        temas: [
+          { id: 'tec-huerto', titulo: 'Huerto y jardinería', descripcion: 'Suelo, siembra, riego y plagas.' },
+          { id: 'tec-animales', titulo: 'Cría y cuidado de animales', descripcion: 'Animales de granja y mascotas.' },
+        ],
+      },
     ],
   },
   {
@@ -339,6 +408,8 @@ export const PILARES: PilarConocimiento[] = [
           { id: 'eco-presupuesto', titulo: 'Presupuesto y ahorro', descripcion: 'Ingresos, gastos, fondo de emergencia y metas.' },
           { id: 'eco-inversion', titulo: 'Inversión', descripcion: 'Interés compuesto, riesgo y diversificación.' },
           { id: 'eco-credito', titulo: 'Crédito y deudas', descripcion: 'Tasas, tarjetas, préstamos y cómo salir de deudas.' },
+          { id: 'eco-seguros', titulo: 'Seguros y retiro', descripcion: 'Seguros, pensiones y ahorro para el retiro.' },
+          { id: 'eco-vivienda', titulo: 'Vivienda', descripcion: 'Rentar, comprar e hipotecas.' },
         ],
       },
       {
@@ -348,6 +419,7 @@ export const PILARES: PilarConocimiento[] = [
           { id: 'soc-micro', titulo: 'Microeconomía', descripcion: 'Oferta, demanda y decisiones.' },
           { id: 'soc-macro', titulo: 'Macroeconomía', descripcion: 'PIB, inflación y política fiscal.' },
           { id: 'soc-comercio', titulo: 'Comercio internacional', descripcion: 'Globalización y cadenas de valor.' },
+          { id: 'eco-historia-eco', titulo: 'Historia económica', descripcion: 'Sistemas económicos y grandes crisis.' },
         ],
       },
       {
@@ -355,6 +427,7 @@ export const PILARES: PilarConocimiento[] = [
         titulo: 'Empresa y trabajo',
         temas: [
           { id: 'eco-emprender', titulo: 'Emprendimiento', descripcion: 'Idea, modelo de negocio y primeros clientes.' },
+          { id: 'eco-contabilidad', titulo: 'Contabilidad y finanzas de empresa', descripcion: 'Estados financieros, costos y flujo de caja.' },
           { id: 'eco-marketing', titulo: 'Marketing y ventas', descripcion: 'Público, mensaje, canales y precio.' },
           { id: 'eco-carrera', titulo: 'Empleo y carrera', descripcion: 'Currículum, entrevistas, negociación y productividad.' },
         ],
@@ -366,7 +439,9 @@ export const PILARES: PilarConocimiento[] = [
           { id: 'eco-contratos', titulo: 'Contratos', descripcion: 'Qué firmar, cláusulas y obligaciones.' },
           { id: 'eco-consumidor', titulo: 'Derechos del consumidor', descripcion: 'Garantías, devoluciones y reclamaciones.' },
           { id: 'eco-laboral', titulo: 'Derecho laboral', descripcion: 'Contrato de trabajo, jornada y prestaciones.' },
+          { id: 'eco-familia', titulo: 'Derecho familiar y herencias', descripcion: 'Matrimonio, divorcio, custodia y testamentos.' },
           { id: 'eco-impuestos', titulo: 'Impuestos', descripcion: 'Qué se paga, por qué y cómo declarar.' },
+          { id: 'eco-tramites', titulo: 'Trámites y documentos', descripcion: 'Identificaciones, actas y gestiones con el gobierno.' },
         ],
       },
     ],
@@ -383,6 +458,7 @@ export const PILARES: PilarConocimiento[] = [
         temas: [
           { id: 'soc-estructura', titulo: 'Estructura social', descripcion: 'Clases, redes y desigualdad.' },
           { id: 'soc-cultura', titulo: 'Antropología cultural', descripcion: 'Rituales, identidad y símbolos.' },
+          { id: 'soc-familia', titulo: 'Familia, género y migración', descripcion: 'Cómo cambian la familia, los roles y los movimientos de población.' },
           { id: 'soc-urbano', titulo: 'Estudios urbanos', descripcion: 'Ciudad, migración y territorio.' },
         ],
       },
@@ -391,14 +467,17 @@ export const PILARES: PilarConocimiento[] = [
         titulo: 'Ciencia política',
         temas: [
           { id: 'soc-estado', titulo: 'Estado y gobierno', descripcion: 'Poder, leyes y democracia.' },
+          { id: 'soc-ideologias', titulo: 'Ideologías y sistemas políticos', descripcion: 'Liberalismo, socialismo, conservadurismo y formas de gobierno.' },
           { id: 'soc-derechos', titulo: 'Derechos humanos', descripcion: 'Libertades, justicia y ciudadanía.' },
           { id: 'soc-relaciones', titulo: 'Relaciones internacionales', descripcion: 'Diplomacia, conflictos y cooperación.' },
+          { id: 'soc-medios', titulo: 'Medios y opinión pública', descripcion: 'Propaganda, desinformación y redes sociales.' },
         ],
       },
       {
         id: 'soc-educacion',
         titulo: 'Educación',
         temas: [
+          { id: 'soc-estudio', titulo: 'Técnicas de estudio', descripcion: 'Cómo aprender, repasar y recordar mejor.' },
           { id: 'soc-pedagogia', titulo: 'Pedagogía', descripcion: 'Cómo se enseña y se aprende; sistemas educativos.' },
           { id: 'soc-ciudadania', titulo: 'Educación cívica', descripcion: 'Participación, voto y vida en comunidad.' },
         ],
@@ -415,8 +494,13 @@ export const PILARES: PilarConocimiento[] = [
         id: 'hum-historia',
         titulo: 'Historia',
         temas: [
+          { id: 'hum-prehistoria', titulo: 'Prehistoria', descripcion: 'Paleolítico, Neolítico y primeras sociedades.' },
           { id: 'hum-antigua', titulo: 'Historia antigua', descripcion: 'Civilizaciones clásicas y orígenes.' },
+          { id: 'hum-medieval', titulo: 'Edad Media', descripcion: 'Feudalismo, Iglesia, islam y reinos medievales.' },
           { id: 'hum-moderna', titulo: 'Edad moderna y contemporánea', descripcion: 'Revoluciones, estados y globalización.' },
+          { id: 'hum-america', titulo: 'Historia de América y México', descripcion: 'Pueblos originarios, conquista, independencias y siglo XX.' },
+          { id: 'hum-asia-africa', titulo: 'Historia de Asia y África', descripcion: 'Imperios, colonización y descolonización.' },
+          { id: 'hum-ciencia-hist', titulo: 'Historia de la ciencia', descripcion: 'Los grandes descubrimientos y cómo se hicieron.' },
           { id: 'hum-metodo', titulo: 'Historiografía', descripcion: 'Fuentes, interpretación y debate.' },
         ],
       },
@@ -434,6 +518,14 @@ export const PILARES: PilarConocimiento[] = [
         temas: [
           { id: 'hum-paises', titulo: 'Países y regiones', descripcion: 'Territorios, capitales, fronteras y diversidad.' },
           { id: 'hum-geo-humana', titulo: 'Población y territorio', descripcion: 'Dónde y cómo vive la gente, y por qué.' },
+        ],
+      },
+      {
+        id: 'hum-viajes',
+        titulo: 'Viajes',
+        temas: [
+          { id: 'hum-planear-viaje', titulo: 'Planear un viaje', descripcion: 'Presupuesto, documentos, equipaje y seguridad.' },
+          { id: 'hum-destinos', titulo: 'Destinos y culturas', descripcion: 'Lugares, costumbres y cómo viajar con respeto.' },
         ],
       },
     ],
@@ -468,6 +560,7 @@ export const PILARES: PilarConocimiento[] = [
         temas: [
           { id: 'len-periodismo', titulo: 'Periodismo', descripcion: 'Noticia, verificación y opinión.' },
           { id: 'len-retorica', titulo: 'Retórica y argumentación', descripcion: 'Persuasión y debate público.' },
+          { id: 'len-ortografia', titulo: 'Ortografía y redacción', descripcion: 'Acentos, puntuación y cómo escribir claro.' },
         ],
       },
       {
@@ -486,6 +579,7 @@ export const PILARES: PilarConocimiento[] = [
           { id: 'idi-ingles', titulo: 'Inglés', descripcion: 'La lengua franca global.' },
           { id: 'idi-romances', titulo: 'Lenguas romances', descripcion: 'Francés, italiano, portugués y sus parentescos.' },
           { id: 'idi-asiaticas', titulo: 'Lenguas asiáticas', descripcion: 'Japonés, chino, coreano y sus escrituras.' },
+          { id: 'idi-originarias', titulo: 'Lenguas originarias', descripcion: 'Náhuatl, maya, quechua y otras lenguas indígenas.' },
         ],
       },
       {
@@ -520,6 +614,8 @@ export const PILARES: PilarConocimiento[] = [
         temas: [
           { id: 'art-teoria-mus', titulo: 'Teoría musical', descripcion: 'Armonía, ritmo y notación.' },
           { id: 'art-historia-mus', titulo: 'Historia de la música', descripcion: 'Estilos, épocas y compositores.' },
+          { id: 'art-instrumentos', titulo: 'Instrumentos y canto', descripcion: 'Cómo empezar a tocar y a cantar.' },
+          { id: 'art-produccion-mus', titulo: 'Producción musical', descripcion: 'Grabación, mezcla y creación digital.' },
         ],
       },
       {
@@ -527,7 +623,9 @@ export const PILARES: PilarConocimiento[] = [
         titulo: 'Artes escénicas y cine',
         temas: [
           { id: 'art-teatro', titulo: 'Teatro y performance', descripcion: 'Dramaturgia, actuación y escena.' },
+          { id: 'art-danza', titulo: 'Danza', descripcion: 'Estilos, historia y técnica.' },
           { id: 'art-cine', titulo: 'Cine y audiovisual', descripcion: 'Guion, montaje y lenguaje fílmico.' },
+          { id: 'art-video', titulo: 'Producción de video', descripcion: 'Guion, grabación y edición.' },
         ],
       },
       {
@@ -536,6 +634,8 @@ export const PILARES: PilarConocimiento[] = [
         temas: [
           { id: 'art-grafico', titulo: 'Diseño gráfico', descripcion: 'Tipografía, color, composición y marca.' },
           { id: 'art-producto', titulo: 'Diseño de producto y moda', descripcion: 'Objetos, prendas, materiales y uso.' },
+          { id: 'art-interiores', titulo: 'Diseño de interiores', descripcion: 'Espacio, luz, color y mobiliario.' },
+          { id: 'art-web', titulo: 'Diseño web y UX', descripcion: 'Interfaces, usabilidad y experiencia de uso.' },
         ],
       },
       {
@@ -543,6 +643,7 @@ export const PILARES: PilarConocimiento[] = [
         titulo: 'Juego y aficiones',
         temas: [
           { id: 'art-juegos', titulo: 'Juegos', descripcion: 'Juegos de mesa, videojuegos y diseño de juegos.' },
+          { id: 'art-videojuegos', titulo: 'Videojuegos', descripcion: 'Historia, géneros y cómo se crean.' },
           { id: 'art-manualidades', titulo: 'Manualidades y aficiones', descripcion: 'Tejido, modelismo, coleccionismo y más.' },
         ],
       },

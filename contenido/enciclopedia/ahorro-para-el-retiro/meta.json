@@ -1,0 +1,18 @@
+{
+  "id": "ahorro-para-el-retiro",
+  "codigo": "8.1.42",
+  "temaId": "eco-seguros",
+  "plantilla": "procedimiento",
+  "cuartos": [{ "plantillaId": "despacho", "seccion": "ahorro" }],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    { "id": "f1", "titulo": "Comisión Nacional del Sistema de Ahorro para el Retiro (Afores, ahorro voluntario, SIEFORES generacionales)", "autor": "CONSAR", "url": "https://www.gob.mx/consar" },
+    { "id": "f2", "titulo": "Ley del Impuesto sobre la Renta, arts. 151 (fr. V) y 185", "autor": "Cámara de Diputados de México", "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf" },
+    { "id": "f3", "titulo": "Compound Interest Calculator", "autor": "U.S. Securities and Exchange Commission (Investor.gov)", "url": "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator" },
+    { "id": "f4", "titulo": "Pensions at a Glance 2025: OECD and G20 Indicators", "autor": "OCDE", "url": "https://www.oecd.org/en/publications/pensions-at-a-glance-2025_e40274c1-en.html" }
+  ],
+  "imagenes": [],
+  "revisada": "2026-12-02",
+  "version": 1
+}

@@ -1,0 +1,237 @@
+{
+  "titulo": "Diversificación",
+  "esencial": "Diversificar es repartir el dinero entre inversiones que no suben ni bajan a la vez, para que el mal resultado de una pese poco en el total. Reduce el riesgo sin bajar necesariamente el rendimiento esperado, pero no elimina el riesgo de que todo el mercado caiga.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Es el «no pongas todos los huevos en la misma canasta» llevado a números. Una cartera diversificada combina inversiones distintas —empresas, sectores, países, tipos de activo— para que sus altibajos se compensen en parte [f3]. La idea la formalizó Harry Markowitz en 1952: el riesgo de una cartera no es el promedio del riesgo de sus piezas, porque depende de cómo se mueven entre sí [f1]."
+        },
+        {
+          "t": "imagen",
+          "archivo": "frontera-eficiente.png",
+          "alt": "Gráfica con el rendimiento esperado en el eje vertical y la desviación estándar en el horizontal; varios puntos sueltos y una curva que los envuelve por arriba.",
+          "pie": "La frontera eficiente de Markowitz (rótulos en inglés). Los puntos son inversiones sueltas; la curva, las mejores combinaciones posibles: más rendimiento para cada nivel de riesgo."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Nivel",
+            "Ejemplo de reparto"
+          ],
+          "filas": [
+            [
+              "Dentro de una clase de activo",
+              "Muchas empresas en vez de una sola; bonos de varios emisores."
+            ],
+            [
+              "Entre clases de activo",
+              "Acciones, bonos, efectivo, inmuebles. A esto se le llama **asignación de activos** [f2]."
+            ],
+            [
+              "Geográfica y por moneda",
+              "Mercados de varios países, con atención al [[tipo-de-cambio|tipo de cambio]]."
+            ],
+            [
+              "En el tiempo",
+              "Invertir en varias fechas en lugar de todo de golpe (reduce el riesgo de entrar en un mal momento)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "La clave es la **correlación** ($\\rho$), que va de −1 a 1 y mide qué tanto se mueven juntas dos inversiones. Con $\\rho = 1$ suben y bajan igual y combinar no sirve de nada; con $\\rho$ menor que 1 sus altibajos se cancelan en parte; con $\\rho$ negativa tienden a moverse en sentidos contrarios [f4]."
+        },
+        {
+          "t": "p",
+          "texto": "En un caso sencillo —$n$ inversiones con el mismo peso, la misma volatilidad $\\sigma$ y la misma correlación $\\rho$ entre cada par— la volatilidad de la cartera es $\\sigma_p = \\sigma\\sqrt{1/n + (1-1/n)\\rho}$. Al crecer $n$, el primer término se desvanece y queda un piso: $\\sigma\\sqrt{\\rho}$ [f4]."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "n",
+            "nombre": "Número de inversiones",
+            "desde": 1,
+            "hasta": 50
+          },
+          "y": {
+            "nombre": "Volatilidad de la cartera (%)"
+          },
+          "series": [
+            {
+              "expr": "100*s*sqrt(1/n+(1-1/n)*q)",
+              "nombre": "Cartera repartida en partes iguales"
+            },
+            {
+              "expr": "100*s*sqrt(q)",
+              "nombre": "Piso: riesgo de mercado"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "s",
+              "nombre": "Volatilidad de cada inversión",
+              "min": 0.1,
+              "max": 0.6,
+              "paso": 0.01,
+              "valor": 0.3,
+              "formato": "%"
+            },
+            {
+              "var": "q",
+              "nombre": "Correlación entre ellas",
+              "min": 0,
+              "max": 1,
+              "paso": 0.05,
+              "valor": 0.3
+            }
+          ],
+          "pie": "La mayor parte de la reducción llega con las primeras inversiones. Sube la correlación hasta 1: la curva se vuelve plana y repartir ya no ayuda."
+        },
+        {
+          "t": "p",
+          "texto": "Con los valores de partida (volatilidad de 30 % y correlación de 0,3), una sola acción tiene 30 % de volatilidad; diez, unos 18,2 %; veinte, unos 17,4 %; y el piso es de 16,4 %. Esa parte que no se va es el **riesgo sistemático** o de mercado; la que sí se va es el **riesgo específico** de cada empresa [f4]."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Tienes 100 000 en acciones de una sola empresa y la empresa quiebra. ¿Qué pasa si en cambio los hubieras repartido en 25 empresas por partes iguales?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Concentrado: pierdes lo invertido en esa empresa.",
+          "tex": "100\\,000 \\to 0"
+        },
+        {
+          "texto": "Repartido: cada empresa pesa 4 %; la quiebra de una te cuesta 4 000, y las otras 24 siguen su curso.",
+          "tex": "100\\,000 / 25 = 4\\,000"
+        },
+        {
+          "texto": "La diversificación no evita la quiebra, pero hace que un solo golpe no decida tu resultado."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Es lo más parecido a una mejora gratis**: quitar riesgo específico no exige renunciar a rendimiento esperado, porque el mercado no paga prima por un riesgo que se puede eliminar [f4]. Más en [[riesgo-y-rendimiento|riesgo y rendimiento]].",
+            "**Los fondos la hacen accesible**: con poco dinero, un [[fondos-de-inversion|fondo de inversión]] o un [[fondos-indexados-y-etf|fondo indexado o ETF]] te da cientos de empresas a la vez.",
+            "**La asignación de activos domina el resultado de largo plazo** y se ajusta a tu [[horizonte-de-inversion|horizonte]] y tolerancia al riesgo [f2].",
+            "**Rebalancear la mantiene**: con el tiempo, lo que más sube pesa más; volver periódicamente a los porcentajes elegidos evita que la cartera se concentre sola [f2]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "Lo que pasa en realidad"
+          ],
+          "filas": [
+            [
+              "«Tengo cinco fondos, estoy diversificado»",
+              "Si los cinco invierten en las mismas empresas grandes de un país, estás concentrado con más comisiones."
+            ],
+            [
+              "«Diversificar me protege de cualquier caída»",
+              "No del riesgo de mercado: en la [[crisis-financiera-de-2008|crisis de 2008]] casi todas las acciones bajaron a la vez, y las correlaciones suelen subir en las crisis."
+            ],
+            [
+              "«Mi casa y mi trabajo no cuentan»",
+              "Sí cuentan: si trabajas en una empresa y también tienes casi todo invertido en sus acciones, un mal año te pega dos veces. Lo mismo con tener todo en [[bienes-raices-como-inversion|bienes raíces]] de una sola ciudad."
+            ],
+            [
+              "«Más piezas siempre es mejor»",
+              "Pasadas unas decenas de inversiones bien repartidas, añadir más casi no reduce el riesgo y puede sumar costos."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Las correlaciones y volatilidades se estiman con datos pasados y cambian con el tiempo; la fórmula del ejemplo es una simplificación didáctica. Diversificar no garantiza ganancias ni protege contra pérdidas en un mercado a la baja [f2]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Ver mi patrimonio",
+    "texto": "En Patrimonio · Activos anota tus inversiones por separado y mira qué parte de tu dinero depende de una sola cosa."
+  },
+  "comprueba": [
+    {
+      "p": "Dos inversiones tienen correlación 1. ¿Cuánto riesgo te quita combinarlas?",
+      "o": [
+        "Mucho",
+        "Nada",
+        "La mitad"
+      ],
+      "c": 1,
+      "x": "Con correlación 1 se mueven exactamente igual: sus altibajos no se compensan."
+    },
+    {
+      "p": "¿Qué riesgo queda aunque tengas cientos de empresas?",
+      "o": [
+        "El riesgo específico de cada empresa",
+        "El riesgo de mercado o sistemático",
+        "Ninguno"
+      ],
+      "c": 1,
+      "x": "El riesgo específico se diluye; el que afecta a todo el mercado a la vez permanece."
+    },
+    {
+      "p": "Trabajas en una empresa y tienes casi todo tu ahorro en sus acciones. ¿Qué problema hay?",
+      "o": [
+        "Ninguno, la conoces bien",
+        "Si a la empresa le va mal, pierdes empleo y ahorro a la vez",
+        "Solo un problema fiscal"
+      ],
+      "c": 1,
+      "x": "Tu ingreso y tu inversión dependen del mismo riesgo: es concentración doble."
+    },
+    {
+      "p": "¿Qué hace rebalancear una cartera?",
+      "o": [
+        "Vender todo cada año",
+        "Volver a los porcentajes que elegiste",
+        "Comprar lo que más subió"
+      ],
+      "c": 1,
+      "x": "Corrige el peso que ganaron las piezas que subieron más y mantiene el riesgo elegido."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Con 25 empresas por partes iguales, la quiebra de una solo te cuesta 4 % del total."
+    },
+    {
+      "tipo": "error",
+      "texto": "Tener cinco fondos que compran las mismas empresas y creer que estás diversificado."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "¿Por qué tener cien acciones no te salvó en 2008?"
+    }
+  ]
+}

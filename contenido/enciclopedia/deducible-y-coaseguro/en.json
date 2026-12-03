@@ -1,0 +1,248 @@
+{
+  "titulo": "Deductible and coinsurance",
+  "esencial": "The deductible is the fixed amount you pay before the insurance starts paying; coinsurance is the percentage you keep paying of what exceeds the deductible, usually up to a cap. Together they determine what a claim really costs you.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "They are the ways an [[que-es-un-seguro|insurance policy]] splits the loss between the insurer and you. They exist so that small expenses aren't claimed (claims are costly) and so that you always care about avoiding the loss (moral hazard) [f3]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Term",
+            "What it is",
+            "Where you see it most"
+          ],
+          "filas": [
+            [
+              "**Deductible**",
+              "A fixed amount (or a percentage of the asset's value) that you pay for each claim or each year, before the insurance pays [f1][f2].",
+              "Health, car, home."
+            ],
+            [
+              "**Coinsurance**",
+              "The percentage of expenses, after the deductible, that you have to pay; for example 10% [f1].",
+              "Health; earthquake on home insurance."
+            ],
+            [
+              "**Coinsurance cap**",
+              "The most you will pay in coinsurance; above it, the insurer pays 100% [f1].",
+              "Health."
+            ],
+            [
+              "**Copay**",
+              "A fixed amount per service (for example, per doctor visit) instead of a percentage [f2].",
+              "Plans with a medical network."
+            ],
+            [
+              "**Out-of-pocket maximum**",
+              "In the U.S., the annual maximum you pay counting deductible, coinsurance and copays [f2].",
+              "U.S. health insurance."
+            ]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "The names vary by country: in the U.S. \"coinsurance\" is your percentage and the \"out-of-pocket maximum\" includes the deductible [f2]; in Mexico the coinsurance cap usually applies only to coinsurance, not including the deductible [f1]. Read how your policy defines it."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Faced with a covered expense $g$, you first pay the deductible $D$ (or the whole expense, if it is smaller). Of what remains you pay the coinsurance percentage $c$, but never more than the cap $T$. The insurer pays the rest, up to the sum insured."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "g",
+            "nombre": "Covered expense",
+            "desde": 0,
+            "hasta": 1000000
+          },
+          "y": {
+            "nombre": "Payment"
+          },
+          "series": [
+            {
+              "expr": "min(g, D) + min(c * max(g - D, 0), T)",
+              "nombre": "You pay"
+            },
+            {
+              "expr": "g - (min(g, D) + min(c * max(g - D, 0), T))",
+              "nombre": "The insurer pays"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "D",
+              "nombre": "Deductible",
+              "min": 0,
+              "max": 100000,
+              "paso": 1000,
+              "valor": 20000
+            },
+            {
+              "var": "c",
+              "nombre": "Coinsurance",
+              "min": 0,
+              "max": 0.3,
+              "paso": 0.01,
+              "valor": 0.1,
+              "formato": "%"
+            },
+            {
+              "var": "T",
+              "nombre": "Coinsurance cap",
+              "min": 0,
+              "max": 200000,
+              "paso": 5000,
+              "valor": 50000
+            }
+          ],
+          "pie": "Your payment rises quickly up to the deductible, then more slowly (only coinsurance) and flattens out when it reaches the cap: from there on, every extra peso is paid by the insurer."
+        },
+        {
+          "t": "p",
+          "texto": "**Three zones.** While the expense is below the deductible, the insurance pays nothing. In the middle zone, you share each peso according to the coinsurance. Past the cap, your payment no longer grows: that is why the cap is what really protects you on a catastrophic bill."
+        },
+        {
+          "t": "p",
+          "texto": "**The trade-off with the premium.** A higher deductible or coinsurance lowers the premium, because the insurer expects to pay less; in exchange, you carry more of the risk [f3]. It makes sense to choose the highest deductible you can comfortably pay from your [[fondo-de-emergencia|emergency fund]]."
+        },
+        {
+          "t": "p",
+          "texto": "**In property insurance** ([[seguro-de-auto|car]], [[seguro-de-hogar|home]]) the deductible is usually a percentage of the asset's insured value; for earthquakes and other catastrophic risks a deductible and coinsurance may apply at the same time [f3]. For liability to third parties there is usually no deductible."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "P = \\min(g, D) + \\min\\big(c \\cdot \\max(g - D, 0),\\ T\\big)",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$P$: what you pay for the claim.",
+            "$g$: covered expense (what the policy recognizes, according to fee schedules and exclusions).",
+            "$D$: deductible.",
+            "$c$: coinsurance, as a decimal (10% = 0.10).",
+            "$T$: coinsurance cap.",
+            "The insurer pays $g - P$, without exceeding the sum insured; anything above it is also yours."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "A health policy with a 20,000 deductible, 10% coinsurance and a 50,000 coinsurance cap. How much do you pay if the bill is 100,000? And if it is 1,000,000?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Bill of 100,000: deductible plus 10% of the rest, which doesn't reach the cap.",
+          "tex": "P = 20{,}000 + 0.10 \\cdot 80{,}000 = 28{,}000"
+        },
+        {
+          "texto": "Bill of 1,000,000: coinsurance would be 98,000, but it stops at the cap.",
+          "tex": "P = 20{,}000 + \\min(98{,}000,\\ 50{,}000) = 70{,}000"
+        },
+        {
+          "texto": "With a bill ten times larger you pay only 2.5 times more: the insurance absorbs 930,000 in the second case."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Your worst case per claim is **deductible + coinsurance cap** (if the expense doesn't exceed the sum insured). That number should fit in your savings; if not, your coverage has a gap. See how it applies in [[seguro-de-gastos-medicos|health insurance]].",
+            "Comparing policies on premium alone is misleading: two policies with the same premium can differ by tens of thousands of pesos in out-of-pocket costs.",
+            "If you rarely claim small expenses, a high deductible usually saves you money over the years; if you have a chronic condition with constant expenses, maybe not.",
+            "What you pay in deductible and coinsurance for medical expenses may, depending on the country, be tax-deductible; in Mexico, medical and hospital payments with an official invoice are, within the limits of [[deducciones-personales|personal deductions]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "\"Deductible and coinsurance are the same thing.\" One is a fixed amount at the start; the other, a percentage of what follows.",
+            "\"Not having a coinsurance cap doesn't matter.\" Without a cap, 10% of a multi-million bill is still a fortune.",
+            "\"The deductible is paid once a year.\" It depends on the policy: in many it is paid for each condition or each claim [f1]."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Calculate my fund",
+    "texto": "In Finance's financial calculators, use the emergency fund one and check that it covers the deductible plus the coinsurance cap of your insurance policies."
+  },
+  "comprueba": [
+    {
+      "p": "Deductible 10,000, coinsurance 20%, no cap. Expense of 60,000. How much do you pay?",
+      "o": [
+        "12,000",
+        "20,000",
+        "22,000"
+      ],
+      "c": 1,
+      "x": "10,000 + 20% of 50,000 = 10,000 + 10,000 = 20,000."
+    },
+    {
+      "p": "Which element limits your payment on a very large bill?",
+      "o": [
+        "The deductible",
+        "The coinsurance cap",
+        "The premium"
+      ],
+      "c": 1,
+      "x": "Once the cap is reached, the insurer pays 100% of the rest, up to the sum insured."
+    },
+    {
+      "p": "An expense of 5,000 with a 15,000 deductible. How much does the insurer pay?",
+      "o": [
+        "Nothing",
+        "5,000",
+        "Half"
+      ],
+      "c": 0,
+      "x": "The expense doesn't reach the deductible: you pay all of it."
+    },
+    {
+      "p": "If you choose a higher deductible, what should you expect?",
+      "o": [
+        "A higher premium and lower out-of-pocket costs",
+        "A lower premium and higher out-of-pocket costs on each claim",
+        "No change"
+      ],
+      "c": 1,
+      "x": "You take on more risk and the insurer charges you less for it."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "With a coinsurance cap, a bill ten times larger may cost you only 2.5 times more."
+    },
+    {
+      "tipo": "error",
+      "texto": "Choosing insurance by premium without looking at the deductible or the coinsurance cap."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "What is the most an insured hospital stay can cost you?"
+    }
+  ]
+}

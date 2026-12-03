@@ -1,0 +1,31 @@
+{
+  "id": "finanzas-en-pareja-y-familia",
+  "codigo": "8.1.09",
+  "temaId": "eco-presupuesto",
+  "plantilla": "procedimiento",
+  "cuartos": [
+    {
+      "plantillaId": "despacho",
+      "seccion": "flujo"
+    }
+  ],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    {
+      "id": "f1",
+      "titulo": "For richer, for poorer: Money as a topic of marital conflict in the home, Family Relations 58 (1): 91–103 (2009)",
+      "autor": "Lauren M. Papp, E. Mark Cummings y Marcie C. Goeke-Morey",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3230928/"
+    },
+    {
+      "id": "f2",
+      "titulo": "Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, artículo 6, fracción IV (violencia económica), con sus reformas",
+      "autor": "Congreso de la Unión (México)",
+      "anio": 2007
+    }
+  ],
+  "imagenes": [],
+  "revisada": "2026-12-02",
+  "version": 1
+}

@@ -1,0 +1,17 @@
+{
+  "id": "metodo-avalancha",
+  "codigo": "8.1.32",
+  "temaId": "eco-credito",
+  "plantilla": "procedimiento",
+  "cuartos": [{ "plantillaId": "despacho", "seccion": "deuda" }],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    { "id": "f1", "titulo": "How to reduce your debt", "autor": "Consumer Financial Protection Bureau (CFPB), blog (2019)", "url": "https://www.consumerfinance.gov/about-us/blog/how-reduce-your-debt/" },
+    { "id": "f2", "titulo": "Winning the Battle but Losing the War: The Psychology of Debt Management (Journal of Marketing Research)", "autor": "Moty Amar, Dan Ariely, Shahar Ayal, Cynthia E. Cryder y Scott I. Rick", "anio": 2011 },
+    { "id": "f3", "titulo": "Calculadora del Costo Anual Total (CAT): explicaciones", "autor": "Banco de México", "url": "https://www.banxico.org.mx/CAT/Explicaciones.html" }
+  ],
+  "imagenes": [],
+  "revisada": "2026-12-02",
+  "version": 1
+}

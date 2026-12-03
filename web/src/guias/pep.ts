@@ -24,11 +24,11 @@ export function pepCon(atuendo: string, cara?: ExpresionId, ropa?: Ropa): Avatar
 }
 
 /** Atuendo del narrador según el tema de la guía. */
-export const ATUENDO_GUIA: Record<string, string> = { ejercicio: 'deportista', cocina: 'chef', descanso: 'pijama', finanzas: 'oficinista', metas: 'explorador', garage: 'mecanico' }
+export const ATUENDO_GUIA: Record<string, string> = { ejercicio: 'deportista', cocina: 'chef', descanso: 'pijama', finanzas: 'oficinista', metas: 'explorador', garage: 'mecanico', 'pilar-salud': 'deportista', 'pilar-economia': 'oficinista' }
 
 /** Lo que se suma al atuendo de la guía (Garage: la barba del mecánico, como en la casa: `ROPA` de su escena.mjs; Noticias: el atuendo del tema vaquero, el de la casa; Ideas: el de la tortuga, que lleva el osito; Viajes: el osito piloto, gorra azul marino y chamarra café de aviador; Anecdotario: el osito marinero del barco pirata, sombrero negro y camisa guinda, sin mochila). */
 export function ropaDeGuia(tema: string): Ropa | undefined {
-  const extra: Record<string, Ropa> = { garage: { barba: { color: '#3a2a1a' } }, noticias: ATUENDO_POR_TEMA.vaquero, ideas: ATUENDO_POR_TEMA.tortuga, viajes: { sombrero: { color: '#1e3a8a' }, camisa: { color: '#6b4226' }, pantalon: { color: '#1e293b' }, tenis: { color: '#111827' }, mochila: { color: '#6b4226' } }, anecdotario: { sombrero: { color: '#111111' }, camisa: { color: '#7f1d1d' }, pantalon: { color: '#3f2a1a' }, tenis: { color: '#1c1917' } } }
+  const extra: Record<string, Ropa> = { garage: { barba: { color: '#3a2a1a' } }, noticias: ATUENDO_POR_TEMA.vaquero, ideas: ATUENDO_POR_TEMA.tortuga, viajes: { sombrero: { color: '#1e3a8a' }, camisa: { color: '#6b4226' }, pantalon: { color: '#1e293b' }, tenis: { color: '#111827' }, mochila: { color: '#6b4226' } }, anecdotario: { sombrero: { color: '#111111' }, camisa: { color: '#7f1d1d' }, pantalon: { color: '#3f2a1a' }, tenis: { color: '#1c1917' } }, 'pilar-sociales': ATUENDO_POR_TEMA.vaquero, 'pilar-humanidades': { ...ATUENDO_POR_TEMA.pirata, barba: { color: '#1c1410' } }, 'pilar-artes': ATUENDO_POR_TEMA.cyberpunk }
   return extra[tema] && { ...ATUENDOS_PRESET.find((a) => a.id === ATUENDO_GUIA[tema])?.ropa, ...extra[tema] }
 }
 
@@ -45,10 +45,17 @@ export function ropaDeEpoca(tema: string, parte: number): Ropa | undefined {
 }
 
 /** Las guías que no narra Pep@: Idiomas, Música y Video las cuenta el mago (el asistente de fábrica de la app); Metas y Mindfulness, la princesa (un cuerpo prediseñado de la app). */
-export const NARRADOR_GUIA: Record<string, 'mago' | 'princesa' | 'alien' | 'osito' | 'astronauta'> = { idiomas: 'mago', musica: 'mago', video: 'mago', metas: 'princesa', mindfulness: 'princesa', agenda: 'princesa', aprender: 'princesa', matematicas: 'alien', escritura: 'mago', hobbies: 'alien', entretenimiento: 'alien', ideas: 'osito', viajes: 'osito', archivos: 'astronauta', anecdotario: 'osito' }
+/**
+ * Los personajes de los shorts de la enciclopedia, uno por pilar (`pilar-<id>`, con
+ * `?pose=…&personaje=<id>`): los que no son Pep@ van aquí; Pep@ con atuendo, en
+ * `ATUENDO_GUIA` (salud, economía) y en `ropaDeGuia` (sociales, humanidades, artes).
+ */
+const NARRADOR_PILAR = { 'pilar-filosofia': 'ninja', 'pilar-psicologia': 'princesa', 'pilar-matematicas': 'alien', 'pilar-naturales': 'osito', 'pilar-tierra': 'astronauta', 'pilar-tecnologia': 'androide', 'pilar-lengua': 'mago' } as const
+
+export const NARRADOR_GUIA: Record<string, 'mago' | 'princesa' | 'alien' | 'osito' | 'astronauta' | 'androide' | 'ninja'> = { idiomas: 'mago', musica: 'mago', video: 'mago', metas: 'princesa', mindfulness: 'princesa', agenda: 'princesa', aprender: 'princesa', matematicas: 'alien', escritura: 'mago', hobbies: 'alien', entretenimiento: 'alien', ideas: 'osito', viajes: 'osito', archivos: 'astronauta', anecdotario: 'osito', ...NARRADOR_PILAR }
 
 /** Color del vestido de la princesa por guía (Mindfulness de verde, como en la casa: `CUERPO_COLORES` de su escena.mjs). */
-export const VESTIDO_GUIA: Record<string, string> = { mindfulness: '#34d399', agenda: '#facc15', aprender: '#60a5fa' }
+export const VESTIDO_GUIA: Record<string, string> = { mindfulness: '#34d399', agenda: '#facc15', aprender: '#60a5fa', 'pilar-psicologia': '#34d399' }
 
 /** Color de la túnica del mago por guía (Música de verde, Video de rojo y Escritura de amarillo, como en la casa: `FORMA_COLOR` de su escena.mjs). */
 export const TUNICA_GUIA: Record<string, string> = { musica: '#2f8f4e', video: '#b91c1c', escritura: '#eab308' }

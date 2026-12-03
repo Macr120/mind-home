@@ -1,0 +1,17 @@
+{
+  "id": "gastos-fijos-y-variables",
+  "codigo": "8.1.04",
+  "temaId": "eco-presupuesto",
+  "plantilla": "concepto",
+  "cuartos": [{ "plantillaId": "despacho", "seccion": "gastos" }],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    { "id": "f1", "titulo": "Spending tracker (Your Money, Your Goals)", "autor": "Consumer Financial Protection Bureau (CFPB)", "url": "https://files.consumerfinance.gov/f/documents/cfpb_spending-tracker_tool_2021-08.pdf" },
+    { "id": "f2", "titulo": "Your Money, Your Goals toolkit (herramienta «Creating a cash flow budget»)", "autor": "Consumer Financial Protection Bureau (CFPB)", "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/" },
+    { "id": "f3", "titulo": "Encuesta Nacional de Ingresos y Gastos de los Hogares (ENIGH) 2024, comunicado de prensa 112/25", "autor": "INEGI", "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/enigh/ENIGH2024.docx" }
+  ],
+  "imagenes": [],
+  "revisada": "2026-12-02",
+  "version": 1
+}

@@ -1,0 +1,237 @@
+{
+  "titulo": "Finances en couple et en famille",
+  "esencial": "Mettez sur la table les revenus, les dettes et les objectifs de chacun ; choisissez comment mettre l'argent en commun (tout ensemble, tout séparé ou un compte joint alimenté proportionnellement), établissez un budget commun et revoyez-le ensemble chaque mois. Chaque adulte doit garder un accès propre à son argent et à l'information.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Des règles claires sur qui paie quoi, combien on épargne et qui décide de chaque dépense, pour que l'argent soit un projet commun et non une dispute récurrente. Dans une étude fondée sur les journaux de 100 couples mariés, les conflits d'argent n'étaient pas les plus fréquents, mais ils se sont révélés plus persistants, plus problématiques, plus récurrents et plus susceptibles de rester sans solution que ceux portant sur d'autres sujets [f1]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Le revenu net de chaque adulte (et s'il est fixe ou variable).",
+            "La liste des dettes de chacun : solde, taux et mensualité, ainsi que son historique de paiements.",
+            "Les dépenses du foyer du mois dernier, idéalement notées.",
+            "Les objectifs de chaque personne et ceux que vous voulez en commun.",
+            "Une heure tranquille, sans hâte ni dispute en suspens."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Violence économique** : contrôler ou retenir le revenu de l'autre, l'empêcher de travailler, lui cacher l'argent de la famille ou le priver du nécessaire n'est pas de « l'organisation », c'est de la violence. Au Mexique, la loi la définit comme toute action ou omission qui affecte la survie économique de la victime [f2]. Si tu la subis, cherche de l'aide auprès des services d'accompagnement de ton pays.",
+            "**Chaque adulte garde ce qui est à lui** : un compte à son nom, un accès à la banque en ligne des comptes joints et une copie des documents importants (actes de propriété, polices d'assurance, contrats).",
+            "**Les dettes conjointes sont celles des deux** : si tu signes comme cotitulaire, garant ou codébiteur solidaire, tu réponds de toute la dette même si tu ne l'as pas utilisée. Lis [[deposito-fiador-y-aval|dépôt de garantie, caution et aval]] avant de signer.",
+            "**Ne partagez jamais de mots de passe ni de code PIN**, même en couple : pour donner un accès, il existe les cotitulaires et les droits de consultation.",
+            "**S'il y a des personnes à charge, protégez-les** : une [[seguro-de-vida|assurance vie]] et un [[testamento|testament]] évitent que le décès de celui qui apporte le revenu laisse la famille sans ressources ni sécurité juridique."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Parlez d'argent avant qu'il y ait un problème.** Racontez-vous comment l'argent était géré chez vous, ce qui vous inquiète et ce que vous voulez : les heurts viennent souvent d'habitudes différentes, pas des chiffres."
+            },
+            {
+              "texto": "**Transparence totale** : revenus, dettes, historique de crédit et engagements (pensions alimentaires, aide aux parents). Une dette cachée est la surprise la plus chère."
+            },
+            {
+              "texto": "**Choisissez un mode de gestion** (voir les variantes). Le plus courant et le plus souple est un compte joint pour les dépenses du foyer plus un compte personnel pour chacun."
+            },
+            {
+              "texto": "**Si les revenus sont différents, contribuez en proportion.** Avec des revenus de 20 000 et 10 000, et des dépenses communes de 18 000, l'un apporte 2/3 (12 000) et l'autre 1/3 (6 000) ; il reste à chacun 8 000 et 4 000, soit 40 % de son revenu."
+            },
+            {
+              "texto": "**Établissez un [[presupuesto-personal|budget]] du foyer** : dépenses communes par catégorie, épargne commune et ce que chacun gère librement sans avoir à se justifier."
+            },
+            {
+              "texto": "**Fixez un montant de consultation** : tout achat au-dessus se discute avant. Cela évite la plupart des disputes."
+            },
+            {
+              "texto": "**Définissez des objectifs communs** avec un montant et une date, en commençant par le [[fondo-de-emergencia|fonds d'urgence]] du foyer ; voir [[metas-de-ahorro|objectifs d'épargne]]."
+            },
+            {
+              "texto": "**Faites le point ensemble une fois par mois** (20–30 minutes) : ce qui a été dépensé, où en sont les objectifs, ce qui arrive le mois suivant."
+            },
+            {
+              "texto": "**Officialisez l'important** : si vous vous mariez, le [[matrimonio-y-regimen-de-bienes|régime matrimonial]] décide à qui appartient ce que vous achetez ; selon le pays, les droits de succession et de pension changent aussi."
+            },
+            {
+              "texto": "**Impliquez les enfants selon leur âge** : un argent de poche fixe pour qu'ils apprennent à décider et à attendre ; les associer aux objectifs familiaux (les vacances) leur apprend à épargner."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Erreur",
+            "Ce qui se passe",
+            "Comment l'éviter"
+          ],
+          "filas": [
+            [
+              "Tout partager 50/50 avec des revenus très différents",
+              "Celui qui gagne moins se retrouve sans marge et l'arrangement paraît injuste.",
+              "Contribution proportionnelle au revenu."
+            ],
+            [
+              "Qu'un seul s'occupe de l'argent",
+              "Si cette personne disparaît ou s'en va, l'autre ne sait ni ce qu'il y a ni ce qui est dû.",
+              "Point mensuel ensemble et accès des deux à l'information."
+            ],
+            [
+              "Cacher des dettes ou des achats",
+              "La confiance se brise et le budget ne sert plus à rien.",
+              "Transparence dès le départ et montant de consultation."
+            ],
+            [
+              "Signer les crédits de l'autre « pour aider »",
+              "Tu réponds de toute la dette.",
+              "Ne signer que ce que tu pourrais payer seul."
+            ],
+            [
+              "Ne parler d'argent qu'en cas de crise",
+              "La conversation commence déjà sur le ton de la dispute.",
+              "Un rendez-vous fixe chaque mois, au calme."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Modèle",
+            "Comment il fonctionne",
+            "Avantage",
+            "Risque"
+          ],
+          "filas": [
+            [
+              "Tout en commun",
+              "Tous les revenus vont sur un compte joint ; tout est payé depuis celui-ci.",
+              "Simple ; renforce le projet commun.",
+              "Sans argent à soi, chaque dépense se discute ; celui qui n'apporte pas de revenu peut perdre son autonomie."
+            ],
+            [
+              "Tout séparé",
+              "Chacun paie certaines factures avec son argent.",
+              "Autonomie totale.",
+              "Difficile d'avoir une vue d'ensemble et d'épargner en commun."
+            ],
+            [
+              "Mixte",
+              "Compte joint pour le foyer et les objectifs, plus des comptes personnels.",
+              "Équilibre projet commun et autonomie.",
+              "Il faut se mettre d'accord sur ce que chacun apporte."
+            ]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Quand une personne se consacre sans salaire aux enfants ou à la maison, son travail fait aussi vivre le foyer : il vaut mieux qu'elle ait de l'argent à elle et que l'épargne retraite de la famille l'inclue."
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Vous pouvez tous les deux dire combien entre, combien se dépense et combien le foyer doit.",
+            "Vous avez un budget commun et un point mensuel qui a vraiment lieu.",
+            "Chaque adulte a accès aux comptes joints et dispose d'argent à lui dont il n'a pas à rendre compte.",
+            "Les disputes d'argent sont moins nombreuses et se terminent par des accords concrets."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Monter le budget du foyer",
+    "texto": "Dans Finances, notez les revenus de chacun dans Trésorerie › Revenus et les dépenses communes dans Trésorerie › Dépenses ; dans Solde, fixez ensemble le budget mensuel."
+  },
+  "comprueba": [
+    {
+      "p": "Vous gagnez 30 000 et 15 000 et les dépenses communes sont de 27 000. Avec une contribution proportionnelle, combien apporte celui qui gagne 30 000 ?",
+      "o": [
+        "13 500",
+        "18 000",
+        "20 000"
+      ],
+      "c": 1,
+      "x": "30 000 représente 2/3 du revenu total (45 000) : 2/3 × 27 000 = 18 000."
+    },
+    {
+      "p": "Ton partenaire te demande de signer comme garant de son crédit. Qu'est-ce que cela implique ?",
+      "o": [
+        "Rien si tu n'utilises pas l'argent",
+        "Tu réponds de toute la dette s'il ne paie pas",
+        "Tu ne réponds que de la moitié"
+      ],
+      "c": 1,
+      "x": "Le garant ou codébiteur solidaire peut être poursuivi pour la totalité."
+    },
+    {
+      "p": "Lequel est un signe de violence économique ?",
+      "o": [
+        "Convenir d'un montant de consultation pour les gros achats",
+        "Que l'un empêche l'autre de travailler ou retienne son revenu",
+        "Avoir des comptes personnels en plus du compte joint"
+      ],
+      "c": 1,
+      "x": "Contrôler ou retenir le revenu de l'autre affecte sa survie économique."
+    },
+    {
+      "p": "Qu'ont découvert Papp et ses collègues sur les disputes d'argent dans le couple ?",
+      "o": [
+        "Qu'elles sont les plus fréquentes de toutes",
+        "Qu'elles sont plus récurrentes et restent plus souvent sans solution",
+        "Qu'elles n'arrivent presque jamais"
+      ],
+      "c": 1,
+      "x": "Elles n'étaient pas les plus fréquentes, mais plus persistantes, plus problématiques et plus difficiles à résoudre."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Les disputes d'argent ne sont pas les plus fréquentes dans le couple, mais ce sont celles qui se répètent le plus sans être résolues."
+    },
+    {
+      "tipo": "error",
+      "texto": "Tout partager en deux quand l'un gagne le double de l'autre."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Sais-tu combien doit ton partenaire ? Et sait-il combien tu dois ?"
+    }
+  ]
+}

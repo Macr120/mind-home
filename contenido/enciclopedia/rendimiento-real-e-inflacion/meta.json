@@ -1,0 +1,50 @@
+{
+  "id": "rendimiento-real-e-inflacion",
+  "codigo": "8.1.12",
+  "temaId": "eco-inversion",
+  "plantilla": "concepto",
+  "cuartos": [
+    {
+      "plantillaId": "despacho",
+      "seccion": "simulacion"
+    }
+  ],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    {
+      "id": "f1",
+      "titulo": "The Theory of Interest",
+      "autor": "Irving Fisher",
+      "anio": 1930
+    },
+    {
+      "id": "f2",
+      "titulo": "Calculadora de la Ganancia Anual Total (GAT)",
+      "autor": "Banco de México",
+      "url": "https://www.banxico.org.mx/waGAT/"
+    },
+    {
+      "id": "f3",
+      "titulo": "Índice Nacional de Precios al Consumidor (INPC)",
+      "autor": "INEGI",
+      "url": "https://www.inegi.org.mx/temas/inpc/"
+    },
+    {
+      "id": "f4",
+      "titulo": "What is Risk?",
+      "autor": "U.S. Securities and Exchange Commission (Investor.gov)",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/what-risk"
+    }
+  ],
+  "imagenes": [
+    {
+      "archivo": "billetes-zimbabue.jpg",
+      "autor": "en:User:Discott",
+      "licencia": "PD",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Zimbabwe_Hyperinflation_2008_notes.jpg"
+    }
+  ],
+  "revisada": "2026-12-02",
+  "version": 1
+}

@@ -1,0 +1,244 @@
+{
+  "titulo": "Avaliação e escritura",
+  "esencial": "Para que um imóvel seja legalmente seu, é preciso formalizar a compra numa **escritura pública** perante notário e registrá-la no **registro de imóveis**; se houver crédito, antes se faz uma **avaliação**, o laudo de um perito autorizado sobre quanto o imóvel vale. O notário verifica que o vendedor é o dono e que não há dívidas nem ônus.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Que o imóvel fique em seu nome de forma segura: com um valor fundamentado, sem surpresas de dívidas anteriores e com a propriedade registrada, porque a venda de um imóvel não produz efeitos perante terceiros até ser registrada [f2]. No México, a compra e venda de um imóvel exige formalidade especial e, salvo casos de valor muito baixo, deve ser feita em escritura pública [f2]. Os detalhes mudam **conforme o país**; aqui o México é usado como exemplo."
+        },
+        {
+          "t": "imagen",
+          "archivo": "registro-publico.jpg",
+          "alt": "Salão amplo de uma repartição pública com murais coloridos nas paredes e muita gente em fila entre fitas separadoras.",
+          "pie": "Um Registro Público de la Propiedad no México: registrar a escritura ali é o que faz a compra valer perante terceiros."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Documento",
+            "O que é"
+          ],
+          "filas": [
+            [
+              "Avaliação",
+              "Laudo de um perito avaliador que estima o valor de mercado do imóvel com comparáveis de mercado, o seu custo de reposição e, se for o caso, o seu aluguel. No México, para créditos habitacionais, segue regras da Sociedad Hipotecaria Federal e tem validade administrativa de seis meses [f1]."
+            ],
+            [
+              "Escritura pública",
+              "Documento que o notário redige, que as partes assinam perante ele e que fica no seu livro de notas. Veja [[que-hace-un-notario|o que faz um notário]]."
+            ],
+            [
+              "Traslado (testimonio)",
+              "A cópia certificada da escritura que o comprador recebe, com os dados do registro."
+            ],
+            [
+              "Certidão de ônus reais",
+              "Documento do registro de imóveis que diz quem é o dono e se o imóvel tem hipotecas, penhoras ou outros ônus."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Documento de identidade oficial válido, comprovante de residência e dados fiscais do comprador e do vendedor.",
+            "Certidão de casamento e regime de bens de quem for casado: define se o cônjuge deve assinar e em nome de quem a casa fica. Veja [[matrimonio-y-regimen-de-bienes|casamento e regime de bens]].",
+            "Escritura anterior do vendedor (o seu título de propriedade) e, se ele vende por meio de outra pessoa, a [[poder-notarial|procuração]] válida.",
+            "Guias do imposto predial e da água pagas ou certidões negativas de débito; se for condomínio, declaração de quitação das taxas condominiais. Veja [[predial-y-mantenimiento|imposto predial e condomínio]].",
+            "A avaliação, se houver crédito ou se a autoridade fiscal local a exigir.",
+            "Se você compra com crédito, a carta de aprovação ou instrução da instituição.",
+            "O dinheiro para o preço e as despesas: impostos, honorários, taxas de registro. Veja [[enganche-y-gastos-de-compra|entrada e custos de compra]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Não entregue dinheiro de sinal nem adiantamentos sem ter visto a escritura do vendedor e uma certidão de ônus reais recente.",
+            "Pague por transferência a uma conta em nome do vendedor ou do notário, nunca em dinheiro vivo nem a terceiros, e guarde o comprovante.",
+            "Verifique se o notário está em exercício junto ao colégio de notários ou à autoridade do seu estado.",
+            "Desconfie de preços muito abaixo do mercado, de vendedores com pressa e de quem vende «com procuração» sem que você possa comprová-lo.",
+            "Em pré-vendas e compras de incorporadoras, no México o contrato deve cumprir a NOM-247-SE-2021 e estar registrado na Profeco, o órgão mexicano de defesa do consumidor [f3].",
+            "Leia a minuta da escritura antes de assinar: nomes, área, preço, confrontações e forma de pagamento devem coincidir com o combinado."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "Escolha o notário. Normalmente quem escolhe é o comprador; se houver crédito, deve ser um aceito pela instituição. Peça por escrito o orçamento de despesas e impostos."
+            },
+            {
+              "texto": "Solicite a avaliação a uma unidade de avaliação autorizada (se houver crédito, a instituição indica quais). O perito visita o imóvel, mede-o, verifica o estado e o compara com vendas parecidas [f1]."
+            },
+            {
+              "texto": "Entregue os documentos ao notário. Ele pede ao registro de imóveis a certidão de ônus reais e verifica se o imposto predial, a água e, se for o caso, as taxas de condomínio estão em dia."
+            },
+            {
+              "texto": "O notário calcula os impostos e as taxas: o imposto local pela aquisição do imóvel (no México, o ISAI), as taxas de registro e, do lado do vendedor, o ISR (imposto de renda) pela venda, do qual ele pode estar isento se for a sua moradia e o valor não passar de 700.000 UDIS [f4]."
+            },
+            {
+              "texto": "Revise a minuta da escritura e peça que qualquer erro seja corrigido antes da assinatura."
+            },
+            {
+              "texto": "Assine a escritura perante o notário junto com o vendedor (e o cônjuge dele, se necessário) e, se houver crédito, com a instituição, que também assina a hipoteca. Nesse momento o preço é pago."
+            },
+            {
+              "texto": "O notário recolhe os impostos e apresenta a escritura para registro no registro de imóveis."
+            },
+            {
+              "texto": "Receba o traslado registrado; pode levar semanas ou meses conforme o estado. Guarde-o num lugar seguro, junto com uma cópia digital."
+            },
+            {
+              "texto": "Passe para o seu nome o cadastro do imposto predial e da água no seu município, se o notário não tiver feito isso."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Erro",
+            "O que acontece",
+            "Como evitar"
+          ],
+          "filas": [
+            [
+              "Comprar com um contrato particular e não lavrar a escritura",
+              "A compra não produz efeitos perante terceiros; o vendedor poderia vender de novo ou um credor dele penhorar a casa [f2].",
+              "Escritura perante notário e registro."
+            ],
+            [
+              "Não verificar os ônus",
+              "Você herda uma hipoteca ou uma penhora do dono anterior.",
+              "Certidão de ônus reais recente antes de pagar."
+            ],
+            [
+              "Ignorar o regime de bens do vendedor",
+              "O cônjuge que não assinou pode contestar a venda.",
+              "Verificar a certidão de casamento e que assine quem deve."
+            ],
+            [
+              "Avaliação vencida",
+              "O crédito atrasa e é preciso pagar outra.",
+              "Assinar dentro dos seis meses de validade [f1]."
+            ],
+            [
+              "Esquecer as despesas",
+              "Falta dinheiro no dia da assinatura.",
+              "Orçamento do notário por escrito; no México os custos notariais costumam ficar entre 6 % e 8 % do valor [f5]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Com crédito hipotecário**: a escritura inclui a compra e venda e o contrato de hipoteca; a avaliação é obrigatória. Veja [[credito-hipotecario|crédito hipotecário]].",
+            "**Herança**: não há compra e venda; o imóvel passa aos herdeiros por meio de um processo judicial ou de um inventário em cartório, que também termina em escritura e registro. Fazer um [[testamento|testamento]] simplifica essa etapa.",
+            "**Doação entre familiares**: também exige escritura e impostos próprios, conforme o estado.",
+            "**Imóvel irregular**: sem escritura anterior, não é possível lavrar a escritura em seu favor até regularizá-lo; pergunte ao município pelos programas de regularização."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Você tem o traslado da escritura com o selo e os dados do registro de imóveis.",
+            "Uma certidão do registro mostra você como proprietário (e, se for o caso, a hipoteca em favor do seu banco).",
+            "A guia do imposto predial já sai em seu nome.",
+            "Quando terminar de pagar o crédito, peça o cancelamento da hipoteca, que também é feito perante notário e registrado."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Anotar o imóvel em Finanças",
+    "texto": "Registre a casa em Patrimônio líquido como ativo, com o valor da avaliação e a data da escritura."
+  },
+  "comprueba": [
+    {
+      "p": "Você comprou com um contrato particular e nunca lavrou a escritura. Qual é o risco principal?",
+      "o": [
+        "Nenhum, o contrato basta",
+        "A compra não produz efeitos perante terceiros até ser registrada",
+        "Você só paga mais imposto predial"
+      ],
+      "c": 1,
+      "x": "Sem registro, a venda não produz efeitos contra terceiros: outro comprador ou um credor do vendedor podem prejudicar você."
+    },
+    {
+      "p": "Que documento diz se a casa tem uma hipoteca ou uma penhora do dono anterior?",
+      "o": [
+        "A avaliação",
+        "A certidão de ônus reais",
+        "A guia do imposto predial"
+      ],
+      "c": 1,
+      "x": "É emitida pelo registro de imóveis e mostra os ônus registrados sobre o imóvel."
+    },
+    {
+      "p": "Para que serve a avaliação numa compra com crédito?",
+      "o": [
+        "Para fixar o preço que o vendedor deve aceitar",
+        "Para que a instituição saiba quanto vale a garantia e quanto pode emprestar",
+        "Para calcular o aluguel"
+      ],
+      "c": 1,
+      "x": "O crédito é calculado sobre o valor do imóvel; a avaliação o fundamenta com um método técnico."
+    },
+    {
+      "p": "O vendedor é casado em comunhão de bens e o cônjuge não assina. O que pode acontecer?",
+      "o": [
+        "Nada",
+        "O cônjuge pode contestar a venda",
+        "A venda fica mais barata"
+      ],
+      "c": 1,
+      "x": "Se o imóvel é dos dois, os dois devem consentir; por isso o notário verifica o regime de bens."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "error",
+      "texto": "Comprar uma casa «com contrato particular» e nunca lavrar a escritura."
+    },
+    {
+      "tipo": "dato",
+      "texto": "Uma avaliação para crédito habitacional no México tem validade administrativa de seis meses."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Você sabe que documento revela se a casa que vai comprar tem uma hipoteca escondida?"
+    }
+  ]
+}

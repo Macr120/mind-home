@@ -1,0 +1,17 @@
+{
+  "id": "deducible-y-coaseguro",
+  "codigo": "8.1.40",
+  "temaId": "eco-seguros",
+  "plantilla": "concepto",
+  "cuartos": [{ "plantillaId": "despacho", "seccion": "financieras" }],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    { "id": "f1", "titulo": "Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros (deducible, coaseguro y tope de coaseguro en seguros de gastos médicos)", "autor": "CONDUSEF", "url": "https://www.condusef.gob.mx/" },
+    { "id": "f2", "titulo": "Glossary (deductible, coinsurance, copayment, out-of-pocket maximum)", "autor": "HealthCare.gov, Centers for Medicare & Medicaid Services (EE. UU.)", "url": "https://www.healthcare.gov/glossary/" },
+    { "id": "f3", "titulo": "Principles of Risk Management and Insurance", "autor": "George E. Rejda y Michael J. McNamara", "anio": 2020 }
+  ],
+  "imagenes": [],
+  "revisada": "2026-12-02",
+  "version": 1
+}

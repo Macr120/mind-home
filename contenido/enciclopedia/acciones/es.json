@@ -1,0 +1,193 @@
+{
+  "titulo": "Acciones",
+  "esencial": "Una acción es una pequeña parte de la propiedad de una empresa. Ganas si la empresa reparte dividendos o si el precio de la acción sube, y pierdes si baja; en el peor caso, si la empresa quiebra, puedes perder todo lo invertido en ella.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Cuando una empresa divide su capital en acciones y las vende, cada acción representa una fracción de la empresa: sus ganancias, sus bienes y, en las acciones comunes, una parte del voto en la asamblea de accionistas [f1]. A diferencia de un préstamo, no hay una cantidad prometida: el accionista es dueño y comparte el éxito o el fracaso."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Término",
+            "Significado"
+          ],
+          "filas": [
+            [
+              "Acción común u ordinaria",
+              "Da derecho a voto y a dividendos si la empresa decide repartirlos [f1]."
+            ],
+            [
+              "Acción preferente",
+              "Suele recibir dividendos antes que las comunes y con prioridad en una liquidación, pero normalmente sin voto [f1] [f3]."
+            ],
+            [
+              "Dividendo",
+              "Parte de las ganancias que la empresa reparte a sus accionistas. No es obligatorio."
+            ],
+            [
+              "Plusvalía o ganancia de capital",
+              "La diferencia entre el precio de venta y el de compra."
+            ],
+            [
+              "Bolsa de valores",
+              "Mercado organizado donde se compran y venden acciones; en México operan la BMV y BIVA."
+            ],
+            [
+              "Índice bursátil",
+              "Promedio del precio de un grupo de acciones que sirve como termómetro del mercado."
+            ],
+            [
+              "Casa de bolsa o bróker",
+              "Intermediario autorizado a través del cual compras y vendes."
+            ]
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "bmv.jpg",
+          "alt": "Rascacielos de vidrio en una avenida arbolada; al pie, un edificio bajo con una cúpula de cristal.",
+          "pie": "La Bolsa Mexicana de Valores, la cúpula de cristal al pie de los rascacielos de Paseo de la Reforma, en la Ciudad de México."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Una empresa vende acciones nuevas en el **mercado primario**, por ejemplo en una oferta pública inicial, para conseguir dinero sin endeudarse. Después, esas acciones cambian de mano entre inversionistas en el **mercado secundario**, la bolsa, sin que el dinero vaya a la empresa [f2]."
+        },
+        {
+          "t": "p",
+          "texto": "El precio se forma por oferta y demanda: sube cuando hay más compradores que vendedores al precio actual y baja en el caso contrario [f2]. Detrás está lo que los inversionistas esperan de las ganancias futuras de la empresa, las tasas de interés y el ánimo general del mercado; por eso el precio puede moverse mucho aunque la empresa no haya cambiado."
+        },
+        {
+          "t": "p",
+          "texto": "El rendimiento total de una acción en un periodo suma las dos fuentes de ganancia: $R = (P_1 - P_0 + D)/P_0$, donde $P_0$ es el precio de compra, $P_1$ el precio al final y $D$ los dividendos cobrados. Ejemplo: compras a 200, cobras 6 de dividendo y al año vale 214: $R = (214 - 200 + 6)/200 = 10$ %."
+        },
+        {
+          "t": "p",
+          "texto": "Si la empresa quiebra, primero se paga a los acreedores (bancos, tenedores de bonos), después a los accionistas preferentes y al final a los comunes, que suelen quedarse sin nada [f1]. A cambio, la responsabilidad del accionista se limita a lo que invirtió: no responde por las deudas de la empresa."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Han sido la fuente de crecimiento de largo plazo**: en 16 economías avanzadas entre 1870 y 2015, las acciones rindieron alrededor de 7 % real anual en promedio, muy por encima de los bonos, pero con caídas fuertes y frecuentes [f4]. Ver [[riesgo-y-rendimiento|riesgo y rendimiento]].",
+            "**Una sola acción es una apuesta concentrada**: el riesgo específico de una empresa se reduce con [[diversificacion|diversificación]], y la forma más simple de diversificar en acciones son los [[fondos-indexados-y-etf|fondos indexados y ETF]].",
+            "**El precio de corto plazo depende del ciclo**: las acciones sufren en las recesiones de los [[ciclos-economicos|ciclos económicos]]; en la [[gran-depresion|Gran Depresión]] el mercado estadounidense tardó décadas en recuperar su máximo. Por eso se reservan para dinero con [[horizonte-de-inversion|horizonte]] largo.",
+            "**Las ganancias pagan impuestos según el país**: dividendos y plusvalías suelen tener reglas propias del [[impuesto-sobre-la-renta|impuesto sobre la renta]].",
+            "**Las acciones de otros países añaden riesgo de [[tipo-de-cambio|tipo de cambio]]**."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "Lo que pasa en realidad"
+          ],
+          "filas": [
+            [
+              "«Una buena empresa es una buena inversión»",
+              "Depende del precio que pagas: una empresa excelente comprada muy cara puede rendir poco durante años."
+            ],
+            [
+              "«Si ya bajó, está barata»",
+              "Que el precio haya caído no dice nada de su valor; puede seguir cayendo."
+            ],
+            [
+              "«Las acciones con dividendo alto son seguras»",
+              "El dividendo puede recortarse, y un dividendo alto a veces refleja que el precio cayó por problemas."
+            ],
+            [
+              "«Puedo adivinar cuándo entrar y salir»",
+              "Los movimientos de corto plazo son muy difíciles de predecir; perderse pocos días buenos cambia mucho el resultado."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Las cifras históricas vienen de países que, en su mayoría, prosperaron; hubo mercados que desaparecieron o tardaron generaciones en recuperarse. Desconfía de recomendaciones de «acciones que van a subir» en redes sociales o mensajes: la manipulación de precios de acciones pequeñas es un fraude conocido."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Ver acciones en el Despacho",
+    "texto": "En Mercados · Acciones sigue el precio de las acciones o índices que te interesen y observa cuánto se mueven en un mes."
+  },
+  "comprueba": [
+    {
+      "p": "Compras una acción a 100, cobras 3 de dividendo y al año la vendes a 97. ¿Cuál fue tu rendimiento total?",
+      "o": [
+        "−3 %",
+        "0 %",
+        "3 %"
+      ],
+      "c": 1,
+      "x": "(97 − 100 + 3) / 100 = 0: el dividendo compensó la caída del precio."
+    },
+    {
+      "p": "Cuando compras una acción en la bolsa a otro inversionista, ¿quién recibe tu dinero?",
+      "o": [
+        "La empresa",
+        "El inversionista que te la vende",
+        "La bolsa"
+      ],
+      "c": 1,
+      "x": "En el mercado secundario el dinero va al vendedor; la empresa solo lo recibe cuando emite acciones nuevas."
+    },
+    {
+      "p": "Si la empresa quiebra, ¿en qué orden se paga?",
+      "o": [
+        "Accionistas comunes primero",
+        "Acreedores, luego preferentes y al final comunes",
+        "Todos por igual"
+      ],
+      "c": 1,
+      "x": "Los accionistas comunes cobran al último y suelen quedarse sin nada, pero no pierden más de lo invertido."
+    },
+    {
+      "p": "¿Por qué las acciones suelen reservarse para metas de largo plazo?",
+      "o": [
+        "Porque no se pueden vender antes",
+        "Porque pueden caer mucho y tardar años en recuperarse",
+        "Porque pagan más impuestos a corto plazo"
+      ],
+      "c": 1,
+      "x": "Su rendimiento promedio es alto, pero en plazos cortos el resultado puede ser muy negativo."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Cuando compras una acción en bolsa, tu dinero no va a la empresa, sino a otro inversionista."
+    },
+    {
+      "tipo": "mito",
+      "texto": "«Si ya bajó, está barata»: el precio de ayer no dice cuánto vale hoy."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Si una empresa quiebra, ¿quién cobra primero y quién al final?"
+    }
+  ]
+}

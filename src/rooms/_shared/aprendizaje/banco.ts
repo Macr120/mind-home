@@ -78,6 +78,20 @@ function deBanco(q: PreguntaBanco, rng: Rng): Ejercicio {
   }
 }
 
+/**
+ * Todas las preguntas de una entrada de la enciclopedia como ronda, en orden
+ * barajado y con las opciones barajadas (la misma semilla da la misma ronda).
+ */
+export function ejerciciosDePreguntas(
+  preguntas: PreguntaBanco[],
+  semilla: number,
+  leccionId: string,
+  temaPilar: string,
+): EjercicioRonda[] {
+  const rng = crearRng(semilla)
+  return barajar(rng, preguntas).map((q) => ({ ejercicio: deBanco(q, rng), leccionId, temaPilar }))
+}
+
 /** «1492: …» o «776 a. C.: …» (la era sí se traduce). */
 const conAnio = (f: FechaBanco): TextoI18n =>
   f.a < 0 ? { clave: 'aprender.banco.antesEra', es: '{a} a. C.: {t}', vars: { a: String(-f.a), t: f.t } } : literal(`${f.a}: ${f.t}`)

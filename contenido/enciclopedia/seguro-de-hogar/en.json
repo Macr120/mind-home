@@ -1,0 +1,213 @@
+{
+  "titulo": "Home insurance",
+  "esencial": "Home insurance (or homeowners insurance) pays to repair or replace your home and what's inside if they are damaged by fire, natural disasters, theft or other covered risks, and it usually includes liability for damage you cause to others. If you rent, you can insure just your contents and your liability.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "It is a [[que-es-un-seguro|property and casualty insurance]] that protects your assets at home. It is built in sections, and each one has its own sum insured [f1][f2]:"
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Section",
+            "What it covers",
+            "For whom"
+          ],
+          "filas": [
+            [
+              "**Building or structure**",
+              "Walls, roofs, fixed installations (electrical, plumbing, gas), finishes.",
+              "The owner of the home."
+            ],
+            [
+              "**Contents**",
+              "Furniture, clothing, appliances, electronic devices.",
+              "Owner or tenant."
+            ],
+            [
+              "**Personal liability**",
+              "Damage that you, your family or your pets cause to third parties (a leak that damages the neighbor below, a dog bite).",
+              "Everyone."
+            ],
+            [
+              "**Burglary and robbery**",
+              "Belongings stolen with violence or by forced entry; jewelry and cash usually have low limits.",
+              "Owner or tenant."
+            ],
+            [
+              "**Additional living expenses**",
+              "A hotel or temporary rental if the home becomes uninhabitable after a covered loss.",
+              "Everyone."
+            ],
+            [
+              "**Glass, electronic equipment**",
+              "Broken glass; electrical damage to devices.",
+              "Optional."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "If you rent, the owner insures the building; it's up to you to insure your belongings and your liability. Check your [[contrato-de-arrendamiento|lease]]: some require the tenant to have a liability policy [f3]."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**Covered risks.** The base is usually fire, lightning and explosion. Other risks are added and carry their own rules [f1][f2]:"
+        },
+        {
+          "t": "imagen",
+          "archivo": "casa-incendio.jpg",
+          "alt": "Charred remains of a wooden house after a fire, cordoned off with yellow tape; in front, a post with the number 81.",
+          "pie": "What is left of a home after a fire. Without insurance, the loss and the rebuilding fall on the owner."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Weather events**: hurricane, flood, hail. In high-risk areas they can become very expensive or carry special deductibles.",
+            "**Earthquake and volcanic eruption**: almost always a separate coverage, with its own deductible and coinsurance, expressed as a percentage of the sum insured.",
+            "**Water damage**: sudden pipe leaks; dampness from lack of maintenance is excluded."
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**How much to insure.** The building is insured for its **rebuilding cost** (what it would cost to build it again), not its market price, which includes the land. Contents can be paid at **replacement cost** (what it costs to buy an identical new one) or at **actual cash value** (after depreciation); the first costs more and pays more [f1][f3]."
+        },
+        {
+          "t": "p",
+          "texto": "**Underinsurance.** If you insure for less than it is worth, many policies apply the **average clause**: they pay the damage in the same proportion as the property is insured [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Case",
+            "Rebuilding cost",
+            "Sum insured",
+            "Damage",
+            "Payment (before deductible)"
+          ],
+          "filas": [
+            [
+              "Fully insured",
+              "1,000,000",
+              "1,000,000",
+              "200,000",
+              "200,000"
+            ],
+            [
+              "Underinsured at 60%",
+              "1,000,000",
+              "600,000",
+              "200,000",
+              "200,000 × 0.6 = 120,000"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "For many families the home is their most valuable asset: an uninsured fire or earthquake can wipe out years of wealth, on top of still paying the mortgage on a destroyed house.",
+            "If you buy with a [[credito-hipotecario|mortgage]], the lender usually requires property insurance on the home for the whole loan; it usually covers only the building, not your contents or your liability [f2].",
+            "An inventory of your belongings with photos and receipts makes collecting on a claim much easier and helps set the contents amount.",
+            "If you live in a condominium, the building's policy (if there is one) covers common areas, not the inside of your apartment; ask the management."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "\"I insure my house for what I paid.\" The price includes the land, which doesn't burn or collapse; insure the cost of rebuilding.",
+            "\"The mortgage insurance covers everything.\" Usually only the structure, and in the bank's favor.",
+            "\"If I rent I don't need insurance.\" The building isn't yours, but your belongings and your liability toward the owner and the neighbors are.",
+            "\"Earthquake is included.\" In many policies it is an additional coverage with its own deductible."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "nota",
+          "texto": "Catastrophe coverages, their deductibles and their availability depend on the country and the area. In Mexico, CONDUSEF, the financial consumer protection agency, provides guidance on home insurance [f2] and AMIS, the Mexican Association of Insurance Companies, publishes market information [f4]. Review the general terms before signing, as you would [[antes-de-firmar|with any contract]]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "See my assets",
+    "texto": "In Finance's Net worth, record your home and the value of your contents: it helps you see how much you would need to insure."
+  },
+  "comprueba": [
+    {
+      "p": "For what value should you insure the structure?",
+      "o": [
+        "Its sale price including land",
+        "What it would cost to rebuild it",
+        "Its assessed value for property tax"
+      ],
+      "c": 1,
+      "x": "The land isn't destroyed in a loss; what has to be replaced is the structure."
+    },
+    {
+      "p": "Your house costs 1,000,000 to rebuild and you insured it for 500,000. For 100,000 of damage, with the average clause, how much are you paid before the deductible?",
+      "o": [
+        "100,000",
+        "50,000",
+        "Nothing"
+      ],
+      "c": 1,
+      "x": "It's insured at 50%: you are paid 50% of the damage."
+    },
+    {
+      "p": "You rent an apartment. What should you insure?",
+      "o": [
+        "The building",
+        "Your contents and your liability",
+        "Nothing, it belongs to the owner"
+      ],
+      "c": 1,
+      "x": "The owner insures the building; yours are your belongings and the damage you might cause."
+    },
+    {
+      "p": "What distinguishes replacement cost from actual cash value for contents?",
+      "o": [
+        "Replacement cost subtracts depreciation",
+        "Replacement cost pays what an identical new one costs",
+        "They are the same"
+      ],
+      "c": 1,
+      "x": "Actual cash value subtracts wear and tear; replacement cost lets you buy a new one."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "error",
+      "texto": "Insuring your house for its sale price: you're paying to insure the land."
+    },
+    {
+      "tipo": "dato",
+      "texto": "If you insure your house for half its value, you may be paid only half of each loss."
+    },
+    {
+      "tipo": "mito",
+      "texto": "\"If I rent I don't need home insurance\": your belongings and your liability say otherwise."
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "titulo": "Schulden abbauen: die Schneeballmethode",
+  "esencial": "Du zahlst bei allen Schulden das Minimum und steckst das gesamte zusätzliche Geld in die Schuld mit dem kleinsten Saldo; ist sie getilgt, schlägst du das, was du für sie gezahlt hast, auf die nächstkleinere, und so weiter. Diese Reihenfolge spart nicht die meisten Zinsen, aber die frühen Erfolge helfen vielen Menschen, den Plan nicht aufzugeben.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Eine klare Reihenfolge, um mehrere Schulden gleichzeitig abzuzahlen, die dir schnell sichtbare Ergebnisse bringt: Jede Schuld, die du abschließt, setzt ihre Zahlung frei, die zum Angriff auf die nächste hinzukommt und den „Schneeball“ wachsen lässt [f1]. Eine Studie mit etwa 6.000 Personen in einem Programm zur Tilgung von Kreditkartenschulden fand, dass die Zahl der geschlossenen Konten, mehr als deren Höhe, vorhersagte, ob sie das Programm abschlossen [f2]."
+        },
+        {
+          "t": "p",
+          "texto": "Der Preis dieser Motivation ist, dass du mehr Zinsen zahlen kannst als mit der [[metodo-avalancha|Lawinenmethode]], die bei der teuersten Schuld beginnt [f1]. Das Beispiel unten misst den Unterschied."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Die vollständige Liste deiner Schulden: Gläubiger, aktueller Saldo, Zinssatz und Mindestzahlung oder Rate (steht auf deinen Kontoauszügen).",
+            "Dein monatliches [[presupuesto-personal|Budget]], um zu wissen, wie viel du insgesamt jeden Monat für Schulden aufwenden kannst.",
+            "Einen Ort, um Salden und Zahlungen festzuhalten: eine Tabelle, ein Notizbuch oder den Schuldenplan des Bereichs Finanzen.",
+            "Erinnerungen oder Lastschriften für die Mindestzahlungen, damit du bei keiner in Verzug gerätst."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Hör nie auf, die Mindestzahlungen** der anderen Schulden zu leisten, um eine schneller abzuzahlen: Verzug bringt Verzugszinsen, Gebühren und Schaden für deine [[historial-crediticio|Kreditgeschichte]].",
+            "**Zuerst ein kleines Polster**: Hast du keine Ersparnisse, leg ein Mindestmaß für Notfälle zurück, bevor du beschleunigst; sonst landet der erste unvorhergesehene Fall wieder auf der Karte. Siehe [[fondo-de-emergencia|Notgroschen]].",
+            "**Eigene Prioritäten**: Besicherte Schulden (Haus, Auto), Unterhaltszahlungen und Steuern haben schwere Folgen, wenn du sie versäumst; halte sie unabhängig von der Reihenfolge der Methode auf dem Laufenden.",
+            "**Reicht es nicht einmal für die Mindestzahlungen**, genügt die Methode nicht: Sprich mit deinen Gläubigern über eine Umstrukturierung, such dir kostenlose Beratung und prüfe eine [[consolidar-deudas|Umschuldung]]; wende dich nicht an Kreditgeber, die das Problem verschlimmern ([[creditos-abusivos|Wucherkredite]])."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Hör auf, neue Schulden zu machen**: Belaste die Karten, die du abzahlst, nicht mit neuen Einkäufen."
+            },
+            {
+              "texto": "**Erstelle die Liste** aller deiner Schulden und ordne sie **vom kleinsten zum größten Saldo**, ohne auf den Zinssatz zu achten (haben zwei einen ähnlichen Saldo, setze die mit dem höheren Zinssatz zuerst)."
+            },
+            {
+              "texto": "**Lege deine monatliche Gesamtzahlung** für Schulden anhand deines Budgets fest. Die Differenz zwischen diesem Gesamtbetrag und der Summe der Mindestzahlungen ist deine **Zusatzzahlung**."
+            },
+            {
+              "texto": "**Zahle jeden Monat bei allen das Minimum** und steck die gesamte Zusatzzahlung in die erste Schuld der Liste [f1]."
+            },
+            {
+              "texto": "**Ist eine Schuld getilgt**, nimm alles, was du für sie gezahlt hast (ihr Minimum plus die Zusatzzahlung), und schlag es auf das Minimum der nächsten Schuld der Liste."
+            },
+            {
+              "texto": "**Wiederhole das**, bis die letzte getilgt ist. Behalte dieselbe Gesamtzahlung bei, auch wenn die Mindestzahlungen sinken: Genau das beschleunigt den Schneeball."
+            },
+            {
+              "texto": "**Halte die Salden jeden Monat fest** und passe die Reihenfolge an, wenn sich etwas ändert (ein neuer Saldo, ein anderer Zinssatz)."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Beispiel.** Du hast drei Schulden und kannst 3.500 im Monat zahlen; die Mindestzahlungen ergeben zusammen 2.300, deine Zusatzzahlung beträgt also 1.200. Zur Vereinfachung sind die Mindestzahlungen fest, und es gibt weder Mehrwertsteuer noch neue Einkäufe; der Zins jedes Monats ist der Jahreszins geteilt durch 12 auf den Saldo."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Schuld",
+            "Saldo",
+            "Jahreszins",
+            "Minimum"
+          ],
+          "filas": [
+            [
+              "A · Darlehen",
+              "4.000",
+              "30 %",
+              "300"
+            ],
+            [
+              "B · Kreditkarte",
+              "18.000",
+              "65 %",
+              "900"
+            ],
+            [
+              "C · Gehaltskredit",
+              "30.000",
+              "25 %",
+              "1.100"
+            ]
+          ]
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Methode",
+            "Reihenfolge",
+            "Getilgte Schulden (Monat)",
+            "Monate insgesamt",
+            "Gezahlte Zinsen"
+          ],
+          "filas": [
+            [
+              "Schneeball",
+              "A → B → C",
+              "A: 3 · B: 13 · C: 21",
+              "21",
+              "18.023"
+            ],
+            [
+              "Lawine",
+              "B → A → C",
+              "B: 12 · A: 13 · C: 20",
+              "20",
+              "16.764"
+            ],
+            [
+              "Nur Mindestzahlungen",
+              "—",
+              "B sinkt nie",
+              "Du wirst nie fertig",
+              "Unbegrenzt"
+            ]
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "bola-de-nieve.jpg",
+          "alt": "Schwarz-Weiß-Fotografie von 1914: Frauen in langen Kleidern beugen sich vor, um auf einem Hang Schneebälle zu rollen.",
+          "pie": "Ein Schneeball fängt klein an und wächst beim Rollen. Daher hat die Methode ihren Namen: Jede getilgte Schuld setzt Geld frei, das zur Zahlung der nächsten hinzukommt."
+        },
+        {
+          "t": "p",
+          "texto": "Der Schneeball bringt dir den ersten Erfolg in Monat 3, gegenüber Monat 12 bei der Lawine, um den Preis von 1.259 mehr Zinsen und einem Monat länger. Zahlst du nur die Mindestzahlungen, sinkt Karte B nie: Ihr erster Zins, 18.000 × 0,65 / 12 = 975, übersteigt bereits ihr Minimum von 900. So arbeitet der [[interes-compuesto|Zinseszins]] gegen dich."
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Fehler",
+            "Was passiert",
+            "Wie du ihn vermeidest"
+          ],
+          "filas": [
+            [
+              "Die Karte, die du abzahlst, weiter benutzen",
+              "Der Saldo steigt wieder, und der Schneeball kommt nicht voran.",
+              "Leg die Karte weg oder nutze sie nur noch zum Zurückzahlen."
+            ],
+            [
+              "Die Gesamtzahlung senken, wenn die Mindestzahlungen sinken",
+              "Du verlierst den kumulativen Effekt, und der Plan zieht sich in die Länge.",
+              "Halte den monatlichen Gesamtbetrag bis zum Ende fest."
+            ],
+            [
+              "Eine sehr teure Schuld ignorieren, weil sie groß ist",
+              "Ihre Zinsen können schneller wachsen, als du zahlst.",
+              "Deckt ein Minimum die Zinsen nicht, erhöhe es oder zieh diese Schuld vor (Hybridvariante)."
+            ],
+            [
+              "Ein Minimum aufschieben, um mehr auf die kleine Schuld zu zahlen",
+              "Verzugszinsen und Schaden an der Kreditgeschichte machen den Gewinn zunichte.",
+              "Erst alle Mindestzahlungen, dann die Zusatzzahlung."
+            ],
+            [
+              "Kein Polster haben",
+              "Ein unvorhergesehener Fall bringt dich zurück zur Karte.",
+              "Leg einen kleinen Notgroschen zurück, bevor du beschleunigst."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Lawine**: dasselbe Verfahren, aber nach Zinssatz geordnet, vom höchsten zum niedrigsten; spart mehr Zinsen. Siehe [[metodo-avalancha|Lawinenmethode]].",
+            "**Hybrid**: Tilge zuerst eine oder zwei sehr kleine Schulden, um Schwung zu holen, und mach dann nach Zinssatz weiter.",
+            "**Mit Umschuldung**: Bekommst du ein Darlehen mit niedrigerem Zinssatz, um mehrere Schulden zusammenzufassen, bleiben weniger Zahlungen zu ordnen. Siehe [[consolidar-deudas|Umschuldung]].",
+            "Die Neigung, zuerst die kleinen Schulden zu tilgen, auch wenn sie nicht die teuersten sind, ist in Experimenten der Verhaltensökonomie belegt [f3]: Sie zu kennen hilft dir, bewusst zu entscheiden."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Dein Gesamtschuldenstand sinkt jeden Monat; steigt er in einem Monat, prüfe neue Einkäufe oder Verzugszinsen.",
+            "Die Zahl der offenen Schulden sinkt nach dem Zeitplan, den du berechnet hast.",
+            "Alle Mindestzahlungen werden pünktlich geleistet; deine Kreditgeschichte zeigt keinen Verzug.",
+            "Am Ende fließt das Geld, das du für Schulden gezahlt hast, ins Sparen statt in neue Einkäufe auf Kredit."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Meinen Schneeball aufbauen",
+    "texto": "Erfasse deine Schulden im Schuldenplan des Bereichs Finanzen, ordne sie vom kleinsten zum größten Saldo und trage jede Zahlung ein, um zu sehen, wie sie nach und nach abgeschlossen werden."
+  },
+  "comprueba": [
+    {
+      "p": "Wohin fließt beim Schneeball das zusätzliche Geld?",
+      "o": [
+        "In die Schuld mit dem höchsten Zinssatz",
+        "In die Schuld mit dem kleinsten Saldo",
+        "In die älteste Schuld"
+      ],
+      "c": 1,
+      "x": "Geordnet wird nach Saldo, vom kleinsten zum größten; die Lawine ordnet nach Zinssatz."
+    },
+    {
+      "p": "Du hast die kleinste Schuld getilgt, für die du 1.500 im Monat gezahlt hast. Was machst du mit diesem Geld?",
+      "o": [
+        "Ich gebe es aus: Eine ist ja erledigt",
+        "Ich schlage es auf die Zahlung der nächsten Schuld der Liste",
+        "Ich verteile es auf alle"
+      ],
+      "c": 1,
+      "x": "Diese freigewordene Zahlung lässt den Schneeball wachsen."
+    },
+    {
+      "p": "Was kostet es im Beispiel, den Schneeball statt der Lawine zu wählen?",
+      "o": [
+        "Nichts: Beide ergeben dasselbe",
+        "Etwa 1.259 mehr Zinsen und einen Monat länger",
+        "Doppelt so viele Zinsen"
+      ],
+      "c": 1,
+      "x": "18.023 gegenüber 16.764 an Zinsen und 21 gegenüber 20 Monaten; dafür fällt die erste Schuld schon in Monat 3."
+    },
+    {
+      "p": "Eine Karte kostet 975 Zinsen pro Monat, und ihr Minimum beträgt 900. Was passiert, wenn du nur das Minimum zahlst?",
+      "o": [
+        "Sie sinkt langsam",
+        "Sie sinkt nie: Sie wächst",
+        "Sie ist in einem Jahr getilgt"
+      ],
+      "c": 1,
+      "x": "Deckt die Zahlung die Zinsen nicht, wird die Differenz dem Saldo zugeschlagen, und die Schuld wächst."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Mit dem Schneeball schließt du deine erste Schuld in Monat 3 ab, mit der Lawine in Monat 12. Wofür entscheidest du dich?"
+    },
+    {
+      "tipo": "error",
+      "texto": "Weniger zahlen, wenn die Mindestzahlungen sinken: So schmilzt der Schneeball."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Lohnt es sich, etwas mehr Zinsen zu zahlen, um früh Erfolge zu sehen?"
+    }
+  ]
+}

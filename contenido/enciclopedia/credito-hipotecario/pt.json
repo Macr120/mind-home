@@ -1,0 +1,165 @@
+{
+  "titulo": "Crédito hipotecário",
+  "esencial": "É um empréstimo de longo prazo (normalmente de 10 a 30 anos) para comprar, construir ou reformar um imóvel residencial, garantido pelo próprio imóvel: se você deixar de pagar, o credor pode se pagar com ele. É pago em prestações mensais que no início são quase só juros, e o seu custo real se compara pelo CAT, não só pela taxa.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "É um [[como-funciona-un-credito|crédito]] com **garantia hipotecária**: o imóvel fica gravado em favor do banco ou do instituto até você terminar de pagar, e essa hipoteca é registrada no registro de imóveis junto com a sua escritura (veja [[avaluo-y-escrituras|avaliação e escritura]]). Graças a essa garantia, os prazos são mais longos e as taxas mais baixas do que num empréstimo pessoal."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Termo", "Significado"],
+          "filas": [
+            ["Valor do imóvel", "O menor entre o preço e o valor da avaliação; sobre ele se calcula quanto emprestam a você."],
+            ["Cota de financiamento", "Porcentagem do valor que o crédito financia; o resto é a sua [[enganche-y-gastos-de-compra|entrada]]."],
+            ["Prazo", "Anos para pagar. Mais prazo baixa a prestação, mas aumenta muito os juros totais."],
+            ["Taxa fixa", "A taxa não muda durante todo o crédito: a prestação é previsível."],
+            ["Taxa variável", "Acompanha uma taxa de referência: a prestação pode subir ou baixar."],
+            ["CAT (Custo Anual Total)", "No México, o indicador que soma taxa, comissões e outros custos numa só porcentagem anual para comparar ofertas. Veja [[tasa-de-interes-y-costo-total|taxa de juros e custo total]]."],
+            ["Seguros", "Costumam ser exigidos um de vida (quita a dívida se você falecer) e um de danos ao imóvel; o prêmio vai na prestação. Veja [[seguro-de-vida|seguro de vida]]."],
+            ["Crédito em unidades indexadas", "Alguns créditos são expressos em unidades que sobem com a inflação (no México, as UDIS); o saldo em pesos pode crescer mesmo que você pague."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Quase todos os créditos a taxa fixa são pagos com **prestações iguais** (sistema francês, ou tabela Price). A cada mês se calculam os juros sobre o que você ainda deve; o resto da prestação amortiza o principal. Como no início a dívida é grande, a maior parte do pagamento vai para os juros e o saldo cai devagar; no final acontece o contrário [f5]."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": { "var": "t", "nombre": "Anos decorridos", "desde": 0, "hasta": 30 },
+          "y": { "nombre": "Pesos (empréstimo de 1.000.000)" },
+          "series": [
+            { "expr": "1000000*((1+a/12)^(12*N) - (1+a/12)^(12*min(t,N)))/((1+a/12)^(12*N) - 1)", "nombre": "Saldo que você ainda deve" },
+            { "expr": "1000000*(a/12)/(1-(1+a/12)^(-12*N))*12*min(t,N) - 1000000*((1+a/12)^(12*min(t,N)) - 1)/((1+a/12)^(12*N) - 1)", "nombre": "Juros pagos acumulados" }
+          ],
+          "parametros": [
+            { "var": "a", "nombre": "Taxa anual", "min": 0.06, "max": 0.16, "paso": 0.005, "valor": 0.105, "formato": "%" },
+            { "var": "N", "nombre": "Prazo (anos)", "min": 5, "max": 30, "paso": 5, "valor": 20 }
+          ],
+          "pie": "O saldo cai devagar no início e rápido no final. Aumente o prazo: a curva de juros termina muito mais alto. A 10,5 % e 20 anos, você paga em juros mais do que lhe emprestaram."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Prazo (taxa de 10,5 %)", "Prestação por cada 1.000.000", "Juros totais"],
+          "filas": [
+            ["10 anos", "13.493,50", "619.220"],
+            ["15 anos", "11.053,99", "989.718"],
+            ["20 anos", "9.983,80", "1.396.112"],
+            ["25 anos", "9.441,82", "1.832.545"],
+            ["30 anos", "9.147,39", "2.293.061"]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Passar de 20 para 30 anos baixa a prestação só 8 %, mas aumenta os juros em 64 %. A taxa pesa igual: em 20 anos, cada 1.000.000 custa 8.997,26 por mês a 9 % e 11.010,86 a 12 %. Por isso o banco não empresta conforme o preço da casa, mas conforme a sua renda comprovável, o seu [[historial-crediticio|histórico de crédito]] e a sua idade; os simuladores oficiais também mostram a renda que pedirão que você comprove [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "**Pagamentos antecipados.** Amortizar o principal antes do tempo reduz o saldo sobre o qual os juros são calculados; você pode pedir que se reduza o prazo (economiza mais juros) ou a prestação. As condições de pagamento antecipado devem constar do contrato [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "M = \\frac{P\\,j}{1-(1+j)^{-n}}",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$M$: prestação mensal (sem seguros nem comissões).",
+            "$P$: valor emprestado.",
+            "$j$: taxa mensal, a anual dividida por 12 ($j = a/12$).",
+            "$n$: número de prestações (anos × 12).",
+            "Saldo após $m$ pagamentos: $S_m = P\\,\\dfrac{(1+j)^n-(1+j)^m}{(1+j)^n-1}$."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Você pede 1.600.000 em 20 anos, a taxa fixa de 10,5 % ao ano. Qual é a prestação, quanto do primeiro pagamento é juros e quanto você paga no total?",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Taxa mensal e número de pagamentos:", "tex": "j = 0{,}105/12 = 0{,}00875,\\quad n = 240" },
+        { "texto": "Prestação:", "tex": "M = \\frac{1.600.000 \\cdot 0{,}00875}{1-1{,}00875^{-240}} \\approx 15.974{,}08" },
+        { "texto": "Primeiro mês: os juros são 1.600.000 × 0,00875 = 14.000; só 1.974,08 amortizam o principal." },
+        { "texto": "Total pago: 15.974,08 × 240 ≈ 3.833.779, dos quais 2.233.779 são juros (além de seguros e comissões)." },
+        { "texto": "Aos 10 anos, com metade do prazo cumprida, você ainda deve uns 1.183.835: 74 % do que pegou emprestado." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Comparar ofertas economiza muito dinheiro**: meio ponto de taxa em 20 anos são dezenas de milhares. No México, o simulador da CONDUSEF, o órgão de defesa do usuário de serviços financeiros, compara bancos por prestação, desembolso inicial, pagamento total, taxa e CAT [f1].",
+            "**Oferta vinculante**: no México, o banco deve dar a você, sem custo, uma oferta por escrito com as condições do crédito, que o obriga durante 20 dias corridos; ela serve para comparar entre instituições [f2].",
+            "**Você pode trocar de banco**: a lei mexicana prevê a sub-rogação de credor, ou seja, que outra instituição pague o seu crédito e fique com ele em condições melhores; em créditos a taxa variável, a comissão por esse pagamento antecipado não pode passar de 1 % do saldo [f2].",
+            "**Benefício fiscal conforme o país**: no México, os juros reais pagos num crédito hipotecário de moradia são dedutíveis na declaração anual se o crédito não passar de 750.000 UDIS [f3]. Veja [[deducciones-personales|deduções pessoais]].",
+            "**Créditos para trabalhadores**: no México, o Infonavit (com a subconta de habitação que o empregador forma com 5 % do salário) e o Fovissste concedem créditos próprios ou combinados com bancos [f4].",
+            "**Se você não conseguir pagar**, fale com a instituição antes de atrasar: uma renegociação é melhor do que perder o imóvel. O [[seguro-de-hogar|seguro de danos]] e o de vida protegem a garantia e a sua família."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Ideia", "O que acontece na realidade"],
+          "filas": [
+            ["«O prazo mais longo é melhor porque pago menos por mês.»", "Você paga um pouco menos por mês e muito mais no total: de 20 para 30 anos, os juros sobem 64 % a 10,5 %."],
+            ["«A taxa é tudo o que custa.»", "Comissões, seguros e despesas aumentam o custo; compare o CAT e o desembolso inicial."],
+            ["«Amortizar a mais no início não adianta.»", "O início é quando mais se economiza: reduz o saldo sobre o qual se cobram quase todos os juros."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Registrar em Finanças",
+    "texto": "Anote o seu financiamento em Patrimônio líquido · Passivos com o saldo, a taxa e a prestação para ver como a sua dívida cai na projeção."
+  },
+  "comprueba": [
+    {
+      "p": "Nos primeiros anos de uma hipoteca com prestações iguais, para onde vai a maior parte de cada pagamento?",
+      "o": ["Para o principal", "Para os juros", "Metade e metade, sempre"],
+      "c": 1,
+      "x": "Os juros são calculados sobre o saldo, que no início é quase todo o empréstimo."
+    },
+    {
+      "p": "Você aumenta o prazo de 20 para 30 anos com a mesma taxa. O que acontece?",
+      "o": ["A prestação baixa e os juros totais baixam", "A prestação baixa um pouco e os juros totais sobem muito", "Tudo fica igual"],
+      "c": 1,
+      "x": "Você paga juros por mais 10 anos sobre um saldo que cai mais devagar."
+    },
+    {
+      "p": "Dois bancos oferecem a mesma taxa, mas um tem comissão de abertura e seguros mais caros. Que indicador os distingue?",
+      "o": ["A taxa nominal", "O CAT", "O prazo"],
+      "c": 1,
+      "x": "O CAT incorpora comissões e outros custos além da taxa."
+    },
+    {
+      "p": "Você recebe um dinheiro extra e o usa para amortizar o principal pedindo a redução do prazo. O que consegue?",
+      "o": ["Nada, só adianta pagamentos", "Paga menos juros no total", "Aumenta a prestação"],
+      "c": 1,
+      "x": "Cai o saldo sobre o qual se calculam os juros de todos os meses que faltam."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Com uma hipoteca a 10,5 % em 20 anos, você paga em juros mais do que pegou emprestado." },
+    { "tipo": "error", "texto": "Escolher o prazo mais longo só para baixar a prestação: de 20 para 30 anos os juros sobem 64 %." },
+    { "tipo": "pregunta", "texto": "Você sabia que pode levar a sua hipoteca para outro banco que ofereça uma taxa melhor?" }
+  ]
+}

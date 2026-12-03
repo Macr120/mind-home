@@ -1,0 +1,168 @@
+{
+  "titulo": "Mieten oder kaufen?",
+  "esencial": "Es gibt keine allgemeingültige Antwort: Man sollte vergleichen, was man bei jeder Option **nicht zurückbekommt** (Miete gegenüber Zinsen, Steuern, Instandhaltung, Kaufnebenkosten und der entgangenen Rendite deines Eigenkapitals). Kaufen schneidet meist umso besser ab, je länger du bleibst und je stärker die Immobilie im Wert steigt; Mieten, wenn du nur kurz bleibst oder die Miete im Verhältnis zum Kaufpreis günstig ist.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Mieten und Kaufen sind zwei Arten, für dieselbe Leistung zu bezahlen: ein Dach über dem Kopf. Der häufigste Fehler ist, die Miete mit der Monatsrate eines [[credito-hipotecario|Hypothekenkredits]] zu vergleichen. Dieser Vergleich lässt fast alles weg: das Eigenkapital, die Kaufnebenkosten, die Grundsteuer, die Instandhaltung und das, was dein Geld verdienen würde, wenn es nicht im Haus steckte [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "Der richtige Vergleich addiert bei jeder Option die **nicht zurückholbaren Kosten**: was du zahlst und was weder zu dir zurückkommt noch als Vermögen bleibt."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Posten", "Wenn du mietest", "Wenn du kaufst"],
+          "filas": [
+            ["Beim Einzug", "Mietkaution, die du beim Auszug zurückbekommst, wenn es keine Rückstände oder Schäden gibt.", "Eigenkapital (gehört weiterhin dir, steckt im Haus) plus Kaufnebenkosten: Notar, Steuern, Gutachten und Provisionen, die nicht zurückkommen."],
+            ["Jeden Monat", "Die ganze Miete ist Kosten.", "Die Monatsrate teilt sich auf: Die Zinsen sind Kosten; die Tilgung ist Sparen, das in der Immobilie bleibt."],
+            ["Jedes Jahr", "Fast nichts außer der Miete.", "[[predial-y-mantenimiento|Grundsteuer, Hausgeld]], Reparaturen und Versicherungen."],
+            ["Opportunitätskosten", "Das Geld, das nicht ins Eigenkapital ging, kann angelegt werden und Rendite bringen.", "Das Eigenkapital bringt keine Rendite mehr in einer anderen Anlage."],
+            ["Beim Auszug", "Kündigung und Übergabe laut [[contrato-de-arrendamiento|Vertrag]].", "Verkaufen kostet (Provisionen, Steuern) und kann Monate dauern."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Jedes Jahr betragen die nicht zurückholbaren Kosten des Eigentums ungefähr: Kreditzinsen + Grundsteuer, Instandhaltung und Versicherungen + entgangene Rendite deines Kapitals − Wertsteigerung der Immobilie. Beim Mieten ist es vor allem die Miete. Wer über die Zeit, die er dort wohnen wird, die niedrigeren nicht zurückholbaren Kosten hat, gewinnt [f1][f3]."
+        },
+        {
+          "t": "p",
+          "texto": "Die Grafik vergleicht das **Vermögen** zweier Personen mit demselben Budget über die 20 Jahre eines Kredits. Alles ist pro 100 des Immobilienpreises ausgedrückt. Wer kauft, zahlt 20 Eigenkapital und 6 Kaufnebenkosten, leiht sich 80 für 20 Jahre und gibt jährlich 1,5 für Grundsteuer und Instandhaltung aus; sein Vermögen ist der Wert des Hauses minus der Restschuld. Wer mietet, legt dieselben 26 zu Beginn an und jedes Jahr die Differenz zwischen dem, was der Käufer zahlen würde, und seiner Miete, die mit einer angenommenen Inflation von 3,5 % steigt; sein Vermögen ist das, was er angelegt hat."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": { "var": "t", "nombre": "Jahre", "desde": 0, "hasta": 20 },
+          "y": { "nombre": "Vermögen (Immobilienpreis = 100)" },
+          "series": [
+            { "expr": "100*(1+g)^t - 80*((1+h)^20 - (1+h)^t)/((1+h)^20 - 1)", "nombre": "Kaufen" },
+            { "expr": "26*(1+r)^t + (80*h/(1-(1+h)^(-20)) + 1.5)*((1+r)^t - 1)/r - 100*k*((1+r)^t - 1.035^t)/(r - 0.035)", "nombre": "Mieten und die Differenz anlegen" }
+          ],
+          "parametros": [
+            { "var": "g", "nombre": "Jährliche Wertsteigerung der Immobilie", "min": 0, "max": 0.08, "paso": 0.005, "valor": 0.045, "formato": "%" },
+            { "var": "k", "nombre": "Jahresmiete (% des Preises)", "min": 0.03, "max": 0.08, "paso": 0.005, "valor": 0.055, "formato": "%" },
+            { "var": "h", "nombre": "Kreditzins", "min": 0.06, "max": 0.15, "paso": 0.005, "valor": 0.1, "formato": "%" },
+            { "var": "r", "nombre": "Rendite beim Anlegen", "min": 0.04, "max": 0.12, "paso": 0.005, "valor": 0.06, "formato": "%" }
+          ],
+          "pie": "Am Anfang liegt der Mieter vorn, weil der Käufer die Kaufnebenkosten verloren hat. Mit der Zeit schieben Wertsteigerung und Tilgung der Schuld den Käufer nach vorn. Erhöhst du Wertsteigerung oder Miete, überholt der Kauf früher; erhöhst du Kreditzins oder Anlagerendite, holt das Mieten auf."
+        },
+        {
+          "t": "p",
+          "texto": "Dass die Linie des Käufers in den ersten Jahren unten liegt, liegt an den Kaufnebenkosten und daran, dass die Monatsrate anfangs fast nur aus Zinsen besteht. Deshalb wiegt die **Zeit, die du bleiben willst**, so schwer: Ziehst du in wenigen Jahren um, reicht die Zeit selten, um die Kosten für Kauf und Verkauf wieder hereinzuholen."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Spricht eher für Kaufen", "Spricht eher für Mieten"],
+          "filas": [
+            ["Du willst viele Jahre in derselben Stadt und Gegend bleiben.", "Du könntest bald wegen Arbeit, Studium oder Familie umziehen."],
+            ["Die Mieten in der Gegend sind im Verhältnis zu den Kaufpreisen hoch.", "Die Kaufpreise sind im Verhältnis zu den Mieten hoch."],
+            ["Du bekommst einen niedrigen, stabilen Kreditzins.", "Die Hypothekenzinsen sind hoch."],
+            ["Du hast Eigenkapital, Kaufnebenkosten und eine separate Reserve.", "Ein Kauf würde deinem Haushalt jeden Puffer nehmen."],
+            ["Stabiles Einkommen, das Monatsrate und Fixkosten trägt.", "Schwankendes oder unsicheres Einkommen."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Wer hat mit den Anfangswerten der Grafik (Wertsteigerung 4,5 %, Jahresmiete 5,5 % des Preises, Kredit zu 10 % und 6 % Anlagerendite) nach 5, 15 und 20 Jahren mehr Vermögen?",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Jahr 0: Der Käufer hat 26 aufgebracht, aber 6 davon waren Kaufnebenkosten; sein Vermögen ist das Haus (100) minus die Schuld (80): 20. Der Mieter hat die 26 angelegt." },
+        { "texto": "Jährliche Rate des Käufers auf 80 über 20 Jahre zu 10 %:", "tex": "A = \\frac{80 \\cdot 0{,}10}{1-1{,}10^{-20}} \\approx 9{,}40" },
+        { "texto": "Jahr 5: Käufer ≈ 53,1; Mieter ≈ 63,1. Das Mieten liegt vorn." },
+        { "texto": "Jahr 15: Käufer ≈ 157,9; Mieter ≈ 157,3. Praktisch gleichauf." },
+        { "texto": "Jahr 20: Käufer ≈ 241,2 (das Haus ist abbezahlt); Mieter ≈ 216,4. Unter diesen Annahmen gewinnt das Kaufen, wenn du länger als etwa 15 Jahre bleibst. Für eine Immobilie von 2.000.000 multipliziere mit 20.000." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Es die größte finanzielle Entscheidung vieler Haushalte**: Sie bindet über Jahrzehnte einen großen Teil des Einkommens.",
+            "**Kaufen konzentriert das Vermögen auf ein einziges Objekt** in einer einzigen Stadt: das Gegenteil von Diversifikation. Siehe [[bienes-raices-como-inversion|Immobilien als Geldanlage]].",
+            "**Das Eigenkapital hat Opportunitätskosten**: Was du mit diesem Geld nicht verdienst, ist ein echter Kostenfaktor, auch wenn es nicht aus deiner Tasche geht [f3]. Siehe [[escasez-y-costo-de-oportunidad|Opportunitätskosten]].",
+            "**Mieten gibt Flexibilität**; Kaufen gibt Stabilität und die Freiheit, die Wohnung umzubauen. Beides ist Geld wert, auch wenn es in der Grafik nicht auftaucht.",
+            "**Vor dem Kauf** solltest du [[enganche-y-gastos-de-compra|Eigenkapital und Kaufnebenkosten]] angespart haben, ohne den [[fondo-de-emergencia|Notgroschen]] anzurühren, und Kredite mit dem offiziellen Rechner deines Landes vergleichen (in Mexiko mit dem der CONDUSEF, der Verbraucherschutzbehörde für Finanzdienstleistungen) [f2]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Das Modell der Grafik setzt konstante Zinsen voraus, ignoriert Steuern, die Provision beim Verkauf und große Reparaturen und nimmt an, dass der Mieter die Differenz jedes Jahr **tatsächlich anlegt**. Wird diese Differenz ausgegeben, verschwindet der Vorteil des Mietens. Die Wertsteigerung ist nicht garantiert: Immobilienpreise fallen auch, wie in der [[crisis-financiera-de-2008|Finanzkrise von 2008]]."
+        },
+        {
+          "t": "p",
+          "texto": "Alles wird in Pesos des jeweiligen Jahres gemessen. Um die reale Kaufkraft zu vergleichen, muss man die Inflation herausrechnen; in Mexiko strebt die Banco de México, die Zentralbank, eine jährliche Inflation von 3 % mit einer Spanne von ±1 Prozentpunkt an [f4]."
+        },
+        {
+          "t": "nota",
+          "texto": "Je nach Land ändern sich die Regeln, die das Ergebnis beeinflussen: Wohnungsbaukredite für Arbeitnehmer (in Mexiko Infonavit und Fovissste, die staatlichen Wohnungsbaufonds), steuerliche Absetzbarkeit der Hypothekenzinsen, Steuern beim Kauf und Verkauf und der rechtliche Schutz der Mieter. Dieser Eintrag dient der Bildung und ist keine persönliche Empfehlung."
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Vorstellung", "Was tatsächlich passiert"],
+          "filas": [
+            ["„Miete ist rausgeworfenes Geld.“", "Mieten heißt, für eine Leistung zu bezahlen. Auch beim Kaufen gibt es Geld, das nicht zurückkommt: Zinsen, Grundsteuer, Instandhaltung, Kaufnebenkosten und die entgangene Rendite des Eigenkapitals."],
+            ["„Wenn die Monatsrate so viel kostet wie die Miete, lohnt sich der Kauf.“", "Dieser Vergleich vergisst das Eigenkapital, die Kaufnebenkosten und die jährlichen Kosten des Eigentümers."],
+            ["„Ein Haus steigt immer im Wert.“", "Es kann weniger als die Inflation steigen, stagnieren oder fallen, je nach Gegend und Konjunkturzyklus."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Im Bereich Finanzen simulieren",
+    "texto": "Projiziere unter Prognose dein Vermögen mit der Miete oder mit der Monatsrate, Grundsteuer und Instandhaltung als Ausgaben, und vergleiche die beiden Szenarien."
+  },
+  "comprueba": [
+    {
+      "p": "Welcher Teil der Monatsrate eines Hypothekenkredits sind nicht zurückholbare Kosten?",
+      "o": ["Die ganze Monatsrate", "Die Zinsen", "Die Tilgung"],
+      "c": 1,
+      "x": "Die Tilgung verringert deine Schuld und bleibt als Vermögen in der Immobilie; die Zinsen sind die Kosten des geliehenen Geldes."
+    },
+    {
+      "p": "Du willst in zwei Jahren in eine andere Stadt ziehen. Was lohnt sich laut Modell meist eher?",
+      "o": ["Kaufen, weil das Haus im Wert steigt", "Mieten, weil die Zeit nicht reicht, die Kaufnebenkosten wieder hereinzuholen", "Es ist egal"],
+      "c": 1,
+      "x": "Die Kosten für Kauf (und Verkauf) gehen am Anfang verloren; es braucht Zeit, bis Wertsteigerung und Tilgung sie ausgleichen."
+    },
+    {
+      "p": "In der Grafik erhöhst du die Anlagerendite von 6 % auf 9 %. Was passiert?",
+      "o": ["Die Option Mieten verbessert sich", "Die Option Kaufen verbessert sich", "Nichts ändert sich"],
+      "c": 0,
+      "x": "Eine höhere Rendite erhöht die Opportunitätskosten des Eigenkapitals und lässt das, was der Mieter anlegt, stärker wachsen."
+    },
+    {
+      "p": "Warum verlangt der Vergleich im Modell, dass der Mieter die Differenz anlegt?",
+      "o": ["Weil das Gesetz es verlangt", "Weil er sonst kein Vermögen aufbaut und der Vorteil des Mietens verschwindet", "Weil die Miete steuerlich absetzbar ist"],
+      "c": 1,
+      "x": "Der Käufer spart zwangsläufig, indem er die Schuld tilgt; der Mieter baut nur Vermögen auf, wenn er diszipliniert anlegt."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "mito", "texto": "„Miete ist rausgeworfenes Geld“: Auch Kaufen hat Kosten, die nie zurückkommen." },
+    { "tipo": "dato", "texto": "Unter vernünftigen Annahmen kann es rund 15 Jahre dauern, bis Kaufen das Mieten mit Anlegen der Differenz überholt." },
+    { "tipo": "error", "texto": "Die Miete mit der Monatsrate vergleichen und Eigenkapital, Notar, Grundsteuer und Instandhaltung vergessen." }
+  ]
+}

@@ -39,6 +39,7 @@ export function PlanoSvg({
   alSalir,
   children,
   ancla,
+  formato,
 }: {
   plano: Plano
   trazos: Trazo[]
@@ -58,6 +59,8 @@ export function PlanoSvg({
   /** HTML posicionado dentro del contenedor (los chips de lectura). */
   children?: ReactNode
   ancla?: string
+  /** Cómo escribir los números de los ejes; sin él, el formato de la calculadora. */
+  formato?: (v: number) => string
 }) {
   const t = useT()
   const { visible, tam, dentro, px, py, caja, manejadores } = plano
@@ -116,12 +119,12 @@ export function PlanoSvg({
 
         {marcasX.map((x) => (
           <text key={`tx${x}`} x={px(x)} y={tam.h - 6} textAnchor="middle" fontSize={9} fill={TEXTO}>
-            {etiqueta(x, pasoX)}
+            {formato ? formato(x) : etiqueta(x, pasoX)}
           </text>
         ))}
         {marcasY.map((y) => (
           <text key={`ty${y}`} x={MARGEN_PLANO.izq - 4} y={py(y) + 3} textAnchor="end" fontSize={9} fill={TEXTO}>
-            {etiqueta(y, pasoY)}
+            {formato ? formato(y) : etiqueta(y, pasoY)}
           </text>
         ))}
 

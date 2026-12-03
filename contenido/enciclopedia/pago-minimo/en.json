@@ -1,0 +1,244 @@
+{
+  "titulo": "The minimum payment",
+  "esencial": "The minimum payment is the lowest amount your card accepts to consider you current; it is not what you should pay. It covers the month's interest and only a small part of the balance, so paying only the minimum can drag a debt out for years and multiply what you pay.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Every [[tarjeta-de-credito|credit card]] statement shows at least two figures: the **payment to avoid interest** and the **minimum payment**. The minimum is what you must cover for your account to be considered current, that is, to avoid falling behind and being charged default interest [f1]. Everything left unpaid keeps generating regular interest."
+        },
+        {
+          "t": "p",
+          "texto": "Many countries regulate how it is calculated so that each payment reduces the balance somewhat. In **Mexico**, Banco de México (the central bank) has set the formula since 2011: the minimum payment is the **greater** of two amounts [f1]:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**a)** 1.5% of the revolving balance at the closing date (not counting the period's interest or IVA, the value-added tax) **plus** the period's interest with its IVA;",
+            "**b)** 1.25% of the credit line's limit.",
+            "If the result is greater than the balance, the balance is charged. The bank may ask for a higher minimum, never a lower one [f1]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "With part a) of the formula, the payment covers exactly the month's interest (with its IVA) and pays down 1.5% of the balance. If you make no new purchases, each month your debt ends up at 98.5% of the previous one: $S_n = S_0 \\cdot 0.985^n$, whatever the rate. The rate doesn't change how fast the balance falls, but it does change how much you pay in interest in the meantime."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "n",
+            "nombre": "Months",
+            "desde": 0,
+            "hasta": 120
+          },
+          "y": {
+            "nombre": "Card balance"
+          },
+          "series": [
+            {
+              "expr": "20000*0.985^n",
+              "nombre": "Minimum payment only (1.5% + interest)"
+            },
+            {
+              "expr": "max(0, 20000*(1+1.16*r/12)^n - F*((1+1.16*r/12)^n - 1)/(1.16*r/12))",
+              "nombre": "Fixed payment every month"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "F",
+              "nombre": "Fixed monthly payment",
+              "min": 1200,
+              "max": 4000,
+              "paso": 100,
+              "valor": 1500
+            },
+            {
+              "var": "r",
+              "nombre": "Annual rate (plus 16% IVA)",
+              "min": 0.2,
+              "max": 0.6,
+              "paso": 0.01,
+              "valor": 0.42,
+              "formato": "%"
+            }
+          ],
+          "pie": "Starting balance of 20,000 with no new purchases. The minimum curve does not include the floor of 1.25% of the limit, which in practice shortens its final tail. The fixed payment must be at least the first month's minimum; otherwise the bank requires the minimum."
+        },
+        {
+          "t": "p",
+          "texto": "Part b) acts as a floor: when the balance is already small, 1.25% of the limit exceeds part a) and the payment stops falling, which ends the debt sooner than the curve above would. Even so, the process is slow because for years almost all of the payment goes to interest: it is [[interes-compuesto|compound interest]] working against you."
+        },
+        {
+          "t": "nota",
+          "texto": "In the US, the 2009 CARD Act requires the statement to show how long it would take to pay off the current balance if you cover only the minimum, and how much you would have to pay each month to pay it off in 3 years [f2]. In Mexico, the statement also shows the minimum payment next to the payment to avoid interest. Compare them every month."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "You owe 20,000 on a card with a 30,000 limit, a 42% annual rate (3.5% a month) plus 16% IVA on the interest, and you stop using it. How long does it take and how much do you pay in interest depending on how you pay?",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "How you pay",
+            "First payment",
+            "Months to pay off",
+            "Interest and IVA paid"
+          ],
+          "filas": [
+            [
+              "Minimum only",
+              "1,112",
+              "105 (almost 9 years)",
+              "41,479"
+            ],
+            [
+              "Fixed 1,200",
+              "1,200",
+              "29",
+              "14,050"
+            ],
+            [
+              "Fixed 1,500",
+              "1,500",
+              "20",
+              "9,385"
+            ],
+            [
+              "Fixed 2,000",
+              "2,000",
+              "14",
+              "6,180"
+            ]
+          ]
+        }
+      ],
+      "pasos": [
+        {
+          "texto": "First minimum payment, part a): 1.5% of the balance plus interest with IVA.",
+          "tex": "0.015 \\cdot 20{,}000 + 20{,}000 \\cdot 0.035 \\cdot 1.16 = 300 + 812 = 1{,}112"
+        },
+        {
+          "texto": "Part b): 1.25% of 30,000 = 375. Since 1,112 is greater, the minimum is 1,112."
+        },
+        {
+          "texto": "Month by month the balance falls 1.5% and the minimum falls with it; around month 73, with a balance of about 6,737, the 375 floor takes over and the debt ends in month 105. The fixed payments were calculated with the same rate and IVA."
+        },
+        {
+          "texto": "Paying only the minimum, you end up paying more than double what you owed: 20,000 of principal and 41,479 of interest and IVA."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Pay the minimum only as a last resort** and for a short time: it avoids falling behind, which is worse (default interest and damage to your [[historial-crediticio|credit history]]).",
+            "**Set a higher, constant monthly payment**: even though the minimum falls every month, keeping your payment the same speeds up your way out a lot.",
+            "**Stop putting new purchases** on the card you are paying off; otherwise the balance never falls.",
+            "**If you have several cards**, pay the minimum on all of them and the rest on just one, following the [[metodo-avalancha|avalanche method]] or the [[metodo-bola-de-nieve|snowball method]].",
+            "**Compare the cost** with the card's CAT [f3] and the [[tasa-de-interes-y-costo-total|rate and total cost]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "What actually happens"
+          ],
+          "filas": [
+            [
+              "“If I pay the minimum, they don't charge me interest”",
+              "They charge interest on the whole remaining balance; the minimum only keeps you from falling behind."
+            ],
+            [
+              "“The minimum is designed so you pay off in a reasonable time”",
+              "It ensures some of the balance falls each month, but at 1.5% a month the balance takes years to run out [f1]."
+            ],
+            [
+              "“If the minimum went down, I owe little now”",
+              "It went down because the balance fell a little; the debt is still there."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Plan my payments in Finance",
+    "texto": "Record your card's balance in Finance's debt plan, set a monthly payment higher than the minimum and log it as you go."
+  },
+  "comprueba": [
+    {
+      "p": "According to Banco de México's formula, what is the minimum payment?",
+      "o": [
+        "Always 1.25% of the limit",
+        "The greater of (1.5% of the balance + interest with IVA) and 1.25% of the limit",
+        "Whatever the customer decides"
+      ],
+      "c": 1,
+      "x": "Both parts are calculated and the greater one is charged; the bank can ask for more, never less."
+    },
+    {
+      "p": "Paying only part a) of the minimum and making no new purchases, how much does your balance fall each month?",
+      "o": [
+        "1.5% of the balance",
+        "Whatever the rate dictates",
+        "Half the payment"
+      ],
+      "c": 0,
+      "x": "The payment covers interest with IVA and 1.5% of the balance; only that 1.5% reduces the debt."
+    },
+    {
+      "p": "You owe 20,000 at 42% a year. What saves you the most interest?",
+      "o": [
+        "Paying the minimum, which keeps falling",
+        "Paying a fixed 1,500 every month",
+        "Paying the minimum and the rest at the end"
+      ],
+      "c": 1,
+      "x": "With a fixed 1,500 you finish in 20 months and pay about 9,385 in interest, compared with more than 41,000 on the minimum."
+    },
+    {
+      "p": "Your minimum payment fell from 1,112 to 900. What does that mean?",
+      "o": [
+        "The bank lowered your rate",
+        "The balance fell a little and the minimum adjusted",
+        "You're almost done"
+      ],
+      "c": 1,
+      "x": "The minimum is recalculated on each statement's balance; if you keep your payment the same, you get out faster."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "A 20,000 debt paying only the minimum can take almost 9 years and cost you more than 41,000 in interest."
+    },
+    {
+      "tipo": "error",
+      "texto": "Paying the minimum and continuing to buy with the same card."
+    },
+    {
+      "tipo": "mito",
+      "texto": "“If I pay the minimum, they don't charge me interest.”"
+    }
+  ]
+}

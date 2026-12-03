@@ -1,0 +1,150 @@
+{
+  "titulo": "Ahorro automático",
+  "esencial": "Programa una transferencia recurrente, el mismo día en que cobras, de tu cuenta de nómina a una cuenta de ahorro separada. Así el ahorro sale antes de que puedas gastarlo («págate primero») y no depende de tu fuerza de voluntad cada mes.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Que ahorrar sea lo que pasa **si no haces nada**, en vez de algo que tienes que decidir cada quincena. La inercia, que suele jugar en contra, trabaja a tu favor: cuando una empresa en Estados Unidos inscribió por omisión a sus empleados nuevos en su plan de retiro, la participación llegó al 86 %, frente al 37 % de quienes debían inscribirse por su cuenta, y muchos se quedaron con la aportación predeterminada [f2]."
+        },
+        {
+          "t": "p",
+          "texto": "Es una aplicación directa de la [[economia-del-comportamiento|economía del comportamiento]]: decidir una vez, cuando estás tranquilo, protege el ahorro de las decisiones del día a día. El CFPB recomienda automatizar transferencias como una de las formas de construir el [[fondo-de-emergencia|fondo de emergencia]] [f1]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Tu cuenta donde cobras, con acceso a la app o banca en línea oficial.",
+            "Una cuenta o apartado de ahorro separado, en una institución regulada. Mejor si no tiene tarjeta de débito ligada, para que no sea tan fácil gastarlo.",
+            "Tu fecha de pago y un monto o porcentaje que quepa en tu [[presupuesto-personal|presupuesto]].",
+            "Si tu empleador lo permite, la opción de dividir el depósito de nómina entre dos cuentas [f1]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Programa la transferencia **después** de que llegue tu pago y vigila el saldo de la cuenta de origen: si no alcanza, puedes generar comisiones o sobregiros [f1].",
+            "Configúrala tú mismo en la app o portal oficial de tu banco; nadie legítimo te pedirá tus claves ni códigos para hacerlo por ti.",
+            "Guarda el ahorro en instituciones reguladas: en México, el IPAB protege los depósitos bancarios hasta 400 000 UDIS por persona y por banco [f4].",
+            "Antes de contratar un producto de ahorro programado, revisa si cobra comisión o penaliza retirar antes de tiempo; tu fondo de emergencia debe poder sacarse sin castigo.",
+            "Conserva siempre la posibilidad de pausar o cancelar la transferencia si cambia tu situación."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "**Decide cuánto.** Un porcentaje del ingreso neto es más fácil de escalar que un monto fijo. Si empiezas de cero, un monto pequeño que no notes es mejor que uno grande que canceles al segundo mes; la [[regla-50-30-20|regla 50/30/20]] sugiere llegar al 20 % entre ahorro y deudas." },
+            { "texto": "**Decide a dónde.** Una cuenta por objetivo: primero el fondo de emergencia, luego tus [[metas-de-ahorro|metas]]. Nombra cada apartado con su propósito." },
+            { "texto": "**Elige la fecha**: el mismo día de pago o el siguiente hábil. Si cobras por quincena, programa una transferencia en cada quincena." },
+            { "texto": "**Prográmala** en la banca en línea como transferencia recurrente, o pide a tu empleador dividir el depósito de nómina [f1]." },
+            { "texto": "**Ajusta el presupuesto**: lo que queda en la cuenta de nómina es lo que hay para el mes. No cuentes con el ahorro para gastos." },
+            { "texto": "**Haz que suba sola.** Comprométete hoy a aumentar el porcentaje cada vez que te suban el sueldo. Con ese esquema («Ahorra más mañana»), los participantes de un estudio pasaron de ahorrar en promedio el 3,5 % de su salario al 13,6 % en 40 meses [f3]." },
+            { "texto": "**Revisa cada seis meses** o cuando cambie tu ingreso: monto, destino y si ya llegaste a alguna meta para redirigir la transferencia." }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Error", "Qué pasa", "Cómo evitarlo"],
+          "filas": [
+            ["Programarla antes del día de pago", "Saldo insuficiente, rechazo o comisión.", "Ponla el día de pago o el siguiente hábil."],
+            ["Empezar con un monto que no cabe", "A los dos meses sacas el dinero o cancelas.", "Empieza bajo y súbelo con cada aumento."],
+            ["Ahorro y gasto en la misma cuenta", "El «ahorro» se gasta sin darte cuenta.", "Cuenta separada, idealmente sin tarjeta."],
+            ["Automatizar y olvidarse para siempre", "Metas cumplidas que siguen recibiendo dinero o montos que quedaron chicos.", "Revisión cada seis meses."],
+            ["Retirar del ahorro para gastos corrientes", "Se rompe el hábito y el fondo nunca crece.", "Si cada mes sacas, el monto es demasiado alto: bájalo, no lo retires."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Forma", "Cómo funciona", "Nota"],
+          "filas": [
+            ["Transferencia recurrente", "Tu banco mueve un monto fijo en la fecha que elijas.", "La más común; se cambia desde la app."],
+            ["Nómina dividida", "Tu empleador deposita una parte directo en la cuenta de ahorro [f1].", "No todos los empleadores la ofrecen."],
+            ["Redondeo", "Cada compra con débito se redondea y la diferencia va al ahorro.", "Útil para empezar; suele dar montos pequeños."],
+            ["Aportaciones voluntarias al retiro", "Domiciliar un cargo periódico a tu cuenta de retiro, según lo permita el sistema de tu país.", "Ver [[ahorro-para-el-retiro|ahorro para el retiro]]; revisa reglas de retiro anticipado."],
+            ["Inscripción automática del empleador", "El plan de la empresa te inscribe por omisión y tú puedes salir [f2].", "Común en algunos países; revisa el porcentaje que te asignan."]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Si tu ingreso cambia mucho de un mes a otro, automatiza un monto bajo y seguro y complementa a mano en los meses buenos; ver [[presupuesto-con-ingresos-variables|presupuesto con ingresos variables]]."
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "La transferencia aparece en tus movimientos cada periodo sin que tengas que hacer nada.",
+            "Llevas tres meses o más sin retirar dinero del ahorro para gastos corrientes.",
+            "El saldo de la cuenta de ahorro crece al ritmo esperado (aportación × periodos, más rendimientos).",
+            "Sabes en qué fecha harás la próxima subida del porcentaje."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Registrar mis abonos en el Despacho",
+    "texto": "En Metas › Ahorro e inversión crea la meta a la que va tu transferencia y registra cada abono para ver cuánto falta y cuándo llegas."
+  },
+  "comprueba": [
+    {
+      "p": "¿Qué día conviene programar la transferencia automática?",
+      "o": ["Cinco días antes del pago", "El día de pago o el siguiente hábil", "El último día del mes, con lo que sobre"],
+      "c": 1,
+      "x": "Así el dinero ya llegó y el ahorro sale antes de que lo gastes."
+    },
+    {
+      "p": "En el estudio de Madrian y Shea, ¿qué subió la participación en el plan de retiro?",
+      "o": ["Un bono en efectivo", "Inscribir a los empleados por omisión, con opción de salir", "Una charla de educación financiera"],
+      "c": 1,
+      "x": "Con la inscripción automática participó el 86 %, frente al 37 % cuando había que inscribirse por cuenta propia."
+    },
+    {
+      "p": "Cada mes terminas sacando dinero del ahorro para llegar a fin de mes. ¿Qué ajustas?",
+      "o": ["Bajo el monto automático a uno que sí quepa", "Cancelo el ahorro", "Sigo igual: es normal"],
+      "c": 0,
+      "x": "Un monto menor que se respeta construye más que uno grande que se deshace cada mes."
+    },
+    {
+      "p": "¿Qué idea usa el esquema «Ahorra más mañana»?",
+      "o": ["Ahorrar todo el aumento de sueldo de golpe", "Comprometerse hoy a subir el porcentaje con cada aumento futuro", "Ahorrar solo en diciembre"],
+      "c": 1,
+      "x": "Subir el ahorro cuando sube el sueldo evita sentir que el ingreso disponible baja."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Inscribir por omisión subió la participación en un plan de ahorro del 37 % al 86 %." },
+    { "tipo": "mito", "texto": "«Para ahorrar hace falta fuerza de voluntad»: hace falta una transferencia programada." },
+    { "tipo": "pregunta", "texto": "¿Y si tu ahorro subiera solo cada vez que te suben el sueldo?" }
+  ]
+}

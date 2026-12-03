@@ -1,0 +1,37 @@
+{
+  "id": "pago-minimo",
+  "codigo": "8.1.27",
+  "temaId": "eco-credito",
+  "plantilla": "concepto",
+  "cuartos": [
+    {
+      "plantillaId": "despacho",
+      "seccion": "deuda"
+    }
+  ],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    {
+      "id": "f1",
+      "titulo": "Circular 13/2011: Disposiciones en materia de pago mínimo para tarjetas de crédito",
+      "autor": "Banco de México",
+      "url": "https://www.banxico.org.mx/marco-normativo/normativa-emitida-por-el-banco-de-mexico/circular-13-2011/pago-minimo-tarjetas-disposic.html"
+    },
+    {
+      "id": "f2",
+      "titulo": "A box on my credit card bill says that I will pay off the balance in three years if I pay a certain amount. What does that mean?",
+      "autor": "Consumer Financial Protection Bureau (CFPB)",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/a-box-on-my-credit-card-bill-says-that-i-will-pay-off-the-balance-in-three-years-if-i-pay-a-certain-amount-what-does-that-mean-en-36/"
+    },
+    {
+      "id": "f3",
+      "titulo": "Calculadora del CAT para tarjetas de crédito",
+      "autor": "Banco de México",
+      "url": "https://www.banxico.org.mx/CATWebTarjetas/"
+    }
+  ],
+  "imagenes": [],
+  "revisada": "2026-12-02",
+  "version": 1
+}

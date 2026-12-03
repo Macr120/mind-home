@@ -1,0 +1,50 @@
+{
+  "id": "horizonte-de-inversion",
+  "codigo": "8.1.23",
+  "temaId": "eco-inversion",
+  "plantilla": "concepto",
+  "cuartos": [
+    {
+      "plantillaId": "despacho",
+      "seccion": "ahorro"
+    }
+  ],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    {
+      "id": "f1",
+      "titulo": "Time Horizon",
+      "autor": "U.S. Securities and Exchange Commission (Investor.gov)",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/time-horizon"
+    },
+    {
+      "id": "f2",
+      "titulo": "Asset Allocation and Diversification",
+      "autor": "U.S. Securities and Exchange Commission (Investor.gov)",
+      "url": "https://www.investor.gov/introduction-investing/getting-started/asset-allocation"
+    },
+    {
+      "id": "f3",
+      "titulo": "Investments",
+      "autor": "Bodie, Kane y Marcus",
+      "anio": 2021
+    },
+    {
+      "id": "f4",
+      "titulo": "The Rate of Return on Everything, 1870–2015 (NBER Working Paper 24112)",
+      "autor": "Jordà, Knoll, Kuvshinov, Schularick y Taylor",
+      "url": "https://www.nber.org/papers/w24112"
+    }
+  ],
+  "imagenes": [
+    {
+      "archivo": "nikkei.png",
+      "autor": "Monaneko",
+      "licencia": "CC BY 3.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Nikkei_225(1970-).svg"
+    }
+  ],
+  "revisada": "2026-12-02",
+  "version": 1
+}

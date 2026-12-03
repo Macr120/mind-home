@@ -1,0 +1,226 @@
+{
+  "titulo": "Ausgaben erfassen",
+  "esencial": "Notiere jede Ausgabe mit Datum, Betrag und Kategorie mindestens einen ganzen Monat lang, einschließlich kleiner und automatischer Zahlungen; addiere am Monatsende nach Kategorien und vergleiche mit deinem Budget.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Ein getreues Bild davon, wohin dein Geld geht – der Rohstoff für jedes [[presupuesto-personal|persönliche Budget]]. Einen ganzen Monat zu erfassen und nicht nur ein oder zwei Wochen zeigt alle Einnahmen und Ausgaben zusammen, auch die, die nur einmal im Monat anfallen [f1]. Viele entdecken so kleine Ausgaben, die sich summieren und nicht zu ihren Prioritäten passen [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "Es ist eine seltene Gewohnheit: In Mexiko führten 2023 53,2 % der Erwachsenen irgendeine Art von Einnahmen- und Ausgabenaufzeichnung, und nur 32,8 % meinten, sich auch daran zu halten [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Einen einzigen Ort zum Notieren: eine App (etwa den Bereich Ausgaben im Zimmer Finanzen), eine Tabellenkalkulation oder ein Notizheft. Wichtig ist, dass es immer derselbe ist.",
+            "Deine Konto- und Kartenauszüge des Monats, um abzugleichen, was du per Karte oder Überweisung bezahlt hast.",
+            "Einen Umschlag oder einen Ordner im Handy für Kassenzettel und Belege [f1].",
+            "Eine kurze Liste von Kategorien (8 bis 12): Wohnen und Nebenkosten, Supermarkt, Essen außer Haus, Verkehr, Gesundheit, Bildung, Freizeit, Kleidung, Schulden, Sonstiges.",
+            "Fünf Minuten am Tag oder zehn am Ende jeder Woche."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Wenn du eine Finanz-App nutzt, prüfe, welche Daten sie verlangt und was sie damit macht, bevor du ihr Zugriff auf deine Konten gibst; das CFPB (die US-Verbraucherschutzbehörde für Finanzen) empfiehlt, seine Schutztipps für Apps mit digitalem Geld zu lesen [f1]. Siehe [[proteccion-de-datos-personales|Schutz personenbezogener Daten]].",
+            "Gib niemals Passwörter, PIN oder Bestätigungscodes an eine App oder Person weiter, um deine Ausgaben zu „synchronisieren“; lade Apps nur aus dem offiziellen Store herunter.",
+            "Speichere in deiner Ausgabentabelle keine Fotos von Karten (Vorder- und Rückseite) und keine vollständigen Kontonummern.",
+            "Deine Kontobewegungen jede Woche durchzusehen hilft auch, Abbuchungen zu entdecken, die du nicht kennst: Taucht eine auf, melde sie sofort deiner Bank."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "Wähle deine Kategorien und schreib sie auf, bevor du anfängst. Wenige und klare: Wenn du unsicher bist, wohin etwas gehört, ist eine Kategorie überflüssig oder es fehlt eine."
+            },
+            {
+              "texto": "Trage die Fixkosten des Monats auf einmal ein (Miete, Nebenkosten, Schulgebühren, Abos, Kreditraten). Markiere jede als fix (siehe [[gastos-fijos-y-variables|Fixkosten und variable Kosten]])."
+            },
+            {
+              "texto": "Erfasse jede variable Ausgabe noch am selben Tag: Betrag, Kategorie und, wenn es hilft, eine Notiz (mit wem, warum). Was nicht sofort notiert wird, wird vergessen."
+            },
+            {
+              "texto": "Nimm auch die kleinen Barausgaben auf: den Kaffee, das Trinkgeld, das Parken. Sie entwischen am häufigsten (siehe [[gastos-hormiga|Kleinstausgaben]])."
+            },
+            {
+              "texto": "Gleiche deine Aufzeichnung jede Woche mit den Kontoauszügen ab: Ergänze, was dir entgangen ist, und die automatischen Abbuchungen."
+            },
+            {
+              "texto": "Addiere am Monatsende nach Kategorien und ermittle die Monatssumme [f1]."
+            },
+            {
+              "texto": "Markiere, was sich jeden Monat wiederholt (meist Bedürfnis oder Verpflichtung), und was du kürzen könntest (meist Wunsch) [f1]."
+            },
+            {
+              "texto": "Vergleiche mit deinem Budget oder mit der [[regla-50-30-20|50/30/20-Regel]] und beschließe ein oder zwei konkrete Änderungen für den nächsten Monat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Fehler",
+            "Was passiert",
+            "Wie du ihn vermeidest"
+          ],
+          "filas": [
+            [
+              "Nur Kartenzahlungen erfassen",
+              "Das Bargeld verschwindet von der Landkarte, und oft ist es gerade die kleine Ausgabe.",
+              "Notiere Bargeld sofort, oder hebe einen festen Betrag ab und erfasse ihn als „Bargeld der Woche“."
+            ],
+            [
+              "Zu viele Kategorien",
+              "Das Einordnen wird mühsam und nach zwei Wochen aufgegeben.",
+              "Fang mit 8–12 an; teile eine nur, wenn du sie gesondert sehen musst."
+            ],
+            [
+              "Eine Woche erfassen und Schlüsse ziehen",
+              "Die monatlichen Zahlungen und die vom Monatsende tauchen nicht auf.",
+              "Erfasse den ganzen Monat; fällt es schwer, fang mit ein oder zwei Wochen an, aber vervollständige den Monat danach [f1]."
+            ],
+            [
+              "Die jährlichen Ausgaben vergessen",
+              "Versicherung, Grundsteuer oder Einschreibegebühren wirken jedes Jahr wie „Unvorhergesehenes“.",
+              "Mach eine eigene Liste und teile jeden Betrag durch 12."
+            ],
+            [
+              "Erfassen, ohne hinzuschauen",
+              "Du notierst alles, aber nichts ändert sich.",
+              "Nimm dir am Monatsende zehn Minuten, um zu vergleichen und zu entscheiden."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Methode",
+            "Vorteil",
+            "Nachteil"
+          ],
+          "filas": [
+            [
+              "App oder Zimmer Finanzen",
+              "Addiert und erstellt Grafiken von selbst; Fixkosten wiederholen sich, ohne dass du sie neu eingibst.",
+              "Hängt vom Handy ab und davon, dass du das Bargeld konsequent notierst."
+            ],
+            [
+              "Tabellenkalkulation",
+              "Volle Kontrolle über Kategorien und Formeln.",
+              "Man muss von Hand eingeben oder Kontoauszüge importieren."
+            ],
+            [
+              "Notizheft und Belegumschlag",
+              "Braucht keine Technik und zwingt dich, jede Ausgabe anzusehen.",
+              "Addieren und Monate vergleichen dauert länger."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Deine Monatssumme stimmt mit geringer Abweichung mit dem überein, was von deinen Konten abging, plus dem Bargeld, das du abgehoben hast.",
+            "Du kannst, ohne nachzuschauen, sagen, wie viel du letzten Monat in deinen drei größten Kategorien ausgegeben hast.",
+            "Du hast mindestens einen ganzen Monat ohne Lücken von mehr als zwei oder drei Tagen erfasst.",
+            "Jeden Monat triffst du mindestens eine Entscheidung auf Grundlage dessen, was du erfasst hast [f3]."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "In Finanzen erfassen",
+    "texto": "Füge unter Cashflow › Ausgaben jede Bewegung mit ihrer Kategorie hinzu; markiere wiederkehrende als fix, dann trägt das Zimmer Finanzen sie in jedem Zeitraum von selbst ein."
+  },
+  "comprueba": [
+    {
+      "p": "Warum lohnt es sich, einen ganzen Monat zu erfassen und nicht nur eine Woche?",
+      "o": [
+        "Weil eine Woche die monatlichen Zahlungen nicht zeigt",
+        "Weil Banken nur Monatsauszüge ausgeben",
+        "Es gibt keinen Unterschied"
+      ],
+      "c": 0,
+      "x": "Miete, Nebenkosten oder Schulgebühren fallen einmal im Monat an; in einer Woche tauchen sie womöglich nicht auf."
+    },
+    {
+      "p": "Du bezahlst fast alles mit Karte und einiges bar. Welche Ausgabe entgeht dir am leichtesten?",
+      "o": [
+        "Die Miete",
+        "Die kleinen Barzahlungen",
+        "Die Kreditraten"
+      ],
+      "c": 1,
+      "x": "Kartenzahlungen stehen auf dem Kontoauszug; Bargeld existiert nur, wenn du es notierst."
+    },
+    {
+      "p": "Eine App verlangt dein Bankpasswort und den Code, den du per SMS bekommen hast, um zu „synchronisieren“. Was tust du?",
+      "o": [
+        "Ich gebe sie ihr: Es dient ja zum Erfassen meiner Ausgaben",
+        "Ich gebe keine Codes oder Passwörter weiter; ich erfasse von Hand oder mit einem von meiner Bank zugelassenen Dienst",
+        "Ich gebe ihr nur den Code"
+      ],
+      "c": 1,
+      "x": "Bestätigungscodes und Passwörter sind der Schlüssel zu deinem Konto; wer sie hat, kann dein Geld bewegen."
+    },
+    {
+      "p": "Welcher Schritt am Monatsende macht aus der Erfassung eine Verbesserung?",
+      "o": [
+        "Die Kassenzettel aufbewahren",
+        "Nach Kategorien addieren, mit dem Plan vergleichen und eine Änderung beschließen",
+        "Alles Notierte löschen und von vorn anfangen"
+      ],
+      "c": 1,
+      "x": "Die Erfassung nützt, wenn sie in eine Entscheidung mündet; sonst beschreibt sie nur."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Mehr als die Hälfte der Erwachsenen in Mexiko sagt, sie erfasse ihre Ausgaben, aber nur ein Drittel zieht es auch durch."
+    },
+    {
+      "tipo": "error",
+      "texto": "Nur erfassen, was du mit Karte bezahlst: Das Bargeld ist das Loch."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Wie viel hast du gestern ausgegeben? Wenn du länger als zehn Sekunden überlegen musst, ist dieses Video für dich."
+    }
+  ]
+}

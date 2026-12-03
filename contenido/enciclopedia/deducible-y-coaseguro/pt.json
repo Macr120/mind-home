@@ -1,0 +1,156 @@
+{
+  "titulo": "Franquia e coparticipação",
+  "esencial": "A franquia é a quantia fixa que você paga antes de o seguro começar a pagar; a coparticipação (cosseguro) é a porcentagem que você continua pagando sobre o que excede a franquia, normalmente até um teto. Juntas, elas determinam quanto um sinistro realmente custa para você.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "São as formas pelas quais um [[que-es-un-seguro|seguro]] divide a perda entre a seguradora e você. Existem para que os gastos pequenos não sejam reclamados (reclamar custa) e para que você sempre tenha interesse em evitar o sinistro (risco moral) [f3]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Termo", "O que é", "Onde aparece mais"],
+          "filas": [
+            ["**Franquia**", "Valor fixo (ou porcentagem do valor do bem) que você paga em cada sinistro ou a cada ano, antes de o seguro pagar [f1][f2].", "Despesas médicas, automóvel, residência."],
+            ["**Coparticipação**", "Porcentagem dos gastos, depois da franquia, que cabe a você pagar; por exemplo, 10 % [f1].", "Despesas médicas; terremoto no seguro residencial."],
+            ["**Teto de coparticipação**", "O máximo que você pagará de coparticipação; acima dele, a seguradora paga 100 % [f1].", "Despesas médicas."],
+            ["**Copagamento**", "Quantia fixa por serviço (por exemplo, por consulta), em vez de uma porcentagem [f2].", "Planos com rede médica."],
+            ["**Limite de gasto do próprio bolso**", "Nos EUA, o máximo anual que você paga somando franquia, coparticipação e copagamentos [f2].", "Seguros de saúde dos EUA."]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Os nomes mudam conforme o país: nos EUA, «coinsurance» é a sua porcentagem e o «out-of-pocket maximum» inclui a franquia (o «deductible») [f2]; no México, o teto de coparticipação costuma se aplicar só à coparticipação, sem incluir a franquia [f1]. Leia como a sua apólice os define."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Diante de um gasto coberto $g$, primeiro você paga a franquia $D$ (ou o gasto inteiro, se for menor). Do que sobra, você paga a porcentagem de coparticipação $c$, mas nunca mais do que o teto $T$. A seguradora paga o resto, até a importância segurada."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": { "var": "g", "nombre": "Gasto coberto", "desde": 0, "hasta": 1000000 },
+          "y": { "nombre": "Pagamento" },
+          "series": [
+            { "expr": "min(g, D) + min(c * max(g - D, 0), T)", "nombre": "Você paga" },
+            { "expr": "g - (min(g, D) + min(c * max(g - D, 0), T))", "nombre": "A seguradora paga" }
+          ],
+          "parametros": [
+            { "var": "D", "nombre": "Franquia", "min": 0, "max": 100000, "paso": 1000, "valor": 20000 },
+            { "var": "c", "nombre": "Coparticipação", "min": 0, "max": 0.3, "paso": 0.01, "valor": 0.1, "formato": "%" },
+            { "var": "T", "nombre": "Teto de coparticipação", "min": 0, "max": 200000, "paso": 5000, "valor": 50000 }
+          ],
+          "pie": "O seu pagamento sobe rápido até a franquia, depois mais devagar (só a coparticipação) e fica plano ao chegar ao teto: a partir daí, cada peso a mais quem paga é a seguradora."
+        },
+        {
+          "t": "p",
+          "texto": "**Três zonas.** Enquanto o gasto é menor que a franquia, o seguro não paga nada. Na zona intermediária, você divide cada peso segundo a coparticipação. Passado o teto, o seu pagamento não cresce mais: por isso o teto é o que realmente protege você numa conta catastrófica."
+        },
+        {
+          "t": "p",
+          "texto": "**A troca com o prêmio.** Uma franquia ou uma coparticipação mais altas baixam o prêmio, porque a seguradora espera pagar menos; em troca, você carrega mais risco [f3]. Vale a pena escolher a franquia mais alta que você consiga pagar sem problema com a sua [[fondo-de-emergencia|reserva de emergência]]."
+        },
+        {
+          "t": "p",
+          "texto": "**Nos seguros de danos** ([[seguro-de-auto|automóvel]], [[seguro-de-hogar|residência]]), a franquia costuma ser uma porcentagem do valor segurado do bem; em terremoto e outros riscos catastróficos podem se aplicar ao mesmo tempo franquia e coparticipação [f3]. Na responsabilidade civil perante terceiros normalmente não há franquia."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "P = \\min(g, D) + \\min\\big(c \\cdot \\max(g - D, 0),\\ T\\big)",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$P$: o que você paga pelo sinistro.",
+            "$g$: gasto coberto (o que a apólice reconhece, segundo tabelas e exclusões).",
+            "$D$: franquia.",
+            "$c$: coparticipação, em decimal (10 % = 0,10).",
+            "$T$: teto de coparticipação.",
+            "A seguradora paga $g - P$, sem passar da importância segurada; o que passar dela também é seu."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Apólice de despesas médicas com franquia de 20.000, coparticipação de 10 % e teto de coparticipação de 50.000. Quanto você paga se a conta for de 100.000? E se for de 1.000.000?",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Conta de 100.000: franquia mais 10 % do restante, que não chega ao teto.", "tex": "P = 20.000 + 0{,}10 \\cdot 80.000 = 28.000" },
+        { "texto": "Conta de 1.000.000: a coparticipação seria 98.000, mas para no teto.", "tex": "P = 20.000 + \\min(98.000,\\ 50.000) = 70.000" },
+        { "texto": "Com uma conta dez vezes maior você paga só 2,5 vezes mais: o seguro absorve 930.000 no segundo caso." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "O seu pior caso por sinistro é **franquia + teto de coparticipação** (se o gasto não passar da importância segurada). Esse número precisa caber na sua poupança; se não couber, a cobertura tem um buraco. Veja como isso se aplica no [[seguro-de-gastos-medicos|seguro de despesas médicas]].",
+            "Comparar apólices só pelo prêmio engana: dois seguros com o mesmo prêmio podem diferir em dezenas de milhares de pesos de gasto próprio.",
+            "Se você quase nunca aciona o seguro para gastos pequenos, uma franquia alta costuma economizar dinheiro ao longo dos anos; se você tem uma doença crônica com gastos constantes, talvez não.",
+            "O que você paga de franquia e coparticipação em despesas médicas pode ser, conforme o país, dedutível de impostos; no México, os pagamentos médicos e hospitalares com nota fiscal são, dentro dos limites das [[deducciones-personales|deduções pessoais]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "«Franquia e coparticipação são a mesma coisa.» Uma é um valor fixo no início; a outra, uma porcentagem do que vem depois.",
+            "«Sem teto de coparticipação, tanto faz.» Sem teto, 10 % de uma conta de vários milhões continua sendo uma fortuna.",
+            "«A franquia é paga uma vez por ano.» Depende da apólice: em muitas, é paga por cada doença ou por cada sinistro [f1]."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Calcular minha reserva",
+    "texto": "Nas calculadoras financeiras de Finanças, use a de reserva de emergência e confira se ela cobre a franquia mais o teto de coparticipação dos seus seguros."
+  },
+  "comprueba": [
+    {
+      "p": "Franquia 10.000, coparticipação 20 %, sem teto. Gasto de 60.000. Quanto você paga?",
+      "o": ["12.000", "20.000", "22.000"],
+      "c": 1,
+      "x": "10.000 + 20 % de 50.000 = 10.000 + 10.000 = 20.000."
+    },
+    {
+      "p": "Que elemento limita o seu pagamento numa conta muito grande?",
+      "o": ["A franquia", "O teto de coparticipação", "O prêmio"],
+      "c": 1,
+      "x": "Atingido o teto, a seguradora paga 100 % do resto, até a importância segurada."
+    },
+    {
+      "p": "Um gasto de 5.000 com uma franquia de 15.000. Quanto a seguradora paga?",
+      "o": ["Nada", "5.000", "A metade"],
+      "c": 0,
+      "x": "O gasto não alcança a franquia: você paga tudo."
+    },
+    {
+      "p": "Se você escolhe uma franquia mais alta, o que espera?",
+      "o": ["Prêmio mais alto e menos gasto próprio", "Prêmio mais baixo e mais gasto próprio em cada sinistro", "Nenhuma mudança"],
+      "c": 1,
+      "x": "Você assume mais risco e a seguradora cobra menos por isso."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Com teto de coparticipação, uma conta dez vezes maior pode custar a você só 2,5 vezes mais." },
+    { "tipo": "error", "texto": "Escolher o seguro pelo prêmio sem olhar a franquia nem o teto de coparticipação." },
+    { "tipo": "pregunta", "texto": "Qual é o máximo que uma internação com seguro pode custar para você?" }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "titulo": "Préstamos personales",
+  "esencial": "Un préstamo personal te da una suma de dinero de una sola vez que devuelves en pagos fijos durante un plazo cerrado, casi siempre sin garantía. Es más barato que la deuda revolvente de una tarjeta, pero más caro que un crédito con garantía; compáralo por su costo total y pídelo solo a instituciones registradas.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Es un [[como-funciona-un-credito|crédito]] de pagos fijos: pides un monto, lo recibes completo al inicio y lo devuelves en cuotas (normalmente mensuales) que suelen ser iguales durante todo el plazo [f1]. No se liga a una compra concreta: lo usas para lo que necesites. Como en general no tiene garantía, el acreedor cobra una tasa mayor que en una hipoteca o un crédito automotriz."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Tipo", "Cómo es"],
+          "filas": [
+            ["Personal bancario", "Lo otorga un banco según tus ingresos y tu historial."],
+            ["De nómina", "Lo otorga el banco donde cobras tu salario y descuenta la cuota de tu nómina; suele tener menor tasa por ese menor riesgo."],
+            ["De financieras y cooperativas", "Entidades no bancarias reguladas; las condiciones varían mucho entre ellas."],
+            ["Prendario (empeño)", "Dejas un objeto en garantía; si no pagas, lo pierdes."],
+            ["Por aplicación o en línea", "Rápidos y con pocos requisitos; muchos son legales, pero aquí abundan los fraudes y los costos excesivos. Ver [[creditos-abusivos|créditos abusivos]]."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "El acreedor revisa tus ingresos, tus deudas y tu [[historial-crediticio|historial crediticio]] y con eso fija monto, tasa y plazo. La cuota se calcula con la fórmula de una anualidad: $C = P\\,i/(1-(1+i)^{-n})$ [f4]. Además de los intereses puede haber **comisión por apertura** (a veces descontada del dinero que recibes), **seguro** de vida o desempleo y cargos por atraso; todo eso entra en el CAT, que en México es el número para comparar [f2]."
+        },
+        {
+          "t": "p",
+          "texto": "Antes de firmar revisa: tasa fija o variable, CAT, total a pagar, comisiones, si el seguro es obligatorio y si puedes elegir aseguradora, qué pasa si te atrasas y si puedes hacer **pagos anticipados** sin penalización y aplicarlos a capital. Ver [[tasa-de-interes-y-costo-total|tasa de interés y costo total]]."
+        },
+        {
+          "t": "nota",
+          "texto": "En México puedes confirmar que una institución está registrada en el SIPRES de la CONDUSEF antes de darle tus datos o pedirle dinero [f3]."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Te ofrecen 30 000 a 24 meses al 36 % anual (3 % mensual) con una comisión por apertura de 3 % que se descuenta al entregarte el dinero. ¿Cuánto pagas y cuánto recibes?",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Cuota mensual.", "tex": "C = 30\\,000 \\cdot \\frac{0{,}03}{1-1{,}03^{-24}} \\approx 1\\,771{,}42" },
+        { "texto": "Total pagado e intereses.", "tex": "24 \\cdot 1\\,771{,}42 = 42\\,514{,}14 \\;\\Rightarrow\\; \\text{intereses} \\approx 12\\,514{,}14" },
+        { "texto": "Comisión: 3 % de 30 000 = 900, así que solo recibes 29 100. El costo total es 42 514,14 − 29 100 = 13 414,14: por eso la tasa sola subestima lo que cuesta y el CAT, que incluye la comisión, sale más alto que el 36 %." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Puede abaratar una deuda cara**: cambiar saldo de tarjeta por un préstamo a menor tasa y plazo cerrado es la idea de [[consolidar-deudas|consolidar deudas]].",
+            "**No es un fondo de emergencia**: pedir prestado para imprevistos encarece cada urgencia; un [[fondo-de-emergencia|fondo de emergencia]] lo evita.",
+            "**La cuota debe caber holgada**: si al sumarla a tus otras deudas te quedas sin margen para gastos y ahorro, el préstamo es demasiado grande.",
+            "**Mejor plazo corto**: con la misma tasa, cada mes extra suma intereses."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Idea", "Lo que pasa en realidad"],
+          "filas": [
+            ["«Préstamo sin buró = préstamo fácil y bueno»", "Que no revisen tu historial suele compensarse con tasas y cargos mucho más altos, o es señal de fraude."],
+            ["«Si me cobran por adelantado para aprobarlo, es normal»", "Pedir un depósito previo para liberar un préstamo es una señal típica de fraude."],
+            ["«El seguro del préstamo es un regalo»", "Es un costo más dentro del CAT; pregunta si es obligatorio y cuánto cuesta [f2]."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Registrar el préstamo en el Despacho",
+    "texto": "Anota el préstamo con su saldo, tasa y cuota en el plan de deudas del Despacho y registra cada pago."
+  },
+  "comprueba": [
+    {
+      "p": "¿Qué distingue a un préstamo personal de una tarjeta de crédito?",
+      "o": ["Recibes todo al inicio y lo pagas en cuotas fijas con plazo cerrado", "No cobra intereses", "Puedes volver a usar lo que pagas"],
+      "c": 0,
+      "x": "Es un crédito de pagos fijos; la tarjeta es revolvente."
+    },
+    {
+      "p": "Dos préstamos tienen la misma tasa, pero uno descuenta una comisión por apertura. ¿Qué pasa con su CAT?",
+      "o": ["Es igual", "El de la comisión tiene CAT mayor", "El de la comisión tiene CAT menor"],
+      "c": 1,
+      "x": "Recibes menos dinero y pagas lo mismo: el costo real sube y el CAT lo refleja."
+    },
+    {
+      "p": "Una app te pide un depósito para liberar tu préstamo. ¿Qué haces?",
+      "o": ["Lo pago: es el trámite", "Desconfío: es una señal típica de fraude", "Pido que lo descuenten del préstamo"],
+      "c": 1,
+      "x": "Las instituciones legítimas no piden dinero por adelantado para prestarte; verifica que estén registradas."
+    },
+    {
+      "p": "¿Por qué un préstamo de nómina suele tener menor tasa?",
+      "o": ["Porque es más largo", "Porque el banco descuenta la cuota de tu salario y su riesgo es menor", "Porque no tiene comisiones"],
+      "c": 1,
+      "x": "Cobrar directo de la nómina reduce el riesgo de impago."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Una comisión por apertura de 3 % hace que un préstamo cueste más de lo que dice su tasa." },
+    { "tipo": "error", "texto": "Pagar un «depósito para liberar el préstamo»: así empiezan muchos fraudes." },
+    { "tipo": "pregunta", "texto": "¿Préstamo personal o tarjeta de crédito: cuál conviene para una compra grande?" }
+  ]
+}

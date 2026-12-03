@@ -1,0 +1,257 @@
+{
+  "titulo": "Notgroschen",
+  "esencial": "Geld, das ausschließlich für Unvorhergesehenes zurückgelegt wird (eine Reparatur, eine Krankheit, der Verlust des Einkommens), sicher aufbewahrt und sofort verfügbar. Übliches Ziel ist es, drei bis sechs Monate der notwendigen Ausgaben abzudecken – angefangen mit einem kleinen Betrag.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Eine Bargeldreserve für Ausgaben, die du nicht geplant hast – Auto oder Wohnung reparieren, eine Arztrechnung, ein Einkommensausfall –, getrennt vom Geld für den Alltag [f1]. Ihre Aufgabe ist nicht, Rendite zu bringen, sondern **zu verhindern, dass aus etwas Unvorhergesehenem eine Schuld wird** oder dass du etwas in Eile und zu einem schlechten Preis verkaufen musst."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Das ist ein Notfall",
+            "Das ist kein Notfall"
+          ],
+          "filas": [
+            [
+              "Den Job verlieren oder ein starker Einkommensrückgang.",
+              "Sonderangebote, Urlaub, das neue Handy."
+            ],
+            [
+              "Dringende medizinische Ausgaben, die keine Versicherung deckt.",
+              "Ausgaben, von denen du schon wusstest: Grundsteuer, Einschreibegebühren, die Jahresversicherung (die gehören ins Budget)."
+            ],
+            [
+              "Eine unumgängliche Reparatur am Auto, mit dem du arbeitest, oder an der Wohnung.",
+              "Geschenke und Feiern zum Jahresende."
+            ]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Lege schriftlich fest, was für dich als Notfall zählt, und wende es immer gleich an; so verwässert der Notgroschen nicht in Ausgaben, die eigentlich vorhersehbar waren [f1]."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Er wird auf Grundlage der **notwendigen Ausgaben** berechnet, die du weiter bezahlen müsstest, auch wenn du nichts mehr verdienst: Wohnen, Essen, Nebenkosten, Verkehr, Gesundheit und Mindestraten auf Schulden (vor allem die notwendigen [[gastos-fijos-y-variables|Fixkosten]]). Der gängigste Richtwert sind drei bis sechs Monate dieser Ausgaben [f2]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Deine Lage",
+            "Worauf du zielen solltest"
+          ],
+          "filas": [
+            [
+              "Sicherer Job, zwei Einkommen im Haushalt, keine Angehörigen zu versorgen",
+              "Etwa 3 Monate."
+            ],
+            [
+              "Ein einziges Einkommen, Kinder oder andere Menschen, für die du sorgst",
+              "Etwa 6 Monate."
+            ],
+            [
+              "Schwankendes Einkommen, selbstständig oder sehr spezialisierter Beruf",
+              "Mehr als 6 Monate: Es dauert länger, wieder Einkommen zu haben [f2]. Siehe [[presupuesto-con-ingresos-variables|Budget bei schwankendem Einkommen]]."
+            ]
+          ]
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "m",
+            "nombre": "Monate des Sparens",
+            "desde": 0,
+            "hasta": 60
+          },
+          "y": {
+            "nombre": "Pesos"
+          },
+          "series": [
+            {
+              "expr": "A*m",
+              "nombre": "Angesparter Notgroschen"
+            },
+            {
+              "expr": "k*G",
+              "nombre": "Ziel des Notgroschens"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "A",
+              "nombre": "Monatliche Einzahlung",
+              "min": 500,
+              "max": 10000,
+              "paso": 250,
+              "valor": 1500
+            },
+            {
+              "var": "G",
+              "nombre": "Notwendige Ausgaben pro Monat",
+              "min": 3000,
+              "max": 40000,
+              "paso": 500,
+              "valor": 12000
+            },
+            {
+              "var": "k",
+              "nombre": "Monate der Absicherung",
+              "min": 1,
+              "max": 12,
+              "paso": 1,
+              "valor": 3
+            }
+          ],
+          "pie": "Der Schnittpunkt der beiden Linien ist der Monat, in dem dein Notgroschen vollständig ist. Erhöhe die Einzahlung oder senke die notwendigen Ausgaben und sieh, wie viel früher es so weit ist."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Wo du ihn aufbewahrst**: liquide und sicher, auf einem Sparkonto einer regulierten Bank oder Genossenschaft, getrennt vom Ausgabenkonto [f1][f2]. In Mexiko schützt das IPAB (die staatliche Einlagensicherung) Bankeinlagen bis zu 400.000 UDIS (inflationsindexierte Rechnungseinheiten) pro Person und Bank [f5].",
+            "**Wo nicht**: in Geldanlagen, die genau dann fallen können, wenn du sie brauchst, und in nichts, was Tage braucht, um wieder zu Geld zu werden. Etwas Rendite hilft gegen die [[rendimiento-real-e-inflacion|Inflation]], aber Vorrang hat die Verfügbarkeit.",
+            "**Wie er sich füllt**: mit einem konkreten Ziel, regelmäßigen Einzahlungen, automatischen Überweisungen und Sondereinnahmen (aguinaldo – das mexikanische Weihnachtsgeld –, Steuererstattung, Geldgeschenke) [f1]. Siehe [[ahorro-automatico|automatisches Sparen]].",
+            "**Nachdem du ihn genutzt hast**: wird er mit denselben Strategien wieder aufgefüllt, bevor du dich anderen Zielen zuwendest [f1]."
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "alcancia.jpg",
+          "alt": "Durchsichtiger Kunststoffbehälter voller Geldscheine und Münzen auf einem Teppich.",
+          "pie": "Zu Hause aufbewahrtes Erspartes ist griffbereit, bringt aber keine Rendite und kann verloren gehen oder gestohlen werden. Für den Notgroschen eignet sich ein geschütztes, verfügbares Konto besser."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "F = k \\cdot G \\qquad m = \\frac{F - S}{A}",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$F$: Größe des Notgroschens.",
+            "$k$: Monate der Absicherung (meist 3 bis 6).",
+            "$G$: notwendige Ausgaben eines Monats.",
+            "$S$: was du dafür schon gespart hast.",
+            "$A$: monatliche Einzahlung; $m$: Monate, bis er vollständig ist."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Deine notwendigen Ausgaben betragen 12.000 im Monat, du hast nichts gespart und kannst 1.500 im Monat zurücklegen. Wie lange brauchst du für einen Monat Absicherung und wie lange für drei?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Erstes Ziel: ein Monat an Ausgaben.",
+          "tex": "m = 12\\,000 / 1\\,500 = 8 \\text{ Monate}"
+        },
+        {
+          "texto": "Ziel von drei Monaten.",
+          "tex": "F = 3 \\cdot 12\\,000 = 36\\,000 \\qquad m = 36\\,000 / 1\\,500 = 24 \\text{ Monate}"
+        },
+        {
+          "texto": "Steckst du außerdem die Hälfte eines Weihnachtsgelds von 9.000 hinein, ziehst du 4.500 vom Rest ab: drei Monate Absicherung in 21 statt 24 Monaten."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Viele Haushalte haben keinen.** In den USA gaben 2025 63 % der Erwachsenen an, eine unerwartete Ausgabe von 400 Dollar mit Bargeld oder Gleichwertigem zu decken; die übrigen müssten sich Geld leihen, etwas verkaufen oder könnten sie nicht bezahlen [f3].",
+            "**In Mexiko ist das Polster meist dünn**: 2023 hatten 52,0 % der Erwachsenen irgendwelche Ersparnisse, und bei 57,3 % davon entsprachen sie einem halben Monatseinkommen oder weniger; nur 10,3 % hatten mehr als drei Monate. 34,6 % sagten, sie könnten unerwartete Ausgaben kaum oder gar nicht bewältigen [f4].",
+            "**Er verhindert teure Schulden**: Ohne Notgroschen landet das Unvorhergesehene auf der [[tarjeta-de-credito|Kreditkarte]] oder in Darlehen mit hohen Zinsen [f1].",
+            "**Er gibt dir Spielraum bei [[desempleo|Arbeitslosigkeit]]**: Mit abgesicherten Monaten auf Jobsuche zu gehen erlaubt eine bessere Wahl.",
+            "**Er schützt deine Geldanlagen**: Mit einem separaten Notgroschen musst du nicht verkaufen, wenn der Markt unten ist [f2]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Drei bis sechs Monate sind ein Richtwert, keine exakte Zahl: Verschiedene Fachleute schlagen je nach Stabilität des Einkommens mehr oder weniger vor. Ein Notgroschen ersetzt keine Versicherung: Ein Unfall oder ein langer Krankenhausaufenthalt kann viel mehr kosten als sechs Monate Ausgaben, und dafür gibt es die [[seguro-de-gastos-medicos|Krankenversicherung]]."
+        },
+        {
+          "t": "nota",
+          "texto": "Wenn du Schulden mit sehr hohen Zinsen hast, besteht eine häufige Strategie darin, zuerst einen kleinen Notgroschen anzusparen (zum Beispiel einen Monat an Ausgaben) und dann die Anstrengung zwischen Schuldentilgung und dem Vervollständigen des Notgroschens aufzuteilen."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Meinen Notgroschen in Finanzen anlegen",
+    "texto": "Lege unter Ziele › Sparen/Investieren das Ziel „Notgroschen“ mit dem Betrag von drei Monaten deiner notwendigen Ausgaben an und erfasse jede Einzahlung."
+  },
+  "comprueba": [
+    {
+      "p": "Deine notwendigen Ausgaben betragen 10.000 im Monat. Welche Spanne ist der übliche Richtwert für den Notgroschen?",
+      "o": [
+        "10.000 bis 20.000",
+        "30.000 bis 60.000",
+        "100.000 bis 120.000"
+      ],
+      "c": 1,
+      "x": "Drei bis sechs Monate der notwendigen Ausgaben: 3 × 10.000 bis 6 × 10.000."
+    },
+    {
+      "p": "Was ist der beste Ort für den Notgroschen?",
+      "o": [
+        "Aktien eines einzigen Unternehmens",
+        "Ein reguliertes, separates und verfügbares Sparkonto",
+        "Eine Festgeldanlage über fünf Jahre"
+      ],
+      "c": 1,
+      "x": "Er muss sofort verfügbar sein und darf nicht genau dann an Wert verlieren, wenn du ihn brauchst."
+    },
+    {
+      "p": "Du bist selbstständig und dein Einkommen schwankt stark von Monat zu Monat. Was machst du mit dem Ziel?",
+      "o": [
+        "Ich senke es auf einen Monat",
+        "Ich erhöhe es auf mehr als sechs Monate",
+        "Ich brauche keinen Notgroschen"
+      ],
+      "c": 1,
+      "x": "Bei schwankendem oder schwer ersetzbarem Einkommen empfiehlt sich eine größere Reserve."
+    },
+    {
+      "p": "Du hast die Hälfte des Notgroschens für eine Reparatur verbraucht. Was kommt jetzt?",
+      "o": [
+        "Ihn auffüllen, bevor ich mich anderen Zielen zuwende",
+        "Ihn so lassen: Er hat seinen Zweck erfüllt",
+        "Einen Kredit aufnehmen, um ihn aufzufüllen"
+      ],
+      "c": 0,
+      "x": "Der Notgroschen ist dazu da, genutzt zu werden, und danach wird er mit Einzahlungen wieder aufgebaut."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "In Mexiko hat mehr als die Hälfte derer, die sparen, nur ein halbes Monatseinkommen zurückgelegt."
+    },
+    {
+      "tipo": "error",
+      "texto": "Den Notgroschen für den Urlaub oder die Grundsteuer verwenden: Das ist kein Notfall."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Wenn du morgen kein Einkommen mehr hast, wie viele Monate hältst du durch?"
+    }
+  ]
+}

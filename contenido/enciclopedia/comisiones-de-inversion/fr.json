@@ -1,0 +1,142 @@
+{
+  "titulo": "Frais d'investissement",
+  "esencial": "Les frais sont ce que tu paies aux intermédiaires et aux gérants pour investir : pour acheter et vendre, pour gérer ton argent, pour le conserver ou pour te conseiller. Ils paraissent faibles parce qu'ils s'expriment en pourcentages annuels, mais ils sont prélevés chaque année sur un solde qui grandit et leur effet se compose : sur des décennies, ils peuvent emporter une grande partie du résultat.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Tout intermédiaire se fait payer pour son service. Certains frais se paient à part et apparaissent sur ton relevé de compte ; d'autres sont déduits à l'intérieur du produit, comme les frais courants d'un fonds, qui réduisent sa valeur sans apparaître comme un prélèvement [f1] [f2]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Type", "Quand ils sont prélevés", "Exemple"],
+          "filas": [
+            ["De transaction ou de courtage", "À chaque achat ou vente.", "Un pourcentage ou un montant fixe par ordre [f3]."],
+            ["Écart entre prix d'achat et de vente", "Lors de l'opération : tu achètes un peu plus cher que ce que tu pourrais vendre.", "Courant pour les devises, les [[criptomonedas|crypto-actifs]] et les titres peu échangés."],
+            ["Frais annuels ou de gestion", "Chaque année, sur le solde.", "Le pourcentage de frais courants d'un fonds [f2]."],
+            ["D'entrée ou de sortie", "À l'achat ou à la vente de parts d'un fonds.", "Un pourcentage de ce que tu investis ou retires [f1]."],
+            ["De performance", "Quand le gérant dépasse un objectif.", "Un pourcentage du gain au-delà d'un indice."],
+            ["De conseil ou de gestion de portefeuille", "Chaque année, sur le solde, ou à l'heure.", "Un pourcentage des actifs qu'on gère pour toi [f3]."],
+            ["De conservation ou de tenue de compte", "Périodiques, pour maintenir le compte.", "Une cotisation mensuelle ou annuelle, parfois si le solde est faible."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Des frais annuels $c$ sont déduits chaque année du solde qui a déjà grandi, si bien que le facteur de croissance annuel passe de $(1+r)$ à $(1+r)(1-c)$. Au bout de $n$ ans, ce qu'il te reste par rapport à l'absence de frais est $(1-c)^n$ : avec 1 % par an, à 10 ans tu conserves environ 90 % du résultat ; à 20 ans, 82 % ; à 30 ans, 74 %. C'est le même mécanisme que celui des [[interes-compuesto|intérêts composés]], mais contre toi [f4]."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": { "var": "n", "nombre": "Années", "desde": 0, "hasta": 40 },
+          "y": { "nombre": "Solde" },
+          "series": [
+            { "expr": "C*(1+r)^n", "nombre": "Sans frais" },
+            { "expr": "C*((1+r)*(1-c))^n", "nombre": "Avec frais annuels" }
+          ],
+          "parametros": [
+            { "var": "r", "nombre": "Rendement annuel avant frais", "min": 0, "max": 0.12, "paso": 0.005, "valor": 0.06, "formato": "%" },
+            { "var": "c", "nombre": "Frais annuels", "min": 0, "max": 0.03, "paso": 0.001, "valor": 0.01, "formato": "%" },
+            { "var": "C", "nombre": "Investissement initial", "min": 10000, "max": 1000000, "paso": 10000, "valor": 100000 }
+          ],
+          "pie": "L'écart entre les courbes se creuse chaque année. Fais passer les frais de 0,2 % à 2 % et regarde combien le solde change à 30 ans."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["100 000 à 6 % par an pendant 30 ans", "Solde final", "Par rapport à sans frais"],
+          "filas": [
+            ["Sans frais", "574 349", "—"],
+            ["0,2 % par an", "540 869", "−5,8 %"],
+            ["1 % par an", "424 846", "−26 %"],
+            ["2 % par an", "313 298", "−45 %"]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Les calculs supposent un rendement constant, uniquement pour illustrer. Les frais sont prélevés même quand le marché baisse, alors que le rendement n'est pas garanti : un coût de 2 % face à un rendement attendu de 6 % représente un tiers du gain espéré."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Deux fonds investissent dans les mêmes titres et le portefeuille rapporte 7 % par an. Le fonds A prélève 0,3 % de frais et le B, 1,8 %. Tu investis 50 000 pendant 25 ans. Combien as-tu dans chacun ?",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Fonds A : facteur annuel 1,07 · 0,997.", "tex": "50\\,000 \\cdot (1{,}07 \\cdot 0{,}997)^{25} \\approx 50\\,000 \\cdot 5{,}035 \\approx 251\\,700" },
+        { "texto": "Fonds B : facteur annuel 1,07 · 0,982.", "tex": "50\\,000 \\cdot (1{,}07 \\cdot 0{,}982)^{25} \\approx 50\\,000 \\cdot 3{,}447 \\approx 172\\,300" },
+        { "texto": "Avec le même portefeuille, l'écart de 1,5 point de frais laisse environ 79 400 de moins dans le fonds B." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**C'est la seule partie certaine du rendement** : tu ne contrôles pas le marché, mais tu contrôles ce que tu paies. Comparer le pourcentage de frais entre des [[fondos-de-inversion|fonds d'investissement]] similaires est l'une des comparaisons les plus utiles [f2].",
+            "**Cela explique une bonne partie de l'attrait des [[fondos-indexados-y-etf|fonds indiciels]]** : ils obtiennent le rendement du marché à faible coût.",
+            "**Le poids est d'autant plus grand que l'horizon est long**, c'est pourquoi c'est si important pour l'[[ahorro-para-el-retiro|épargne retraite]].",
+            "**Ils s'ajoutent à d'autres prélèvements** : après les frais viennent l'[[impuesto-sobre-la-renta|impôt sur le revenu]] et l'inflation ; ce qui reste est ton [[rendimiento-real-e-inflacion|rendement réel]].",
+            "**Pose toujours la question** : combien cela coûte au total par an, quels frais d'entrée ou de sortie il y a, et comment gagne sa vie celui qui te conseille [f3]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Idée reçue", "Ce qui se passe en réalité"],
+          "filas": [
+            ["« 1 %, ce n'est presque rien »", "Sur 30 ans, cela peut emporter un quart du solde final."],
+            ["« Si je paie plus, le gérant rapportera plus »", "Des frais élevés ne garantissent pas un meilleur résultat ; le coût, lui, est certain."],
+            ["« Je ne paie pas de frais parce que la plateforme est gratuite »", "Elle peut se rémunérer par l'écart de prix, par des frais de conservation ou par des paiements de tiers ; lis le document sur les coûts."],
+            ["« Seuls les frais d'achat comptent »", "Pour les placements à long terme, les frais annuels récurrents pèsent davantage."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Le simuler dans l'espace Finances",
+    "texto": "Dans Objectifs · Épargne/Investissement, utilise deux fois le simulateur d'intérêts composés : avec le taux attendu, puis avec ce taux moins les frais de ton produit. L'écart final est ce que cela te coûterait."
+  },
+  "comprueba": [
+    {
+      "p": "Avec des frais de 1 % par an, quelle fraction du résultat sans frais conserves-tu à 30 ans ?",
+      "o": ["Environ 99 %", "Environ 74 %", "Environ 30 %"],
+      "c": 1,
+      "x": "0,99³⁰ ≈ 0,74 : les frais se composent d'année en année."
+    },
+    {
+      "p": "Où voit-on le pourcentage de frais annuels d'un fonds ?",
+      "o": ["Comme un prélèvement à part sur le relevé de compte", "Déduit à l'intérieur de la valeur du fonds et indiqué dans son prospectus", "Il n'existe pas"],
+      "c": 1,
+      "x": "Il est retranché de l'actif du fonds, c'est pourquoi il vaut mieux le lire dans ses documents."
+    },
+    {
+      "p": "Deux fonds investissent dans les mêmes titres ; l'un prélève 0,3 % et l'autre 1,8 %. À quoi t'attends-tu à long terme ?",
+      "o": ["À la même chose", "À plus dans le moins cher, à cause de l'écart de coûts", "À plus dans le plus cher, puisqu'il facture plus"],
+      "c": 1,
+      "x": "Avec le même portefeuille, la seule différence est le coût, et il se compose."
+    },
+    {
+      "p": "Le marché perd 10 % une année. Que deviennent les frais annuels du fonds ?",
+      "o": ["Ils sont prélevés quand même", "Ils ne sont pas prélevés", "Ils sont remboursés"],
+      "c": 0,
+      "x": "Les frais sont prélevés sur le solde, que le marché monte ou baisse."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Des frais de 1 % par an peuvent emporter un quart de ton épargne en 30 ans." },
+    { "tipo": "mito", "texto": "« Si je paie plus de frais, mon fonds rapportera plus »." },
+    { "tipo": "pregunta", "texto": "Combien te coûtent vraiment les « petits » frais de ton fonds ?" }
+  ]
+}

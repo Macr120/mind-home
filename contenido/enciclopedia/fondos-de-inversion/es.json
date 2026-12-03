@@ -1,0 +1,128 @@
+{
+  "titulo": "Fondos de inversión",
+  "esencial": "Un fondo de inversión junta el dinero de muchas personas y un gestor profesional lo invierte en una cartera de acciones, bonos u otros activos según una política escrita. Cada inversionista es dueño de una parte proporcional del fondo; gana o pierde lo que gane o pierda la cartera, menos las comisiones.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "En lugar de comprar tú cada acción o cada bono, compras **participaciones** (o acciones del fondo) de un vehículo que ya tiene una cartera grande. Una sociedad gestora u operadora decide qué comprar y vender dentro de los límites del **prospecto**, el documento que fija el objetivo del fondo, sus riesgos y sus comisiones [f1] [f2]. En México se rigen por la Ley de Fondos de Inversión y los supervisa la CNBV; en otros países, su regulador de valores."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Tipo de fondo", "Qué compra", "Para qué suele usarse"],
+          "filas": [
+            ["De deuda o renta fija", "[[bonos-y-renta-fija|Bonos]] de gobierno o empresas, de corto o largo plazo.", "Estabilidad y metas de plazo corto o medio."],
+            ["De renta variable", "[[acciones|Acciones]] de un país, sector o región.", "Crecimiento a largo plazo."],
+            ["Mixto o balanceado", "Combinación de acciones y bonos en proporciones definidas.", "Un reparto ya hecho en un solo producto."],
+            ["Del mercado de dinero", "Instrumentos de muy corto plazo y alta calidad.", "Liquidez, con bajo riesgo de precio."],
+            ["Indexado", "Réplica de un índice, sin elegir valores.", "Diversificación amplia con costos bajos; ver [[fondos-indexados-y-etf|fondos indexados y ETF]]."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Cada día el fondo calcula su **valor neto por participación** (en inglés NAV): el valor de todo lo que tiene, menos sus gastos y deudas, dividido entre las participaciones en circulación. Compras y vendes a ese precio, que se fija una vez al día, no al instante como una acción [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "Si la cartera sube 8 % en un año y el fondo cobra 1,5 % de gastos anuales, tu participación sube alrededor de 6,5 %. Los gastos se descuentan del patrimonio del fondo poco a poco, por eso no ves un cobro aparte: se reflejan en el precio [f4]. Su efecto acumulado se explica en [[comisiones-de-inversion|comisiones de inversión]]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Gestión", "Cómo decide", "Costo típico"],
+          "filas": [
+            ["Activa", "El gestor elige qué comprar para intentar superar a un índice de referencia.", "Mayor: paga al equipo de análisis y opera más."],
+            ["Pasiva o indexada", "Copia un índice; no intenta superarlo.", "Menor."]
+          ]
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Liquidez**: cada fondo dice cuándo puedes vender (diario, semanal, mensual) y cuándo recibes tu dinero; algunos cobran por salir antes de un plazo.",
+            "**Montos mínimos**: suelen ser bajos, lo que permite [[diversificacion|diversificar]] con poco dinero.",
+            "**Impuestos**: dependen del país y del tipo de fondo; a menudo el intermediario retiene una parte. Revisa las reglas de tu [[impuesto-sobre-la-renta|impuesto sobre la renta]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Diversificación y gestión profesional al alcance de montos pequeños** [f1].",
+            "**No están garantizados**: el fondo puede valer menos de lo que pagaste. Un fondo no es un depósito bancario; en México el seguro del IPAB protege depósitos en bancos, no inversiones en fondos [f3] [f1].",
+            "**Las comisiones pesan años**: una diferencia de un punto anual se compone durante toda la inversión [f4].",
+            "**Elegir uno es cuestión de encaje**: su tipo debe coincidir con tu [[perfil-de-inversionista|perfil]] y con el plazo de la meta."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Idea", "Lo que pasa en realidad"],
+          "filas": [
+            ["«El fondo que más rindió el año pasado será el mejor»", "El rendimiento pasado no garantiza el futuro; los primeros lugares cambian mucho de un año a otro [f2]."],
+            ["«Los fondos de deuda no pueden perder»", "Si suben las tasas o un emisor incumple, el valor de la participación baja."],
+            ["«Si no veo el cobro, no hay comisión»", "Los gastos se descuentan dentro del precio de la participación."],
+            ["«Tener muchos fondos es diversificar»", "Si invierten en lo mismo, solo sumas comisiones."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Antes de invertir, lee el prospecto y el documento con información clave: objetivo, riesgos, comisiones, liquidez y quién es el gestor [f1]. Comprueba que la operadora y el distribuidor estén autorizados por el regulador de tu país."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Anotar mis fondos",
+    "texto": "En Patrimonio · Activos registra cada fondo con su saldo y el rendimiento anual neto que esperas, para ver su peso en tu patrimonio."
+  },
+  "comprueba": [
+    {
+      "p": "Un fondo tiene activos por 10 millones, deudas por 0 y un millón de participaciones. ¿Cuál es su valor por participación?",
+      "o": ["1", "10", "100"],
+      "c": 1,
+      "x": "10 000 000 / 1 000 000 = 10: el valor neto dividido entre las participaciones."
+    },
+    {
+      "p": "La cartera de un fondo sube 8 % y sus gastos anuales son 1,5 %. ¿Cuánto sube, aproximadamente, tu participación?",
+      "o": ["8 %", "6,5 %", "9,5 %"],
+      "c": 1,
+      "x": "Los gastos se descuentan del patrimonio del fondo: 8 − 1,5 ≈ 6,5 %."
+    },
+    {
+      "p": "¿Protege el seguro de depósitos bancario tu dinero en un fondo de inversión?",
+      "o": ["Sí, igual que una cuenta", "No, un fondo no es un depósito", "Solo si es de deuda"],
+      "c": 1,
+      "x": "El fondo es una inversión: su valor puede bajar y no lo cubre el seguro de depósitos."
+    },
+    {
+      "p": "¿Qué distingue a un fondo de gestión pasiva?",
+      "o": ["Que no tiene riesgo", "Que copia un índice en vez de intentar superarlo", "Que no se puede vender"],
+      "c": 1,
+      "x": "Sigue un índice; por eso opera menos y suele cobrar menos."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "mito", "texto": "«No me cobran comisión porque no la veo»: está escondida en el precio del fondo." },
+    { "tipo": "error", "texto": "Elegir el fondo que más rindió el año pasado." },
+    { "tipo": "dato", "texto": "Un fondo no es una cuenta de banco: el seguro de depósitos no lo protege." }
+  ]
+}

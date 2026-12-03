@@ -1,0 +1,244 @@
+{
+  "titulo": "Wertgutachten und notarielle Urkunden",
+  "esencial": "Damit eine Wohnung rechtlich dir gehört, muss der Kauf in einer **öffentlichen Urkunde** vor einem Notar beurkundet und im **öffentlichen Grundbuch** eingetragen werden; gibt es einen Kredit, wird vorher ein **Wertgutachten** erstellt, die Einschätzung eines zugelassenen Sachverständigen, was die Immobilie wert ist. Der Notar prüft, dass der Verkäufer der Eigentümer ist und dass keine Schulden oder Belastungen bestehen.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Dass die Wohnung sicher auf deinen Namen läuft: mit einem begründeten Wert, ohne Überraschungen durch frühere Schulden und mit eingetragenem Eigentum, denn der Verkauf einer Immobilie wirkt gegenüber Dritten erst ab der Eintragung [f2]. In Mexiko erfordert der Kauf einer Immobilie eine besondere Form und muss, außer bei sehr geringem Wert, in einer öffentlichen Urkunde erfolgen [f2]. Die Einzelheiten sind **je nach Land** verschieden; hier dient Mexiko als Beispiel."
+        },
+        {
+          "t": "imagen",
+          "archivo": "registro-publico.jpg",
+          "alt": "Großer Saal eines Amtsgebäudes mit farbigen Wandbildern und vielen Menschen, die zwischen Absperrbändern Schlange stehen.",
+          "pie": "Ein öffentliches Grundbuchamt (Registro Público de la Propiedad) in Mexiko: Erst die Eintragung der Urkunde dort macht den Kauf gegenüber Dritten wirksam."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Dokument",
+            "Was es ist"
+          ],
+          "filas": [
+            [
+              "Wertgutachten",
+              "Gutachten eines Immobiliensachverständigen, das den Marktwert der Immobilie anhand von Vergleichsobjekten, ihren Wiederherstellungskosten und gegebenenfalls ihrem Mietertrag schätzt. In Mexiko unterliegt es bei Wohnungsbaukrediten den Regeln der Sociedad Hipotecaria Federal (staatliche Hypothekenbank) und hat eine behördliche Gültigkeit von sechs Monaten [f1]."
+            ],
+            [
+              "Öffentliche Urkunde",
+              "Dokument, das der Notar abfasst, die Parteien vor ihm unterschreiben und das in seiner Urkundensammlung verbleibt. Siehe [[que-hace-un-notario|was ein Notar macht]]."
+            ],
+            [
+              "Ausfertigung",
+              "Die beglaubigte Abschrift der Urkunde, die der Käufer erhält, mit den Eintragungsdaten des Grundbuchs."
+            ],
+            [
+              "Lastenfreiheitsbescheinigung",
+              "Bescheinigung des öffentlichen Grundbuchs, wer Eigentümer ist und ob die Immobilie mit Hypotheken, Pfändungen oder anderen Lasten belegt ist."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Gültiger amtlicher Ausweis, Adressnachweis und Steuerdaten von Käufer und Verkäufer.",
+            "Heiratsurkunde und Güterstand aller Verheirateten: Sie bestimmen, ob der Ehepartner unterschreiben muss und auf wessen Namen das Haus eingetragen wird. Siehe [[matrimonio-y-regimen-de-bienes|Ehe und Güterstand]].",
+            "Die frühere Urkunde des Verkäufers (sein Eigentumstitel) und, wenn er über eine andere Person verkauft, die gültige [[poder-notarial|notarielle Vollmacht]].",
+            "Bezahlte Grundsteuer- und Wasserbescheide oder Unbedenklichkeitsbescheinigungen; bei einer Eigentumswohnanlage eine Bescheinigung, dass keine Hausgeldrückstände bestehen. Siehe [[predial-y-mantenimiento|Grundsteuer und Hausgeld]].",
+            "Das Wertgutachten, wenn es einen Kredit gibt oder die örtliche Steuerbehörde es verlangt.",
+            "Wenn du mit Kredit kaufst, die Genehmigung oder Anweisung des Instituts.",
+            "Das Geld für Kaufpreis und Nebenkosten: Steuern, Honorare, Grundbuchgebühren. Siehe [[enganche-y-gastos-de-compra|Eigenkapital und Kaufnebenkosten]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Übergib kein Reservierungsgeld und keine Anzahlung, bevor du die Urkunde des Verkäufers und eine aktuelle Lastenfreiheitsbescheinigung gesehen hast.",
+            "Zahle per Überweisung auf ein Konto auf den Namen des Verkäufers oder des Notars, niemals bar oder an Dritte, und bewahre den Beleg auf.",
+            "Prüfe bei der Notarkammer oder der Behörde deines Bundesstaats, dass der Notar im Amt ist.",
+            "Misstraue Preisen weit unter dem Markt, Verkäufern, die es eilig haben, und jemandem, der „mit Vollmacht“ verkauft, ohne dass du das überprüfen kannst.",
+            "Bei Vorverkäufen und Käufen vom Bauträger muss der Vertrag in Mexiko die Norm NOM-247-SE-2021 erfüllen und bei der Profeco, der Verbraucherschutzbehörde, registriert sein [f3].",
+            "Lies den Urkundenentwurf vor der Unterschrift: Namen, Fläche, Preis, Grenzen und Zahlungsweise müssen mit dem Vereinbarten übereinstimmen."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "Wähle einen Notar. Normalerweise wählt ihn der Käufer; gibt es einen Kredit, muss es einer sein, den das Institut akzeptiert. Lass dir seinen Kostenvoranschlag für Gebühren und Steuern schriftlich geben."
+            },
+            {
+              "texto": "Beauftrage das Wertgutachten bei einer zugelassenen Bewertungsstelle (bei einem Kredit nennt dir das Institut, welche infrage kommen). Der Sachverständige besichtigt die Immobilie, misst sie aus, prüft ihren Zustand und vergleicht sie mit ähnlichen Verkäufen [f1]."
+            },
+            {
+              "texto": "Übergib dem Notar die Unterlagen. Er beantragt beim Grundbuch die Lastenfreiheitsbescheinigung und prüft, dass Grundsteuer, Wasser und gegebenenfalls Hausgeld bezahlt sind."
+            },
+            {
+              "texto": "Der Notar berechnet Steuern und Gebühren: die örtliche Steuer auf den Erwerb der Immobilie (in Mexiko die ISAI), die Grundbuchgebühren und auf Seiten des Verkäufers die Einkommensteuer (ISR) auf den Verkauf, von der er befreit sein kann, wenn es seine selbst genutzte Wohnung ist und der Kaufpreis 700.000 UDIS nicht übersteigt [f4]."
+            },
+            {
+              "texto": "Prüfe den Urkundenentwurf und lass jeden Fehler vor der Unterzeichnung korrigieren."
+            },
+            {
+              "texto": "Unterschreib die Urkunde vor dem Notar zusammen mit dem Verkäufer (und seinem Ehepartner, falls nötig) und, wenn es einen Kredit gibt, mit dem Institut, das auch die Hypothek unterschreibt. In diesem Moment wird der Kaufpreis gezahlt."
+            },
+            {
+              "texto": "Der Notar führt die Steuern ab und reicht die Urkunde zur Eintragung im öffentlichen Grundbuch ein."
+            },
+            {
+              "texto": "Erhalte die eingetragene Ausfertigung; das kann je nach Bundesstaat Wochen oder Monate dauern. Bewahre sie an einem sicheren Ort und als digitale Kopie auf."
+            },
+            {
+              "texto": "Lass das Grundsteuer- und das Wasserkonto bei deiner Gemeinde auf deinen Namen umschreiben, falls der Notar das nicht getan hat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Fehler",
+            "Was passiert",
+            "Wie du ihn vermeidest"
+          ],
+          "filas": [
+            [
+              "Mit einem privatschriftlichen Vertrag kaufen und nicht beurkunden lassen",
+              "Der Kauf wirkt nicht gegenüber Dritten; der Verkäufer könnte erneut verkaufen oder einer seiner Gläubiger das Haus pfänden lassen [f2].",
+              "Urkunde vor dem Notar und Eintragung im Grundbuch."
+            ],
+            [
+              "Belastungen nicht prüfen",
+              "Du erbst eine Hypothek oder eine Pfändung des Voreigentümers.",
+              "Aktuelle Lastenfreiheitsbescheinigung vor der Zahlung."
+            ],
+            [
+              "Den Güterstand des Verkäufers ignorieren",
+              "Der Ehepartner, der nicht unterschrieben hat, kann den Verkauf anfechten.",
+              "Die Heiratsurkunde prüfen und darauf achten, dass unterschreibt, wer muss."
+            ],
+            [
+              "Abgelaufenes Wertgutachten",
+              "Der Kredit verzögert sich, und ein neues muss bezahlt werden.",
+              "Innerhalb der sechs Monate Gültigkeit unterschreiben [f1]."
+            ],
+            [
+              "Die Nebenkosten vergessen",
+              "Am Tag der Unterzeichnung fehlt Geld.",
+              "Schriftlicher Kostenvoranschlag des Notars; in Mexiko betragen die notariellen Kosten meist 6 % bis 8 % des Werts [f5]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Mit Hypothekenkredit**: Die Urkunde umfasst den Kaufvertrag und den Hypothekenvertrag; das Wertgutachten ist Pflicht. Siehe [[credito-hipotecario|Hypothekenkredit]].",
+            "**Erbschaft**: Es gibt keinen Kauf; die Immobilie geht durch ein Gerichtsverfahren oder ein notarielles Nachlassverfahren auf die Erben über, das ebenfalls mit Urkunde und Eintragung endet. Ein [[testamento|Testament]] vereinfacht diesen Schritt.",
+            "**Schenkung unter Angehörigen**: erfordert ebenfalls eine Urkunde und eigene Steuern, je nach Bundesstaat.",
+            "**Irreguläre Wohnung**: Ohne vorherige Urkunde kann nicht auf dich beurkundet werden, bis sie legalisiert ist; frag bei der Gemeinde nach Legalisierungsprogrammen."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Du hast die Ausfertigung der Urkunde mit Stempel und Eintragungsdaten des öffentlichen Grundbuchs.",
+            "Eine Bescheinigung des Grundbuchs weist dich als Eigentümer aus (und gegebenenfalls die Hypothek zugunsten deiner Bank).",
+            "Der Grundsteuerbescheid kommt bereits auf deinen Namen.",
+            "Wenn du den Kredit abbezahlt hast, beantrage die Löschung der Hypothek, die ebenfalls vor dem Notar erfolgt und eingetragen wird."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Wohnung im Bereich Finanzen eintragen",
+    "texto": "Erfasse das Haus unter Vermögen als Vermögenswert mit seinem Gutachtenwert und dem Datum der Urkunde."
+  },
+  "comprueba": [
+    {
+      "p": "Du hast mit einem privatschriftlichen Vertrag gekauft und nie beurkunden lassen. Was ist das Hauptrisiko?",
+      "o": [
+        "Keines, der Vertrag reicht",
+        "Der Kauf wirkt gegenüber Dritten erst ab der Eintragung",
+        "Du zahlst nur mehr Grundsteuer"
+      ],
+      "c": 1,
+      "x": "Ohne Eintragung wirkt der Verkauf nicht gegenüber Dritten: Ein anderer Käufer oder ein Gläubiger des Verkäufers kann dir schaden."
+    },
+    {
+      "p": "Welches Dokument sagt dir, ob auf dem Haus eine Hypothek oder eine Pfändung des Voreigentümers lastet?",
+      "o": [
+        "Das Wertgutachten",
+        "Die Lastenfreiheitsbescheinigung",
+        "Der Grundsteuerbescheid"
+      ],
+      "c": 1,
+      "x": "Sie wird vom öffentlichen Grundbuch ausgestellt und zeigt die eingetragenen Lasten der Immobilie."
+    },
+    {
+      "p": "Wozu dient das Wertgutachten bei einem Kauf mit Kredit?",
+      "o": [
+        "Um den Preis festzulegen, den der Verkäufer akzeptieren muss",
+        "Damit das Institut weiß, was die Sicherheit wert ist und wie viel es leihen kann",
+        "Um die Miete zu berechnen"
+      ],
+      "c": 1,
+      "x": "Der Kredit wird auf den Wert der Wohnung berechnet; das Wertgutachten begründet ihn mit einer fachlichen Methode."
+    },
+    {
+      "p": "Der Verkäufer lebt in Gütergemeinschaft, und sein Ehepartner unterschreibt nicht. Was kann passieren?",
+      "o": [
+        "Nichts",
+        "Der Ehepartner kann den Verkauf anfechten",
+        "Der Verkauf wird billiger"
+      ],
+      "c": 1,
+      "x": "Gehört die Immobilie beiden, müssen beide zustimmen; deshalb prüft der Notar den Güterstand."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "error",
+      "texto": "Ein Haus „mit privatschriftlichem Vertrag“ kaufen und es nie beurkunden lassen."
+    },
+    {
+      "tipo": "dato",
+      "texto": "Ein Wertgutachten für einen Wohnungsbaukredit hat in Mexiko eine behördliche Gültigkeit von sechs Monaten."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Weißt du, welches Dokument verrät, ob auf dem Haus, das du kaufen willst, eine versteckte Hypothek lastet?"
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "titulo": "Bonos y renta fija",
+  "esencial": "Un bono es un préstamo que le haces a un gobierno o a una empresa: te paga intereses pactados y te devuelve el capital en una fecha fija. Es «renta fija» porque los pagos están definidos desde el inicio, pero su precio cambia si suben o bajan las tasas y existe el riesgo de que el emisor no pague.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Quien emite un bono pide dinero prestado a muchos inversionistas a la vez. A cambio se compromete a pagar intereses periódicos (el **cupón**) y a devolver el **valor nominal** al **vencimiento** [f1]. Comprar un bono te convierte en acreedor, no en dueño: a diferencia de las [[acciones]], no participas de las ganancias del emisor, pero cobras antes que los accionistas si quiebra."
+        },
+        {
+          "t": "imagen",
+          "archivo": "cupones-bono.jpg",
+          "alt": "Cupones de papel impresos de 1905, cada uno por dos dólares, con número de serie y la firma del tesorero de una compañía de tranvías.",
+          "pie": "Cupones de un bono de 1905: el tenedor recortaba uno en cada fecha y lo cobraba en el banco. De ahí viene llamar «cupón» al interés de un bono."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Término",
+            "Significado"
+          ],
+          "filas": [
+            [
+              "Emisor",
+              "Quien pide prestado: un gobierno (deuda soberana), un estado o municipio, o una empresa (deuda corporativa)."
+            ],
+            [
+              "Valor nominal",
+              "La cantidad que se devuelve al vencimiento; sobre ella se calcula el cupón."
+            ],
+            [
+              "Cupón",
+              "El interés que paga el bono, en porcentaje del valor nominal, cada año o semestre."
+            ],
+            [
+              "Vencimiento o plazo",
+              "La fecha en que se devuelve el valor nominal."
+            ],
+            [
+              "Bono cupón cero",
+              "No paga cupones: se compra con descuento y al vencimiento se recibe el valor nominal completo. Los CETES mexicanos funcionan así."
+            ],
+            [
+              "Rendimiento al vencimiento",
+              "La tasa que ganas si compras al precio actual y conservas el bono hasta el final cobrando todo [f4]."
+            ],
+            [
+              "Calificación crediticia",
+              "Opinión de una agencia sobre la probabilidad de que el emisor pague [f2]."
+            ],
+            [
+              "Bono indexado a la inflación",
+              "Su valor nominal se ajusta con la inflación; en México, los UDIBONOS."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "El precio de un bono es el valor presente de los pagos que promete, descontados a la tasa que hoy exige el mercado. Por eso **el precio y las tasas se mueven en sentidos opuestos**: si las tasas suben, los bonos viejos con cupón menor valen menos; si bajan, valen más [f1] [f2]."
+        },
+        {
+          "t": "p",
+          "texto": "El efecto crece con el plazo: un bono que paga durante 30 años queda atado mucho tiempo a su cupón, y su precio reacciona más. Esa sensibilidad se mide con la **duración** [f4]."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "k",
+            "nombre": "Tasa de mercado (% anual)",
+            "desde": 1,
+            "hasta": 15
+          },
+          "y": {
+            "nombre": "Precio por cada 100 de valor nominal"
+          },
+          "series": [
+            {
+              "expr": "100*(c*(1-(1+k/100)^-2)/(k/100)+(1+k/100)^-2)",
+              "nombre": "Bono a 2 años"
+            },
+            {
+              "expr": "100*(c*(1-(1+k/100)^-10)/(k/100)+(1+k/100)^-10)",
+              "nombre": "Bono a 10 años"
+            },
+            {
+              "expr": "100*(c*(1-(1+k/100)^-30)/(k/100)+(1+k/100)^-30)",
+              "nombre": "Bono a 30 años"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "c",
+              "nombre": "Cupón anual",
+              "min": 0,
+              "max": 0.12,
+              "paso": 0.005,
+              "valor": 0.05,
+              "formato": "%"
+            }
+          ],
+          "pie": "Las tres curvas se cruzan en 100 cuando la tasa de mercado es igual al cupón. Cuanto más largo el plazo, más empinada la curva: más gana o pierde el precio con cada cambio de tasa."
+        },
+        {
+          "t": "p",
+          "texto": "Con un cupón de 5 % anual, si la tasa de mercado sube a 6 %, el bono a 2 años baja de 100 a unos 98,2; el de 10 años, a unos 92,6; y el de 30 años, a unos 86,2. Si conservas el bono hasta el vencimiento y el emisor paga, recibes lo pactado de todos modos: la pérdida de precio solo se concreta si vendes antes."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Riesgo",
+            "Cómo te afecta"
+          ],
+          "filas": [
+            [
+              "De tasa de interés",
+              "Si suben las tasas, el precio baja; más cuanto más largo el plazo [f2]."
+            ],
+            [
+              "De crédito o impago",
+              "El emisor puede retrasar o dejar de pagar; los de peor calificación pagan más interés para compensarlo [f2]."
+            ],
+            [
+              "De inflación",
+              "Un cupón fijo pierde poder de compra si la [[inflacion|inflación]] sube; ver [[rendimiento-real-e-inflacion|rendimiento real]]."
+            ],
+            [
+              "De liquidez",
+              "Algunos bonos se negocian poco y venderlos antes de tiempo puede costar."
+            ],
+            [
+              "De reinversión",
+              "Cuando cobras cupones o vence el bono, quizá solo puedas reinvertir a tasas menores."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "P = \\sum_{t=1}^{T} \\frac{C}{(1+y)^t} + \\frac{VN}{(1+y)^T}",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$P$: precio del bono hoy.",
+            "$C$: cupón de cada periodo (en dinero).",
+            "$VN$: valor nominal que se devuelve al vencimiento.",
+            "$y$: rendimiento que exige el mercado por periodo.",
+            "$T$: número de periodos hasta el vencimiento.",
+            "Si $y$ es igual a la tasa del cupón, $P = VN$; si $y$ es mayor, el bono cotiza con descuento; si es menor, con premio [f4]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Dan estabilidad a una cartera**: sus pagos conocidos amortiguan las caídas de las acciones, aunque no siempre se mueven en sentido opuesto. Es el componente clásico de la [[diversificacion|diversificación]] entre clases de activo.",
+            "**Sirven para metas con fecha**: un bono que vence cuando necesitas el dinero te da una cantidad conocida en ese momento, si el emisor paga.",
+            "**Reflejan la política del [[banco-central-y-tasas|banco central]]**: cuando este sube o baja su tasa, los rendimientos de los bonos suelen moverse en la misma dirección.",
+            "**Financian a los gobiernos**: la [[deuda-publica|deuda pública]] se coloca en buena parte como bonos que compran bancos, fondos de pensiones y personas.",
+            "**Con poco dinero se accede a ellos por fondos**: los [[fondos-de-inversion|fondos de inversión]] de deuda reúnen muchos bonos, aunque entonces ya no hay fecha de vencimiento fija."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "«Renta fija» no significa «sin riesgo»: el precio varía antes del vencimiento y el emisor puede incumplir [f3]. Un bono del gobierno en su propia moneda suele considerarse el de menor riesgo de impago de ese país, pero no protege de la inflación salvo que esté indexado. Los rendimientos y la fiscalidad dependen del país."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Anotarlo en mi patrimonio",
+    "texto": "En Patrimonio · Activos registra tus bonos o tu fondo de deuda con su tasa anual para ver cómo cambia tu patrimonio."
+  },
+  "comprueba": [
+    {
+      "p": "Tienes un bono con cupón de 5 % y las tasas del mercado suben a 7 %. ¿Qué pasa con su precio?",
+      "o": [
+        "Sube",
+        "Baja",
+        "No cambia"
+      ],
+      "c": 1,
+      "x": "Nadie pagaría 100 por un bono que rinde 5 % si los nuevos rinden 7 %: su precio baja hasta igualar el rendimiento."
+    },
+    {
+      "p": "¿Cuál bono pierde más precio si las tasas suben un punto?",
+      "o": [
+        "El de 2 años",
+        "El de 30 años",
+        "Pierden lo mismo"
+      ],
+      "c": 1,
+      "x": "A mayor plazo, mayor duración: el precio es más sensible a los cambios de tasa."
+    },
+    {
+      "p": "Compraste un bono a 100 y su precio bajó a 92. Lo conservas hasta el vencimiento y el emisor paga. ¿Qué recibes al final?",
+      "o": [
+        "92",
+        "El valor nominal, 100, más los cupones",
+        "Nada"
+      ],
+      "c": 1,
+      "x": "La pérdida de precio solo se concreta si vendes antes; al vencimiento el emisor devuelve el valor nominal."
+    },
+    {
+      "p": "¿Por qué un bono de una empresa con baja calificación paga más interés?",
+      "o": [
+        "Porque es más grande",
+        "Para compensar un mayor riesgo de impago",
+        "Porque lo exige la ley"
+      ],
+      "c": 1,
+      "x": "Los inversionistas piden un premio por el riesgo de no cobrar."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Si las tasas suben de 5 % a 6 %, un bono a 30 años puede perder cerca del 14 % de su precio."
+    },
+    {
+      "tipo": "mito",
+      "texto": "«Renta fija es igual a sin riesgo»: su precio también baja."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "¿Por qué cuando suben las tasas bajan los bonos?"
+    }
+  ]
+}

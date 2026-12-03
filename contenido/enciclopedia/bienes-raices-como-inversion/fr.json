@@ -1,0 +1,132 @@
+{
+  "titulo": "L'immobilier comme investissement",
+  "esencial": "Investir dans l'immobilier, c'est acheter des biens —ou des parts de biens— pour en tirer des loyers et une plus-value. Son rendement réel se mesure en déduisant tous les coûts (achat, impôts, entretien, mois sans locataire, crédit) ; en contrepartie, il exige beaucoup de capital, il est peu liquide et il concentre le risque.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Un bien d'investissement rapporte de l'argent de deux façons : le **loyer** que paient les locataires et la **plus-value**, c'est-à-dire la hausse de sa valeur dans le temps. La résidence principale est aussi un actif, mais elle ne produit pas de loyer en espèces : son avantage est de ne pas payer de loyer (voir la comparaison dans [[rentar-o-comprar|louer ou acheter ?]])."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Façon d'investir", "Ce que c'est", "Caractéristiques"],
+          "filas": [
+            ["Bien en direct", "Acheter une maison, un appartement, un local ou un terrain pour le louer ou le revendre.", "Contrôle total ; beaucoup de capital, de gestion et peu de liquidité."],
+            ["Foncières cotées", "Véhicules qui possèdent et louent des biens et distribuent la majeure partie de leurs revenus ; ils sont cotés en Bourse. Aux États-Unis, on les appelle REIT ; au Mexique, FIBRAS [f3].", "Petits montants, liquidité de la Bourse et diversification sur de nombreux biens ; leur prix varie comme celui des actions."],
+            ["Fonds immobiliers non cotés et plateformes d'investissement participatif", "Parts dans des projets ou des portefeuilles immobiliers.", "Ils peuvent être difficiles à revendre et moins transparents [f3]."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "La mesure de base est le **rendement locatif net** (*cap rate*) : ce que rapporte le bien en un an après les charges d'exploitation, divisé par sa valeur [f4]. À cela s'ajoute ou se retranche la variation de valeur du bien."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Poste annuel (exemple)", "Montant"],
+          "filas": [
+            ["Prix de l'appartement", "2 000 000"],
+            ["Loyer brut : 12 000 × 12 mois", "144 000"],
+            ["Un mois sans locataire par an", "−12 000"],
+            ["[[predial-y-mantenimiento|Taxe foncière, charges de copropriété]] et réparations", "−20 000"],
+            ["Assurance et gestion", "−8 000"],
+            ["Revenu net d'exploitation", "104 000"],
+            ["Rendement net sur le prix", "5,2 %"]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Les 7,2 % bruts (144 000 / 2 000 000) tombent à 5,2 % nets, avant l'impôt sur les revenus locatifs, qui dépend du pays (voir [[impuesto-sobre-la-renta|impôt sur le revenu]]). En outre, la première année, il faut retrancher les [[enganche-y-gastos-de-compra|frais d'acquisition]] (droits de mutation, notaire, expertise), qu'on ne récupère qu'après des années de loyers. Les chiffres sont indicatifs."
+        },
+        {
+          "t": "p",
+          "texto": "Avec un [[credito-hipotecario|crédit immobilier]] intervient l'**effet de levier** : tu n'investis que l'apport et la banque finance le reste. Si le bien rapporte plus que le taux du crédit, le gain sur ton argent est multiplié ; s'il rapporte moins ou perd de la valeur, la perte aussi, et la mensualité se paie même sans locataire."
+        },
+        {
+          "t": "p",
+          "texto": "Sur le long terme, une étude portant sur 16 économies avancées entre 1870 et 2015 a montré que le logement a rapporté en moyenne environ 7 % réels par an, loyers et plus-value compris, un résultat proche de celui des actions avec à peu près la moitié de leur volatilité [f1] [f2]. Ce sont des indices nationaux et diversifiés : un bien isolé peut faire beaucoup mieux ou beaucoup moins bien."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**C'est le plus gros investissement de nombreuses familles**, si bien qu'il domine souvent leur patrimoine et leur risque : peu de [[diversificacion|diversification]] si tout est dans un seul bien ou une seule ville.",
+            "**Le loyer a tendance à suivre l'inflation** dans le temps, ce qui protège une partie du pouvoir d'achat, même si les baux fixent le loyer pour des périodes données.",
+            "**Il est peu liquide** : vendre peut prendre des mois et coûte des commissions et des impôts ; ce n'est pas une épargne de précaution.",
+            "**Il demande du travail** : trouver des locataires, encaisser, réparer et connaître les règles du [[contrato-de-arrendamiento|bail]], ou payer quelqu'un pour le faire.",
+            "**Les foncières cotées** permettent de s'exposer au secteur avec peu d'argent, réparti sur de nombreux biens [f3]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Idée reçue", "Ce qui se passe en réalité"],
+          "filas": [
+            ["« L'immobilier ne baisse jamais »", "Si, il baisse : lors de la [[crisis-financiera-de-2008|crise de 2008]], les prix des logements ont fortement chuté dans plusieurs pays et de nombreux propriétaires se sont retrouvés à devoir plus que ce que valait leur maison."],
+            ["« Le loyer, c'est du bénéfice pur »", "Il faut retrancher la vacance, l'entretien, la taxe foncière, les assurances, les impôts et le coût du crédit."],
+            ["« Acheter sur plan est toujours gagnant »", "Cela ajoute un risque de retard, de modification du projet ou de non-livraison."],
+            ["« Ma maison est mon meilleur investissement »", "C'est un actif précieux, mais son entretien coûte et elle ne produit pas de revenus tant que tu l'habites."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Les rendements historiques du logement sont difficiles à mesurer avec précision (frais d'entretien, loyers imputés, qualité des données) et varient beaucoup selon le pays, la ville et l'époque [f1]. Les règles fiscales, locatives et de crédit dépendent du pays."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Enregistrer mes biens",
+    "texto": "Dans Patrimoine · Actifs, ajoute le bien dans « Biens et propriétés » avec le pourcentage annuel de hausse ou de baisse que tu attends, et son prêt immobilier dans Passifs."
+  },
+  "comprueba": [
+    {
+      "p": "Un local vaut 1 000 000, se loue 90 000 par an et ses charges annuelles s'élèvent à 30 000. Quel est son rendement net sur le prix ?",
+      "o": ["9 %", "6 %", "3 %"],
+      "c": 1,
+      "x": "(90 000 − 30 000) / 1 000 000 = 6 %."
+    },
+    {
+      "p": "Quel est l'effet du levier d'un crédit immobilier ?",
+      "o": ["Il supprime le risque", "Il multiplie le gain, mais aussi la perte, sur ton argent", "Il réduit seulement les impôts"],
+      "c": 1,
+      "x": "Tu investis moins d'argent à toi, donc toute variation de valeur pèse davantage sur lui."
+    },
+    {
+      "p": "Pourquoi un bien immobilier ne peut-il pas servir d'épargne de précaution ?",
+      "o": ["Parce qu'il perd de la valeur", "Parce que le vendre prend du temps et coûte", "Parce qu'il est imposé"],
+      "c": 1,
+      "x": "Il est peu liquide : tu ne peux pas le transformer vite en argent sans frais."
+    },
+    {
+      "p": "Quel avantage a une foncière cotée (FIBRA ou REIT) par rapport à l'achat d'un appartement ?",
+      "o": ["Elle ne peut pas baisser", "On investit peu d'argent dans de nombreux biens et on la revend en Bourse", "Elle ne paie jamais d'impôts"],
+      "c": 1,
+      "x": "Elle diversifie et elle est liquide, même si son prix fluctue comme celui des actions."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Un loyer de 7,2 % brut peut tomber à 5,2 % net avant impôts." },
+    { "tipo": "mito", "texto": "« L'immobilier ne baisse jamais » : demande à ceux qui ont acheté en 2006." },
+    { "tipo": "error", "texto": "Calculer la rentabilité d'un appartement sans retrancher les mois vides ni l'entretien." }
+  ]
+}

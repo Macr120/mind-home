@@ -1,0 +1,159 @@
+{
+  "titulo": "Umschuldung",
+  "esencial": "Umschulden heißt, mehrere Schulden zu einer einzigen zusammenzufassen, idealerweise mit niedrigerem Zinssatz: Ein neues Darlehen tilgt die alten, und du zahlst nur noch eine Rate. Es lohnt sich nur, wenn die Gesamtkosten sinken (Zinssatz, Gebühren und Laufzeit eingerechnet) und wenn du aufhörst, den Kredit zu nutzen, der die Schulden verursacht hat; sonst schiebst du das Problem nur auf.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Teure, verstreute Schulden (mehrere [[tarjeta-de-credito|Kreditkarten]], Händlerkredite) gegen eine einzige Schuld mit niedrigerem Zinssatz, fester Laufzeit und einem Zahlungstermin tauschen. Richtig gemacht, zahlst du weniger Zinsen und weißt, wann du fertig bist. Falsch gemacht, verbirgt eine niedrigere Rate eine längere Laufzeit und höhere Gesamtkosten [f1]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Die Liste deiner Schulden: Saldo, Zinssatz, Monatszahlung und ob eine Vorfälligkeitsentschädigung anfällt.",
+            "Dein [[presupuesto-personal|Budget]], um zu verstehen, warum du dich verschuldet hast und wie viel du monatlich zahlen kannst [f1].",
+            "Deine [[historial-crediticio|Kreditgeschichte]]: Von ihr hängt der Zinssatz ab, den man dir anbietet [f1].",
+            "Mindestens zwei oder drei schriftliche Angebote mit Zinssatz, CAT (jährliche Gesamtkosten), Gebühren, Laufzeit und Gesamtbetrag [f2]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Misstraue Unternehmen, die Vorkasse verlangen** und versprechen, deine Schulden zu „bündeln“ oder zu „tilgen“, oder die dich auffordern, deine Gläubiger nicht mehr zu bezahlen und stattdessen bei ihnen einzuzahlen: Viele sind Schuldenregulierungsfirmen, und der Verzug verursacht Kosten und schadet deiner Kreditgeschichte [f1].",
+            "**Prüfe das Institut**: In Mexiko kontrolliere, ob es im SIPRES der CONDUSEF (der Verbraucherschutzbehörde für Finanzdienstleistungen) registriert ist, bevor du deine Daten angibst [f3]. Siehe [[creditos-abusivos|Wucherkredite]].",
+            "**Vorsicht, wenn du dein Haus als Sicherheit gibst**: Ein grundpfandrechtlich besicherter Kredit hat meist einen niedrigeren Zinssatz, aber wenn du nicht zahlst, kannst du die Wohnung verlieren [f1].",
+            "**Unterschreibe kein Angebot**, das du nicht angefragt hast, per Telefon oder Nachricht."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "**Kümmere dich um die Ursache**: Prüfe dein Budget; gibst du mehr aus, als du verdienst, schiebt eine Umschuldung das Problem nur vor sich her [f1]." },
+            { "texto": "**Frag zuerst deine Gläubiger**: Manche sind bereit, den Zinssatz zu senken, Gebühren zu streichen, umzustrukturieren oder den Zahlungstermin zu ändern [f1]." },
+            { "texto": "**Hol Angebote ein** (siehe Varianten) und lass dir für jedes schriftlich Zinssatz, CAT, Gebühren, Laufzeit und Gesamtbetrag geben [f2]." },
+            { "texto": "**Vergleiche bei gleicher Monatszahlung mit deiner aktuellen Lage**: Berechne, wie viele Monate und Zinsen dir heute noch bevorstehen und wie viel du mit dem neuen Kredit zahlen würdest, Gebühren eingerechnet." },
+            { "texto": "**Wähle die kürzeste Laufzeit, die du bezahlen kannst**: Eine niedrigere Rate durch längere Laufzeit kann insgesamt mehr kosten [f1]." },
+            { "texto": "**Tilge die alten Schulden** (am besten zahlt der neue Gläubiger direkt) und lass dir von jedem eine Bestätigung über den Saldo null geben." },
+            { "texto": "**Nutze die getilgten Karten nicht mehr** oder senke ihre Limits; belastest du sie erneut, hast du die alten Schulden und die neue." },
+            { "texto": "**Zahle pünktlich und tilge Kapital**, wann immer du kannst, um früher fertig zu sein." }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Beispiel.** Du schuldest 18.000 auf einer Karte zu 60 % pro Jahr und 12.000 auf einer anderen zu 48 % (ohne Mehrwertsteuer und ohne neue Einkäufe); im ersten Monat erzeugen sie 1.380 Zinsen. Du kannst 1.677 im Monat zahlen. Dir wird ein Darlehen über 30.000 zu 30 % pro Jahr mit einer separat zu zahlenden Bearbeitungsgebühr von 900 angeboten."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Option", "Monatszahlung", "Monate", "Zinsen", "Zusätzliche Gesamtkosten"],
+          "filas": [
+            ["Mit den Karten weitermachen (Lawine)", "1.677", "36", "28.827", "28.827"],
+            ["Umschulden auf 24 Monate", "1.677", "24", "10.257", "11.157 (mit Gebühr)"],
+            ["Umschulden auf 48 Monate", "1.080", "48", "21.849", "22.749 (mit Gebühr)"]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Bei gleicher Zahlung spart die Umschuldung auf 24 Monate etwa 17.670 und ist ein Jahr früher fertig. Eine Verlängerung auf 48 Monate senkt die Rate um fast 600, verdoppelt aber die Kosten des Darlehens gegenüber der 24-Monats-Variante. Die Darlehensraten sind als Annuität berechnet; bei den Karten wird zuerst die mit dem höchsten Zinssatz bezahlt, wie bei der [[metodo-avalancha|Lawinenmethode]]."
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Fehler", "Was passiert", "Wie du ihn vermeidest"],
+          "filas": [
+            ["Die getilgten Karten wieder benutzen", "Du verdoppelst die Schulden: wieder die alte und dazu die neue.", "Leg sie weg, senke ihr Limit oder kündige sie."],
+            ["Nach der niedrigsten Rate wählen", "Die lange Laufzeit erhöht die Gesamtkosten [f1].", "Vergleiche den Gesamtbetrag bei gleicher Monatszahlung."],
+            ["Gebühren und Versicherungen ignorieren", "Der Zinssatz wirkt niedrig, die CAT aber nicht.", "Vergleiche nach CAT und Gesamtbetrag [f2]."],
+            ["Auf einen befristeten Aktionszins hereinfallen", "Nach Ende der Aktion steigt der Zinssatz [f1].", "Frag nach dem Zinssatz nach der Aktion und nach dem Datum."],
+            ["Nicht mehr zahlen, während man dich „umschuldet“", "Verzugszinsen, Inkasso und Schaden an der Kreditgeschichte [f1].", "Zahl weiter, bis deine Schulden wirklich getilgt sind."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Form", "Wie sie ist", "Achte auf"],
+          "filas": [
+            ["Umschuldungsdarlehen", "Ein [[prestamos-personales|Privatkredit]], der deine Schulden ablöst; feste Rate und Laufzeit.", "Befristete Lockzinsen und lange Laufzeiten [f1]."],
+            ["Saldoübertragung", "Du überträgst den Saldo auf eine Karte mit niedrigem Aktionszins.", "Übertragungsgebühr, Ende der Aktion und neue Einkäufe ohne zinsfreien Zeitraum [f1]."],
+            ["Umstrukturierung mit deinem Gläubiger", "Derselbe Gläubiger ändert Zinssatz, Laufzeit oder Rate.", "Lass es schriftlich festhalten; es kann in deiner Kreditgeschichte vermerkt werden."],
+            ["Besicherter Kredit", "Du nutzt dein Haus (oder einen anderen Vermögenswert), um einen niedrigeren Zinssatz zu erhalten.", "Du kannst den Vermögenswert verlieren; siehe [[credito-hipotecario|Hypothekendarlehen]] [f1]."],
+            ["Kostenlose Beratung", "Verbraucherschutzstellen oder gemeinnützige Schuldnerberatungen helfen dir beim Verhandeln.", "Sie muss kostenlos sein und darf kein Geld im Voraus verlangen."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Du hast schriftlich, dass die alten Schulden auf null stehen.",
+            "Du zahlst nur noch eine Rate, und der Gesamtbetrag, den du zahlen wirst, ist geringer als der, der dir vorher bevorstand.",
+            "Die getilgten Karten stehen auch Monate später noch auf null.",
+            "Dein Gesamtsaldo sinkt jeden Monat gemäß dem Tilgungsplan des neuen Kredits."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Im Schuldenplan vergleichen",
+    "texto": "Erfasse deine aktuellen Schulden im Schuldenplan des Bereichs Finanzen; schuldest du um, markiere sie als bezahlt und lege das neue Darlehen an."
+  },
+  "comprueba": [
+    {
+      "p": "Wann lohnt sich eine Umschuldung?",
+      "o": ["Immer, wenn die Rate sinkt", "Wenn die Gesamtkosten sinken und du aufhörst, den Kredit zu nutzen, der die Schulden verursacht hat", "Wenn ein Unternehmen sie dir am Telefon anbietet"],
+      "c": 1,
+      "x": "Eine niedrigere Rate kann aus einer längeren Laufzeit stammen und insgesamt mehr kosten."
+    },
+    {
+      "p": "Warum kostet im Beispiel die Umschuldung auf 48 Monate mehr als auf 24?",
+      "o": ["Wegen der Gebühr", "Weil du doppelt so viele Monate Zinsen zahlst", "Weil der Zinssatz steigt"],
+      "c": 1,
+      "x": "Bei gleichem Zinssatz bedeutet mehr Laufzeit mehr Monate mit einem Saldo, der Zinsen erzeugt: 21.849 gegenüber 10.257."
+    },
+    {
+      "p": "Ein Unternehmen verlangt, dass du deine Banken nicht mehr bezahlst und stattdessen bei ihm einzahlst, um deine Schulden zu „verhandeln“. Welches Risiko besteht?",
+      "o": ["Keines: Das ist normal", "Verzugszinsen, Inkasso und Schaden an deiner Kreditgeschichte, dazu seine Gebühren", "Dass deine Schuld zu stark gesenkt wird"],
+      "c": 1,
+      "x": "Solange du nicht zahlst, erzeugen deine Schulden weiter Kosten, und der Verzug wird gespeichert."
+    },
+    {
+      "p": "Du hast deine Karten umgeschuldet. Was ist danach am wichtigsten?",
+      "o": ["Die freien Karten für große Einkäufe nutzen", "Sie nicht wieder zu belasten", "Ein weiteres Darlehen aufnehmen"],
+      "c": 1,
+      "x": "Belastest du sie erneut, hast du die alten Schulden plus die neue."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Bei gleicher Monatszahlung sparte die Zusammenfassung zweier Karten in einem Darlehen zu 30 % in unserem Beispiel etwa 17.670." },
+    { "tipo": "error", "texto": "Die Karten umschulden und dann wieder belasten: Jetzt hast du doppelt so viele Schulden." },
+    { "tipo": "mito", "texto": "„Wenn die Monatsrate sinkt, spare ich schon“: nicht immer." }
+  ]
+}

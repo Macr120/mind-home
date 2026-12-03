@@ -1,0 +1,146 @@
+{
+  "titulo": "Kfz-Versicherung",
+  "esencial": "Die Kfz-Versicherung zahlt die Schäden, die du mit deinem Fahrzeug anderen Menschen und ihrem Eigentum zufügst (Haftpflicht), und je nach gewählter Deckung auch Schäden am eigenen Auto, dessen Diebstahl und die Behandlungskosten der Insassen. Die Haftpflicht ist der wichtigste Teil und je nach Land der, den das Gesetz vorschreibt.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Sie ist eine [[que-es-un-seguro|Schadenversicherung]], die pro Fahrzeug und für einen Zeitraum (meist ein Jahr) abgeschlossen wird. Sie bündelt mehrere Deckungen, die sich zu Paketen kombinieren lassen [f1][f4]:"
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Deckung", "Was sie zahlt"],
+          "filas": [
+            ["**Haftpflicht**", "Schäden, die du Dritten zufügst: an ihrem Eigentum (ein anderes Auto, eine Mauer) und an ihrer Person (Verletzungen, Tod). Schließt die Verteidigung ein, wenn du verklagt wirst."],
+            ["**Behandlungskosten der Insassen**", "Medizinische Versorgung von Fahrer und Mitfahrern deines Autos nach einem Unfall."],
+            ["**Sachschäden am eigenen Fahrzeug**", "Die Reparatur deines Autos nach Zusammenstoß, Überschlag, Brand, Naturereignissen, Glasbruch."],
+            ["**Totaldiebstahl**", "Den Wert deines Autos, wenn es gestohlen wird und nicht wieder auftaucht."],
+            ["**Rechts- und Pannenhilfe**", "Anwalt und Kautionen nach einem Unfall; Abschleppen, Starthilfe, Reifenwechsel, Benzin."]
+          ]
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Typisches Paket", "Enthält"],
+          "filas": [
+            ["Nur Haftpflicht", "Haftpflicht (manchmal mit Behandlungskosten und Hilfeleistungen)."],
+            ["Eingeschränkt", "Haftpflicht + Totaldiebstahl + Behandlungskosten und Hilfeleistungen."],
+            ["Umfassend", "Eingeschränkt + Sachschäden an deinem Auto."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**Je nach Land ist ein Teil Pflicht.** In vielen Ländern verlangt das Gesetz mindestens die Haftpflicht, um fahren zu dürfen. In Mexiko schreibt Artikel 63 Bis des Bundesgesetzes über Straßen, Brücken und Kraftverkehr (Ley de Caminos, Puentes y Autotransporte Federal) eine Versicherung für Schäden an Dritten vor, um auf Bundesstraßen zu fahren, und Artikel 74 Bis sieht Bußgelder für alle vor, die ohne sie fahren [f2][f1]; außerdem verlangen mehrere Bundesstaaten sie auf ihren Straßen."
+        },
+        {
+          "t": "p",
+          "texto": "**Der Wert, nach dem du entschädigt wirst**, hängt bei Diebstahl oder Totalschaden davon ab, was in der Police steht [f1]:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Marktwert**: was dein Auto am Tag des Schadens laut Preislisten auf dem Markt wert ist; er sinkt jedes Jahr.",
+            "**Rechnungswert (Neuwert)**: was du bezahlt hast, meist nur im ersten Jahr oder in den ersten Jahren; kostet mehr.",
+            "**Vereinbarter Wert**: ein beim Abschluss festgelegter Betrag, üblich bei Oldtimern oder Sammlerfahrzeugen."
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Bei Sachschäden und Diebstahl zahlst du einen **Selbstbehalt**, fast immer als Prozentsatz des Fahrzeugwerts ausgedrückt; bei der Haftpflicht gegenüber Dritten gibt es normalerweise keinen. Siehe [[deducible-y-coaseguro|Selbstbehalt und Kostenbeteiligung]]."
+        },
+        {
+          "t": "p",
+          "texto": "**Die Prämie** hängt von Modell und Wert, der Nutzung (privat, Fahrdienst-App, Lastentransport), der Postleitzahl (Diebstähle und Unfälle in der Gegend), Alter und Vorgeschichte des Fahrers sowie dem gewählten Selbstbehalt ab [f4]."
+        },
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "Bring dich nach einem Unfall in Sicherheit, schalte die Warnblinkanlage ein und bewege das Auto nicht, wenn es Verletzte gibt, es sei denn, die Behörden verlangen es." },
+            { "texto": "Ruf den Versicherer mit deiner Policennummer an und warte auf den Schadenregulierer; unterschreib vorher keine Vereinbarungen und gib keine Schuld zu." },
+            { "texto": "Der Schadenregulierer nimmt den Bericht auf und legt fest, wer haftet; er gibt dir eine Überweisung an die Werkstatt oder zum Arzt." },
+            { "texto": "Du zahlst den jeweiligen Selbstbehalt in der Werkstatt oder beim Händler." }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Die Haftpflicht ist die entscheidende Deckung**: Ein Unfall mit einem Fußgänger mit schweren Verletzungen oder Todesfolge kann viel mehr kosten als das ganze Auto, und ohne Versicherung ist diese Schuld deine.",
+            "Schäden am eigenen Auto zu versichern ist eine Frage dessen, was du ersetzen könntest: Bei einem billigen, alten Auto lohnt es sich vielleicht nicht; bei einem neuen oder finanzierten schon.",
+            "Kaufst du mit einem [[credito-automotriz|Autokredit]], verlangt der Finanzierer meist eine umfassende Deckung über die gesamte Kreditlaufzeit.",
+            "Angebote mit **denselben Deckungen, Summen und Selbstbehalten** zu vergleichen verhindert, nur nach dem Preis zu wählen [f1].",
+            "Die Prämie ist eine weitere [[gastos-fijos-y-variables|Fixkosten]]-Position des Autos, neben Benzin, Kfz-Steuern oder -Gebühren (je nach Land) und Wartung: Rechne sie zusammen, bevor du entscheidest, welches Auto du dir leisten kannst."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "„Die umfassende Deckung zahlt alles.“ Sie hat Ausschlüsse: Fahren unter Alkoholeinfluss, ohne gültigen Führerschein oder bei nicht angegebener Nutzung (zum Beispiel als Fahrer für eine Fahrdienst-App) kann dich ohne Versicherungsschutz lassen [f1].",
+            "„Wird mein Auto gestohlen, bekomme ich, was ich bezahlt habe.“ Beim Marktwert bekommst du, was es heute wert ist, abzüglich des Selbstbehalts.",
+            "„Mit der Pflichtversicherung bin ich abgesichert.“ Das gesetzliche Minimum deckt Dritte bis zu einer bestimmten Summe, nicht dein Auto und nicht unbedingt den ganzen Schaden, den du verursachst.",
+            "„Ich einige mich auf der Straße, und fertig.“ Ohne Meldung an den Versicherer kannst du den Schutz für alles verlieren, was später noch auftaucht."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "nota",
+          "texto": "Pflichtdeckungen, Mindestsummen und Bußgelder hängen vom Land ab und in Mexiko auch vom Bundesstaat und den Anpassungen der UMA, der Referenzeinheit für Gebühren und Bußgelder [f2]. Die AMIS, der Branchenverband der Versicherer, veröffentlicht Marktdaten [f3], und die CONDUSEF, die Verbraucherschutzbehörde für Finanzdienstleistungen, bearbeitet Beschwerden [f1]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Autoversicherung eintragen",
+    "texto": "Trag die Prämie deiner Kfz-Versicherung unter Ausgaben im Bereich Finanzen als jährliche oder monatliche Fixkosten ein, damit sie vor der Verlängerung im Budget steht."
+  },
+  "comprueba": [
+    {
+      "p": "Welche Deckung zahlt, wenn du jemanden anfährst?",
+      "o": ["Sachschäden am eigenen Fahrzeug", "Haftpflicht", "Totaldiebstahl"],
+      "c": 1,
+      "x": "Die Haftpflicht deckt Schäden an Dritten, an ihrem Eigentum und an ihrer Person."
+    },
+    {
+      "p": "Was unterscheidet die umfassende von der eingeschränkten Deckung?",
+      "o": ["Die umfassende fügt Sachschäden an deinem eigenen Auto hinzu", "Die umfassende enthält keine Haftpflicht", "Sie sind gleich"],
+      "c": 0,
+      "x": "Die eingeschränkte deckt Haftpflicht und Totaldiebstahl; die umfassende kommt für Schäden an deinem Fahrzeug hinzu."
+    },
+    {
+      "p": "Dir wird ein zum Marktwert versichertes Auto gestohlen, das du vor 4 Jahren gekauft hast. Was bekommst du?",
+      "o": ["Den Rechnungspreis", "Seinen heutigen Marktwert abzüglich des Selbstbehalts", "Ein neues Auto"],
+      "c": 1,
+      "x": "Der Marktwert ist der am Tag des Schadens, und bei Diebstahl wird der Selbstbehalt abgezogen."
+    },
+    {
+      "p": "Dein altes Auto ist sehr wenig wert. Welche Deckung bleibt entscheidend?",
+      "o": ["Sachschäden am eigenen Fahrzeug", "Haftpflicht", "Keine"],
+      "c": 1,
+      "x": "Der Schaden, den du anderen zufügen kannst, hängt nicht vom Wert deines Autos ab."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "In Mexiko kann dich eine Fahrt auf einer Bundesstraße ohne Haftpflichtversicherung ein Bußgeld kosten." },
+    { "tipo": "mito", "texto": "„Mit umfassender Deckung bin ich in allem abgesichert“: Es gibt Ausschlüsse, die dich allein lassen." },
+    { "tipo": "pregunta", "texto": "Lohnt es sich, ein Auto, das wenig wert ist, gegen Unfallschäden zu versichern?" }
+  ]
+}

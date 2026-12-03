@@ -1,0 +1,125 @@
+{
+  "titulo": "Histórico de crédito",
+  "esencial": "Seu histórico de crédito é o registro de como você pediu e pagou seus créditos, mantido por empresas especializadas (birôs de crédito) e consultado pelos credores, com a sua autorização, para decidir se emprestam a você e a que taxa. Ele se constrói pagando em dia e é prejudicado por atrasos, que permanecem por anos.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "É o dossiê do seu comportamento como devedor: que créditos você tem ou teve, com quem, de quanto, quanto deve e se pagou em dia [f2]. Ele é montado por **sociedades de informação de crédito** (popularmente, «birôs»), que recebem os dados de bancos, financeiras e lojas que concedem crédito. No México há duas: **Buró de Crédito** e **Círculo de Crédito**; nos EUA, Equifax, Experian e TransUnion. Seu funcionamento é regulado pela lei de cada país [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["O que contém", "Exemplo"],
+          "filas": [
+            ["Dados de identificação", "Nome, endereço, RFC (o cadastro de contribuintes mexicano) ou número de identificação."],
+            ["Contas de crédito", "Cartões, empréstimos, hipotecas, crediários de lojas e de alguns serviços, com seu limite ou valor e seu saldo."],
+            ["Comportamento de pagamento", "Se cada pagamento chegou em dia ou com quantos dias de atraso."],
+            ["Consultas", "Quem consultou o seu histórico e quando."],
+            ["Códigos de observação", "Anotações como conta em cobrança, abatimento ou quitação com desconto."]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Com base nesse histórico calcula-se uma **pontuação de crédito** (score): um número que estima a probabilidade de você pagar. No modelo FICO dos EUA pesam o histórico de pagamentos (35 %), o que você deve e quanto usa das suas linhas (30 %), a antiguidade (15 %), o crédito novo (10 %) e a combinação de tipos de crédito (10 %) [f3]. Cada birô e cada país usa seu próprio modelo, mas os fatores são parecidos."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "Quando você pede um crédito, o credor precisa da sua **autorização expressa** para consultar o seu histórico (no México, a lei exige isso para pessoas físicas) [f1]." },
+            { "texto": "Com o histórico e a sua renda, ele decide se empresta, quanto e a que taxa; um bom histórico costuma se traduzir em melhores condições." },
+            { "texto": "Todo mês os seus credores informam ao birô a situação das suas contas." },
+            { "texto": "Os registros são mantidos por prazos fixados em lei; os atrasos são apagados depois desses prazos, mesmo que a dívida continue existindo." }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Prazos no México** (Lei para Regular as Sociedades de Informação de Crédito) [f1]:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "A informação de um inadimplemento é eliminada **72 meses (6 anos)** depois que o primeiro inadimplemento foi registrado, mesmo que depois você pague parcialmente ou assine uma quitação.",
+            "Os créditos menores que 1.000 UDIS (unidades de investimento indexadas à inflação) são apagados em prazos mais curtos, que o Banco do México fixa conforme o valor.",
+            "Não são apagados os inadimplementos de créditos de 400.000 UDIS ou mais, nem os de uma pessoa condenada por um crime patrimonial relacionado ao crédito; se houver processo judicial pendente, a exclusão é adiada.",
+            "Você tem direito ao seu **Relatório de Crédito Especial grátis a cada 12 meses** por e-mail ou no escritório do birô, entregue em 5 dias úteis, e a apresentar uma reclamação se houver um erro (arts. 40 a 42)."
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Pagar uma dívida vencida não a apaga do histórico: ela fica registrada como paga, com o seu atraso, até que o prazo se cumpra. Mesmo assim vale a pena pagá-la, porque a dívida não prescreve por sair do birô e um histórico com a conta quitada pesa melhor."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Barateia ou encarece o seu dinheiro**: um [[credito-hipotecario|financiamento imobiliário]] ou um [[credito-automotriz|financiamento de veículo]] pode custar muito diferente conforme o seu histórico.",
+            "**Outros além dos bancos o consultam**: em alguns países, também locadores, seguradoras ou empresas de telefonia, quando a lei permite [f2].",
+            "**Como construí-lo**: use um [[tarjeta-de-credito|cartão de crédito]] para gastos que você já ia fazer, pague o total em dia e não use uma proporção alta das suas linhas [f3].",
+            "**Como cuidar dele**: revise o seu relatório pelo menos uma vez por ano, conteste os erros e desconfie de cobranças ou créditos que você não reconhece: podem ser roubo de identidade; ver [[proteccion-de-datos-personales|proteção de dados pessoais]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Ideia", "O que acontece na realidade"],
+          "filas": [
+            ["«Estar no birô é ruim»", "Todo mundo que tem ou teve crédito está no birô; o que importa é como pagou."],
+            ["«Sem histórico é melhor»", "Sem histórico o credor não tem como avaliar você e costuma negar o crédito ou cobrar mais."],
+            ["«Alguém pode limpar meu histórico por uma taxa»", "Ninguém pode apagar registros verdadeiros antes do prazo legal; essas ofertas costumam ser fraudes. Ver [[creditos-abusivos|créditos abusivos]] e a CONDUSEF, órgão mexicano de defesa do consumidor financeiro [f4]."],
+            ["«Se eu pagar, me tiram do birô na hora»", "O registro segue o prazo legal; pagar melhora sua situação, mas não apaga o atraso [f1]."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Acompanhar meus pagamentos em Finanças",
+    "texto": "Registre seus créditos no plano de dívidas de Finanças e anote cada pagamento para não perder nenhuma data."
+  },
+  "comprueba": [
+    {
+      "p": "Que fator pesa mais em uma pontuação do tipo FICO?",
+      "o": ["A renda", "O histórico de pagamentos", "O número de cartões"],
+      "c": 1,
+      "x": "Pagar em dia é o fator principal (35 % no FICO); a renda nem sequer está no histórico."
+    },
+    {
+      "p": "No México, de quanto em quanto tempo você pode pedir grátis o seu Relatório de Crédito Especial?",
+      "o": ["Todo mês", "A cada 12 meses", "Só uma vez na vida"],
+      "c": 1,
+      "x": "A lei dá direito a um envio gratuito cada vez que se passam 12 meses."
+    },
+    {
+      "p": "Você atrasou e depois pagou toda a dívida. O que o seu histórico mostra?",
+      "o": ["Nada: é apagado ao pagar", "A conta paga, com o seu atraso, até que se cumpra o prazo legal", "Só o pagamento final"],
+      "c": 1,
+      "x": "Pagar não apaga o atraso; ele fica registrado até que vença o prazo de conservação."
+    },
+    {
+      "p": "Alguém oferece apagar o seu mau histórico em troca de um pagamento. O que é mais provável?",
+      "o": ["Um serviço legal e rápido", "Uma fraude", "Um trâmite da CONDUSEF"],
+      "c": 1,
+      "x": "Os registros corretos só são apagados pelo prazo legal; o que você pode fazer de graça é contestar erros."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "mito", "texto": "«Estar no birô de crédito é ruim»: todo mundo que já teve crédito está lá." },
+    { "tipo": "dato", "texto": "No México você pode pedir grátis o seu relatório de crédito a cada 12 meses." },
+    { "tipo": "error", "texto": "Pagar alguém para «limpar» o seu histórico de crédito." }
+  ]
+}

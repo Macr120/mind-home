@@ -17,7 +17,7 @@ export function AprenderFilosofia({ leccionInicial }: { leccionInicial?: string 
       ruta={RUTA_FILOSOFIA}
       generadores={{}}
       contenido={useContenidoFilosofia()}
-      tituloPilar={t('biblioteca.nodo.filosofia', 'Filosofía y pensamiento')}
+      tituloPilar={t('biblioteca.nodo.filosofia', 'Filosofía y religión')}
       color={COLOR}
       opTutor={OP_TUTOR}
       leccionInicial={leccionInicial}

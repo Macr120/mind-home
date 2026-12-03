@@ -1,0 +1,213 @@
+{
+  "titulo": "Seguro de hogar",
+  "esencial": "El seguro de hogar (o de casa habitación) paga la reparación o reposición de tu vivienda y de lo que hay dentro si se dañan por incendio, fenómenos naturales, robo u otros riesgos cubiertos, y suele incluir la responsabilidad civil por daños que causes a otros. Si rentas, puedes asegurar solo tus contenidos y tu responsabilidad.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Es un [[que-es-un-seguro|seguro de daños]] que protege tu patrimonio en casa. Se arma por secciones, y cada una tiene su suma asegurada [f1][f2]:"
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Sección",
+            "Qué cubre",
+            "Para quién"
+          ],
+          "filas": [
+            [
+              "**Edificio o construcción**",
+              "Muros, techos, instalaciones fijas (eléctrica, hidráulica, gas), acabados.",
+              "El dueño de la vivienda."
+            ],
+            [
+              "**Contenidos**",
+              "Muebles, ropa, electrodomésticos, aparatos electrónicos.",
+              "Dueño o inquilino."
+            ],
+            [
+              "**Responsabilidad civil familiar**",
+              "Daños que tú, tu familia o tus mascotas causen a terceros (una fuga que daña al vecino de abajo, una mordida).",
+              "Todos."
+            ],
+            [
+              "**Robo con violencia**",
+              "Bienes robados con violencia o forzando la entrada; las joyas y el efectivo suelen tener límites bajos.",
+              "Dueño o inquilino."
+            ],
+            [
+              "**Gastos extraordinarios**",
+              "Hotel o renta temporal si la casa queda inhabitable por un siniestro cubierto.",
+              "Todos."
+            ],
+            [
+              "**Cristales, equipo electrónico**",
+              "Rotura de vidrios; daños eléctricos a aparatos.",
+              "Opcional."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Si rentas, el dueño asegura el edificio; a ti te toca asegurar tus cosas y tu responsabilidad civil. Revisa tu [[contrato-de-arrendamiento|contrato de arrendamiento]]: algunos exigen la póliza de RC al inquilino [f3]."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**Riesgos cubiertos.** La base suele ser incendio, rayo y explosión. Otros riesgos se agregan y llevan sus propias reglas [f1][f2]:"
+        },
+        {
+          "t": "imagen",
+          "archivo": "casa-incendio.jpg",
+          "alt": "Restos carbonizados de una casa de madera tras un incendio, acordonados con cinta amarilla; al frente, un poste con el número 81.",
+          "pie": "Lo que queda de una vivienda después de un incendio. Sin seguro, la pérdida y la reconstrucción corren por cuenta del dueño."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Fenómenos hidrometeorológicos**: huracán, inundación, granizo. En zonas de riesgo pueden encarecerse mucho o llevar deducibles especiales.",
+            "**Terremoto y erupción volcánica**: casi siempre es una cobertura aparte, con deducible y coaseguro propios, expresados como porcentaje de la suma asegurada.",
+            "**Daños por agua**: fugas repentinas de tuberías; la humedad por falta de mantenimiento se excluye."
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Cuánto asegurar.** El edificio se asegura por su **valor de reconstrucción** (lo que costaría volver a construirlo), no por su precio de mercado, que incluye el terreno. Los contenidos pueden pagarse a **valor de reposición** (lo que cuesta comprar uno nuevo igual) o a **valor real** (descontando la depreciación); el primero cuesta más y paga más [f1][f3]."
+        },
+        {
+          "t": "p",
+          "texto": "**Infraseguro.** Si aseguras por menos de lo que vale, muchas pólizas aplican la **regla proporcional**: te pagan el daño en la misma proporción en que está asegurado el bien [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Caso",
+            "Valor de reconstrucción",
+            "Suma asegurada",
+            "Daño",
+            "Pago (antes de deducible)"
+          ],
+          "filas": [
+            [
+              "Bien asegurado",
+              "1 000 000",
+              "1 000 000",
+              "200 000",
+              "200 000"
+            ],
+            [
+              "Infraseguro al 60 %",
+              "1 000 000",
+              "600 000",
+              "200 000",
+              "200 000 × 0,6 = 120 000"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Para muchas familias la vivienda es el bien más valioso: un incendio o un sismo sin seguro puede borrar años de patrimonio, y además seguir pagando la hipoteca de una casa destruida.",
+            "Si compras con [[credito-hipotecario|crédito hipotecario]], el acreedor suele exigir un seguro de daños sobre la vivienda durante todo el crédito; suele cubrir solo el edificio, no tus contenidos ni tu RC [f2].",
+            "Un inventario con fotos y facturas de tus bienes facilita mucho cobrar un siniestro y ayuda a fijar la suma de contenidos.",
+            "Si vives en condominio, la póliza del edificio (si existe) cubre áreas comunes, no tu departamento por dentro; pregunta en la administración."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "«Aseguro mi casa por lo que me costó.» El precio incluye el terreno, que no se quema ni se cae; asegura el costo de reconstruir.",
+            "«El seguro de la hipoteca me cubre todo.» Normalmente solo la construcción, y a favor del banco.",
+            "«Si rento no necesito seguro.» El edificio no es tuyo, pero tus cosas y tu responsabilidad frente al dueño y a los vecinos sí.",
+            "«Sismo viene incluido.» En muchas pólizas es una cobertura adicional con su propio deducible."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "nota",
+          "texto": "Las coberturas catastróficas, sus deducibles y su disponibilidad dependen del país y de la zona. En México la CONDUSEF orienta sobre seguros de casa habitación [f2] y la AMIS publica información del mercado [f4]. Revisa las condiciones generales antes de firmar, como harías [[antes-de-firmar|con cualquier contrato]]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Ver mis activos",
+    "texto": "En Patrimonio del Despacho anota tu vivienda y el valor de tus contenidos: te ayuda a ver cuánto tendrías que asegurar."
+  },
+  "comprueba": [
+    {
+      "p": "¿Por qué valor conviene asegurar la construcción?",
+      "o": [
+        "Por su precio de venta con terreno",
+        "Por lo que costaría reconstruirla",
+        "Por el valor catastral"
+      ],
+      "c": 1,
+      "x": "El terreno no se destruye en un siniestro; lo que hay que reponer es la construcción."
+    },
+    {
+      "p": "Tu casa vale 1 000 000 de reconstrucción y la aseguraste por 500 000. Un daño de 100 000, con regla proporcional, ¿cuánto te pagan antes de deducible?",
+      "o": [
+        "100 000",
+        "50 000",
+        "Nada"
+      ],
+      "c": 1,
+      "x": "Está asegurada al 50 %: te pagan el 50 % del daño."
+    },
+    {
+      "p": "Rentas un departamento. ¿Qué te conviene asegurar?",
+      "o": [
+        "El edificio",
+        "Tus contenidos y tu responsabilidad civil",
+        "Nada, es del dueño"
+      ],
+      "c": 1,
+      "x": "El edificio lo asegura el dueño; lo tuyo son tus bienes y los daños que puedas causar."
+    },
+    {
+      "p": "¿Qué distingue el valor de reposición del valor real en contenidos?",
+      "o": [
+        "El de reposición descuenta la depreciación",
+        "El de reposición paga lo que cuesta uno nuevo igual",
+        "Son lo mismo"
+      ],
+      "c": 1,
+      "x": "El valor real descuenta el desgaste; el de reposición te permite comprar uno nuevo."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "error",
+      "texto": "Asegurar tu casa por su precio de venta: estás pagando por asegurar el terreno."
+    },
+    {
+      "tipo": "dato",
+      "texto": "Si aseguras tu casa a la mitad de su valor, te pueden pagar solo la mitad de cada daño."
+    },
+    {
+      "tipo": "mito",
+      "texto": "«Si rento no necesito seguro de hogar»: tus cosas y tu responsabilidad dicen lo contrario."
+    }
+  ]
+}

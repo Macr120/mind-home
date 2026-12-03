@@ -1,0 +1,132 @@
+{
+  "titulo": "Immobilien als Geldanlage",
+  "esencial": "In Immobilien zu investieren heißt, Gebäude oder Anteile daran zu kaufen, um Mieteinnahmen und Wertsteigerung zu erzielen. Die tatsächliche Rendite ergibt sich erst nach Abzug aller Kosten (Kauf, Steuern, Instandhaltung, Leerstand, Kredit), und im Gegenzug erfordert sie viel Kapital, ist wenig liquide und konzentriert das Risiko.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Eine Anlageimmobilie bringt auf zwei Wegen Geld: die **Miete**, die die Mieter zahlen, und die **Wertsteigerung**, also der Anstieg ihres Werts im Lauf der Zeit. Das eigene Zuhause ist ebenfalls ein Vermögenswert, bringt aber keine Miete in bar: Sein Nutzen ist, dass man keine Miete zahlt (verglichen unter [[rentar-o-comprar|Mieten oder kaufen?]])."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Anlageform", "Was es ist", "Merkmale"],
+          "filas": [
+            ["Direkte Immobilie", "Ein Haus, eine Wohnung, ein Ladenlokal oder ein Grundstück kaufen, um es zu vermieten oder weiterzuverkaufen.", "Volle Kontrolle; viel Kapital, Verwaltungsaufwand und geringe Liquidität."],
+            ["Börsennotierte Immobilien-Treuhandgesellschaften", "Vehikel, die Immobilien besitzen und vermieten und den Großteil ihrer Einnahmen ausschütten; sie werden an der Börse gehandelt. In den USA heißen sie REITs, in Mexiko FIBRAS [f3].", "Kleine Beträge, Börsenliquidität und Streuung über viele Immobilien; ihr Kurs bewegt sich wie der von Aktien."],
+            ["Nicht börsennotierte Immobilienfonds und Crowdinvesting-Plattformen", "Anteile an Projekten oder Immobilienportfolios.", "Können schwer verkäuflich und weniger transparent sein [f3]."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Die Grundkennzahl ist die **Nettomietrendite** (*cap rate*): was die Immobilie in einem Jahr nach Betriebskosten einbringt, geteilt durch ihren Wert [f4]. Dazu kommt (oder davon geht ab) die Wertänderung der Immobilie."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Jährliche Position (Beispiel)", "Betrag"],
+          "filas": [
+            ["Kaufpreis der Wohnung", "2.000.000"],
+            ["Bruttomiete: 12.000 × 12 Monate", "144.000"],
+            ["Ein Monat Leerstand pro Jahr", "−12.000"],
+            ["[[predial-y-mantenimiento|Grundsteuer, Hausgeld]] und Reparaturen", "−20.000"],
+            ["Versicherung und Verwaltung", "−8.000"],
+            ["Nettobetriebsergebnis", "104.000"],
+            ["Nettorendite auf den Kaufpreis", "5,2 %"]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Die 7,2 % brutto (144.000 / 2.000.000) schrumpfen auf 5,2 % netto, noch vor der Steuer auf Mieteinnahmen, die vom Land abhängt (siehe [[impuesto-sobre-la-renta|Einkommensteuer]]). Außerdem müssen im ersten Jahr die [[enganche-y-gastos-de-compra|Kaufnebenkosten]] (Grunderwerbsteuer, Notar, Gutachten) abgezogen werden, die erst durch Jahre an Mieteinnahmen wieder hereinkommen. Die Zahlen sind beispielhaft."
+        },
+        {
+          "t": "p",
+          "texto": "Mit einem [[credito-hipotecario|Hypothekendarlehen]] kommt die **Hebelwirkung** ins Spiel: Du investierst nur die Anzahlung, den Rest stellt die Bank. Bringt die Immobilie mehr als der Kreditzins, vervielfacht sich der Gewinn auf dein Geld; bringt sie weniger oder verliert sie an Wert, vervielfacht sich auch der Verlust, und die Monatsrate ist fällig, selbst wenn es keinen Mieter gibt."
+        },
+        {
+          "t": "p",
+          "texto": "Langfristig ergab eine Studie über 16 Industrieländer zwischen 1870 und 2015, dass Wohnimmobilien aus Miete und Wertsteigerung zusammen im Schnitt rund 7 % reale Rendite pro Jahr erzielten, ähnlich wie Aktien und mit etwa der Hälfte ihrer Schwankung [f1] [f2]. Das sind nationale, gestreute Indizes: Eine einzelne Immobilie kann viel besser oder viel schlechter abschneiden."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Sie ist für viele Familien die größte Investition** und bestimmt daher meist ihr Vermögen und ihr Risiko: wenig [[diversificacion|Streuung]], wenn alles in einer Immobilie oder einer Stadt steckt.",
+            "**Mieten passen sich im Lauf der Zeit tendenziell der Inflation an**, was einen Teil der Kaufkraft schützt, auch wenn Verträge die Miete für bestimmte Zeiträume festschreiben.",
+            "**Sie ist wenig liquide**: Ein Verkauf kann Monate dauern und kostet Provisionen und Steuern; als Notgroschen taugt sie nicht.",
+            "**Sie macht Arbeit**: Mieter finden, Miete einziehen, reparieren und die Regeln des [[contrato-de-arrendamiento|Mietvertrags]] kennen, oder jemanden dafür bezahlen.",
+            "**Börsennotierte Treuhandgesellschaften** ermöglichen es, mit wenig Geld und verteilt auf viele Immobilien in den Sektor zu investieren [f3]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Annahme", "Was tatsächlich passiert"],
+          "filas": [
+            ["„Immobilien verlieren nie an Wert“", "Doch: In der [[crisis-financiera-de-2008|Krise von 2008]] fielen die Hauspreise in mehreren Ländern stark, und viele Eigentümer schuldeten mehr, als ihr Haus wert war."],
+            ["„Die Miete ist reiner Gewinn“", "Abzuziehen sind Leerstand, Instandhaltung, Grundsteuer, Versicherungen, Steuern und die Kreditkosten."],
+            ["„Ein Kauf vom Bauträger vor Fertigstellung lohnt sich immer“", "Er bringt das Risiko von Verzögerungen, Projektänderungen oder ausbleibender Übergabe mit sich."],
+            ["„Mein Haus ist meine beste Investition“", "Es ist ein wertvoller Vermögenswert, aber sein Unterhalt kostet, und es bringt keine Einnahmen, solange du darin wohnst."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Die historischen Renditen von Wohnimmobilien sind schwer genau zu messen (Instandhaltungskosten, kalkulatorische Mieten, Datenqualität) und schwanken stark nach Land, Stadt und Epoche [f1]. Die Regeln für Steuern, Vermietung und Kredite hängen vom Land ab."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Meine Immobilien erfassen",
+    "texto": "Füge unter Vermögen · Anlagen die Immobilie in „Güter und Eigentum“ mit dem Prozentsatz hinzu, um den sie jährlich steigen oder fallen soll, und ihre Hypothek unter Verbindlichkeiten."
+  },
+  "comprueba": [
+    {
+      "p": "Ein Ladenlokal ist 1.000.000 wert, wird für 90.000 im Jahr vermietet, und seine jährlichen Kosten betragen 30.000. Wie hoch ist seine Nettorendite auf den Preis?",
+      "o": ["9 %", "6 %", "3 %"],
+      "c": 1,
+      "x": "(90.000 − 30.000) / 1.000.000 = 6 %."
+    },
+    {
+      "p": "Was bewirkt die Hebelwirkung eines Hypothekendarlehens?",
+      "o": ["Sie beseitigt das Risiko", "Sie vervielfacht Gewinn und auch Verlust auf dein Geld", "Sie senkt nur die Steuern"],
+      "c": 1,
+      "x": "Du setzt weniger eigenes Geld ein, also wiegt jede Wertänderung darauf schwerer."
+    },
+    {
+      "p": "Warum taugt eine Immobilie nicht als Notgroschen?",
+      "o": ["Weil sie an Wert verliert", "Weil der Verkauf dauert und kostet", "Weil sie Steuern kostet"],
+      "c": 1,
+      "x": "Sie ist wenig liquide: Du kannst sie nicht schnell und ohne Kosten in Bargeld verwandeln."
+    },
+    {
+      "p": "Welchen Vorteil hat eine börsennotierte Immobilien-Treuhandgesellschaft (FIBRA oder REIT) gegenüber dem Kauf einer Wohnung?",
+      "o": ["Sie kann nicht fallen", "Man investiert mit wenig Geld in viele Immobilien und verkauft an der Börse", "Sie zahlt nie Steuern"],
+      "c": 1,
+      "x": "Sie streut und ist liquide, auch wenn ihr Kurs wie der von Aktien schwankt."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Eine Mietrendite von 7,2 % brutto kann vor Steuern auf 5,2 % netto schrumpfen." },
+    { "tipo": "mito", "texto": "„Immobilien verlieren nie an Wert“: Frag jemanden, der 2006 gekauft hat." },
+    { "tipo": "error", "texto": "Die Rentabilität einer Wohnung berechnen, ohne Leerstand und Instandhaltung abzuziehen." }
+  ]
+}

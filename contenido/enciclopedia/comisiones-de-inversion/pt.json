@@ -1,0 +1,142 @@
+{
+  "titulo": "Taxas de investimento",
+  "esencial": "As taxas são o que você paga a intermediários e gestores para investir: para comprar e vender, para administrar seu dinheiro, para guardá-lo ou para receber assessoria. Parecem pequenas porque são expressas em porcentagens anuais, mas são cobradas todos os anos sobre um saldo que cresce e seu efeito se compõe: em décadas, podem levar uma parte grande do resultado.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Todo intermediário cobra pelo seu serviço. Algumas taxas são pagas à parte e aparecem no seu extrato; outras são descontadas dentro do produto, como as despesas de um fundo, que reduzem seu valor sem aparecer como uma cobrança [f1] [f2]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Tipo", "Quando é cobrada", "Exemplo"],
+          "filas": [
+            ["Por operação ou corretagem", "A cada compra ou venda.", "Uma porcentagem ou um valor fixo por ordem [f3]."],
+            ["Spread de compra e venda", "Ao negociar: você compra um pouco mais caro do que conseguiria vender.", "Comum em moedas, [[criptomonedas|criptoativos]] e papéis pouco negociados."],
+            ["Despesas anuais ou taxa de administração", "Todo ano, sobre o saldo.", "A porcentagem de despesas de um fundo [f2]."],
+            ["De entrada ou de saída", "Ao comprar ou resgatar cotas de um fundo.", "Uma porcentagem do que você investe ou retira [f1]."],
+            ["De performance", "Quando o gestor supera uma meta.", "Uma porcentagem do ganho acima de um índice."],
+            ["De assessoria ou gestão de carteira", "Todo ano, sobre o saldo, ou por hora.", "Uma porcentagem dos ativos que administram para você [f3]."],
+            ["De custódia ou de manutenção de conta", "Periódica, por manter a conta.", "Tarifa mensal ou anual, às vezes quando o saldo é baixo."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Uma taxa anual $c$ é descontada todo ano do saldo que já cresceu, então o fator de crescimento anual passa de $(1+r)$ para $(1+r)(1-c)$. Depois de $n$ anos, o que sobra em comparação a não pagá-la é $(1-c)^n$: com 1 % ao ano, em 10 anos você conserva cerca de 90 % do resultado; em 20, 82 %; em 30, 74 %. É o mesmo mecanismo dos [[interes-compuesto|juros compostos]], mas contra você [f4]."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": { "var": "n", "nombre": "Anos", "desde": 0, "hasta": 40 },
+          "y": { "nombre": "Saldo" },
+          "series": [
+            { "expr": "C*(1+r)^n", "nombre": "Sem taxas" },
+            { "expr": "C*((1+r)*(1-c))^n", "nombre": "Com taxa anual" }
+          ],
+          "parametros": [
+            { "var": "r", "nombre": "Rentabilidade anual antes das taxas", "min": 0, "max": 0.12, "paso": 0.005, "valor": 0.06, "formato": "%" },
+            { "var": "c", "nombre": "Taxa anual", "min": 0, "max": 0.03, "paso": 0.001, "valor": 0.01, "formato": "%" },
+            { "var": "C", "nombre": "Investimento inicial", "min": 10000, "max": 1000000, "paso": 10000, "valor": 100000 }
+          ],
+          "pie": "A distância entre as curvas aumenta a cada ano. Mova a taxa de 0,2 % para 2 % e veja quanto o saldo muda em 30 anos."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["100.000 a 6 % ao ano durante 30 anos", "Saldo final", "Em comparação a sem taxa"],
+          "filas": [
+            ["Sem taxa", "574.349", "—"],
+            ["0,2 % ao ano", "540.869", "−5,8 %"],
+            ["1 % ao ano", "424.846", "−26 %"],
+            ["2 % ao ano", "313.298", "−45 %"]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Os cálculos supõem uma rentabilidade constante, apenas para ilustrar. A taxa é cobrada mesmo que o mercado caia, enquanto a rentabilidade não é garantida: um custo de 2 % diante de uma rentabilidade esperada de 6 % é um terço do ganho esperado."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Dois fundos investem nas mesmas coisas e a carteira rende 7 % ao ano. O fundo A cobra 0,3 % de despesas e o B, 1,8 %. Você investe 50.000 durante 25 anos. Quanto você tem em cada um?",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Fundo A: fator anual 1,07 · 0,997.", "tex": "50.000 \\cdot (1{,}07 \\cdot 0{,}997)^{25} \\approx 50.000 \\cdot 5{,}035 \\approx 251.700" },
+        { "texto": "Fundo B: fator anual 1,07 · 0,982.", "tex": "50.000 \\cdot (1{,}07 \\cdot 0{,}982)^{25} \\approx 50.000 \\cdot 3{,}447 \\approx 172.300" },
+        { "texto": "Com a mesma carteira, a diferença de 1,5 ponto de taxa deixa cerca de 79.400 a menos no fundo B." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**É a única parte certa da rentabilidade**: você não controla o mercado, mas controla quanto paga. Comparar a porcentagem de despesas entre [[fondos-de-inversion|fundos de investimento]] semelhantes está entre as comparações mais úteis [f2].",
+            "**Explica boa parte do atrativo dos [[fondos-indexados-y-etf|fundos indexados]]**: eles obtêm a rentabilidade do mercado com custos baixos.",
+            "**Pesa mais quanto mais longo o prazo**, por isso importa tanto na [[ahorro-para-el-retiro|poupança para a aposentadoria]].",
+            "**Soma-se a outros descontos**: depois das taxas vêm o [[impuesto-sobre-la-renta|imposto de renda]] e a inflação; o que sobra é a sua [[rendimiento-real-e-inflacion|rentabilidade real]].",
+            "**Pergunte sempre**: quanto custa no total por ano, que cobranças existem para entrar ou sair e como ganha dinheiro quem assessora você [f3]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Ideia", "O que acontece na realidade"],
+          "filas": [
+            ["«1 % é quase nada»", "Em 30 anos, pode levar um quarto do saldo final."],
+            ["«Se eu pagar mais, o gestor vai render mais»", "Uma taxa alta não garante um resultado melhor; o custo, sim, é certo."],
+            ["«Não pago taxas porque a plataforma é grátis»", "Ela pode cobrar pelo spread, pela custódia ou receber pagamentos de terceiros; leia o documento de custos."],
+            ["«Só importa a taxa de compra»", "Em investimentos de longo prazo, as despesas anuais recorrentes pesam mais."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Simular em Finanças",
+    "texto": "Em Metas · Poupança/Investimento, use o simulador de juros compostos duas vezes: com a taxa esperada e com essa taxa menos a taxa de administração do seu produto. A diferença final é o que isso custaria a você."
+  },
+  "comprueba": [
+    {
+      "p": "Com uma taxa de 1 % ao ano, que fração do resultado sem taxa você conserva em 30 anos?",
+      "o": ["Cerca de 99 %", "Cerca de 74 %", "Cerca de 30 %"],
+      "c": 1,
+      "x": "0,99³⁰ ≈ 0,74: a taxa se compõe ano após ano."
+    },
+    {
+      "p": "Onde aparece a porcentagem de despesas anuais de um fundo?",
+      "o": ["Como cobrança separada no extrato", "Descontada dentro do valor do fundo e declarada no prospecto", "Ela não existe"],
+      "c": 1,
+      "x": "É subtraída do patrimônio do fundo, por isso vale a pena lê-la nos documentos dele."
+    },
+    {
+      "p": "Dois fundos investem nas mesmas coisas; um cobra 0,3 % e o outro 1,8 %. O que você espera no longo prazo?",
+      "o": ["O mesmo", "Mais no barato, pela diferença de custos", "Mais no caro, porque cobra mais"],
+      "c": 1,
+      "x": "Com a mesma carteira, a única diferença é o custo, e ele se compõe."
+    },
+    {
+      "p": "O mercado cai 10 % em um ano. O que acontece com a taxa anual do fundo?",
+      "o": ["É cobrada do mesmo jeito", "Não é cobrada", "É devolvida"],
+      "c": 0,
+      "x": "A taxa é cobrada sobre o saldo, quer o mercado suba ou caia."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Uma taxa de 1 % ao ano pode levar um quarto da sua poupança em 30 anos." },
+    { "tipo": "mito", "texto": "«Se eu pagar mais taxa, meu fundo vai render mais»." },
+    { "tipo": "pregunta", "texto": "Quanto a «pequena» taxa do seu fundo custa de verdade para você?" }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "titulo": "Orçamento com renda variável",
+  "esencial": "Faça o orçamento sobre uma renda-base prudente (a dos seus meses fracos, não a média), coloque tudo o que receber numa conta-colchão e pague a si mesmo dali um «salário» fixo todo mês; o que sobrar nos meses bons recompõe o colchão, a reserva de emergência e as suas metas.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Viver com um gasto estável mesmo que o que você recebe suba e desça: comissões, gorjetas, trabalho por projeto, temporadas, [[trabajo-independiente|trabalho autônomo]] ou negócio próprio. Um [[presupuesto-personal|orçamento]] mensal comum supõe uma renda que se repete; aqui é preciso separar **quando o dinheiro chega** de **quando ele é gasto**."
+        },
+        {
+          "t": "p",
+          "texto": "Não é um problema raro: o acompanhamento das receitas e despesas de centenas de famílias norte-americanas durante um ano mostrou que os altos e baixos de mês a mês, e não só o nível de renda, são uma fonte central de insegurança financeira [f3]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Sua renda líquida dos últimos 12 meses (extratos, notas fiscais, recibos).",
+            "Sua lista de [[gastos-fijos-y-variables|gastos fixos e variáveis]], separando necessidades de dispensáveis.",
+            "Duas contas: uma **colchão**, onde entra tudo o que você recebe, e outra de **gastos**, da qual você vive.",
+            "Se você trabalha por conta própria, saber quais impostos lhe cabem e de quanto em quanto tempo são pagos."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Separe os impostos ao receber**, não ao declarar: o dinheiro de um mês bom parece seu, mas uma parte é do fisco. A porcentagem depende do seu regime e do seu país; veja [[impuestos-del-trabajo-independiente|impostos do trabalho autônomo]].",
+            "**Não use crédito para nivelar os meses ruins**: o [[tarjeta-de-credito|cartão]] ou os empréstimos rápidos transformam um aperto temporário em dívida com juros; os empréstimos informais de agiota («gota a gota») podem ser [[creditos-abusivos|abusivos]] e perigosos.",
+            "**Sua reserva de emergência deve ser maior** que a de alguém com salário fixo: com renda variável é preciso mais reserva [f2]. Guarde-a numa conta regulada e disponível.",
+            "Nunca compartilhe suas senhas bancárias com clientes ou plataformas para «agilizar pagamentos»; receba por meios oficiais e guarde os comprovantes."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "**Mapeie sua renda de 12 meses** e classifique-a: regular, irregular, sazonal e única [f1]. Assim você vê que parte pode dar como certa e quais são seus meses fracos." },
+            { "texto": "**Calcule sua renda-base**: a média dos seus três meses mais baixos do ano, ou o mês mais baixo se quiser mais margem. Não use a média geral: ela deixa você no aperto em metade dos meses." },
+            { "texto": "**Monte um orçamento-base** que caiba nessa renda: necessidades, mínimos das dívidas e uma poupança pequena. Esse total será o seu «salário» mensal." },
+            { "texto": "**Faça uma lista de cortes por níveis**, escrita de antemão: o que você tira primeiro se num mês não der (saídas, assinaturas) e o que vem depois." },
+            { "texto": "**Todo recebimento entra na conta-colchão.** De cada recebimento, separe primeiro a porcentagem dos impostos numa subconta." },
+            { "texto": "**Pague o seu salário** no mesmo dia todo mês: uma transferência fixa da conta-colchão para a de gastos. Você pode automatizá-la (veja [[ahorro-automatico|poupança automática]])." },
+            { "texto": "**Defina um teto para o colchão**, por exemplo dois ou três salários. O que passar disso vai, nesta ordem, para completar sua [[fondo-de-emergencia|reserva de emergência]], pagar dívidas caras e para as suas metas." },
+            { "texto": "**Num mês ruim**, o colchão paga o salário completo. Se o colchão cair abaixo de um salário, aplique sua lista de cortes até que ele se recupere." },
+            { "texto": "**Recalcule a cada três meses** a renda-base com os dados novos; se seus meses fracos melhorarem, aumente o salário com calma." }
+          ]
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Mês", "Recebido", "Salário que você se paga", "Colchão no fechamento"],
+          "filas": [
+            ["Início", "—", "—", "12.000"],
+            ["1", "9.000", "12.000", "9.000"],
+            ["2", "22.000", "12.000", "19.000"],
+            ["3", "15.000", "12.000", "22.000"],
+            ["4", "8.000", "12.000", "18.000"],
+            ["5", "26.000", "12.000", "32.000 → 8.000 para metas → 24.000"],
+            ["6", "12.000", "12.000", "24.000"]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Exemplo com um teto de colchão de 24.000 (dois salários) e impostos já separados. O recebido tem média de uns 15.300 por mês, mas o salário de 12.000 é pago completo até no mês 4, quando entraram só 8.000."
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Erro", "O que acontece", "Como evitar"],
+          "filas": [
+            ["Orçar com o mês bom ou com a média", "Você gasta no nível alto e os meses fracos terminam em dívida.", "Use a renda-base dos seus meses fracos."],
+            ["Gastar a cada mês o que entrou naquele mês", "Seu padrão de vida sobe e desce com a renda, e cada aperto é uma crise.", "Conta-colchão e salário fixo."],
+            ["Esquecer os impostos", "Chega a declaração e não há com o que pagar.", "Separe-os ao receber, numa subconta própria."],
+            ["Aumentar o salário depois de um mês bom", "Um mês bom isolado não muda sua renda-base.", "Revise o salário a cada trimestre com dados do ano inteiro."],
+            ["Não ter lista de cortes", "No mês ruim você decide às pressas e corta o que não devia.", "Escreva-a quando estiver tranquilo."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Situação", "Ajuste"],
+          "filas": [
+            ["Salário-base mais comissões ou gorjetas", "Orce com o salário-base; as comissões vão direto para o colchão e para as metas."],
+            ["Renda sazonal (turismo, colheitas, fim de ano)", "Planeje o ano inteiro: o da alta temporada deve cobrir os meses da baixa."],
+            ["Pagamentos grandes e espaçados (projetos)", "Divida cada pagamento pelos meses que ele deve durar antes de gastá-lo."],
+            ["Casa com uma renda fixa e outra variável", "Gastos fixos com a renda estável; a variável vai para o colchão, a poupança e os gastos flexíveis."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Todo mês você se paga o mesmo salário, mesmo que tenha recebido menos.",
+            "Nos últimos 12 meses você não usou o cartão nem empréstimos para cobrir um mês fraco.",
+            "Seu colchão está entre um e três salários e sua reserva de emergência cresce com os excedentes.",
+            "Quando chega a declaração de impostos, o dinheiro já está separado."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Ver minhas receitas em Finanças",
+    "texto": "Em Fluxo › Receitas registre cada recebimento com sua data; compare os meses em Balanço para encontrar sua renda-base e defina com ela o seu orçamento mensal."
+  },
+  "comprueba": [
+    {
+      "p": "Sua renda no ano vai de 8.000 a 30.000 e a média é de 16.000. Sobre qual número você monta o orçamento-base?",
+      "o": ["30.000, o melhor mês", "16.000, a média", "Perto do que você recebe nos seus meses fracos"],
+      "c": 2,
+      "x": "Com a média faltaria dinheiro em metade dos meses; a renda-base protege os meses fracos."
+    },
+    {
+      "p": "Para que serve a conta-colchão?",
+      "o": ["Para investir em ações", "Para receber tudo o que você ganha e pagar a si mesmo um salário estável", "Para pagar o cartão"],
+      "c": 1,
+      "x": "Ela separa quando o dinheiro chega de quando ele é gasto."
+    },
+    {
+      "p": "Você recebeu por um projeto de 40.000 que vai levar quatro meses. O que você faz?",
+      "o": ["Gasto neste mês", "Separo os impostos e distribuo como salário dos quatro meses", "Aumento meu salário para 40.000"],
+      "c": 1,
+      "x": "Um pagamento grande deve sustentar você durante todo o tempo que ele cobre, e uma parte é de impostos."
+    },
+    {
+      "p": "Com renda variável, como deve ser a sua reserva de emergência em relação à de alguém com salário fixo?",
+      "o": ["Menor", "Igual", "Maior"],
+      "c": 2,
+      "x": "Com renda variável é preciso mais reserva, porque os apertos são mais prováveis e difíceis de prever."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "error", "texto": "Fazer o orçamento com o mês bom: é assim que os freelancers se endividam." },
+    { "tipo": "dato", "texto": "Com 12.000 de salário fixo e um colchão, o mês em que você só recebeu 8.000 deixa de ser crise." },
+    { "tipo": "pregunta", "texto": "E se você pagasse um salário a si mesmo, mesmo sem ter chefe?" }
+  ]
+}

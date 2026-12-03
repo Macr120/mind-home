@@ -1,0 +1,225 @@
+{
+  "titulo": "Investor profile",
+  "esencial": "Your investor profile sums up how much risk you should take on given your goals, your time frames, your financial situation, what you know and how well you can stand watching your money fall. It is defined before choosing investments and reviewed when your life changes.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Knowing which types of investment suit you and which don't, with criteria of your own instead of whatever is being recommended at the moment. It is the basis for deciding how to divide your money ([[diversificacion|asset allocation]]) [f2]. Many intermediaries are required to determine your profile before recommending anything: in Mexico it is required by the CNBV (the National Banking and Securities Commission) in its investment services rules [f4]; in the United States, by FINRA's suitability rule [f3]; in the European Union, by the MiFID II regulations."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Profile (indicative)",
+            "Priority",
+            "What it tolerates"
+          ],
+          "filas": [
+            [
+              "Conservative",
+              "Preserving capital and having liquidity.",
+              "Little variation; accepts low returns."
+            ],
+            [
+              "Moderate",
+              "Balance between growth and stability.",
+              "Moderate temporary drops."
+            ],
+            [
+              "Aggressive or growth-oriented",
+              "Long-term growth.",
+              "Sharp, long drops in exchange for a higher expected return."
+            ]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "The names and number of profiles vary between intermediaries and countries; what matters are the criteria below, not the label."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Your list of goals with an amount and a date: retirement, a home, education. If you don't have one yet, start with your [[metas-de-ahorro|savings goals]].",
+            "Your monthly income and expenses, and how stable your income is.",
+            "Your debts, with their interest rates.",
+            "How much you have in your [[fondo-de-emergencia|emergency fund]].",
+            "An honest idea of which investments you know and which you've had."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "The profile questionnaire is administered by the authorized intermediary; no legitimate party needs your passwords or needs you to transfer money to a personal account to \"build your profile\".",
+            "If an adviser suggests answering differently so they \"can offer you\" a riskier product, that's a red flag: the profile exists to protect you.",
+            "Be wary of anyone who promises high, steady returns regardless of your profile: it's the classic sign of fraud [f5].",
+            "Check that the intermediary is authorized by your country's regulator (in Mexico, the CNBV)."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Sort out the urgent things first.** Before investing with risk, have an emergency fund and pay off expensive debt: no investment reliably earns what a revolving credit card costs (see [[metodo-avalancha|avalanche method]])."
+            },
+            {
+              "texto": "**Define what for and by when.** Give each goal its time frame: short (less than 3 years), medium or long (more than 10). Time frame is the factor that weighs most; [[horizonte-de-inversion|investment horizon]] explains it [f2]."
+            },
+            {
+              "texto": "**Measure your capacity to take risk.** It's objective: how much you could lose without affecting your life. Stable income, no dependents and a long time frame = more capacity; variable income or near-term goals = less."
+            },
+            {
+              "texto": "**Measure your tolerance.** It's psychological: how you would react if your investment fell 20% or 30% in a few months [f1]. If you know you'd sell in a panic, your real profile is more conservative than your numbers allow."
+            },
+            {
+              "texto": "**Assess your knowledge and experience.** Invest only in what you understand: how it makes money, what it charges and how you can lose."
+            },
+            {
+              "texto": "**Take the lower of the two.** If your capacity and your tolerance don't match, use the lower one: investing above your tolerance leads to selling at the worst moment."
+            },
+            {
+              "texto": "**Translate it into an allocation.** Decide what percentage goes to growth investments (such as [[acciones|stocks]]) and what part to stability (such as [[bonos-y-renta-fija|bonds and fixed income]]) for each goal [f2]."
+            },
+            {
+              "texto": "**Write it down and review it.** Record your profile and your allocation; review them once a year and whenever something big changes: job, children, an inheritance, the goal getting closer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Mistake",
+            "What happens",
+            "How to avoid it"
+          ],
+          "filas": [
+            [
+              "Answering the questionnaire as the \"ideal investor\"",
+              "You're offered products you won't be able to stomach in a downturn.",
+              "Answer with what you would do, not what you'd like to do."
+            ],
+            [
+              "One profile for everything",
+              "Next year's down-payment money is invested the same way as your retirement money.",
+              "One profile per goal, according to its time frame."
+            ],
+            [
+              "Measuring your tolerance in a rising market",
+              "Everyone feels aggressive when everything is going up.",
+              "Picture concrete loss figures, in money rather than percentages."
+            ],
+            [
+              "Copying someone else's profile",
+              "Their time frame, income and temperament aren't yours.",
+              "Start from your own goals and situation."
+            ],
+            [
+              "Never reviewing it",
+              "Over the years the risk stops fitting.",
+              "Review it every year and with every big change."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Many of these mistakes come from biases studied by [[economia-del-comportamiento|behavioral economics]], such as overconfidence or loss aversion."
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "For each goal, you can state its time frame and what percentage is in growth investments.",
+            "If your portfolio fell 25% tomorrow, you know what you'd do and you wouldn't need that money.",
+            "You understand how each of your investments makes and loses money.",
+            "The profile your intermediary assigned you matches the one you defined yourself."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Organize my goals",
+    "texto": "In Goals · Savings/Investing, create each goal with its amount and date: each one's time frame is the first piece of data for your profile."
+  },
+  "comprueba": [
+    {
+      "p": "Your capacity to take risk is high, but you know you'd sell everything if you saw a 20% drop. Which profile should you use?",
+      "o": [
+        "Aggressive, because of your capacity",
+        "The more conservative of the two",
+        "It doesn't matter"
+      ],
+      "c": 1,
+      "x": "You take the lower one: a profile above your tolerance leads to selling at the worst moment."
+    },
+    {
+      "p": "You have a card with a revolving balance and want to start investing in the stock market. What comes first?",
+      "o": [
+        "Investing, so the money grows",
+        "Paying off the expensive debt and having an emergency fund",
+        "Filling out the bank's questionnaire"
+      ],
+      "c": 1,
+      "x": "No investment reliably earns what expensive debt costs."
+    },
+    {
+      "p": "You're saving for next year's down payment and for your retirement in 30 years. How do you apply your profile?",
+      "o": [
+        "One profile for everything",
+        "One per goal, according to its time frame",
+        "The retirement one, since it's the most important"
+      ],
+      "c": 1,
+      "x": "Time frame changes how much risk you can take: money you need soon shouldn't depend on the stock market."
+    },
+    {
+      "p": "An adviser suggests you tick \"aggressive\" so they can sell you a product. What does that indicate?",
+      "o": [
+        "That they're helping you",
+        "A red flag",
+        "A normal formality"
+      ],
+      "c": 1,
+      "x": "The profile exists to protect you from products that don't suit you; forcing it is bad practice."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "error",
+      "texto": "Answering the investor questionnaire as the person you'd like to be, not the person you are."
+    },
+    {
+      "tipo": "dato",
+      "texto": "If your capacity and your tolerance for risk don't match, the lower one rules."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "If your investment fell 25% tomorrow, would you sell or wait?"
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "titulo": "Qué es un seguro",
+  "esencial": "Un seguro es un contrato en el que pagas una cantidad pequeña y segura (la prima) para que una aseguradora te pague una pérdida grande e incierta si ocurre lo que cubre la póliza. Funciona porque la aseguradora junta a muchas personas con riesgos parecidos y las pérdidas de unos pocos se pagan con las primas de todos.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Un seguro **transfiere un riesgo**: cambias la posibilidad de una pérdida grande (un hospital, un choque, un incendio, la muerte de quien sostiene a la familia) por un gasto fijo y conocido. Es un [[que-es-un-contrato|contrato]]: la **póliza** dice qué riesgos cubre, por cuánto, con qué condiciones y qué queda fuera [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Término",
+            "Significado"
+          ],
+          "filas": [
+            [
+              "Asegurado / contratante",
+              "Quien está protegido y quien firma y paga; pueden ser personas distintas."
+            ],
+            [
+              "Beneficiario",
+              "Quien recibe el pago (en un seguro de vida, por ejemplo, las personas que tú designas)."
+            ],
+            [
+              "Prima",
+              "Lo que pagas por la protección, anual o en parcialidades."
+            ],
+            [
+              "Siniestro",
+              "El hecho cubierto que ocurre: el accidente, la enfermedad, el robo."
+            ],
+            [
+              "Suma asegurada",
+              "Lo máximo que paga la aseguradora por evento o por vigencia."
+            ],
+            [
+              "[[deducible-y-coaseguro|Deducible y coaseguro]]",
+              "La parte de la pérdida que pagas tú antes y después de que pague el seguro."
+            ],
+            [
+              "Exclusiones",
+              "Lo que la póliza no cubre aunque ocurra."
+            ],
+            [
+              "Condiciones generales",
+              "El documento con todas las reglas; es lo que vale ante un reclamo."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Se distinguen dos grandes familias: los seguros **de personas** (vida, gastos médicos, accidentes personales) y los **de daños** (auto, hogar, responsabilidad civil), que reponen el valor de lo perdido y no pueden dejarte con más de lo que tenías [f1]."
+        },
+        {
+          "t": "imagen",
+          "archivo": "cafe-lloyds.jpg",
+          "alt": "Grabado coloreado de un café londinense del siglo XVIII lleno de hombres con sombrero de tres picos que leen hojas de noticias y conversan.",
+          "pie": "El café de Edward Lloyd en Londres, en un grabado de 1789: ahí se reunían comerciantes y aseguradores de barcos, el origen del mercado de seguros Lloyd's."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**Mutualización del riesgo.** Nadie sabe si su casa se incendiará este año, pero entre 10 000 casas parecidas la proporción que se incendia es bastante estable. Esa regularidad es la **ley de los grandes números**: cuantos más asegurados, más se acerca la pérdida real a la esperada, y la aseguradora puede calcular cuánto cobrar [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "La prima se forma con la **pérdida esperada** (probabilidad × costo del siniestro), más los gastos de la aseguradora, las comisiones de venta, un margen por incertidumbre y su utilidad. Por eso, **en promedio, el asegurado paga más de lo que recupera**: lo que compra no es una ganancia, sino no quedar arruinado si le toca a él [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Ejemplo de cálculo (simplificado)",
+            "Valor"
+          ],
+          "filas": [
+            [
+              "Probabilidad de incendio en un año",
+              "1 en 1 000 (0,1 %)"
+            ],
+            [
+              "Costo si ocurre",
+              "800 000"
+            ],
+            [
+              "Pérdida esperada por casa",
+              "0,001 × 800 000 = 800"
+            ],
+            [
+              "Prima con gastos y margen (supón 40 % más)",
+              "1 120"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Dos problemas obligan a las aseguradoras a poner reglas [f1]:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Selección adversa**: quien sabe que tiene más riesgo tiene más interés en asegurarse. Por eso hay cuestionarios, exámenes médicos, preexistencias y periodos de espera, y por eso callar o falsear información puede anular la póliza.",
+            "**Riesgo moral**: estar asegurado puede volverte menos cuidadoso. Deducibles y coaseguros hacen que siempre pagues una parte y te importe evitar el siniestro."
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Cuando ocurre el siniestro, avisas a la aseguradora en el plazo que marca la póliza, entregas pruebas (facturas, actas, peritajes) y ella paga directamente al proveedor o te reembolsa, menos tu parte. Si te niega el pago sin razón puedes reclamar ante la autoridad financiera de tu país; en México, ante la CONDUSEF [f2] (ve [[presentar-una-queja|presentar una queja]])."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "La regla práctica es asegurar lo que **no podrías pagar** y absorber tú lo que sí: un seguro se justifica cuando la pérdida destruiría tus finanzas, aunque sea improbable [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "",
+            "Pérdida pequeña",
+            "Pérdida grande"
+          ],
+          "filas": [
+            [
+              "**Frecuente**",
+              "Pagarla con tu presupuesto y tu [[fondo-de-emergencia|fondo de emergencia]].",
+              "Prevenir y reducir el riesgo; el seguro sale carísimo."
+            ],
+            [
+              "**Rara**",
+              "Absorberla tú; asegurarla suele no compensar.",
+              "**Asegurarla**: es el caso ideal del seguro."
+            ]
+          ]
+        },
+        {
+          "t": "lista",
+          "items": [
+            "Una hospitalización grave, un juicio por atropellar a alguien o la muerte del sostén de la casa pueden costar años de ingresos: ahí el seguro protege todo lo demás que construiste.",
+            "Algunos seguros son **obligatorios según el país** (por ejemplo, la responsabilidad civil de auto en muchos lugares) o te los exige un crédito, como el de daños en un [[credito-hipotecario|crédito hipotecario]].",
+            "La prima es un gasto fijo: anótala en tu [[presupuesto-personal|presupuesto]] para no llevarte la sorpresa al renovar."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "«Si no lo uso, tiré el dinero.» Pagaste por no cargar con el riesgo ese año; es como el cinturón de seguridad que no llegaste a necesitar.",
+            "«Mi seguro lo cubre todo.» Cada póliza tiene exclusiones, topes y condiciones: lo que vale es lo que dicen las condiciones generales, no lo que prometió el vendedor [f2].",
+            "«Más barato es mejor.» Una prima baja puede esconder una suma asegurada corta, un deducible alto o exclusiones amplias. Se comparan coberturas iguales.",
+            "«Conviene asegurarlo todo.» Asegurar pérdidas pequeñas (un celular barato, una garantía extendida) suele costar más de lo que se recupera en promedio."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Hay riesgos que casi no se aseguran porque no cumplen las condiciones de un riesgo asegurable: que la pérdida sea accidental y medible, que haya muchos expuestos parecidos y que no le pegue a todos a la vez [f1]. Por eso guerras, pandemias o la inflación suelen ir excluidos, y las catástrofes naturales llevan reglas y deducibles especiales."
+        },
+        {
+          "t": "nota",
+          "texto": "Las leyes que regulan el contrato de seguro, los seguros obligatorios y la autoridad que supervisa cambian según el país. En México supervisa la Comisión Nacional de Seguros y Fianzas y atiende quejas la CONDUSEF [f2]; las aseguradoras se agrupan en la AMIS [f4]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Anotar mis primas",
+    "texto": "Registra en Gastos del Despacho cada seguro que pagas, con su fecha de renovación, para verlo dentro de tu presupuesto."
+  },
+  "comprueba": [
+    {
+      "p": "¿Por qué una aseguradora puede calcular cuánto cobrar si no sabe quién tendrá un siniestro?",
+      "o": [
+        "Porque adivina quién tendrá el accidente",
+        "Porque con muchos asegurados la proporción de siniestros es estable",
+        "Porque el gobierno le dice cuánto cobrar"
+      ],
+      "c": 1,
+      "x": "Es la ley de los grandes números: la pérdida total de un grupo grande se puede prever aunque la de cada persona no."
+    },
+    {
+      "p": "¿Qué riesgo conviene más asegurar?",
+      "o": [
+        "Uno raro pero que te arruinaría",
+        "Uno frecuente y barato",
+        "Cualquiera, mientras más mejor"
+      ],
+      "c": 0,
+      "x": "El seguro rinde más donde la pérdida sería impagable y poco probable; lo pequeño se cubre con el fondo de emergencia."
+    },
+    {
+      "p": "Un cliente oculta una enfermedad al contratar un seguro médico. ¿Qué problema intenta evitar la aseguradora con su cuestionario?",
+      "o": [
+        "Riesgo moral",
+        "Selección adversa",
+        "Inflación"
+      ],
+      "c": 1,
+      "x": "La selección adversa es que se aseguren sobre todo quienes saben que tienen más riesgo; ocultar información puede anular la cobertura."
+    },
+    {
+      "p": "En promedio, ¿quién gana dinero con un seguro?",
+      "o": [
+        "El asegurado",
+        "Nadie",
+        "La aseguradora"
+      ],
+      "c": 2,
+      "x": "La prima incluye gastos y utilidad sobre la pérdida esperada; el asegurado compra protección, no rendimiento."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "mito",
+      "texto": "«Si no usé mi seguro, tiré el dinero»: lo que compraste fue no cargar tú con el riesgo."
+    },
+    {
+      "tipo": "dato",
+      "texto": "En promedio pagas más de lo que recuperas, y aun así un seguro puede ser una gran decisión."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "¿Asegurarías tu celular o tu casa? La regla de lo raro y lo impagable responde."
+    }
+  ]
+}

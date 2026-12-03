@@ -333,6 +333,7 @@ function CuotaAgotada() {
     transporte: t('plan.suscribete.transporte', 'Suscríbete para buscar rutas en transporte público'),
     jev: t('plan.suscribete.jev', 'Suscríbete para jugar con la IA'),
     redes: t('plan.suscribete.redes', 'Suscríbete para publicar en tus redes'),
+    enciclopedia: t('plan.suscribete.enciclopedia', 'Suscríbete para guardar tu progreso'),
   }
 
   const titulo = pro

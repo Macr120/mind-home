@@ -1,0 +1,249 @@
+{
+  "titulo": "Rendement réel et inflation",
+  "esencial": "Le rendement réel est ce qui fait vraiment croître ton pouvoir d'achat : le rendement nominal une fois l'inflation déduite. Il se calcule comme $(1+i)/(1+\\pi) - 1$ ; si l'inflation dépasse le taux, tu perds même si le solde augmente.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Un placement rapporte en pesos (ou dans n'importe quelle monnaie), mais ce qui t'importe, c'est combien de choses tu pourras acheter avec cet argent. Le **rendement nominal** est le pourcentage de croissance du solde ; le **rendement réel** est le pourcentage de croissance de ton pouvoir d'achat, une fois l'[[inflacion|inflation]] déduite [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Terme",
+            "Signification"
+          ],
+          "filas": [
+            [
+              "Rendement nominal ($i$)",
+              "Ce dont le solde augmente en un an, en pourcentage. C'est le taux qu'annonce la banque ou le fonds."
+            ],
+            [
+              "Inflation ($\\pi$)",
+              "Ce dont les prix augmentent en moyenne en un an. Au Mexique, l'INEGI (l'institut national de statistique) la mesure avec l'INPC, l'indice national des prix à la consommation [f3]."
+            ],
+            [
+              "Rendement réel ($r$)",
+              "Ce dont ton pouvoir d'achat augmente : le nominal une fois l'inflation déduite."
+            ],
+            [
+              "Inflation anticipée",
+              "Celle qu'on prévoit pour les prochains mois ; elle sert à calculer le rendement réel *avant* d'investir."
+            ],
+            [
+              "Risque d'inflation",
+              "La possibilité que l'inflation absorbe le rendement d'un placement [f4]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Si tu places $C$ à un taux nominal $i$, au bout d'un an tu as $C(1+i)$. Mais les prix ont augmenté d'un facteur $(1+\\pi)$, donc en argent d'aujourd'hui cela équivaut à $C(1+i)/(1+\\pi)$. La croissance réelle est ce rapport moins un : l'**équation de Fisher** [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "Pour des taux faibles, on utilise l'approximation $r \\approx i - \\pi$. Elle est pratique, mais elle exagère le résultat quand les taux sont élevés : avec 30 % nominal et 25 % d'inflation, la soustraction donne 5 %, et la valeur exacte est $1{,}30/1{,}25 - 1 = 4$ %."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "n",
+            "nombre": "Années",
+            "desde": 0,
+            "hasta": 30
+          },
+          "y": {
+            "nombre": "Valeur"
+          },
+          "series": [
+            {
+              "expr": "C*(1+i)^n",
+              "nombre": "Solde nominal"
+            },
+            {
+              "expr": "C*((1+i)/(1+p))^n",
+              "nombre": "Solde en argent d'aujourd'hui"
+            },
+            {
+              "expr": "C",
+              "nombre": "Ce que tu as placé"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "i",
+              "nombre": "Rendement nominal",
+              "min": 0,
+              "max": 0.2,
+              "paso": 0.005,
+              "valor": 0.07,
+              "formato": "%"
+            },
+            {
+              "var": "p",
+              "nombre": "Inflation",
+              "min": 0,
+              "max": 0.2,
+              "paso": 0.005,
+              "valor": 0.05,
+              "formato": "%"
+            },
+            {
+              "var": "C",
+              "nombre": "Capital initial",
+              "min": 1000,
+              "max": 100000,
+              "paso": 1000,
+              "valor": 10000
+            }
+          ],
+          "pie": "Monte l'inflation jusqu'à égaler le rendement nominal : le solde continue de croître, mais la courbe en argent d'aujourd'hui reste plate. Si tu la dépasses, elle passe sous ce que tu as placé."
+        },
+        {
+          "t": "p",
+          "texto": "Les **impôts** portent sur le rendement nominal, pas sur le réel, et ils réduisent donc aussi le pouvoir d'achat. Exemple : tu obtiens 10 %, tu paies un impôt hypothétique de 20 % sur ce gain et l'inflation est de 4 %. Il te reste 8 % nominal et un réel de $1{,}08/1{,}04 - 1 \\approx 3{,}8$ %, et non les 5,8 % que donneraient 10 % et 4 % sans impôt. Les taux réels de chaque [[impuesto-sobre-la-renta|impôt sur le revenu]] dépendent du pays."
+        },
+        {
+          "t": "p",
+          "texto": "Au Mexique, les produits bancaires d'épargne et de placement indiquent la **GAT nominale** et la **GAT réelle** (le rendement annuel total) ; la réelle déduit l'inflation anticipée et peut être négative quand la nominale est inférieure à cette inflation. La Banque du Mexique (Banxico) propose un calculateur officiel [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "r = \\frac{1+i}{1+\\pi} - 1",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$r$ : rendement réel de la période, en décimal.",
+            "$i$ : rendement nominal de la période.",
+            "$\\pi$ : inflation de la même période.",
+            "Approximation pour des taux faibles : $r \\approx i - \\pi$.",
+            "Sur plusieurs années, il se compose comme l'[[interes-compuesto|intérêt composé]] : $C_n^{\\text{réel}} = C_0\\,[(1+i)/(1+\\pi)]^n$."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Tu as 50 000 sur un compte qui rapporte 6 % par an. L'inflation de l'année a été de 4,5 %. Combien as-tu vraiment gagné ?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Solde nominal en fin d'année.",
+          "tex": "50\\,000 \\cdot 1{,}06 = 53\\,000"
+        },
+        {
+          "texto": "Rendement réel avec l'équation de Fisher.",
+          "tex": "r = 1{,}06 / 1{,}045 - 1 \\approx 1{,}44\\,\\%"
+        },
+        {
+          "texto": "En argent du début d'année, tes 53 000 équivalent à environ 50 718 : tu as gagné environ 718 de pouvoir d'achat, pas 3 000.",
+          "tex": "53\\,000 / 1{,}045 \\approx 50\\,718"
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Garder des liquidités n'est pas neutre** : avec une inflation positive, l'argent immobile perd du pouvoir d'achat chaque année. Malgré cela, le [[fondo-de-emergencia|fonds d'urgence]] reste liquide à dessein : son rôle est d'être disponible, pas de rapporter.",
+            "**Comparer des placements exige le même langage** : un taux de 11 % dans un pays à 9 % d'inflation rapporte moins en termes réels qu'un 5 % là où l'inflation est de 2 %.",
+            "**Les objectifs à long terme se planifient en argent d'aujourd'hui** : si tu veux avoir « ce qui vaut aujourd'hui 100 000 » dans 15 ans, il te faudra davantage de pesos nominaux.",
+            "**Les taux réels négatifs** apparaissent quand l'inflation dépasse les taux d'intérêt ; ils sont fixés en partie par la [[banco-central-y-tasas|banque centrale]] et touchent surtout ceux qui épargnent dans des instruments à taux fixe comme les [[bonos-y-renta-fija|obligations]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "L'inflation officielle est une moyenne sur un panier de biens [f3] ; ton inflation personnelle peut être plus ou moins élevée selon ce que tu achètes (loyer, frais de scolarité, alimentation). De plus, le rendement réel calculé au moment d'investir utilise l'inflation *anticipée* : la réelle n'est connue qu'après coup."
+        },
+        {
+          "t": "nota",
+          "texto": "Lors d'épisodes d'[[hiperinflacion|hyperinflation]], l'approximation $i - \\pi$ ne sert plus du tout ; utilise toujours la formule exacte."
+        },
+        {
+          "t": "imagen",
+          "archivo": "billetes-zimbabue.jpg",
+          "alt": "Éventail de billets du Zimbabwe de 2008, de valeurs allant de dix à cent milliards de dollars.",
+          "pie": "Billets du Zimbabwe de 2008, pendant son hyperinflation : en quelques mois, il a fallu imprimer des coupures de cent milliards."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Le simuler dans Finances",
+    "texto": "Dans Patrimoine net · Prévision, saisis l'inflation que tu supposes et active « Le voir en monnaie constante » pour voir ton patrimoine futur en pouvoir d'achat actuel."
+  },
+  "comprueba": [
+    {
+      "p": "Ton placement rapporte 8 % et l'inflation est de 8 %. Que devient ton pouvoir d'achat ?",
+      "o": [
+        "Il augmente de 8 %",
+        "Il reste le même",
+        "Il baisse de 8 %"
+      ],
+      "c": 1,
+      "x": "(1,08 / 1,08) − 1 = 0 : le solde augmente, mais les prix augmentent autant."
+    },
+    {
+      "p": "Avec 30 % nominal et 25 % d'inflation, quel est le rendement réel exact ?",
+      "o": [
+        "5 %",
+        "4 %",
+        "55 %"
+      ],
+      "c": 1,
+      "x": "1,30 / 1,25 − 1 = 0,04. La simple soustraction (5 %) surestime quand les taux sont élevés."
+    },
+    {
+      "p": "Sur quel rendement les impôts sur les placements portent-ils normalement ?",
+      "o": [
+        "Sur le réel",
+        "Sur le nominal",
+        "Sur l'inflation"
+      ],
+      "c": 1,
+      "x": "Ils portent sur le gain en pesos, et peuvent donc laisser le rendement réel bien en dessous du nominal."
+    },
+    {
+      "p": "Une banque annonce une GAT nominale de 4 % et une GAT réelle négative. Qu'est-ce que cela signifie ?",
+      "o": [
+        "Que tu vas perdre des pesos",
+        "Que l'inflation anticipée dépasse 4 %",
+        "Que c'est une erreur de la banque"
+      ],
+      "c": 1,
+      "x": "Le solde augmentera en pesos, mais on s'attend à ce que les prix augmentent davantage."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Si ton argent rapporte 6 % et que l'inflation est de 4,5 %, tu ne gagnes vraiment que 1,44 %."
+    },
+    {
+      "tipo": "mito",
+      "texto": "« Si le solde augmente, je gagne » : pas si l'inflation monte plus vite."
+    },
+    {
+      "tipo": "error",
+      "texto": "Soustraire l'inflation du taux quand les deux sont élevés : avec 30 % et 25 %, tu ne gagnes pas 5 %, mais 4 %."
+    }
+  ]
+}

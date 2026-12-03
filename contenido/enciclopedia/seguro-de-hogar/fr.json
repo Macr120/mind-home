@@ -1,0 +1,213 @@
+{
+  "titulo": "Assurance habitation",
+  "esencial": "L'assurance habitation paie la réparation ou le remplacement de ton logement et de ce qu'il contient s'ils sont endommagés par un incendie, des phénomènes naturels, un vol ou d'autres risques couverts, et elle inclut généralement la responsabilité civile pour les dommages que tu causes à autrui. Si tu es locataire, tu peux assurer uniquement tes biens et ta responsabilité.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "C'est une [[que-es-un-seguro|assurance de dommages]] qui protège ton patrimoine à la maison. Elle se compose de plusieurs sections, chacune avec son propre capital assuré [f1][f2] :"
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Section",
+            "Ce qu'elle couvre",
+            "Pour qui"
+          ],
+          "filas": [
+            [
+              "**Bâtiment ou construction**",
+              "Murs, toits, installations fixes (électricité, plomberie, gaz), finitions.",
+              "Le propriétaire du logement."
+            ],
+            [
+              "**Contenu**",
+              "Meubles, vêtements, électroménager, appareils électroniques.",
+              "Propriétaire ou locataire."
+            ],
+            [
+              "**Responsabilité civile familiale**",
+              "Les dommages que toi, ta famille ou tes animaux causez à des tiers (une fuite qui abîme le voisin du dessous, une morsure).",
+              "Tout le monde."
+            ],
+            [
+              "**Vol avec violence**",
+              "Les biens volés avec violence ou par effraction ; les bijoux et l'argent liquide ont souvent des plafonds bas.",
+              "Propriétaire ou locataire."
+            ],
+            [
+              "**Frais supplémentaires**",
+              "Hôtel ou location temporaire si le logement devient inhabitable à cause d'un sinistre couvert.",
+              "Tout le monde."
+            ],
+            [
+              "**Bris de glace, matériel électronique**",
+              "Bris de vitres ; dommages électriques aux appareils.",
+              "En option."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Si tu es locataire, le propriétaire assure le bâtiment ; à toi d'assurer tes affaires et ta responsabilité civile. Relis ton [[contrato-de-arrendamiento|contrat de location]] : certains exigent du locataire une police de RC [f3]."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**Risques couverts.** La base comprend en général l'incendie, la foudre et l'explosion. D'autres risques s'ajoutent et ont leurs propres règles [f1][f2] :"
+        },
+        {
+          "t": "imagen",
+          "archivo": "casa-incendio.jpg",
+          "alt": "Restes calcinés d'une maison en bois après un incendie, entourés d'un ruban jaune ; au premier plan, un poteau portant le numéro 81.",
+          "pie": "Ce qu'il reste d'un logement après un incendie. Sans assurance, la perte et la reconstruction sont à la charge du propriétaire."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Phénomènes hydrométéorologiques** : ouragan, inondation, grêle. Dans les zones à risque, ils peuvent coûter beaucoup plus cher ou comporter des franchises spéciales.",
+            "**Tremblement de terre et éruption volcanique** : c'est presque toujours une garantie à part, avec sa propre franchise et sa propre coassurance, exprimées en pourcentage du capital assuré.",
+            "**Dégâts des eaux** : fuites soudaines de canalisations ; l'humidité due à un manque d'entretien est exclue."
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Combien assurer.** Le bâtiment s'assure à sa **valeur de reconstruction** (ce que coûterait sa reconstruction), pas à son prix de marché, qui inclut le terrain. Le contenu peut être indemnisé en **valeur à neuf** (ce que coûte un bien neuf identique) ou en **valeur réelle** (vétusté déduite) ; la première coûte plus cher et rembourse davantage [f1][f3]."
+        },
+        {
+          "t": "p",
+          "texto": "**Sous-assurance.** Si tu assures pour moins que la valeur réelle, beaucoup de polices appliquent la **règle proportionnelle** : on t'indemnise le dommage dans la même proportion que celle à laquelle le bien est assuré [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Cas",
+            "Valeur de reconstruction",
+            "Capital assuré",
+            "Dommage",
+            "Indemnité (avant franchise)"
+          ],
+          "filas": [
+            [
+              "Bien correctement assuré",
+              "1 000 000",
+              "1 000 000",
+              "200 000",
+              "200 000"
+            ],
+            [
+              "Sous-assurance à 60 %",
+              "1 000 000",
+              "600 000",
+              "200 000",
+              "200 000 × 0,6 = 120 000"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Pour beaucoup de familles, le logement est le bien le plus précieux : un incendie ou un séisme sans assurance peut effacer des années de patrimoine, avec en plus le crédit à rembourser pour une maison détruite.",
+            "Si tu achètes avec un [[credito-hipotecario|crédit immobilier]], le prêteur exige généralement une assurance dommages sur le logement pendant toute la durée du crédit ; elle ne couvre en général que le bâtiment, pas ton contenu ni ta RC [f2].",
+            "Un inventaire de tes biens avec photos et factures facilite beaucoup l'indemnisation d'un sinistre et aide à fixer le capital du contenu.",
+            "Si tu vis en copropriété, la police de l'immeuble (s'il y en a une) couvre les parties communes, pas l'intérieur de ton appartement ; renseigne-toi auprès du syndic."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "« J'assure ma maison pour ce qu'elle m'a coûté. » Le prix inclut le terrain, qui ne brûle pas et ne s'effondre pas ; assure le coût de la reconstruction.",
+            "« L'assurance du crédit immobilier couvre tout. » Normalement seulement la construction, et au profit de la banque.",
+            "« Si je loue, je n'ai pas besoin d'assurance. » Le bâtiment n'est pas à toi, mais tes affaires et ta responsabilité envers le propriétaire et les voisins, si.",
+            "« Le séisme est inclus. » Dans beaucoup de polices, c'est une garantie supplémentaire avec sa propre franchise."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "nota",
+          "texto": "Les garanties catastrophes naturelles, leurs franchises et leur disponibilité dépendent du pays et de la zone. Au Mexique, la CONDUSEF, l'organisme de protection des usagers des services financiers, informe sur les assurances habitation [f2] et l'AMIS, l'association des assureurs, publie des données sur le marché [f4]. Lis les conditions générales avant de signer, comme tu le ferais [[antes-de-firmar|avec n'importe quel contrat]]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Voir mes actifs",
+    "texto": "Dans le Patrimoine de l'espace Finances, note ton logement et la valeur de ton contenu : cela t'aide à voir combien tu devrais assurer."
+  },
+  "comprueba": [
+    {
+      "p": "À quelle valeur vaut-il mieux assurer la construction ?",
+      "o": [
+        "À son prix de vente avec le terrain",
+        "À ce que coûterait sa reconstruction",
+        "À sa valeur cadastrale"
+      ],
+      "c": 1,
+      "x": "Le terrain n'est pas détruit lors d'un sinistre ; ce qu'il faut remplacer, c'est la construction."
+    },
+    {
+      "p": "Ta maison vaut 1 000 000 en reconstruction et tu l'as assurée pour 500 000. Pour un dommage de 100 000, avec la règle proportionnelle, combien te paie-t-on avant franchise ?",
+      "o": [
+        "100 000",
+        "50 000",
+        "Rien"
+      ],
+      "c": 1,
+      "x": "Elle est assurée à 50 % : on te paie 50 % du dommage."
+    },
+    {
+      "p": "Tu loues un appartement. Que vaut-il mieux assurer ?",
+      "o": [
+        "Le bâtiment",
+        "Ton contenu et ta responsabilité civile",
+        "Rien, c'est au propriétaire"
+      ],
+      "c": 1,
+      "x": "Le bâtiment est assuré par le propriétaire ; ce qui te revient, ce sont tes biens et les dommages que tu pourrais causer."
+    },
+    {
+      "p": "Qu'est-ce qui distingue la valeur à neuf de la valeur réelle pour le contenu ?",
+      "o": [
+        "La valeur à neuf déduit la vétusté",
+        "La valeur à neuf paie ce que coûte un bien neuf identique",
+        "C'est la même chose"
+      ],
+      "c": 1,
+      "x": "La valeur réelle déduit l'usure ; la valeur à neuf te permet d'en racheter un neuf."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "error",
+      "texto": "Assurer ta maison à son prix de vente : tu paies pour assurer le terrain."
+    },
+    {
+      "tipo": "dato",
+      "texto": "Si tu assures ta maison à la moitié de sa valeur, on peut ne te payer que la moitié de chaque dommage."
+    },
+    {
+      "tipo": "mito",
+      "texto": "« Si je loue, je n'ai pas besoin d'assurance habitation » : tes affaires et ta responsabilité disent le contraire."
+    }
+  ]
+}

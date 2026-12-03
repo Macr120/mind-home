@@ -1,0 +1,235 @@
+{
+  "titulo": "Crédit auto",
+  "esencial": "Un crédit auto finance l'achat d'une voiture en prenant le véhicule lui-même comme garantie : tu verses un apport, tu paies le reste en mensualités et, si tu cesses de payer, le créancier peut garder la voiture. Ce qui change le plus son coût, c'est la durée : plus elle est longue, plus il y a d'intérêts et plus le risque de devoir davantage que ce que vaut la voiture est grand.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "C'est un [[como-funciona-un-credito|crédit]] à échéances fixes destiné à acheter un véhicule neuf ou d'occasion. Il est accordé par des banques, les sociétés de financement des constructeurs (via le concessionnaire), des coopératives et d'autres établissements [f2]. La voiture sert de **garantie** : selon le pays, le créancier conserve la facture ou une sûreté jusqu'à ce que tu aies fini de payer, et il peut la reprendre si tu ne paies pas."
+        },
+        {
+          "t": "imagen",
+          "archivo": "agencia-autos.jpg",
+          "alt": "Concession automobile avec un bâtiment circulaire en verre et une rangée de voitures sur le parking, à côté d'un rond-point.",
+          "pie": "Une concession automobile. On y propose souvent le crédit sur-le-champ ; compare-le avec celui de ta banque avant de signer."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Élément",
+            "Ce que c'est"
+          ],
+          "filas": [
+            [
+              "Prix de la voiture",
+              "Il se négocie séparément du financement : d'abord le prix, ensuite le crédit [f1]."
+            ],
+            [
+              "Apport",
+              "Ce que tu paies comptant ; il réduit le montant financé et les intérêts."
+            ],
+            [
+              "Durée",
+              "Généralement de 12 à 72 mois ou plus ; l'allonger baisse la mensualité et augmente le coût."
+            ],
+            [
+              "Taux et CAT",
+              "Le prix du crédit ; au Mexique, compare-le selon le CAT (Coût annuel total) [f3] et le total à payer."
+            ],
+            [
+              "Assurance auto",
+              "Tant que tu dois de l'argent, le créancier exige souvent une [[seguro-de-auto|assurance auto]] tous risques, qui s'ajoute à ta dépense mensuelle."
+            ],
+            [
+              "Frais et options",
+              "Frais de dossier, extensions de garantie, assurances décès ou accessoires ajoutés au financement : chacun augmente le total [f1]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Calcule combien tu peux payer** au total pour avoir la voiture : mensualité, assurance, carburant, entretien, tenencia (taxe sur les véhicules au Mexique) ou impôts, et stationnement [f1]."
+            },
+            {
+              "texto": "**Vérifie ton [[historial-crediticio|historique de crédit]]** et, si tu le peux, obtiens un accord de principe d'une banque ou d'une coopérative avant d'aller chez le concessionnaire : cela te donne un taux de référence pour comparer [f2]."
+            },
+            {
+              "texto": "**Négocie le prix de la voiture** sans encore parler de mensualité ; compare ensuite l'offre du concessionnaire avec celle que tu as déjà [f1]."
+            },
+            {
+              "texto": "**Compare selon le CAT et le total à payer**, pour le même apport et la même durée, et vérifie quelles options ont été ajoutées au montant financé."
+            },
+            {
+              "texto": "**Lis le contrat** : taux fixe ou variable, pénalité de remboursement anticipé, ce qui se passe en cas de retard et quand on te remet la facture."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Une voiture perd de la valeur avec les années, tandis que le solde du crédit baisse lentement au début, car les premières mensualités sont surtout des intérêts [f4]. Avec un petit apport et une longue durée, il est courant de se retrouver avec un **solde supérieur à la valeur de la voiture** pendant une bonne partie du crédit : en cas d'accident, de vol ou de besoin de la vendre, la vente ou l'assurance peuvent ne pas suffire à solder la dette [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "Une règle pratique souvent citée, la **20/4/10**, propose au moins 20 % d'apport, pas plus de 4 ans de durée et des dépenses liées à la voiture ne dépassant pas 10 % de ton revenu. Ce n'est pas une loi et elle ne vaut pas de la même façon pour tous, mais elle aide à ne pas acheter plus de voiture que ton [[presupuesto-personal|budget]] ne peut en supporter."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Tu finances 250 000 d'une voiture à 14 % par an avec une mensualité fixe. Comment la mensualité et les intérêts changent-ils selon la durée ?",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Durée",
+            "Mensualité",
+            "Intérêts totaux"
+          ],
+          "filas": [
+            [
+              "36 mois",
+              "8 544",
+              "57 599"
+            ],
+            [
+              "48 mois",
+              "6 832",
+              "77 918"
+            ],
+            [
+              "60 mois",
+              "5 817",
+              "99 024"
+            ],
+            [
+              "72 mois",
+              "5 151",
+              "120 903"
+            ]
+          ]
+        }
+      ],
+      "pasos": [
+        {
+          "texto": "Taux mensuel : 14 % / 12 ≈ 1,167 %. Mensualité sur 48 mois :",
+          "tex": "C = 250\\,000 \\cdot \\frac{0{,}14/12}{1-(1+0{,}14/12)^{-48}} \\approx 6\\,832"
+        },
+        {
+          "texto": "Intérêts : 48 · 6 832 − 250 000 ≈ 77 918 (avec la mensualité non arrondie)."
+        },
+        {
+          "texto": "Passer de 36 à 72 mois baisse la mensualité de 3 393 par mois, mais coûte 63 304 de plus en intérêts, sans compter l'assurance des années supplémentaires."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Une voiture est rarement un investissement** : elle perd de la valeur ; la financer a du sens si tu en as besoin et si son coût total tient dans ton budget.",
+            "**Plus d'apport et moins de durée** réduisent les intérêts et le risque de devoir plus que ce que vaut la voiture.",
+            "**Regarde la mensualité complète** : crédit plus assurance plus usage ; la mensualité du crédit seule est trompeuse [f1].",
+            "**Compare avec d'autres options** : une voiture moins chère ou d'occasion, épargner quelques mois pour un apport plus important, ou un [[prestamos-personales|prêt personnel]] s'il revient moins cher, en comparant selon le [[tasa-de-interes-y-costo-total|coût total]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idée reçue",
+            "Ce qui se passe en réalité"
+          ],
+          "filas": [
+            [
+              "« L'important, c'est que je puisse payer la mensualité »",
+              "Une mensualité basse vient généralement d'une durée longue et d'un coût total bien plus élevé [f1]."
+            ],
+            [
+              "« Le taux du concessionnaire est la seule option »",
+              "Tu peux venir avec un accord de principe d'un autre établissement et comparer [f2]."
+            ],
+            [
+              "« Les options se paient toutes seules dans le crédit »",
+              "Tout ce qui s'ajoute au montant financé génère des intérêts pendant toute la durée."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Tester la règle 20/4/10",
+    "texto": "Parmi les calculateurs financiers de l'espace Finances, celui « Auto 20/4/10 » te propose un apport, une durée et une dépense maximale avec tes chiffres ; ajuste les pourcentages si tu veux."
+  },
+  "comprueba": [
+    {
+      "p": "Que vaut-il mieux négocier en premier chez le concessionnaire ?",
+      "o": [
+        "La mensualité",
+        "Le prix de la voiture",
+        "La durée"
+      ],
+      "c": 1,
+      "x": "Négocier sur la mensualité permet de cacher un prix élevé derrière une durée plus longue."
+    },
+    {
+      "p": "Tu finances 250 000 à 14 %. Quelle durée coûte le moins d'intérêts ?",
+      "o": [
+        "36 mois",
+        "60 mois",
+        "72 mois"
+      ],
+      "c": 0,
+      "x": "Sur 36 mois, tu paies environ 57 599 d'intérêts ; sur 72, plus du double."
+    },
+    {
+      "p": "Pourquoi, avec un petit apport et une longue durée, peux-tu devoir plus que ce que vaut la voiture ?",
+      "o": [
+        "Parce que la voiture se déprécie plus vite que le solde ne baisse au début",
+        "Parce que l'assurance s'ajoute à la dette",
+        "Parce que le taux augmente chaque année"
+      ],
+      "c": 0,
+      "x": "Les premières mensualités sont surtout des intérêts, alors que la voiture perd de la valeur dès sa sortie du concessionnaire."
+    },
+    {
+      "p": "Qu'est-ce que la règle 20/4/10 n'est PAS ?",
+      "o": [
+        "Un guide pour ne pas acheter plus de voiture que tu ne peux payer",
+        "Une obligation légale",
+        "Une proposition d'apport, de durée et de dépense maximale"
+      ],
+      "c": 1,
+      "x": "C'est une règle pratique indicative, pas une loi."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Financer 250 000 sur 72 mois au lieu de 36 te coûte plus de 63 000 d'intérêts supplémentaires."
+    },
+    {
+      "tipo": "error",
+      "texto": "Négocier la voiture sur la mensualité et non sur le prix."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Peux-tu devoir plus pour ta voiture que ce qu'elle vaut ? Avec un petit apport et une longue durée, oui."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "credito-hipotecario",
+  "codigo": "8.1.47",
+  "temaId": "eco-vivienda",
+  "plantilla": "concepto",
+  "cuartos": [{ "plantillaId": "despacho", "seccion": "pasivos" }],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    { "id": "f1", "titulo": "Simulador de crédito hipotecario", "autor": "Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros (CONDUSEF)", "url": "https://phpapps.condusef.gob.mx/condusefhipotecario/datos.php" },
+    { "id": "f2", "titulo": "Ley de Transparencia y de Fomento a la Competencia en el Crédito Garantizado", "autor": "Cámara de Diputados del H. Congreso de la Unión", "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/ltfccg.htm" },
+    { "id": "f3", "titulo": "Ley del Impuesto sobre la Renta, art. 151, fracción IV", "autor": "Cámara de Diputados del H. Congreso de la Unión", "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf" },
+    { "id": "f4", "titulo": "Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores", "autor": "Cámara de Diputados del H. Congreso de la Unión", "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIFNVT.pdf" },
+    { "id": "f5", "titulo": "Owning a Home", "autor": "Consumer Financial Protection Bureau (CFPB)", "url": "https://www.consumerfinance.gov/owning-a-home/" }
+  ],
+  "imagenes": [],
+  "revisada": "2026-12-02",
+  "version": 1
+}

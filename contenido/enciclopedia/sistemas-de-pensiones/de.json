@@ -1,0 +1,211 @@
+{
+  "titulo": "Rentensysteme",
+  "esencial": "Ein Rentensystem ist die Gesamtheit der Regeln, mit denen ein Land Menschen ein Einkommen sichert, wenn sie wegen Alter, Invalidität oder Tod des Ernährers nicht mehr arbeiten. Es gibt zwei große Modelle: das Umlageverfahren, bei dem die heutigen Erwerbstätigen die heutigen Renten zahlen, und das Kapitaldeckungsverfahren mit individuellen Konten, bei dem jeder auf seinem eigenen Konto anspart; fast alle Länder kombinieren mehrere Säulen.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Eine Rente ist ein regelmäßiges Einkommen, das den Lohn ersetzt. Organisiert wird sie normalerweise vom Staat als Teil der [[seguridad-social|sozialen Sicherheit]], finanziert aus Beiträgen von Arbeitnehmern, Arbeitgebern und Staat, und ergänzt durch betriebliche Vorsorge und privates Sparen [f2]. Das erste Gesetz über eine Pflichtrente für Arbeiter war das deutsche von 1889 unter Bismarck."
+        },
+        {
+          "t": "imagen",
+          "archivo": "bismarck.jpg",
+          "alt": "Ölporträt eines älteren Mannes mit weißem Schnurrbart, schwarzem Hut und dunklem Mantel, auf einen Stock gestützt.",
+          "pie": "Otto von Bismarck, porträtiert von Franz von Lenbach um 1890. Seine Regierung schuf 1889 in Deutschland eine der ersten staatlichen Altersversicherungen."
+        },
+        {
+          "t": "p",
+          "texto": "Die Weltbank ordnet die Systeme in **Säulen** [f2]:"
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Säule",
+            "Was sie ist",
+            "Beispiel in Mexiko"
+          ],
+          "filas": [
+            [
+              "**0 · Beitragsfrei**",
+              "Aus Steuern bezahlte Grundrente ohne vorherige Beiträge, um Altersarmut zu verhindern.",
+              "Pensión para el Bienestar de las Personas Adultas Mayores (staatliche Seniorenrente), ab 65 Jahren."
+            ],
+            [
+              "**1 · Gesetzlich, öffentlich**",
+              "Rente aus dem System der sozialen Sicherheit, fast immer im Umlageverfahren.",
+              "Regelung des Sozialversicherungsgesetzes von 1973 (für alle, die vor Juli 1997 Beiträge gezahlt haben) [f4]."
+            ],
+            [
+              "**2 · Verpflichtende individuelle Konten**",
+              "Pflichtbeiträge auf ein Konto auf deinen Namen, das angelegt wird.",
+              "Afore (private Rentenkonten), mit dem Sozialversicherungsgesetz von 1997 [f3][f4]."
+            ],
+            [
+              "**3 · Freiwillig**",
+              "Zusätzliches Sparen, oft mit Steuervorteilen.",
+              "Freiwillige Einzahlungen in die Afore, private Altersvorsorgepläne."
+            ],
+            [
+              "**4 · Informelle Unterstützung**",
+              "Familie, eigenes Wohneigentum, öffentliche Gesundheitsversorgung.",
+              "Das familiäre Netz, in Lateinamerika sehr wichtig."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "",
+            "Umlageverfahren (Leistungszusage)",
+            "Kapitaldeckung mit individuellen Konten (Beitragszusage)"
+          ],
+          "filas": [
+            [
+              "Wer deine Rente zahlt",
+              "Diejenigen, die arbeiten, wenn du im Ruhestand bist.",
+              "Dein eigenes angespartes Guthaben."
+            ],
+            [
+              "Wie sie berechnet wird",
+              "Mit einer Formel: Durchschnittslohn, Beitragsjahre, Alter.",
+              "Nach den Einzahlungen, den Erträgen und den Gebühren."
+            ],
+            [
+              "Hauptrisiko",
+              "Demografisch und fiskalisch: Kommen weniger Erwerbstätige auf einen Rentner, müssen die Beiträge steigen, die Renten sinken oder das Rentenalter steigen.",
+              "Markt und niedrige Beiträge: Hast du wenig eingezahlt oder hat es wenig gebracht, ist die Rente niedrig."
+            ],
+            [
+              "Vorteil",
+              "Verteilt Risiken zwischen den Generationen; die Rente ist vorhersehbar.",
+              "Jeder Peso gehört dir und ist vererbbar; der Zusammenhang zwischen Beitrag und Rente ist klar."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Das demografische Problem.** Weil die Lebenserwartung steigt und die Geburtenrate sinkt, kommen auf jede ältere Person immer weniger Menschen im Erwerbsalter. Die OECD beobachtet diesen Indikator und die **Ersatzquote**, also den Anteil des letzten Einkommens, den die Rente ausmacht, um Systeme zu vergleichen [f1]. Viele neuere Reformen heben das Rentenalter an oder koppeln es an die Lebenserwartung."
+        },
+        {
+          "t": "p",
+          "texto": "**Mexiko als Beispiel (je nach Land verschieden).** Seit dem 1. Juli 1997 sparen beim IMSS, dem mexikanischen Sozialversicherungsinstitut, versicherte Beschäftigte der Privatwirtschaft in einer **Afore**, einem individuellen Konto, das die Aufsichtsbehörde CONSAR reguliert [f3][f4]. Die wichtigsten Regeln des Systems von 1997 nach der Reform von 2020 [f3][f4]:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Beitrag**: geteilt zwischen Arbeitnehmer, Arbeitgeber und Staat; der Gesamtbeitrag steigt schrittweise von 6,5 % des beitragspflichtigen Grundlohns auf rund 15 % im Jahr 2030, und den größten Teil der Erhöhung zahlt der Arbeitgeber [f3].",
+            "**Beitragswochen** für den Rentenanspruch: 2021 auf 750 gesenkt, steigen sie um 25 pro Jahr bis auf 1.000 im Jahr 2031 (2026 sind es 875) [f3][f4].",
+            "**Alter**: 60 Jahre für die Rente wegen Arbeitslosigkeit im fortgeschrittenen Alter und 65 für die Altersrente [f4].",
+            "**Garantierente**: eine vom Staat bezahlte Untergrenze für alle, die die Voraussetzungen erfüllen und mit ihrem Guthaben nicht hinkommen; ihre Höhe hängt von Alter, Beitragswochen und Lohn ab [f4].",
+            "**Erreichst du die Beitragswochen nicht**, kannst du dein Guthaben auf einmal abheben, bekommst aber keine monatliche Rente.",
+            "**Fondo de Pensiones para el Bienestar** (2024, staatlicher Rentenaufstockungsfonds): ergänzt die Altersrente derjenigen, die mit 65 Jahren oder später nach dem Gesetz von 1997 in Rente gehen, um sie an ihren letzten Lohn heranzuführen, mit einer Obergrenze, die an den Durchschnittslohn beim IMSS gekoppelt ist [f5].",
+            "Staatsbedienstete haben ein eigenes System (ISSSTE, mit PENSIONISSSTE als Verwalter), und [[trabajo-independiente|Selbstständige]] können eine Afore eröffnen und freiwillig einzahlen [f3]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Zu wissen, welches System für dich gilt, sagt dir, **was du erwarten kannst** und wie viel du selbst noch sparen musst: siehe [[cuanto-ahorrar-para-el-retiro|wie viel für den Ruhestand sparen]].",
+            "In einem System mit individuellen Konten **zählen deine Entscheidungen**: die Beitragsjahre, der Lohn, mit dem du gemeldet bist, der Verwalter und seine [[comisiones-de-inversion|Gebühren]] sowie freiwillige Einzahlungen verändern deine Rente. Der [[interes-compuesto|Zinseszins]] arbeitet jahrzehntelang auf deinem Konto.",
+            "Informelle oder nicht gemeldete Arbeit erzeugt weder Beitragswochen noch Guthaben: In Ländern mit viel informeller Beschäftigung wie Mexiko kommen viele Menschen nur mit der beitragsfreien Rente ins Alter [f1].",
+            "Prüfe regelmäßig deinen Kontoauszug und ob deine Daten und Begünstigten aktuell sind; in Mexiko geht das bei deiner Afore oder in der App AforeMóvil [f3]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "„Die Rente wird so hoch sein wie mein Gehalt.“ In den meisten Systemen liegt die Ersatzquote unter 100 % des letzten Lohns; die OECD vergleicht sie zwischen Ländern [f1].",
+            "„Meine Afore gehört dem Staat.“ Das Guthaben gehört dir; es wird von einem zugelassenen Unternehmen verwaltet und von der CONSAR beaufsichtigt [f3].",
+            "„Individuelle Konten garantieren eine gute Rente.“ Sie garantieren, dass dein Guthaben dir gehört, nicht seine Höhe: Die hängt davon ab, wie viel und wie lange eingezahlt wurde."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "nota",
+          "texto": "Rentenregeln ändern sich mit Reformen und sind in jedem Land anders; die Zahlen in diesem Eintrag gelten für Mexiko zum Zeitpunkt der Überprüfung. Für deinen Fall wende dich an die zuständige Behörde deines Landes: in Mexiko an die CONSAR, das IMSS oder das ISSSTE [f3][f5]. Für Systemvergleiche veröffentlicht die OECD alle zwei Jahre *Pensions at a Glance* [f1]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Meine Afore erfassen",
+    "texto": "Trag unter Vermögen im Bereich Finanzen das Guthaben deines Rentenkontos als Vermögenswert ein und aktualisiere es mit jedem Kontoauszug."
+  },
+  "comprueba": [
+    {
+      "p": "Woher kommt im Umlageverfahren das Geld für die heutigen Renten?",
+      "o": [
+        "Vom individuellen Konto jedes Rentners",
+        "Aus den Beiträgen derjenigen, die heute arbeiten",
+        "Aus dem Verkauf von Anleihen des Rentners"
+      ],
+      "c": 1,
+      "x": "Im Umlageverfahren bezahlen die heutigen Beiträge die heutigen Renten; deshalb wirkt sich die Demografie so stark aus."
+    },
+    {
+      "p": "Welches Risiko wiegt in einem kapitalgedeckten System mit individuellen Konten am schwersten?",
+      "o": [
+        "Dass es weniger Junge als Rentner gibt",
+        "Wenig eingezahlt zu haben oder dass das Ersparte wenig Ertrag bringt",
+        "Dass der Staat die Formel ändert"
+      ],
+      "c": 1,
+      "x": "Deine Rente hängt von deinem Guthaben ab: Einzahlungen, Jahre, Erträge und Gebühren."
+    },
+    {
+      "p": "Was ist die Ersatzquote?",
+      "o": [
+        "Die Gebühr der Afore",
+        "Der Anteil des letzten Einkommens, den die Rente ausmacht",
+        "Das Rentenalter"
+      ],
+      "c": 1,
+      "x": "Sie misst, wie viel vom Arbeitseinkommen die Rente ersetzt; die OECD nutzt sie, um Länder zu vergleichen."
+    },
+    {
+      "p": "Eine Person hat nie Beiträge gezahlt, weil sie informell gearbeitet hat. Welche Säule kann sie im Alter schützen?",
+      "o": [
+        "Die beitragsfreie Säule",
+        "Die der individuellen Konten",
+        "Keine"
+      ],
+      "c": 0,
+      "x": "Säule 0 wird aus Steuern bezahlt und setzt keine Beitragszahlungen voraus."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Die erste Pflichtrente für Arbeiter schuf Bismarck 1889 in Deutschland."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Wer wird deine Rente bezahlen: du selbst oder die Jungen von morgen?"
+    },
+    {
+      "tipo": "mito",
+      "texto": "„Meine Rente wird so hoch sein wie mein letztes Gehalt“: Das ist fast nie so."
+    }
+  ]
+}

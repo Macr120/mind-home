@@ -1,0 +1,168 @@
+{
+  "titulo": "¿Rentar o comprar?",
+  "esencial": "No hay una respuesta universal: conviene comparar lo que **no recuperas** en cada opción (renta frente a intereses, impuestos, mantenimiento, gastos de compra y lo que dejaría de rendir tu enganche). Comprar suele salir mejor cuanto más tiempo te quedes y más se valorice la vivienda; rentar, cuando te quedarás poco o la renta es barata respecto al precio.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Rentar y comprar son dos maneras de pagar por el mismo servicio: tener dónde vivir. El error más común es comparar la renta con la mensualidad de un [[credito-hipotecario|crédito hipotecario]]. Esa comparación deja fuera casi todo: el enganche, los gastos de compra, el predial, el mantenimiento y lo que tu dinero ganaría si no estuviera metido en la casa [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "La comparación correcta suma, en cada opción, los **costos no recuperables**: lo que pagas y no vuelve a ti ni como patrimonio."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Concepto", "Si rentas", "Si compras"],
+          "filas": [
+            ["Al entrar", "Depósito en garantía, que se recupera al salir si no hay adeudos ni daños.", "Enganche (sigue siendo tuyo, dentro de la casa) más gastos de compra: notario, impuestos, avalúo y comisiones, que no se recuperan."],
+            ["Cada mes", "La renta completa es costo.", "La mensualidad se divide: los intereses son costo; el abono a capital es ahorro que se queda en la vivienda."],
+            ["Cada año", "Casi nada aparte de la renta.", "[[predial-y-mantenimiento|Predial, cuotas de mantenimiento]], reparaciones y seguros."],
+            ["Costo de oportunidad", "El dinero que no pusiste de enganche puede invertirse y rendir.", "El enganche deja de rendir en otra inversión."],
+            ["Al salir", "Aviso y entrega según el [[contrato-de-arrendamiento|contrato]].", "Vender cuesta (comisiones, impuestos) y puede tardar meses."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Cada año, el costo no recuperable de ser dueño es aproximadamente: intereses del crédito + predial, mantenimiento y seguros + rendimiento que dejas de ganar con tu capital − plusvalía de la vivienda. El de rentar es, sobre todo, la renta. Quien tenga el menor costo no recuperable a lo largo del tiempo que vivirá ahí sale ganando [f1][f3]."
+        },
+        {
+          "t": "p",
+          "texto": "La gráfica compara el **patrimonio** de dos personas con el mismo presupuesto durante los 20 años de un crédito. Todo está expresado por cada 100 del precio de la vivienda. Quien compra paga 20 de enganche y 6 de gastos de compra, pide prestado 80 a 20 años y gasta 1,5 al año en predial y mantenimiento; su patrimonio es el valor de la casa menos lo que aún debe. Quien renta invierte esos mismos 26 al principio y, cada año, la diferencia entre lo que pagaría el comprador y su renta, que sube con una inflación supuesta del 3,5 %; su patrimonio es lo que lleva invertido."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": { "var": "t", "nombre": "Años", "desde": 0, "hasta": 20 },
+          "y": { "nombre": "Patrimonio (precio de la vivienda = 100)" },
+          "series": [
+            { "expr": "100*(1+g)^t - 80*((1+h)^20 - (1+h)^t)/((1+h)^20 - 1)", "nombre": "Compra" },
+            { "expr": "26*(1+r)^t + (80*h/(1-(1+h)^(-20)) + 1.5)*((1+r)^t - 1)/r - 100*k*((1+r)^t - 1.035^t)/(r - 0.035)", "nombre": "Renta e invierte la diferencia" }
+          ],
+          "parametros": [
+            { "var": "g", "nombre": "Plusvalía anual de la vivienda", "min": 0, "max": 0.08, "paso": 0.005, "valor": 0.045, "formato": "%" },
+            { "var": "k", "nombre": "Renta anual (% del precio)", "min": 0.03, "max": 0.08, "paso": 0.005, "valor": 0.055, "formato": "%" },
+            { "var": "h", "nombre": "Tasa del crédito", "min": 0.06, "max": 0.15, "paso": 0.005, "valor": 0.1, "formato": "%" },
+            { "var": "r", "nombre": "Rendimiento de invertir", "min": 0.04, "max": 0.12, "paso": 0.005, "valor": 0.06, "formato": "%" }
+          ],
+          "pie": "Al principio va delante quien renta, porque el comprador perdió los gastos de compra. Con el tiempo, la plusvalía y la deuda que se amortiza empujan al comprador. Sube la plusvalía o la renta y la compra adelanta antes; sube la tasa del crédito o el rendimiento de invertir y la renta gana terreno."
+        },
+        {
+          "t": "p",
+          "texto": "Que la línea del comprador quede abajo los primeros años se debe a los gastos de compra y a que la mensualidad, al inicio, es casi toda interés. Por eso el **tiempo que piensas quedarte** pesa tanto: si te mudarás en pocos años, rara vez da tiempo a recuperar lo que cuesta comprar y vender."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Inclina hacia comprar", "Inclina hacia rentar"],
+          "filas": [
+            ["Piensas quedarte muchos años en la misma ciudad y zona.", "Puedes mudarte pronto por trabajo, estudios o familia."],
+            ["Las rentas de la zona son altas respecto a los precios de venta.", "Los precios de venta son altos respecto a las rentas."],
+            ["Consigues una tasa de crédito baja y estable.", "Las tasas hipotecarias son altas."],
+            ["Tienes enganche, gastos de compra y un fondo aparte.", "Comprar dejaría sin colchón a tu hogar."],
+            ["Ingresos estables que soportan la mensualidad y los costos fijos.", "Ingresos variables o inciertos."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Con los valores iniciales de la gráfica (plusvalía 4,5 %, renta anual 5,5 % del precio, crédito al 10 % y 6 % de rendimiento al invertir), ¿quién tiene más patrimonio a los 5, 15 y 20 años?",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Año 0: el comprador entregó 26, pero 6 fueron gastos de compra; su patrimonio es la casa (100) menos la deuda (80): 20. Quien renta tiene invertidos los 26." },
+        { "texto": "Mensualidad anual del comprador sobre 80 a 20 años al 10 %:", "tex": "A = \\frac{80 \\cdot 0{,}10}{1-1{,}10^{-20}} \\approx 9{,}40" },
+        { "texto": "Año 5: comprador ≈ 53,1; quien renta ≈ 63,1. La renta va delante." },
+        { "texto": "Año 15: comprador ≈ 157,9; quien renta ≈ 157,3. Prácticamente empatan." },
+        { "texto": "Año 20: comprador ≈ 241,2 (la casa ya pagada); quien renta ≈ 216,4. Con estos supuestos, comprar gana si te quedas más de unos 15 años. Para una vivienda de 2 000 000, multiplica por 20 000." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Es la decisión financiera más grande de muchos hogares**: compromete una parte importante del ingreso durante décadas.",
+            "**Comprar concentra el patrimonio en un solo bien**, en una sola ciudad: es lo contrario de la diversificación. Ver [[bienes-raices-como-inversion|bienes raíces como inversión]].",
+            "**El enganche tiene costo de oportunidad**: lo que dejas de ganar con ese dinero es un costo real aunque no salga de tu bolsillo [f3]. Ver [[escasez-y-costo-de-oportunidad|costo de oportunidad]].",
+            "**Rentar da flexibilidad**; comprar da estabilidad y libertad para modificar la vivienda. Ambas cosas valen dinero, aunque no aparezcan en la gráfica.",
+            "**Antes de comprar** conviene haber juntado el [[enganche-y-gastos-de-compra|enganche y los gastos de compra]] sin tocar el [[fondo-de-emergencia|fondo de emergencia]], y comparar créditos con el simulador oficial de tu país (en México, el de CONDUSEF) [f2]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "El modelo de la gráfica supone tasas constantes, ignora impuestos, la comisión al vender y las reparaciones grandes, y da por hecho que quien renta **sí invierte** la diferencia cada año. Si esa diferencia se gasta, la ventaja de rentar desaparece. La plusvalía no está garantizada: los precios de la vivienda también bajan, como en la [[crisis-financiera-de-2008|crisis financiera de 2008]]."
+        },
+        {
+          "t": "p",
+          "texto": "Todo se mide en pesos de cada año. Para comparar en poder de compra real hay que descontar la inflación; en México, el Banco de México tiene como objetivo una inflación anual del 3 % con un intervalo de ±1 punto [f4]."
+        },
+        {
+          "t": "nota",
+          "texto": "Según el país cambian las reglas que mueven el resultado: créditos de vivienda para trabajadores (en México, Infonavit y Fovissste), deducción fiscal de los intereses hipotecarios, impuestos al comprar y vender, y protección legal del inquilino. Esta entrada es educativa, no una recomendación personal."
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Idea", "Lo que pasa en realidad"],
+          "filas": [
+            ["«Rentar es tirar el dinero.»", "Rentar es pagar un servicio. Comprar también tiene dinero que no regresa: intereses, predial, mantenimiento, gastos de compra y el rendimiento perdido del enganche."],
+            ["«Si la mensualidad cuesta lo mismo que la renta, conviene comprar.»", "Esa comparación olvida el enganche, los gastos de compra y los costos anuales del dueño."],
+            ["«Una casa siempre sube de valor.»", "Puede subir menos que la inflación, estancarse o bajar, según la zona y el ciclo económico."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Simularlo en el Despacho",
+    "texto": "En Simulación proyecta tu patrimonio con la renta o con la mensualidad, el predial y el mantenimiento como gastos, y compara los dos escenarios."
+  },
+  "comprueba": [
+    {
+      "p": "¿Qué parte de la mensualidad de un crédito hipotecario es un costo no recuperable?",
+      "o": ["Toda la mensualidad", "Los intereses", "El abono a capital"],
+      "c": 1,
+      "x": "El abono a capital reduce tu deuda y queda como patrimonio en la vivienda; los intereses son el costo del dinero prestado."
+    },
+    {
+      "p": "Piensas mudarte de ciudad en dos años. Según el modelo, ¿qué suele convenir?",
+      "o": ["Comprar, porque la casa sube de valor", "Rentar, porque no da tiempo a recuperar los gastos de compra", "Da igual"],
+      "c": 1,
+      "x": "Los gastos de comprar (y de vender) se pierden al principio; hace falta tiempo para que la plusvalía y la amortización los compensen."
+    },
+    {
+      "p": "En la gráfica subes el rendimiento de invertir del 6 % al 9 %. ¿Qué pasa?",
+      "o": ["Mejora la opción de rentar", "Mejora la opción de comprar", "Nada cambia"],
+      "c": 0,
+      "x": "Un rendimiento mayor aumenta el costo de oportunidad del enganche y hace crecer más lo que invierte quien renta."
+    },
+    {
+      "p": "¿Por qué la comparación del modelo exige que quien renta invierta la diferencia?",
+      "o": ["Porque así lo pide la ley", "Porque si la gasta, no acumula patrimonio y la ventaja de rentar desaparece", "Porque la renta es deducible"],
+      "c": 1,
+      "x": "El comprador ahorra a la fuerza al amortizar la deuda; quien renta solo acumula si invierte con disciplina."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "mito", "texto": "«Rentar es tirar el dinero»: comprar también tiene costos que nunca regresan." },
+    { "tipo": "dato", "texto": "Con supuestos razonables, comprar puede tardar unos 15 años en superar a rentar e invertir la diferencia." },
+    { "tipo": "error", "texto": "Comparar la renta con la mensualidad y olvidar el enganche, el notario, el predial y el mantenimiento." }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "titulo": "Personal loans",
+  "esencial": "A personal loan gives you a lump sum of money that you repay in fixed payments over a closed term, almost always without collateral. It is cheaper than a credit card's revolving debt but more expensive than a secured loan; compare it by its total cost and borrow only from registered institutions.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "It is a fixed-payment [[como-funciona-un-credito|loan]]: you request an amount, receive it in full at the start and repay it in installments (usually monthly) that are typically the same over the whole term [f1]. It is not tied to a specific purchase: you use it for whatever you need. Since it generally has no collateral, the lender charges a higher rate than on a mortgage or an auto loan."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Type",
+            "What it's like"
+          ],
+          "filas": [
+            [
+              "Bank personal loan",
+              "Granted by a bank based on your income and your history."
+            ],
+            [
+              "Payroll loan",
+              "Granted by the bank where you receive your salary, which deducts the payment from your paycheck; it usually has a lower rate because of that lower risk."
+            ],
+            [
+              "From finance companies and cooperatives",
+              "Regulated non-bank entities; terms vary a lot between them."
+            ],
+            [
+              "Pawn loan",
+              "You leave an item as collateral; if you don't pay, you lose it."
+            ],
+            [
+              "App-based or online",
+              "Fast and with few requirements; many are legal, but fraud and excessive costs abound here. See [[creditos-abusivos|predatory loans]]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "The lender reviews your income, your debts and your [[historial-crediticio|credit history]] and sets the amount, rate and term based on them. The payment is calculated with the annuity formula: $C = P\\,i/(1-(1+i)^{-n})$ [f4]. Besides interest there may be an **origination fee** (sometimes deducted from the money you receive), life or unemployment **insurance** and late fees; all of that goes into the CAT, which in Mexico is the number to compare [f2]."
+        },
+        {
+          "t": "p",
+          "texto": "Before signing, check: fixed or variable rate, CAT, total to be paid, fees, whether the insurance is mandatory and whether you can choose the insurer, what happens if you fall behind and whether you can make **prepayments** without penalty and apply them to principal. See [[tasa-de-interes-y-costo-total|interest rate and total cost]]."
+        },
+        {
+          "t": "nota",
+          "texto": "In Mexico you can confirm that an institution is listed in the SIPRES registry of CONDUSEF (Mexico's financial consumer protection agency) before giving it your data or asking it for money [f3]."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "You are offered 30,000 over 24 months at 36% a year (3% a month) with a 3% origination fee deducted when the money is handed over. How much do you pay and how much do you receive?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Monthly payment.",
+          "tex": "C = 30{,}000 \\cdot \\frac{0.03}{1-1.03^{-24}} \\approx 1{,}771.42"
+        },
+        {
+          "texto": "Total paid and interest.",
+          "tex": "24 \\cdot 1{,}771.42 = 42{,}514.14 \\;\\Rightarrow\\; \\text{interest} \\approx 12{,}514.14"
+        },
+        {
+          "texto": "Fee: 3% of 30,000 = 900, so you only receive 29,100. The total cost is 42,514.14 − 29,100 = 13,414.14: that is why the rate alone understates the cost, and the CAT, which includes the fee, comes out higher than 36%."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**It can make an expensive debt cheaper**: swapping a card balance for a loan at a lower rate and a closed term is the idea behind [[consolidar-deudas|debt consolidation]].",
+            "**It is not an emergency fund**: borrowing for the unexpected makes every emergency more expensive; an [[fondo-de-emergencia|emergency fund]] avoids that.",
+            "**The payment should fit comfortably**: if, added to your other debts, it leaves you no margin for expenses and saving, the loan is too big.",
+            "**A short term is better**: at the same rate, each extra month adds interest."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "What actually happens"
+          ],
+          "filas": [
+            [
+              "“No credit check = an easy, good loan”",
+              "Not checking your history is usually offset by much higher rates and charges, or it is a sign of fraud."
+            ],
+            [
+              "“If they charge me up front to approve it, that's normal”",
+              "Asking for an advance deposit to release a loan is a classic sign of fraud."
+            ],
+            [
+              "“The loan insurance is a gift”",
+              "It is one more cost within the CAT; ask whether it is mandatory and how much it costs [f2]."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Record the loan in Finance",
+    "texto": "Record the loan with its balance, rate and payment in Finance's debt plan and log each payment."
+  },
+  "comprueba": [
+    {
+      "p": "What sets a personal loan apart from a credit card?",
+      "o": [
+        "You receive everything at the start and repay it in fixed installments over a closed term",
+        "It charges no interest",
+        "You can reuse what you pay back"
+      ],
+      "c": 0,
+      "x": "It is a fixed-payment loan; the card is revolving."
+    },
+    {
+      "p": "Two loans have the same rate, but one deducts an origination fee. What happens to its CAT?",
+      "o": [
+        "It's the same",
+        "The one with the fee has a higher CAT",
+        "The one with the fee has a lower CAT"
+      ],
+      "c": 1,
+      "x": "You receive less money and pay the same: the real cost rises and the CAT reflects it."
+    },
+    {
+      "p": "An app asks you for a deposit to release your loan. What do you do?",
+      "o": [
+        "I pay it: it's the procedure",
+        "I'm suspicious: it's a classic sign of fraud",
+        "I ask them to deduct it from the loan"
+      ],
+      "c": 1,
+      "x": "Legitimate institutions don't ask for money up front to lend to you; check that they are registered."
+    },
+    {
+      "p": "Why does a payroll loan usually have a lower rate?",
+      "o": [
+        "Because it's longer",
+        "Because the bank deducts the payment from your salary and its risk is lower",
+        "Because it has no fees"
+      ],
+      "c": 1,
+      "x": "Collecting directly from the paycheck reduces the risk of nonpayment."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "A 3% origination fee makes a loan cost more than its rate says."
+    },
+    {
+      "tipo": "error",
+      "texto": "Paying a “deposit to release the loan”: that's how many scams start."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Personal loan or credit card: which is better for a big purchase?"
+    }
+  ]
+}

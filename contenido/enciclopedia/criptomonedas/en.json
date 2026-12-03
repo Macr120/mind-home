@@ -1,0 +1,214 @@
+{
+  "titulo": "Cryptocurrencies",
+  "esencial": "Cryptocurrencies are digital assets recorded on a decentralized network (a blockchain) instead of at a bank. No central bank issues or backs them and their price depends only on what others are willing to pay, so it is highly volatile; they also carry risks of fraud, theft, lost keys and regulatory change.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Bitcoin, the first one, was described in 2008 as an \"electronic cash\" system that allows person-to-person payments without a financial intermediary: the network's participants jointly keep a record of all transactions and agree on which one is valid [f1]. Thousands of crypto-assets with different purposes followed."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Term",
+            "Meaning"
+          ],
+          "filas": [
+            [
+              "Blockchain",
+              "A public record of transactions grouped into blocks chained together with cryptography, copied on many computers [f1]."
+            ],
+            [
+              "Consensus mechanism",
+              "The rule by which the network decides which block is valid: proof of work (mining, with heavy energy use) or proof of stake, among others [f2]."
+            ],
+            [
+              "Wallet",
+              "A program or device that stores the private keys that let you move your crypto-assets."
+            ],
+            [
+              "Private key",
+              "The secret that proves you are the owner. Whoever holds it controls the funds; if it is lost, there is no way to recover them."
+            ],
+            [
+              "Exchange",
+              "A company that buys, sells and often holds crypto-assets for you."
+            ],
+            [
+              "*Stablecoin*",
+              "A crypto-asset that aims to keep a fixed value against a currency, backed by reserves or by algorithms; its stability depends on that backing existing and working [f4]."
+            ]
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "cartera-papel.png",
+          "alt": "Printed sheet with two QR codes: on the left an address marked “SHARE” and on the right a private key marked “SECRET”.",
+          "pie": "A sample paper wallet: the address (left) is shared to receive funds; the private key (right) is what allows spending and no one should see it."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "When you send a crypto-asset, you sign the transaction with your private key and broadcast it to the network. Validators include it in a block and, once accepted, changing it is very costly: the transaction is practically **irreversible** [f1]. There is no bank that can cancel a mistaken or fraudulent payment."
+        },
+        {
+          "t": "p",
+          "texto": "Its price does not rest on cash flows like a [[acciones|stock's]] dividends or a [[bonos-y-renta-fija|bond's]] interest: it comes from supply and demand, trust in the network and speculation. That is why it rises and falls far more sharply than currencies or stocks. In 2018 the Bank for International Settlements pointed out that, as money, they have problems of scalability, energy use and value stability [f2]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Risk",
+            "What it means"
+          ],
+          "filas": [
+            [
+              "Volatility",
+              "The price can rise or fall sharply, unpredictably and within a few hours; you can lose your entire investment [f4]."
+            ],
+            [
+              "Fraud",
+              "Fake projects, pyramid schemes, fake advisers and romance scams use cryptocurrencies because they are fast and irreversible [f3] [f4]."
+            ],
+            [
+              "Custody",
+              "If a platform goes bankrupt, is hacked or shuts down, you can lose what you deposited; many do not offer the protections of a bank or a regulated brokerage [f4]."
+            ],
+            [
+              "Lost keys",
+              "Without the private key or the recovery phrase, the funds become inaccessible forever."
+            ],
+            [
+              "Regulation",
+              "The rules change from country to country and over time; some activities are restricted or banned."
+            ],
+            [
+              "Liquidity",
+              "Many crypto-assets trade less than stocks or bonds, and small ones are targets of pump-and-dump schemes [f4]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**They are not legal tender in most countries** and are not backed by a central bank, unlike the money studied in [[del-trueque-al-dinero|from barter to money]]. In Mexico, the Banco de México (the central bank) only allows banks and financial technology institutions to use virtual assets in authorized internal operations, without passing their risk on to customers [f5].",
+            "**Their place in a portfolio is a question of [[riesgo-y-rendimiento|risk]]**: those who decide to hold them usually limit the amount to what they could lose entirely without affecting their goals, according to their [[perfil-de-inversionista|profile]].",
+            "**They are no substitute for [[diversificacion|diversification]]**: many crypto-assets tend to rise and fall together.",
+            "**There are real uses and open debates**: international payments, a refuge in countries with [[hiperinflacion|hyperinflation]] or currency controls, and programmable contracts; also criticism for their energy use and their use in illicit activities [f2].",
+            "**They have costs**: bid-ask spreads, platform and network fees (see [[comisiones-de-inversion|investment fees]]), and gains may be taxable depending on the country."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "What actually happens"
+          ],
+          "filas": [
+            [
+              "“They are anonymous”",
+              "Most blockchains are public: every movement is recorded and can be traced, and regulated platforms ask for identification."
+            ],
+            [
+              "“What's on the blockchain is safe”",
+              "The chain may be robust, but thefts happen at platforms, in wallets and by tricking the user."
+            ],
+            [
+              "“A stablecoin can't lose value”",
+              "Some have lost their peg and others have collapsed [f4]."
+            ],
+            [
+              "“If it rose a lot before, it will rise again”",
+              "Past performance does not guarantee future results, and many projects disappeared."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "nota",
+          "texto": "No one offering guaranteed returns for \"investing in crypto\" on your behalf is a legitimate opportunity; that is one of the fraud warning signs most often cited by regulators [f3] [f4]. This entry is educational: it does not recommend buying or selling any crypto-asset."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "See crypto in Finance",
+    "texto": "In Markets · Crypto, follow the price of a few cryptocurrencies for a few weeks and notice how much they vary compared with currencies."
+  },
+  "comprueba": [
+    {
+      "p": "You send a cryptocurrency to the wrong address. What usually happens?",
+      "o": [
+        "The bank returns it",
+        "It is practically irreversible",
+        "It cancels itself after 24 hours"
+      ],
+      "c": 1,
+      "x": "There is no intermediary that can reverse a transaction already confirmed on the chain."
+    },
+    {
+      "p": "What does the price of a cryptocurrency like bitcoin depend on?",
+      "o": [
+        "Its dividends",
+        "Supply and demand",
+        "The central bank"
+      ],
+      "c": 1,
+      "x": "It generates no cash flows and no central bank backs it: it is worth what others pay for it."
+    },
+    {
+      "p": "You lose your wallet's private key and recovery phrase. What happens to the funds?",
+      "o": [
+        "The network gives them back",
+        "They become inaccessible",
+        "They go to the platform"
+      ],
+      "c": 1,
+      "x": "Whoever controls the key controls the funds; without it there is no way to move them."
+    },
+    {
+      "p": "Someone offers to double your money in a month by \"investing in crypto\" for you. What is most likely?",
+      "o": [
+        "An opportunity",
+        "A fraud",
+        "A regulated product"
+      ],
+      "c": 1,
+      "x": "Guaranteed, fast returns are the fraud warning sign most often cited by regulators."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "mito",
+      "texto": "“Cryptocurrencies are anonymous”: almost all of them leave a public trail."
+    },
+    {
+      "tipo": "dato",
+      "texto": "If you lose your private key, no one in the world can give you back your cryptocurrencies."
+    },
+    {
+      "tipo": "error",
+      "texto": "Sending money to a “crypto adviser” who promises to double it in a month."
+    }
+  ]
+}

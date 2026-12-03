@@ -1,0 +1,237 @@
+{
+  "titulo": "Automatisches Sparen",
+  "esencial": "Richte am Tag deines Gehaltseingangs einen Dauerauftrag von deinem Gehaltskonto auf ein separates Sparkonto ein. So geht das Sparen ab, bevor du das Geld ausgeben kannst („bezahl dich zuerst selbst“), und hängt nicht jeden Monat von deiner Willenskraft ab.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Dass Sparen das ist, was passiert, **wenn du nichts tust**, statt etwas, worüber du bei jeder Gehaltszahlung entscheiden musst. Die Trägheit, die sonst meist gegen dich arbeitet, arbeitet für dich: Als ein Unternehmen in den USA seine neuen Beschäftigten standardmäßig in seinen Altersvorsorgeplan aufnahm, stieg die Teilnahme auf 86 %, gegenüber 37 % bei denen, die sich selbst anmelden mussten, und viele blieben beim voreingestellten Beitrag [f2]."
+        },
+        {
+          "t": "p",
+          "texto": "Das ist eine direkte Anwendung der [[economia-del-comportamiento|Verhaltensökonomie]]: Einmal zu entscheiden, in einem ruhigen Moment, schützt das Sparen vor den Entscheidungen des Alltags. Das CFPB (die US-Verbraucherschutzbehörde für Finanzen) empfiehlt automatische Überweisungen als eine Möglichkeit, den [[fondo-de-emergencia|Notgroschen]] aufzubauen [f1]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Das Konto, auf dem dein Gehalt eingeht, mit Zugang zur offiziellen App oder zum Online-Banking.",
+            "Ein separates Sparkonto oder Unterkonto bei einem regulierten Institut. Am besten ohne verknüpfte Debitkarte, damit es nicht so leicht auszugeben ist.",
+            "Dein Zahltag und ein Betrag oder Prozentsatz, der in dein [[presupuesto-personal|Budget]] passt.",
+            "Wenn dein Arbeitgeber es erlaubt, die Möglichkeit, die Gehaltszahlung auf zwei Konten aufzuteilen [f1]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Plane die Überweisung **nach** dem Eingang deines Gehalts und behalte den Kontostand des Ausgangskontos im Blick: Reicht er nicht, können Gebühren oder Überziehungen entstehen [f1].",
+            "Richte sie selbst in der offiziellen App oder im Portal deiner Bank ein; niemand Seriöses wird dich nach deinen Zugangsdaten oder Codes fragen, um es für dich zu erledigen.",
+            "Bewahre das Ersparte bei regulierten Instituten auf: In Mexiko schützt das IPAB (die staatliche Einlagensicherung) Bankeinlagen bis zu 400.000 UDIS pro Person und Bank [f4].",
+            "Prüfe vor dem Abschluss eines Sparplans, ob er Gebühren kostet oder eine vorzeitige Entnahme bestraft; dein Notgroschen muss sich ohne Strafe abheben lassen.",
+            "Behalte immer die Möglichkeit, die Überweisung auszusetzen oder zu kündigen, wenn sich deine Lage ändert."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Entscheide, wie viel.** Ein Prozentsatz des Nettoeinkommens lässt sich leichter steigern als ein fester Betrag. Wenn du bei null anfängst, ist ein kleiner Betrag, den du nicht spürst, besser als ein großer, den du im zweiten Monat kündigst; die [[regla-50-30-20|50/30/20-Regel]] schlägt vor, auf 20 % für Sparen und Schulden zu kommen."
+            },
+            {
+              "texto": "**Entscheide, wohin.** Ein Konto pro Zweck: zuerst der Notgroschen, dann deine [[metas-de-ahorro|Ziele]]. Benenne jedes Unterkonto nach seinem Zweck."
+            },
+            {
+              "texto": "**Wähle das Datum**: der Zahltag selbst oder der nächste Werktag. Wirst du halbmonatlich bezahlt, richte für jede Zahlung eine Überweisung ein."
+            },
+            {
+              "texto": "**Richte sie ein** im Online-Banking als Dauerauftrag, oder bitte deinen Arbeitgeber, die Gehaltszahlung aufzuteilen [f1]."
+            },
+            {
+              "texto": "**Passe das Budget an**: Was auf dem Gehaltskonto bleibt, ist das, was dir im Monat zur Verfügung steht. Rechne bei den Ausgaben nicht mit dem Ersparten."
+            },
+            {
+              "texto": "**Lass es von selbst steigen.** Verpflichte dich heute, den Prozentsatz bei jeder Gehaltserhöhung anzuheben. Mit diesem Modell („Save More Tomorrow“, „Morgen mehr sparen“) stiegen die Teilnehmenden einer Studie innerhalb von 40 Monaten von durchschnittlich 3,5 % ihres Gehalts auf 13,6 % [f3]."
+            },
+            {
+              "texto": "**Überprüfe alle sechs Monate** oder wenn sich dein Einkommen ändert: Betrag, Ziel und ob du schon ein Ziel erreicht hast, um die Überweisung umzuleiten."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Fehler",
+            "Was passiert",
+            "Wie du ihn vermeidest"
+          ],
+          "filas": [
+            [
+              "Sie vor den Zahltag legen",
+              "Zu wenig Guthaben, Rückbuchung oder Gebühr.",
+              "Leg sie auf den Zahltag oder den nächsten Werktag."
+            ],
+            [
+              "Mit einem Betrag anfangen, der nicht passt",
+              "Nach zwei Monaten hebst du das Geld ab oder kündigst.",
+              "Fang niedrig an und erhöhe mit jeder Gehaltserhöhung."
+            ],
+            [
+              "Sparen und Ausgaben auf demselben Konto",
+              "Das „Ersparte“ wird ausgegeben, ohne dass du es merkst.",
+              "Separates Konto, idealerweise ohne Karte."
+            ],
+            [
+              "Automatisieren und für immer vergessen",
+              "Erreichte Ziele bekommen weiter Geld, oder Beträge sind zu klein geworden.",
+              "Überprüfung alle sechs Monate."
+            ],
+            [
+              "Vom Ersparten für laufende Ausgaben abheben",
+              "Die Gewohnheit bricht, und der Notgroschen wächst nie.",
+              "Wenn du jeden Monat abhebst, ist der Betrag zu hoch: Senke ihn, statt abzuheben."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Form",
+            "Wie sie funktioniert",
+            "Hinweis"
+          ],
+          "filas": [
+            [
+              "Dauerauftrag",
+              "Deine Bank überweist einen festen Betrag zum gewählten Datum.",
+              "Die häufigste Form; lässt sich in der App ändern."
+            ],
+            [
+              "Aufgeteilte Gehaltszahlung",
+              "Dein Arbeitgeber zahlt einen Teil direkt auf das Sparkonto ein [f1].",
+              "Nicht alle Arbeitgeber bieten das an."
+            ],
+            [
+              "Aufrunden",
+              "Jeder Kauf mit Debitkarte wird aufgerundet, und die Differenz geht ins Sparen.",
+              "Nützlich für den Anfang; ergibt meist kleine Beträge."
+            ],
+            [
+              "Freiwillige Beiträge zur Altersvorsorge",
+              "Eine regelmäßige Lastschrift auf dein Vorsorgekonto, soweit das System deines Landes es erlaubt.",
+              "Siehe [[ahorro-para-el-retiro|Altersvorsorge]]; prüfe die Regeln für vorzeitige Entnahmen."
+            ],
+            [
+              "Automatische Anmeldung durch den Arbeitgeber",
+              "Der Plan des Unternehmens nimmt dich standardmäßig auf, und du kannst austreten [f2].",
+              "In manchen Ländern üblich; prüfe den Prozentsatz, der dir zugewiesen wird."
+            ]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Wenn dein Einkommen von Monat zu Monat stark schwankt, automatisiere einen niedrigen, sicheren Betrag und ergänze in guten Monaten von Hand; siehe [[presupuesto-con-ingresos-variables|Budget bei schwankendem Einkommen]]."
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Die Überweisung erscheint in jedem Zeitraum in deinen Kontobewegungen, ohne dass du etwas tun musst.",
+            "Du hast seit drei Monaten oder länger kein Geld vom Ersparten für laufende Ausgaben abgehoben.",
+            "Der Stand des Sparkontos wächst im erwarteten Tempo (Einzahlung × Zeiträume plus Erträge).",
+            "Du weißt, an welchem Datum du den Prozentsatz das nächste Mal erhöhst."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Meine Einzahlungen in Finanzen erfassen",
+    "texto": "Lege unter Ziele › Sparen/Investieren das Ziel an, auf das deine Überweisung geht, und erfasse jede Einzahlung, um zu sehen, wie viel fehlt und wann du es erreichst."
+  },
+  "comprueba": [
+    {
+      "p": "An welchem Tag sollte die automatische Überweisung am besten eingerichtet werden?",
+      "o": [
+        "Fünf Tage vor dem Zahltag",
+        "Am Zahltag oder am nächsten Werktag",
+        "Am letzten Tag des Monats, mit dem, was übrig bleibt"
+      ],
+      "c": 1,
+      "x": "So ist das Geld schon da, und das Sparen geht ab, bevor du es ausgibst."
+    },
+    {
+      "p": "Was hat in der Studie von Madrian und Shea die Teilnahme am Altersvorsorgeplan erhöht?",
+      "o": [
+        "Ein Bargeldbonus",
+        "Die Beschäftigten standardmäßig aufzunehmen, mit der Möglichkeit auszutreten",
+        "Ein Vortrag über Finanzbildung"
+      ],
+      "c": 1,
+      "x": "Mit der automatischen Aufnahme nahmen 86 % teil, gegenüber 37 %, wenn man sich selbst anmelden musste."
+    },
+    {
+      "p": "Jeden Monat hebst du am Ende Geld vom Ersparten ab, um über die Runden zu kommen. Was passt du an?",
+      "o": [
+        "Ich senke den automatischen Betrag auf einen, der wirklich passt",
+        "Ich höre mit dem Sparen auf",
+        "Ich mache weiter wie bisher: Das ist normal"
+      ],
+      "c": 0,
+      "x": "Ein kleinerer Betrag, der eingehalten wird, baut mehr auf als ein großer, der jeden Monat wieder aufgelöst wird."
+    },
+    {
+      "p": "Welche Idee nutzt das Modell „Morgen mehr sparen“?",
+      "o": [
+        "Die ganze Gehaltserhöhung auf einen Schlag sparen",
+        "Sich heute verpflichten, den Prozentsatz mit jeder künftigen Gehaltserhöhung anzuheben",
+        "Nur im Dezember sparen"
+      ],
+      "c": 1,
+      "x": "Das Sparen zu erhöhen, wenn das Gehalt steigt, verhindert das Gefühl, dass das verfügbare Einkommen sinkt."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Die automatische Aufnahme hob die Teilnahme an einem Sparplan von 37 % auf 86 %."
+    },
+    {
+      "tipo": "mito",
+      "texto": "„Zum Sparen braucht man Willenskraft“: Man braucht einen Dauerauftrag."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Was wäre, wenn deine Sparrate jedes Mal von selbst stiege, wenn dein Gehalt steigt?"
+    }
+  ]
+}

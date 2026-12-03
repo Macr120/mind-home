@@ -1,7 +1,7 @@
 import { useDeferredValue, useEffect, useMemo, useRef, useState } from 'react'
 import { abrirAppOPlantilla } from '../../core/abrirApp'
 import { PRACTICA_POR_PILAR, PRACTICA_POR_TEMA } from '../../core/aprendizaje/progreso'
-import { VACIO, conversacionesBiblioRepo, entradasBiblioRepo } from '../../core/data/repository'
+import { VACIO, conversacionesBiblioRepo, entradasBiblioRepo, guardadasEnciclopediaRepo } from '../../core/data/repository'
 import type { EntradaBiblio } from '../../core/data/db'
 import { iaActiva, type MensajeIA } from '../../core/chat/ia'
 import { localeActual, useT } from '../../core/i18n/useT'
@@ -19,6 +19,14 @@ import { Creditos } from '../../core/ui/Creditos'
 import { BotonEnviarAContacto } from '../_shared/BotonEnviarAContacto'
 import { empaquetarEntrada } from './compartible'
 import { OP_RAMIFICAR } from './costosIA'
+import { useIndiceFabrica } from '../../core/enciclopedia/cliente'
+import { useGuardaProgreso, useProgresoEnciclopedia } from '../../core/enciclopedia/progreso'
+import { colgarFabrica, estadoEntrada, porcentajeComprobadas } from '../../core/enciclopedia/puro'
+import { esDominada } from '../../core/aprendizaje/srs'
+import { RepasoEnciclopedia } from './fabrica/Interactivo'
+import { pilarDeTema } from './fabrica/pilarDeTema'
+import { VistaEntradaFabrica } from './fabrica/VistaEntradaFabrica'
+import { GrafoEnciclopedia } from './fabrica/GrafoEnciclopedia'
 import {
   borrarNodo,
   contarEntradas,
@@ -62,6 +70,10 @@ interface NodoDiag {
   entradaTema?: number
   /** Hoja 📄: entrada sin tema; la fila abre su detalle. */
   entradaHoja?: number
+  /** Hoja de la enciclopedia de fábrica (su id): la fila abre la entrada. */
+  fabrica?: string
+  /** % de entradas de fábrica comprobadas aquí debajo (solo si se guarda el progreso). */
+  porcentaje?: number
   /** Hermanos de esta fila, en orden, para los ▲▼. */
   hermanos?: string[]
   hijos: NodoDiag[]
@@ -77,6 +89,7 @@ interface CtxDiag {
   edicion: boolean
   charlar: (tema: { temaId: string; pilarId: string; titulo: string; descripcion: string }) => void
   abrirEntrada: (id: number) => void
+  abrirFabrica: (id: string) => void
   /** Abre el formulario con el campo y el tema de ese nodo ya puestos. */
   nuevaEntrada: (n: NodoIndice) => void
   renombrar: (n: NodoIndice) => void
@@ -164,6 +177,14 @@ function NodoDiagrama({ nodo, raiz, ctx }: { nodo: NodoDiag; raiz?: boolean; ctx
               title={ctx.t('biblioteca.enc.nEntradas', '{n} entradas', { n: String(nodo.badgeEntradas) })}
             >
               {nodo.badgeEntradas}
+            </span>
+          )}
+          {nodo.porcentaje != null && (
+            <span
+              className="shrink-0 text-[9px] font-semibold text-emerald-300/80"
+              title={ctx.t('biblioteca.fab.avance', '{n} % de las entradas comprobadas', { n: String(nodo.porcentaje) })}
+            >
+              {nodo.porcentaje}%
             </span>
           )}
         </span>
@@ -303,7 +324,16 @@ function NodoDiagrama({ nodo, raiz, ctx }: { nodo: NodoDiag; raiz?: boolean; ctx
 
   return (
     <div ref={refFila}>
-      {nodo.entradaHoja != null ? (
+      {nodo.fabrica != null ? (
+        <button
+          type="button"
+          onClick={() => ctx.abrirFabrica(nodo.fabrica!)}
+          title={ctx.t('biblioteca.fab.deFabrica', 'De la enciclopedia')}
+          className={`ui-panel-2 relative flex w-full items-center gap-1.5 rounded-lg px-2 py-1.5 text-start transition hover:bg-white/10 ${stub} ${marca}`}
+        >
+          {contenido}
+        </button>
+      ) : nodo.entradaHoja != null ? (
         <button
           type="button"
           onClick={() => ctx.abrirEntrada(nodo.entradaHoja!)}
@@ -349,7 +379,7 @@ export function EnciclopediaTab({
   onConversar: (texto: string, ancla?: AnclaTema) => void
   onAbrirCharla: (id: number) => void
   /** A qué se llega desde una charla: un nodo del árbol o una entrada. */
-  foco?: { nodoId?: string; entradaId?: number } | null
+  foco?: { nodoId?: string; entradaId?: number; fabricaId?: string } | null
   onFocoUsado?: () => void
   onAprender?: (dato: string) => void
 }) {
@@ -357,7 +387,10 @@ export function EnciclopediaTab({
   const entradas = entradasBiblioRepo.useAll() ?? VACIO
   const charlas = conversacionesBiblioRepo.useAll() ?? VACIO
   const ix = useIndice()
+  const indiceFabrica = useIndiceFabrica()
   const [entradaId, setEntradaId] = useState<number | null>(null)
+  const [fabricaId, setFabricaId] = useState<string | null>(null)
+  const [verGrafo, setVerGrafo] = useState(false)
   const [form, setForm] = useState<{ inicial: EntradaFormInicial; entradaId?: number } | null>(null)
   const [busqueda, setBusqueda] = useState('')
   const [borrando, setBorrando] = useState(false)
@@ -372,6 +405,7 @@ export function EnciclopediaTab({
   // renders), se deriva. Manda mientras el usuario no toque nada; en cuanto
   // navega, `onFocoUsado` lo apaga y vuelve a mandar su propio estado.
   const entradaVista = foco?.entradaId ?? entradaId
+  const fabricaVista = foco?.fabricaId ?? fabricaId
   const resaltado = foco?.nodoId ?? null
   const expandidosVista = useMemo(() => {
     if (!foco?.nodoId) return expandidos
@@ -389,9 +423,56 @@ export function EnciclopediaTab({
   const conteos = useMemo(() => contarEntradas(ix, entradas), [ix, entradas])
   const subindices = useMemo(() => contarSubindices(ix), [ix])
 
+  // Entradas de fábrica por nodo del que cuelgan, y cuántas tiene cada nodo con
+  // toda su descendencia (se suman a la insignia de las propias).
+  const fabrica = useMemo(() => {
+    const porNodo = colgarFabrica(ix.porId, indiceFabrica ?? [], pilarDeTema)
+    const idsDebajo = new Map<string, string[]>()
+    for (const [nodoId, filas] of porNodo) {
+      const arriba = nodoId === PILAR_GENERAL.id ? [nodoId] : ruta(ix, nodoId).map((n) => n.id)
+      for (const id of arriba) idsDebajo.set(id, [...(idsDebajo.get(id) ?? []), ...filas.map((f) => f.id)])
+    }
+    return { porNodo, idsDebajo, total: new Map([...idsDebajo].map(([id, ids]) => [id, ids.length])) }
+  }, [ix, indiceFabrica])
+
+  // Avance por nodo: solo si el progreso se guarda en esta casa (pago o demo).
+  const guarda = useGuardaProgreso()
+  const progresoFab = useProgresoEnciclopedia()
+  const porcentajes = useMemo(() => {
+    const salida = new Map<string, number>()
+    if (!guarda || !progresoFab) return salida
+    const estados = new Map([...progresoFab].map(([id, p]) => [id, estadoEntrada(p, esDominada)]))
+    for (const [nodoId, ids] of fabrica.idsDebajo) salida.set(nodoId, porcentajeComprobadas(ids, estados))
+    return salida
+  }, [guarda, progresoFab, fabrica])
+  // Entradas vencidas que el índice conoce (solo esas se pueden repasar).
+  const vencidas = useMemo(() => {
+    if (!guarda || !progresoFab || !indiceFabrica) return []
+    return [...progresoFab.values()]
+      .filter((p) => p.completadaEn && p.proximaISO <= hoy)
+      .map((p) => indiceFabrica.find((f) => f.id === p.leccionId))
+      .filter((f): f is NonNullable<typeof f> => f != null)
+  }, [guarda, progresoFab, indiceFabrica, hoy])
+  const guardadas = guardadasEnciclopediaRepo.useAll() ?? VACIO
+  // La lista se fija al empezar: al aprobar, el repaso se reprograma y la
+  // entrada deja de estar vencida, pero la ronda (y su resultado) sigue igual.
+  const [repaso, setRepaso] = useState<typeof vencidas | null>(null)
+
   const campos = useMemo<NodoDiag[]>(() => {
     const entradaPorTema = new Map<string, EntradaBiblio>()
     for (const e of entradas) if (e.temaId) entradaPorTema.set(e.temaId, e)
+    const insignia = (id: string) => (conteos.total.get(id) ?? 0) + (fabrica.total.get(id) ?? 0) || undefined
+
+    // Las de fábrica van primero: son la enciclopedia; debajo, lo tuyo.
+    const hojasFabrica = (nodoId: string): NodoDiag[] =>
+      (fabrica.porNodo.get(nodoId) ?? []).map((f) => ({
+        id: `fab-${f.id}`,
+        icono: '📖',
+        titulo: f.titulo,
+        descripcion: f.esencial,
+        fabrica: f.id,
+        hijos: [],
+      }))
 
     const aDiag = (n: NodoIndice, hermanos: string[]): NodoDiag => ({
       id: n.id,
@@ -400,11 +481,12 @@ export function EnciclopediaTab({
       esNuevo: n.creadoEn?.slice(0, 10) === hoy,
       estructural: n.nivel === 'rama',
       nodo: n,
-      badgeEntradas: conteos.total.get(n.id) || undefined,
+      badgeEntradas: insignia(n.id),
       badgeSubindices: subindices.get(n.id) || undefined,
+      porcentaje: porcentajes.get(n.id),
       entradaTema: entradaPorTema.get(n.id)?.id,
       hermanos,
-      hijos: n.hijos.map((h) => aDiag(h, n.hijos.map((x) => x.id))),
+      hijos: [...hojasFabrica(n.id), ...n.hijos.map((h) => aDiag(h, n.hijos.map((x) => x.id)))],
     })
 
     // Entradas de un campo sin tema resoluble: se pintan como hojas 📄 al
@@ -421,16 +503,17 @@ export function EnciclopediaTab({
         icono: campo.icono,
         titulo: campo.titulo,
         nodo: campo,
-        badgeEntradas: conteos.total.get(campo.id) || undefined,
+        badgeEntradas: insignia(campo.id),
+        porcentaje: porcentajes.get(campo.id),
         badgeSubindices: subindices.get(campo.id) || undefined,
         hermanos: ix.campos.map((c) => c.id),
-        hijos: [...campo.hijos.map((h) => aDiag(h, idsHijos)), ...hojasDe(campo.id)],
+        hijos: [...hojasFabrica(campo.id), ...campo.hijos.map((h) => aDiag(h, idsHijos)), ...hojasDe(campo.id)],
       }
     })
 
     // El comodín «General» solo aparece si tiene algo: ahí caen las charlas sin
     // clasificar y las entradas cuyo campo se borró.
-    const sueltas = hojasDe(PILAR_GENERAL.id)
+    const sueltas = [...hojasFabrica(PILAR_GENERAL.id), ...hojasDe(PILAR_GENERAL.id)]
     if (sueltas.length > 0) {
       lista.push({
         id: PILAR_GENERAL.id,
@@ -440,8 +523,29 @@ export function EnciclopediaTab({
         hijos: sueltas,
       })
     }
+
+    // Arriba de todo, las entradas de fábrica que guardaste.
+    const filasGuardadas = guardadas
+      .map((g) => indiceFabrica?.find((f) => f.id === g.entradaId))
+      .filter((f): f is NonNullable<typeof f> => f != null)
+    if (filasGuardadas.length > 0) {
+      lista.unshift({
+        id: 'guardadas',
+        icono: '⭐',
+        titulo: t('biblioteca.fab.guardadas', 'Guardadas'),
+        badgeEntradas: filasGuardadas.length,
+        hijos: filasGuardadas.map((f) => ({
+          id: `guard-${f.id}`,
+          icono: '📖',
+          titulo: f.titulo,
+          descripcion: f.esencial,
+          fabrica: f.id,
+          hijos: [],
+        })),
+      })
+    }
     return lista
-  }, [ix, entradas, conteos, subindices, hoy])
+  }, [ix, entradas, conteos, subindices, hoy, fabrica, porcentajes, guardadas, indiceFabrica, t])
 
   // ----- Búsqueda: poda el árbol conservando el subárbol de lo que casa -----
   // `useDeferredValue`: la poda reconstruye el árbol entero, y con el índice
@@ -485,6 +589,10 @@ export function EnciclopediaTab({
     abrirEntrada: (id) => {
       soltarFoco()
       setEntradaId(id)
+    },
+    abrirFabrica: (id) => {
+      soltarFoco()
+      setFabricaId(id)
     },
     // En un campo la entrada nace sin tema; en una rama o un tema, colgada de él.
     nuevaEntrada: (n) =>
@@ -577,6 +685,45 @@ export function EnciclopediaTab({
     />
   )
 
+  // ----- Vista: repaso de las entradas de fábrica vencidas -----
+  if (repaso) return <RepasoEnciclopedia filas={repaso} onSalir={() => setRepaso(null)} />
+
+  // ----- Vista: el grafo de la enciclopedia -----
+  if (verGrafo && !fabricaVista)
+    return (
+      <GrafoEnciclopedia
+        onCerrar={() => setVerGrafo(false)}
+        onAbrir={(id) => {
+          soltarFoco()
+          setFabricaId(id)
+        }}
+      />
+    )
+
+  // ----- Vista: entrada de fábrica -----
+  if (fabricaVista) {
+    return (
+      <VistaEntradaFabrica
+        key={fabricaVista}
+        id={fabricaVista}
+        onAprender={onAprender}
+        onAbrir={(id) => {
+          soltarFoco()
+          setFabricaId(id)
+        }}
+        onCerrar={() => {
+          soltarFoco()
+          setFabricaId(null)
+        }}
+        onAbrirNota={(id) => {
+          soltarFoco()
+          setFabricaId(null)
+          setEntradaId(id)
+        }}
+      />
+    )
+  }
+
   // ----- Vista: detalle de una entrada -----
   const entrada = entradaVista != null ? entradas.find((e) => e.id === entradaVista) : undefined
   if (entrada) {
@@ -609,6 +756,19 @@ export function EnciclopediaTab({
                 <Icono emoji={pilar.icon} /> {pilar.titulo}
                 {tituloTema && ` · ${tituloTema}`}
               </p>
+              {entrada.deFabrica && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    soltarFoco()
+                    setEntradaId(null)
+                    setFabricaId(entrada.deFabrica!)
+                  }}
+                  className="mt-1 flex items-center gap-1 text-xs text-white/60 transition hover:text-white"
+                >
+                  <Icono nombre="registros" /> {t('biblioteca.fab.verEntrada', 'Ver la entrada de la enciclopedia')}
+                </button>
+              )}
             </div>
             <div className="flex shrink-0 gap-1">
               {/* Ramificar vive aquí y ya no en la charla: las ramas nuevas
@@ -804,6 +964,16 @@ export function EnciclopediaTab({
         {!edicion && (
           <button
             type="button"
+            onClick={() => setVerGrafo(true)}
+            className="shrink-0 rounded-lg bg-white/5 px-2.5 py-1.5 text-xs font-semibold text-white/70 transition hover:bg-white/10"
+            title={t('biblioteca.grafo.boton', 'Grafo')}
+          >
+            <Icono nombre="nodos" /> {t('biblioteca.grafo.boton', 'Grafo')}
+          </button>
+        )}
+        {!edicion && (
+          <button
+            type="button"
             onClick={() => setForm({ inicial: { titulo: '', resumen: '', puntosClave: [], pilarId: PILAR_GENERAL.id } })}
             className="ui-accent-bg shrink-0 rounded-lg px-2.5 py-1.5 text-xs font-semibold transition hover:brightness-110"
           >
@@ -811,6 +981,17 @@ export function EnciclopediaTab({
           </button>
         )}
       </div>
+
+      {vencidas.length > 0 && (
+        <button
+          type="button"
+          onClick={() => setRepaso(vencidas)}
+          className="ui-boton ui-accent-bg flex w-full items-center justify-center gap-2 rounded-xl px-3 py-2 text-sm font-semibold"
+        >
+          <Icono nombre="objetivo" />
+          {t('biblioteca.fab.repasoN', 'Repaso de hoy: {n} entradas', { n: String(vencidas.length) })}
+        </button>
+      )}
 
       <input
         value={busqueda}

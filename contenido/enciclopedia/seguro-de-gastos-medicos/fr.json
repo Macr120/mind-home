@@ -1,0 +1,230 @@
+{
+  "titulo": "Assurance frais médicaux",
+  "esencial": "C'est une assurance qui paie l'hôpital, les opérations, les médecins et les médicaments quand tu as une maladie ou un accident couverts, en échange d'une prime. Tu paies d'abord la franchise, puis un pourcentage (la coassurance) jusqu'à un plafond ; l'assureur paie le reste jusqu'au capital assuré.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "C'est une [[que-es-un-seguro|assurance de personnes]] qui protège ton argent face au coût des soins médicaux. Selon le pays, elle coexiste avec un système public (au Mexique, l'IMSS, l'ISSSTE ou l'IMSS-Bienestar, les régimes publics de santé [f3]) ou elle constitue la principale voie d'accès aux soins, comme aux États-Unis [f2]. Il en existe deux grandes variantes :"
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Type",
+            "Ce qu'il couvre",
+            "À quoi il sert"
+          ],
+          "filas": [
+            [
+              "**Gros frais médicaux** (SGMM)",
+              "Hospitalisation, opérations, soins intensifs, traitements coûteux (cancer, greffes), honoraires et médicaments pendant la maladie.",
+              "Éviter qu'une maladie grave te ruine. C'est la plus importante."
+            ],
+            [
+              "**Petits frais médicaux**",
+              "Consultations, examens et médicaments courants, parfois avec un réseau de médecins et une participation forfaitaire.",
+              "Confort et prévention ; protège peu face à une catastrophe."
+            ],
+            [
+              "**Accidents corporels**",
+              "Uniquement les blessures dues à un accident et, parfois, une indemnité en cas de perte d'un membre ou de décès.",
+              "Complément bon marché ; ne couvre pas les maladies."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Elle peut être **individuelle ou familiale**, souscrite par toi, ou **collective**, offerte par ton employeur comme [[prestaciones-laborales|avantage social]] ; la collective prend généralement fin quand tu quittes ton emploi, alors vérifie si elle peut être convertie en contrat individuel sans perdre ton ancienneté [f1]."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Quand survient une affection couverte, la facture se répartit en couches [f1][f2] :"
+        },
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Franchise** : tu paies toi-même l'intégralité des premiers frais. Dans beaucoup de polices mexicaines, elle s'applique à chaque maladie ou accident ; dans d'autres, comme aux États-Unis, elle est annuelle [f2]."
+            },
+            {
+              "texto": "**Coassurance** : sur ce qui dépasse la franchise, tu paies un pourcentage (souvent 10 % ou 20 %) et l'assureur le reste [f1]."
+            },
+            {
+              "texto": "**Plafond de coassurance** (ou limite de reste à charge) : quand ta coassurance atteint ce maximum, l'assureur paie 100 % du reste [f1][f2]."
+            },
+            {
+              "texto": "**Capital assuré** : c'est le maximum que l'assureur paiera par affection ou par an ; ce qui le dépasse redevient à ta charge."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Le calcul détaillé, avec formule et graphique, se trouve dans [[deducible-y-coaseguro|Franchise et coassurance]]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Clause",
+            "Ce qu'il faut vérifier"
+          ],
+          "filas": [
+            [
+              "Réseau hospitalier ou niveau",
+              "Dans quels hôpitaux elle s'applique ; aller dans un hôpital de niveau supérieur peut augmenter ta coassurance ou ne pas être couvert."
+            ],
+            [
+              "Tiers payant ou remboursement",
+              "Avec le tiers payant, l'assureur paie l'hôpital ; avec le remboursement, tu paies puis on te rend ce qui te revient."
+            ],
+            [
+              "Délais de carence",
+              "Le temps entre la souscription et la prise en charge de certaines affections (par exemple l'accouchement ou certaines opérations programmées)."
+            ],
+            [
+              "Affections préexistantes",
+              "Les maladies que tu avais avant de souscrire : elles sont souvent exclues ou couvertes après un délai ; les déclarer honnêtement évite qu'on te refuse une demande de remboursement [f5]."
+            ],
+            [
+              "Barème d'honoraires",
+              "Le maximum payé à chaque médecin par acte ; si le tien demande plus, tu paies la différence."
+            ],
+            [
+              "Exclusions",
+              "Chirurgie esthétique, traitements expérimentaux, blessures liées à des sports à haut risque, entre autres, selon la police."
+            ],
+            [
+              "Renouvellement",
+              "S'il est viager ou garanti, et comment la prime augmente avec l'âge."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "La **prime** dépend surtout de l'âge, du sexe, de la région, du niveau des hôpitaux, du capital assuré, de la franchise et de la coassurance : augmenter la franchise fait baisser la prime, car tu absorbes les petits frais [f5]."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Une grosse opération ou un séjour en soins intensifs dans un hôpital privé peuvent coûter plus que plusieurs années d'épargne ; sans assurance, cette facture sort de ton patrimoine ou de nouvelles dettes.",
+            "La souscrire **jeune et en bonne santé** compte : la prime est plus basse, il n'y a pas d'affections préexistantes à exclure et l'ancienneté compte pour les délais de carence.",
+            "Ta part (franchise plus plafond de coassurance) doit tenir dans ton [[fondo-de-emergencia|fonds d'urgence]] : sinon, l'assurance ne te protège pas complètement.",
+            "**Selon le pays**, la prime peut réduire tes impôts. Au Mexique, les primes d'assurance frais médicaux sont une déduction personnelle dans la déclaration annuelle (LISR, la loi de l'impôt sur le revenu, art. 151) [f4] ; voir [[deducciones-personales|déductions personnelles]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Ta police a une franchise de 20 000, une coassurance de 10 % et un plafond de coassurance de 50 000. Une appendicite avec opération coûte 150 000. Combien paies-tu ?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Franchise : tu paies les premiers 20 000.",
+          "tex": "150\\,000 - 20\\,000 = 130\\,000 \\text{ restants}"
+        },
+        {
+          "texto": "Coassurance : 10 % du reste ; le plafond de 50 000 n'est pas atteint.",
+          "tex": "0{,}10 \\cdot 130\\,000 = 13\\,000"
+        },
+        {
+          "texto": "Tu paies 20 000 + 13 000 = 33 000 ; l'assureur, 117 000."
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "« Avec l'assurance, je ne paie rien. » Tu paies la franchise et la coassurance, ainsi que ce qui dépasse le capital assuré ou le barème.",
+            "« Je la prendrai quand je serai malade. » Ce qui est déjà diagnostiqué est une affection préexistante et reste généralement exclu ; en plus, il y a des délais de carence.",
+            "« Les petits frais médicaux me protègent contre le grave. » Ils couvrent le courant ; pour une longue hospitalisation, il te faut une assurance gros frais médicaux.",
+            "« Celle de mon travail me suffira toujours. » Elle se perd quand tu changes d'emploi et son capital assuré peut être faible."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "nota",
+          "texto": "Garanties, conditions et règles fiscales varient selon le pays et la police. Ce qui engage, c'est ce que disent les conditions générales ; au Mexique, tu peux les comparer et déposer une réclamation auprès de la CONDUSEF, l'organisme de protection des usagers des services financiers [f1]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Noter la prime",
+    "texto": "Enregistre dans les Dépenses de l'espace Finances la prime de ton assurance santé et sa date de renouvellement, et vérifie que ton fonds couvre la franchise plus le plafond de coassurance."
+  },
+  "comprueba": [
+    {
+      "p": "Quelle assurance protège le mieux face à une hospitalisation de plusieurs jours ?",
+      "o": [
+        "Petits frais médicaux",
+        "Gros frais médicaux",
+        "Accidents corporels"
+      ],
+      "c": 1,
+      "x": "L'assurance gros frais médicaux est faite pour ce qui est coûteux et grave ; les autres couvrent le courant ou seulement les accidents."
+    },
+    {
+      "p": "Si tu augmentes la franchise de ta police, que se passe-t-il généralement avec la prime ?",
+      "o": [
+        "Elle augmente",
+        "Elle baisse",
+        "Elle ne change pas"
+      ],
+      "c": 1,
+      "x": "Tu absorbes davantage de petits frais ; l'assureur s'attend à payer moins et facture moins."
+    },
+    {
+      "p": "On te diagnostique un diabète, puis tu souscris l'assurance. Que va-t-il probablement se passer ?",
+      "o": [
+        "Il sera couvert dès le premier jour",
+        "Il sera traité comme affection préexistante : exclu ou soumis à un délai",
+        "Il sera couvert deux fois plus"
+      ],
+      "c": 1,
+      "x": "Ce qui est diagnostiqué avant la souscription est une affection préexistante ; la cacher peut faire annuler la demande de remboursement."
+    },
+    {
+      "p": "Franchise de 10 000, coassurance de 10 %, plafond de 30 000. Une facture de 1 000 000. Combien paies-tu ?",
+      "o": [
+        "40 000",
+        "109 000",
+        "10 000"
+      ],
+      "c": 0,
+      "x": "10 000 de franchise plus la coassurance, qui serait de 99 000 mais s'arrête au plafond de 30 000."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "error",
+      "texto": "Souscrire l'assurance santé alors qu'on t'a déjà diagnostiqué : c'est trop tard."
+    },
+    {
+      "tipo": "dato",
+      "texto": "Le plafond de coassurance est le chiffre qui te protège le plus face à une facture de plusieurs millions."
+    },
+    {
+      "tipo": "mito",
+      "texto": "« Avec une assurance, je ne paie rien à l'hôpital » : la franchise et la coassurance disent le contraire."
+    }
+  ]
+}

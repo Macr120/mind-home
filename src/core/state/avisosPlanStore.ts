@@ -34,7 +34,7 @@ export const useAvisoRenovar = create<AvisoState>((set) => ({
  * Por qué se abrió: sin créditos ('cuota'), techo de uso real del mes ('techo')
  * o qué función de pago intentó usar quien no tiene plan (el título lo dice).
  */
-export type MotivoCuota = 'cuota' | 'techo' | 'ia' | 'sync' | 'nube' | 'transporte' | 'jev' | 'redes'
+export type MotivoCuota = 'cuota' | 'techo' | 'ia' | 'sync' | 'nube' | 'transporte' | 'jev' | 'redes' | 'enciclopedia'
 
 interface CuotaState {
   abierto: boolean

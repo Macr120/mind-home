@@ -1,0 +1,204 @@
+{
+  "titulo": "Taxe foncière et charges de copropriété",
+  "esencial": "La **taxe foncière** (le predial, au Mexique) est un impôt local que le propriétaire d'un bien immobilier paie chaque année, calculé sur sa valeur cadastrale ; les **charges de copropriété** sont ce que verse chaque propriétaire d'une copropriété pour les dépenses communes. Avec les réparations de son propre logement, ce sont des coûts permanents de la propriété qu'il faut budgétiser dès avant l'achat.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**Taxe foncière.** C'est un impôt sur la propriété immobilière. Au Mexique, il est perçu par les municipalités (à Mexico, par le gouvernement local) : la Constitution leur réserve les contributions sur la propriété immobilière, et les conseils municipaux proposent aux parlements des États les barèmes et les **tableaux de valeurs unitaires du sol et des constructions** qui servent de base au calcul [f1]. Cet argent finance des services locaux comme l'éclairage public, la voirie ou le ramassage des ordures. Voir [[para-que-sirven-los-impuestos|à quoi servent les impôts]]."
+        },
+        {
+          "t": "p",
+          "texto": "**Charges de copropriété.** Quand tu vis en copropriété (immeuble d'appartements ou lotissement avec des espaces communs), chaque propriétaire possède son lot et est copropriétaire des parties communes : ascenseurs, jardins, gardiennage, nettoyage, pompes à eau. La loi sur la copropriété de chaque lieu oblige chacun à contribuer à ces dépenses, au prorata de sa part, au moyen des charges votées par l'assemblée des copropriétaires [f2]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Poste",
+            "Qui le fixe",
+            "À quelle fréquence",
+            "À quoi il sert"
+          ],
+          "filas": [
+            [
+              "Taxe foncière",
+              "La loi locale (barèmes et valeurs cadastrales)",
+              "Annuelle ou bimestrielle, selon le lieu",
+              "Services publics locaux."
+            ],
+            [
+              "Charges courantes",
+              "L'assemblée des copropriétaires",
+              "Mensuelles, en général",
+              "Dépenses communes du quotidien : nettoyage, gardiennage, électricité des parties communes, gestion."
+            ],
+            [
+              "Fonds de travaux",
+              "L'assemblée des copropriétaires",
+              "Avec les charges courantes",
+              "Grosses réparations et remplacement des équipements communs."
+            ],
+            [
+              "Appel de fonds exceptionnel",
+              "L'assemblée des copropriétaires",
+              "Lorsqu'il est voté",
+              "Travaux ou dépenses imprévus, comme étanchéifier le toit ou remplacer un ascenseur."
+            ],
+            [
+              "Entretien de ton logement",
+              "Toi",
+              "Quand c'est prévu ou quand quelque chose tombe en panne",
+              "Peinture, plomberie, étanchéité, électroménager, jardin."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "La taxe foncière se calcule en appliquant un barème à la **valeur cadastrale** du bien, que l'administration détermine à partir de la surface du terrain et de la construction, du quartier et du type de construction, selon les tableaux de valeurs [f1]. Beaucoup de barèmes sont par tranches : plus la valeur est élevée, plus le taux l'est aussi. Les règles exactes changent **selon le pays** et, au Mexique, selon la municipalité."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Réductions** : beaucoup de municipalités accordent une remise si tu paies toute l'année en janvier ou février, et certaines prévoient des réductions pour les personnes âgées, les retraités ou les personnes handicapées. Renseigne-toi auprès du trésor de ta municipalité.",
+            "**Majorations** : si tu ne paies pas à temps, s'accumulent actualisations, majorations et amendes, et la dette peut être recouvrée sur le bien lui-même.",
+            "**Lors d'une vente ou d'un acte**, le notaire exige que la taxe foncière et l'eau soient à jour ; une dette bloque donc l'opération. Voir [[avaluo-y-escrituras|expertise et acte de vente]].",
+            "**Si tu loues**, la taxe foncière est normalement payée par le propriétaire ; les charges de copropriété dépendent de ce que prévoit le [[contrato-de-arrendamiento|bail]]."
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "En copropriété, la part de chaque lot est généralement calculée selon sa quote-part de propriété sur l'ensemble (l'**indiviso**, au Mexique) ou comme le prévoit le règlement. Celui qui ne paie pas génère des impayés que le syndic peut recouvrer, et à Mexico la loi prévoit des voies pour les exiger [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Tu achètes un appartement : la taxe foncière annuelle est de 3 600, les charges de copropriété de 1 200 par mois et tu veux mettre de côté 6 000 par an pour les réparations de ton lot. Combien dois-tu réserver chaque mois ?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Taxe foncière mensualisée :",
+          "tex": "3\\,600 / 12 = 300"
+        },
+        {
+          "texto": "Réparations mensualisées :",
+          "tex": "6\\,000 / 12 = 500"
+        },
+        {
+          "texto": "Total mensuel :",
+          "tex": "300 + 1\\,200 + 500 = 2\\,000"
+        },
+        {
+          "texto": "Cela fait 24 000 par an qui s'ajoutent à la mensualité du crédit. Si tu paies la taxe foncière en janvier avec la remise, garde cet argent de côté dès l'année précédente."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Ce sont des coûts qu'oublie celui qui compare location et achat** : le propriétaire les paie en plus de la mensualité [f3]. Voir [[rentar-o-comprar|louer ou acheter ?]].",
+            "**Ils doivent figurer dans ton budget** : les charges sont une dépense fixe mensuelle et la taxe foncière une dépense annuelle qu'il vaut mieux répartir sur l'année. Voir [[presupuesto-personal|budget personnel]] et [[gastos-fijos-y-variables|dépenses fixes et variables]].",
+            "**Avant d'acheter en copropriété**, demande le montant des charges, l'état du fonds de travaux, les procès-verbaux récents et s'il y a des appels de fonds exceptionnels votés : un immeuble sans réserve peut te faire payer de gros travaux peu après.",
+            "**Les grosses réparations arrivent sans prévenir** : une épargne dédiée au logement, à part du [[fondo-de-emergencia|fonds d'urgence]], et une [[seguro-de-hogar|assurance habitation]] t'évitent de t'endetter."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idée",
+            "Ce qui se passe en réalité"
+          ],
+          "filas": [
+            [
+              "« Si je ne reçois pas l'avis, je n'ai pas à payer la taxe foncière. »",
+              "L'obligation existe même si l'avis n'arrive pas ; renseigne-toi sur le montant auprès du trésor local."
+            ],
+            [
+              "« Les charges de copropriété sont facultatives. »",
+              "Elles sont obligatoires pour tous les copropriétaires, même s'ils n'utilisent pas certaines parties communes [f2]."
+            ],
+            [
+              "« Une maison payée ne coûte plus rien. »",
+              "Elle continue de coûter taxe foncière, entretien, assurances et réparations tant que tu en es propriétaire [f3]."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Les ajouter dans l'espace Finances",
+    "texto": "Dans Dépenses, enregistre les charges de copropriété comme dépense fixe mensuelle et la taxe foncière comme dépense annuelle pour que ton budget en tienne compte."
+  },
+  "comprueba": [
+    {
+      "p": "Au Mexique, qui perçoit la taxe foncière ?",
+      "o": [
+        "L'État fédéral (le SAT, l'administration fiscale)",
+        "La municipalité (ou le gouvernement local à Mexico)",
+        "La banque qui a accordé le crédit immobilier"
+      ],
+      "c": 1,
+      "x": "La Constitution réserve aux municipalités les contributions sur la propriété immobilière."
+    },
+    {
+      "p": "Sur quelle base calcule-t-on normalement la taxe foncière ?",
+      "o": [
+        "Sur la valeur cadastrale du bien",
+        "Sur ton revenu annuel",
+        "Sur le loyer que tu perçois"
+      ],
+      "c": 0,
+      "x": "On applique un barème à la valeur cadastrale, issue des tableaux de valeurs du sol et des constructions."
+    },
+    {
+      "p": "Tu vis en copropriété et tu n'utilises pas la salle de sport commune. Peux-tu cesser de payer la part des charges qui lui correspond ?",
+      "o": [
+        "Oui, je ne paie que ce que j'utilise",
+        "Non, les charges sont votées par l'assemblée et obligatoires pour tous",
+        "Seulement si je l'annonce par écrit"
+      ],
+      "c": 1,
+      "x": "Les dépenses communes se répartissent entre tous les copropriétaires selon leur part, qu'ils les utilisent ou non."
+    },
+    {
+      "p": "Taxe foncière de 4 800 par an et charges de 900 par mois. Combien dois-tu réserver par mois pour les deux ?",
+      "o": [
+        "1 300",
+        "900",
+        "5 700"
+      ],
+      "c": 0,
+      "x": "4 800 / 12 = 400 ; 400 + 900 = 1 300."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "mito",
+      "texto": "« Une maison payée ne coûte plus rien » : la taxe foncière et l'entretien reviennent chaque année."
+    },
+    {
+      "tipo": "error",
+      "texto": "Acheter en copropriété sans demander combien il y a dans le fonds de travaux."
+    },
+    {
+      "tipo": "dato",
+      "texto": "Au Mexique, la taxe foncière est perçue par la municipalité, pas par le SAT, et beaucoup accordent une remise si tu paies en janvier."
+    }
+  ]
+}

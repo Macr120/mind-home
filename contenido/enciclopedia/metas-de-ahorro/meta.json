@@ -1,0 +1,50 @@
+{
+  "id": "metas-de-ahorro",
+  "codigo": "8.1.06",
+  "temaId": "eco-presupuesto",
+  "plantilla": "procedimiento",
+  "cuartos": [
+    {
+      "plantillaId": "despacho",
+      "seccion": "ahorro"
+    }
+  ],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    {
+      "id": "f1",
+      "titulo": "Building a practically useful theory of goal setting and task motivation, American Psychologist 57 (9): 705–717",
+      "autor": "Edwin A. Locke y Gary P. Latham",
+      "anio": 2002
+    },
+    {
+      "id": "f2",
+      "titulo": "Implementation intentions: Strong effects of simple plans, American Psychologist 54 (7): 493–503",
+      "autor": "Peter M. Gollwitzer",
+      "anio": 1999
+    },
+    {
+      "id": "f3",
+      "titulo": "Your Money, Your Goals toolkit (herramienta «Setting SMART goals»)",
+      "autor": "Consumer Financial Protection Bureau (CFPB)",
+      "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/"
+    },
+    {
+      "id": "f4",
+      "titulo": "Instituto para la Protección al Ahorro Bancario (seguro de depósitos)",
+      "autor": "IPAB, Gobierno de México",
+      "url": "https://www.gob.mx/ipab"
+    }
+  ],
+  "imagenes": [
+    {
+      "archivo": "libreta-ahorro.jpg",
+      "autor": "Autor desconocido",
+      "licencia": "PD",
+      "fuente": "https://commons.wikimedia.org/wiki/File:1953_-_Savings_Account_Passbook_-_Allentown_National_Bank_-_Allentown_PA.jpg"
+    }
+  ],
+  "revisada": "2026-12-02",
+  "version": 1
+}

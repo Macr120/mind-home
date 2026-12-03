@@ -2,10 +2,11 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { exigirBackend } from './vite.exigirBackend'
+import { enciclopediaDev } from './vite.enciclopediaDev'
 
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [react(), tailwindcss(), exigirBackend()],
+  plugins: [react(), tailwindcss(), exigirBackend(), enciclopediaDev()],
   // Respeta el puerto asignado por el entorno (PORT); por defecto 5173.
   server: {
     port: Number(process.env.PORT) || 5173,

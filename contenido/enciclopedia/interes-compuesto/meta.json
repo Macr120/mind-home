@@ -1,0 +1,17 @@
+{
+  "id": "interes-compuesto",
+  "codigo": "8.1.11",
+  "temaId": "eco-inversion",
+  "plantilla": "concepto",
+  "cuartos": [{ "plantillaId": "despacho", "seccion": "financieras", "dato": "interes-compuesto" }],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    { "id": "f1", "titulo": "Compound Interest Calculator", "autor": "U.S. Securities and Exchange Commission (Investor.gov)", "url": "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator" },
+    { "id": "f2", "titulo": "Principles of Corporate Finance, cap. 2: valor del dinero en el tiempo", "autor": "Brealey, Myers y Allen", "anio": 2020 },
+    { "id": "f3", "titulo": "The Theory of Interest", "autor": "Irving Fisher", "anio": 1930 }
+  ],
+  "imagenes": [],
+  "revisada": "2026-12-01",
+  "version": 1
+}

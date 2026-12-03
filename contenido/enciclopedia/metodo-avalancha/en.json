@@ -1,0 +1,269 @@
+{
+  "titulo": "Getting out of debt: the avalanche method",
+  "esencial": "You pay the minimum on all your debts and put all your extra money toward the one with the highest interest rate; when you pay it off, you add what you were paying on it to the next most expensive one. With the same money each month, it is the order that pays the least interest and, generally, the one that finishes soonest.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Getting out of several debts while paying as little interest as possible. Every extra peso goes against the debt that generates the most interest per peso owed, so it first reduces what grows fastest [f1]. It is the counterpart of the [[metodo-bola-de-nieve|snowball method]], which prioritizes the smallest debt to build motivation."
+        },
+        {
+          "t": "p",
+          "texto": "Its difficulty is psychological: if the most expensive debt is also large, you can go many months without closing any account. In experiments, many people tend to pay off small debts first even when it costs them more [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "The list of your debts with the balance, **interest rate** and minimum payment of each one (on your statements or contracts).",
+            "A way to compare rates on the same scale: each debt's annual rate or, in Mexico, its CAT (total annual cost) [f3]. See [[tasa-de-interes-y-costo-total|interest rate and total cost]].",
+            "Your [[presupuesto-personal|budget]], to set the monthly total you'll put toward debts.",
+            "A record of balances and payments: Finance's debt plan or a spreadsheet."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Always pay all the minimums**: a late payment costs default interest and damages your [[historial-crediticio|credit history]].",
+            "**Have a minimum cushion** before speeding up so you don't go back to the card when something unexpected happens; see [[fondo-de-emergencia|emergency fund]].",
+            "**Keep critical debts current** (secured debts, child support, taxes), even if their rate is low.",
+            "**If you can't cover the minimums**, negotiate with your lenders or consider [[consolidar-deudas|consolidating]]; avoid [[creditos-abusivos|predatory]] lenders."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Stop using new credit** on the debts you are paying off."
+            },
+            {
+              "texto": "**Make the list** of all your debts and order them from **highest to lowest rate**. Compare annual rates of the same type; if a debt charges IVA (value-added tax) on interest, its real cost is higher."
+            },
+            {
+              "texto": "**Set the monthly total** for debts; what is left after the minimums is your extra payment."
+            },
+            {
+              "texto": "**Pay the minimum on all of them** and the entire extra to the debt with the highest rate [f1]."
+            },
+            {
+              "texto": "**When you pay it off**, add everything you were paying on it to the next most expensive one."
+            },
+            {
+              "texto": "**Repeat** until you finish, keeping the monthly total even if the minimums fall."
+            },
+            {
+              "texto": "**Review the order** if a rate changes (end of a promotion, variable rate) or a new debt appears."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Example** (the same as in the snowball). You pay 3,500 a month; the minimums add up to 2,300 and the extra is 1,200. Fixed minimums, no IVA and no new purchases; monthly interest = annual rate / 12 on the balance."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Debt",
+            "Balance",
+            "Annual rate",
+            "Minimum"
+          ],
+          "filas": [
+            [
+              "A · loan",
+              "4,000",
+              "30%",
+              "300"
+            ],
+            [
+              "B · card",
+              "18,000",
+              "65%",
+              "900"
+            ],
+            [
+              "C · payroll loan",
+              "30,000",
+              "25%",
+              "1,100"
+            ]
+          ]
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Method",
+            "Order",
+            "Debts paid off (month)",
+            "Total months",
+            "Interest paid"
+          ],
+          "filas": [
+            [
+              "Avalanche",
+              "B → A → C",
+              "B: 12 · A: 13 · C: 20",
+              "20",
+              "16,764"
+            ],
+            [
+              "Snowball",
+              "A → B → C",
+              "A: 3 · B: 13 · C: 21",
+              "21",
+              "18,023"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "The avalanche saves 1,259 in interest and one month, because it attacks the 65% card first, which generates 975 in interest in the first month. In exchange, the first debt doesn't fall until month 12. The difference grows the further apart the rates are and the larger the expensive debt; if the rates are similar, both methods give almost the same result."
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Mistake",
+            "What happens",
+            "How to avoid it"
+          ],
+          "filas": [
+            [
+              "Ordering by monthly payment or balance",
+              "It's no longer the avalanche and you pay more interest.",
+              "Order only by rate (or CAT)."
+            ],
+            [
+              "Comparing a monthly rate with an annual one",
+              "The order comes out wrong.",
+              "Convert them all to an annual rate of the same type."
+            ],
+            [
+              "Forgetting about promotions that expire",
+              "A 0% debt suddenly switches to a high rate.",
+              "Write down the end date and reorder that month."
+            ],
+            [
+              "Getting discouraged by not closing accounts soon",
+              "You abandon the plan.",
+              "Track the total balance and the interest you've already avoided; if needed, use the hybrid variant."
+            ],
+            [
+              "Still buying with the expensive card",
+              "The priority debt never goes down.",
+              "Stop using it while you pay it off."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Snowball**: the same procedure ordering by balance; it costs somewhat more, but gives early wins. See [[metodo-bola-de-nieve|snowball method]].",
+            "**Hybrid**: if there is a very small debt, pay it off first to get rid of one payment and then follow the avalanche.",
+            "**Lowering the rate on the first one on the list**: negotiating with the lender, transferring the balance or [[consolidar-deudas|consolidating]] at a lower rate attacks the same problem from another angle.",
+            "The logic is that of [[interes-compuesto|compound interest]]: the debt with the highest rate is the one that grows most if you leave it."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "The balance of the most expensive debt falls every month, and so does the total balance.",
+            "The interest you pay each month keeps falling (check it on your statements).",
+            "There are no late payments on any minimum.",
+            "You pay off each debt on the date you worked out, or sooner."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Order my debts by rate",
+    "texto": "Record your debts with their rate in Finance's debt plan, put the most expensive one first and log each payment."
+  },
+  "comprueba": [
+    {
+      "p": "In the avalanche, which debt does the extra payment go to?",
+      "o": [
+        "The one with the smallest balance",
+        "The one with the highest rate",
+        "The one with the largest monthly payment"
+      ],
+      "c": 1,
+      "x": "You attack first the one that generates the most interest per peso owed."
+    },
+    {
+      "p": "You have a card at 60% with 20,000 and a loan at 20% with 2,000. Which goes first in the avalanche?",
+      "o": [
+        "The loan, because it's smaller",
+        "The card, because its rate is higher",
+        "It doesn't matter"
+      ],
+      "c": 1,
+      "x": "The avalanche ignores the balance and orders by rate; the loan would go first in the snowball."
+    },
+    {
+      "p": "When do the avalanche and the snowball give almost the same result?",
+      "o": [
+        "When the debts' rates are similar",
+        "When the debts are very large",
+        "Never"
+      ],
+      "c": 0,
+      "x": "If they all cost about the same, the order barely changes the interest."
+    },
+    {
+      "p": "A card has a 0% promotion that ends in 3 months and then charges 55%. What do you do?",
+      "o": [
+        "Ignore it forever because today it's 0%",
+        "Write down the date and reorder it when the rate goes up",
+        "Pay it first even though it's 0% today"
+      ],
+      "c": 1,
+      "x": "The order depends on the current rate; when the promotion ends, it will move to the top of the list."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "With the same money each month, attacking the most expensive debt first saved 1,259 in our example."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Do you pay the smallest debt first or the most expensive? Math and psychology don't agree."
+    },
+    {
+      "tipo": "error",
+      "texto": "Ordering your debts by monthly payment instead of by rate."
+    }
+  ]
+}

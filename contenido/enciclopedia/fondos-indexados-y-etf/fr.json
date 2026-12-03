@@ -1,0 +1,126 @@
+{
+  "titulo": "Fonds indiciels et ETF",
+  "esencial": "Un fonds indiciel n'essaie pas de battre le marché : il copie un indice, comme celui des principales entreprises d'un pays, et c'est pourquoi il est généralement très diversifié et bon marché. Un ETF est un fonds coté en Bourse comme une action ; beaucoup d'ETF sont indiciels, mais pas tous.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Un **indice** est une liste de titres soumise à des règles fixes (par exemple, les plus grandes entreprises d'une Bourse, pondérées selon leur taille). Un **fonds indiciel** achète ces mêmes titres dans les mêmes proportions pour obtenir le rendement de l'indice, moins ses coûts [f1]. C'est la forme la plus courante de gestion **passive**, par opposition à la gestion **active** des [[fondos-de-inversion|fonds d'investissement]] traditionnels."
+        },
+        {
+          "t": "p",
+          "texto": "Un **ETF** (*exchange-traded fund*, fonds coté ou « tracker ») est un fonds dont les parts s'achètent et se vendent en Bourse pendant toute la séance, au prix du marché, par l'intermédiaire d'un courtier [f2]. Il peut suivre un indice d'actions, d'[[bonos-y-renta-fija|obligations]], de matières premières ou une stratégie précise."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["", "Fonds indiciel traditionnel", "ETF"],
+          "filas": [
+            ["Où on l'achète", "Auprès de la société de gestion ou d'un distributeur du fonds.", "En Bourse, auprès d'un courtier."],
+            ["Prix", "Valeur liquidative par part, une fois par jour.", "Prix de marché, qui varie pendant la journée et reste en général très proche de sa valeur liquidative [f2]."],
+            ["Coûts d'achat", "Selon le fonds (parfois aucun).", "Commission du courtier et écart entre prix d'achat et de vente."],
+            ["Gestion", "Toujours passive.", "Passive pour la plupart ; il existe des ETF actifs."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "La raison de leur popularité est arithmétique. Avant les coûts, le rendement du marché entier est la moyenne de tous ses investisseurs ; si les passifs obtiennent cette moyenne, les actifs pris ensemble l'obtiennent aussi. Après les coûts, comme les actifs facturent davantage, l'investisseur actif moyen se retrouve en dessous du passif moyen. C'est l'argument formulé par William Sharpe en 1991 [f4]."
+        },
+        {
+          "t": "p",
+          "texto": "Les données le confirment : les rapports SPIVA de S&P Dow Jones Indices comparent depuis des années les fonds actifs à leurs indices de référence et constatent que, sur 10 ou 15 ans, la plupart des fonds actions actifs font moins bien que leur indice dans presque tous les marchés étudiés [f5]."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Écart de suivi** (*tracking error*) : la différence entre le rendement du fonds et celui de l'indice. Elle vient des frais et de la méthode de réplication ; plus elle est faible, mieux c'est.",
+            "**Réplication physique ou synthétique** : le fonds achète les titres de l'indice, ou utilise des contrats dérivés avec une banque pour obtenir son rendement (ce qui ajoute un risque de contrepartie) [f3].",
+            "**Frais annuels** : pour les indiciels larges, ils sont généralement bas, mais ils varient beaucoup ; compare-les toujours (voir [[comisiones-de-inversion|frais d'investissement]])."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**[[diversificacion|Diversification]] immédiate** : un seul ETF sur un indice large peut contenir des centaines ou des milliers d'entreprises.",
+            "**Des coûts bas qui se composent en ta faveur** pendant tout l'[[horizonte-de-inversion|horizon]].",
+            "**Transparence** : tu sais ce qu'il contient, car l'indice est public.",
+            "**Accès à d'autres marchés** : au Mexique, par exemple, on peut acheter des ETF étrangers via le Système international de cotations (Sistema Internacional de Cotizaciones), avec le risque de [[tipo-de-cambio|taux de change]] que cela implique."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Un fonds indiciel obtient le rendement du marché, **chutes comprises** : si l'indice perd 30 %, le fonds aussi. Il ne protège pas du risque de marché ; il supprime seulement celui de mal choisir des entreprises précises. De plus, un indice très concentré sur quelques entreprises ou un seul secteur diversifie moins qu'il n'y paraît."
+        },
+        {
+          "t": "p",
+          "texto": "Tous les ETF ne sont pas simples. Les **ETF à effet de levier** cherchent à multiplier la variation quotidienne d'un indice et les **ETF inverses** cherchent la variation contraire ; comme ils se réajustent chaque jour, sur de longues périodes leurs résultats peuvent beaucoup s'éloigner de ce qu'on attend, et ils ne sont pas conçus pour être conservés [f3]."
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Idée reçue", "Ce qui se passe en réalité"],
+          "filas": [
+            ["« ETF, c'est la même chose que fonds indiciel »", "Beaucoup d'ETF suivent des indices, mais « ETF » dit seulement comment il se négocie ; il en existe des actifs, des thématiques ou à effet de levier."],
+            ["« Indiciel veut dire sûr »", "Cela veut dire diversifié et bon marché ; sa valeur monte et baisse avec le marché."],
+            ["« Je peux acheter et vendre toute la journée, donc je dois le faire »", "Faire des opérations souvent additionne commissions et écarts, et détériore généralement le résultat."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Suivre des indices dans l'espace Finances",
+    "texto": "Dans Marchés · Actions, ajoute le symbole d'un indice ou d'un ETF et observe comment il évolue par rapport aux actions individuelles."
+  },
+  "comprueba": [
+    {
+      "p": "Que cherche un fonds indiciel ?",
+      "o": ["Battre le marché", "Obtenir le rendement d'un indice, moins ses coûts", "Ne jamais perdre"],
+      "c": 1,
+      "x": "Il copie un indice ; il ne cherche pas à le battre."
+    },
+    {
+      "p": "Selon l'argument de Sharpe, pourquoi l'investisseur actif moyen se retrouve-t-il derrière le passif moyen ?",
+      "o": ["Parce qu'il choisit moins bien", "Parce que, avant les coûts, tous deux obtiennent la moyenne du marché et l'actif paie plus de coûts", "À cause des impôts"],
+      "c": 1,
+      "x": "Ensemble, ils constituent le marché ; ce sont les coûts qui font la différence."
+    },
+    {
+      "p": "L'indice que suit ton ETF perd 25 %. À quoi t'attends-tu pour ton ETF ?",
+      "o": ["Qu'il ne baisse pas, puisqu'il est diversifié", "Qu'il baisse d'environ 25 %", "Qu'il monte"],
+      "c": 1,
+      "x": "Un fonds indiciel réplique l'indice, y compris dans les chutes."
+    },
+    {
+      "p": "Pour quel type d'investissement les ETF à effet de levier ne sont-ils PAS conçus ?",
+      "o": ["Pour être conservés à long terme", "Pour des opérations sur une journée", "Pour des investisseurs professionnels"],
+      "c": 0,
+      "x": "Ils se réajustent chaque jour ; sur de longues périodes, leur résultat peut beaucoup s'éloigner du multiple attendu."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Sur 15 ans, la plupart des fonds actions qui essaient de battre leur indice n'y parviennent pas." },
+    { "tipo": "mito", "texto": "« Tous les ETF sont indiciels et sûrs » : certains sont à effet de levier et ne conviennent pas au long terme." },
+    { "tipo": "pregunta", "texto": "Comment se fait-il que ne pas essayer de battre le marché finisse par rapporter plus ?" }
+  ]
+}

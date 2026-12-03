@@ -1,0 +1,217 @@
+{
+  "titulo": "Contrato de locação",
+  "esencial": "É o contrato pelo qual o locador concede a você o uso temporário de um imóvel em troca de um aluguel. Deve fixar por escrito o aluguel, o prazo, a garantia, o estado do imóvel e as obrigações de cada parte; a lei civil de cada país (no México, de cada estado) impõe regras mínimas que o contrato não pode eliminar.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Há locação quando uma parte se obriga a conceder o uso ou gozo temporário de uma coisa e a outra a pagar por isso um preço certo, o **aluguel** [f1]. É um [[que-es-un-contrato|contrato]] bilateral e oneroso: os dois se obrigam e os dois obtêm algo. Não transfere a propriedade: o inquilino só usa o imóvel durante um tempo."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Termo",
+            "Significado"
+          ],
+          "filas": [
+            [
+              "Locador",
+              "Quem dá o imóvel em locação; costuma ser o dono ou alguém autorizado por ele."
+            ],
+            [
+              "Locatário ou inquilino",
+              "Quem usa o imóvel e paga o aluguel."
+            ],
+            [
+              "Fiador ou devedor solidário",
+              "Terceiro que responde se o inquilino não pagar. Veja [[deposito-fiador-y-aval|caução, fiador e aval]]."
+            ],
+            [
+              "Depósito-caução",
+              "Dinheiro que o inquilino entrega no início para cobrir dívidas ou danos; é devolvido no fim se não houver nenhum."
+            ],
+            [
+              "Prazo",
+              "Tempo que o contrato dura. No Código Civil Federal do México, a locação residencial não pode passar de 10 anos [f1]."
+            ],
+            [
+              "Sublocação",
+              "Alugar a outra pessoa todo o imóvel ou parte dele. Sem o consentimento do locador, não é permitida [f1]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Os [[elementos-de-un-contrato|elementos]] de qualquer contrato se aplicam aqui, mas a moradia tem regras próprias, porque está em jogo onde uma família vive. Quem as fixa é a lei civil, que muda **conforme o país** e, no México, conforme o estado. Como exemplo, o Código Civil Federal exige que o contrato residencial seja feito **por escrito** (se faltar, a culpa é atribuída ao locador) e que contenha, no mínimo [f1]:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "Nomes do locador e do locatário.",
+            "Localização e descrição detalhada do imóvel, das suas instalações e acessórios, e o estado em que se encontram.",
+            "Valor do aluguel (em moeda nacional), forma e data de pagamento.",
+            "A garantia, se houver.",
+            "Menção expressa de que a finalidade é residencial.",
+            "O prazo do contrato.",
+            "As obrigações adicionais que as partes combinarem."
+          ]
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "O locador deve",
+            "O inquilino deve"
+          ],
+          "filas": [
+            [
+              "Entregar o imóvel em condições de servir de moradia, com higiene e segurança.",
+              "Pagar o aluguel na forma e no prazo combinados."
+            ],
+            [
+              "Fazer os reparos necessários para conservá-lo.",
+              "Responder pelos danos que causar por culpa sua ou de quem mora com ele."
+            ],
+            [
+              "Não atrapalhar o uso do imóvel, salvo reparos urgentes, e garantir o seu uso pacífico.",
+              "Usá-lo só para o combinado (moradia) e fazer os pequenos reparos do uso diário."
+            ],
+            [
+              "Responder por defeitos ocultos anteriores à locação.",
+              "Devolvê-lo como o recebeu, salvo o desgaste pelo tempo."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "É o que estabelece, por exemplo, o Código Civil Federal [f1]. Outras regras do mesmo código para moradia: a duração mínima é de **um ano** para ambas as partes, salvo acordo em contrário; o aluguel é pago por meses vencidos se não se combinou outra coisa; o contrato não termina com a morte do locador nem do inquilino, e quem morava com este pode continuá-lo; e se o prazo termina e o inquilino continua sem oposição, o contrato segue por tempo indeterminado [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "Na **Cidade do México**, desde a reforma de 2024, o aluguel residencial só pode subir uma vez por ano e o aumento não pode superar a [[inflacion|inflação]] do ano anterior informada pelo Banco de México; a Suprema Corte validou essa regra em 2026, assim como um registro digital de contratos a cargo do governo local [f2][f3]."
+        },
+        {
+          "t": "imagen",
+          "archivo": "cartel-renta.jpg",
+          "alt": "Placa metálica na fachada de um edifício com a inscrição «Ministério do Trabalho. Esta casa goza dos benefícios da Lei de 23 de nov. de 1944 e é de aluguel limitado», em espanhol, sobre o número 517.",
+          "pie": "Placa de um edifício «de aluguel limitado» por uma lei de 1944: um exemplo histórico de controle de aluguéis."
+        },
+        {
+          "t": "p",
+          "texto": "Como termina: ao se cumprir o prazo; por acordo das partes; ou por **rescisão**. O locador pode pedi-la, entre outras causas, por falta de pagamento, por uso do imóvel para outro fim, por sublocação sem permissão ou por danos graves; o inquilino, por exemplo, se o locador não fizer os reparos necessários [f1]. Veja [[incumplimiento-de-contrato|descumprimento de contrato]]."
+        },
+        {
+          "t": "nota",
+          "texto": "Conforme o país, a lei de locação residencial pode ser muito diferente: prazos mínimos mais longos, limites ao depósito ou aos aumentos, ou procedimentos especiais de despejo. Consulte a do seu país ou estado antes de assinar."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**É a sua prova**: se houver conflito, o que está escrito e os recibos de pagamento valem mais do que qualquer acordo verbal.",
+            "**O inventário protege o seu depósito**: se você recebeu o imóvel sem uma descrição do seu estado, a lei presume que o recebeu em bom estado [f1]. Anote e fotografe tudo ao entrar.",
+            "**As cláusulas que contradizem a lei não valem**: por exemplo, renunciar a regras que a lei declara irrenunciáveis. Veja [[clausulas-abusivas|cláusulas abusivas]].",
+            "**Lê-lo antes de assinar evita surpresas** com aumentos, multas por sair antes, quem paga condomínio, imposto predial ou reparos, e como o depósito é devolvido. Veja [[antes-de-firmar|antes de assinar um contrato]].",
+            "Se você aluga por meio de uma imobiliária que cobra pelo serviço, no México pode apresentar reclamação à Profeco, o órgão mexicano de defesa do consumidor, por esse serviço; os conflitos entre locador e inquilino são resolvidos nos tribunais civis ou por mediação [f4]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Ideia",
+            "O que diz a lei (exemplo: México)"
+          ],
+          "filas": [
+            [
+              "«Se não há contrato assinado, não há locação.»",
+              "A locação existe se há uso e aluguel; a falta de forma escrita é atribuída ao locador [f1]."
+            ],
+            [
+              "«O dono pode entrar quando quiser, a casa é dele.»",
+              "Enquanto durar o contrato, ele deve garantir o uso pacífico e não atrapalhá-lo, salvo reparos urgentes [f1]."
+            ],
+            [
+              "«O proprietário pode subir o aluguel quando quiser.»",
+              "Durante o prazo vale o aluguel combinado; na Cidade do México, além disso, o aumento anual tem teto [f3]."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Anotar o aluguel em Finanças",
+    "texto": "Registre o aluguel como gasto fixo mensal na aba Gastos para ver quanto ele pesa no seu orçamento."
+  },
+  "comprueba": [
+    {
+      "p": "Você recebeu o apartamento sem inventário nem fotos e, na saída, o dono reclama danos. O que a lei mexicana presume?",
+      "o": [
+        "Que você o recebeu em mau estado",
+        "Que você o recebeu em bom estado, salvo prova em contrário",
+        "Nada: o dono tem de provar tudo"
+      ],
+      "c": 1,
+      "x": "Sem descrição do estado, presume-se que você o recebeu em bom estado; por isso o inventário também protege você."
+    },
+    {
+      "p": "Quem deve fazer os reparos necessários para que a moradia continue habitável?",
+      "o": [
+        "O inquilino",
+        "O locador",
+        "Quem perceber primeiro"
+      ],
+      "c": 1,
+      "x": "O locador deve conservar o imóvel; ao inquilino cabem só as pequenas deteriorações do uso diário."
+    },
+    {
+      "p": "O prazo do contrato termina e você continua morando lá e pagando, sem que ninguém se oponha. O que acontece segundo o Código Civil Federal?",
+      "o": [
+        "Você deve sair imediatamente",
+        "O contrato continua por tempo indeterminado",
+        "Renova-se automaticamente por mais um ano com aumento livre"
+      ],
+      "c": 1,
+      "x": "Continua por tempo indeterminado, e qualquer uma das partes pode encerrá-lo com aviso prévio."
+    },
+    {
+      "p": "Você pode sublocar um quarto do apartamento sem permissão do locador?",
+      "o": [
+        "Sim, se pagar o aluguel em dia",
+        "Não: é preciso o consentimento dele, e fazê-lo sem isso é causa de rescisão",
+        "Sim, se for por menos de um ano"
+      ],
+      "c": 1,
+      "x": "Sublocar sem consentimento faz você responder pelos danos e permite ao locador rescindir o contrato."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "error",
+      "texto": "Não fazer inventário com fotos ao entrar: a lei presume que você recebeu tudo em bom estado."
+    },
+    {
+      "tipo": "dato",
+      "texto": "Na Cidade do México o aluguel residencial não pode subir mais do que a inflação do ano anterior."
+    },
+    {
+      "tipo": "mito",
+      "texto": "«O dono pode entrar quando quiser»: a lei o obriga a respeitar o seu uso pacífico."
+    }
+  ]
+}

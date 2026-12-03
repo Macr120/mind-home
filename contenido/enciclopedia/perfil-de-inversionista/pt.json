@@ -1,0 +1,144 @@
+{
+  "titulo": "Perfil de investidor",
+  "esencial": "O seu perfil de investidor resume quanto risco convém a você assumir segundo suas metas, seus prazos, sua situação econômica, o que você sabe e quanto aguenta ver o seu dinheiro cair. Ele é definido antes de escolher investimentos e revisado quando a sua vida muda.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Saber que tipo de investimento combina com você e qual não, com um critério próprio em vez da recomendação do momento. É a base para decidir como distribuir o seu dinheiro ([[diversificacion|alocação de ativos]]) [f2]. Muitos intermediários são obrigados a determinar o seu perfil antes de recomendar algo: no México, a CNBV, a comissão nacional bancária e de valores, o exige nas regras de serviços de investimento [f4]; nos Estados Unidos, a regra de adequação (*suitability*) da FINRA [f3]; na União Europeia, a norma MiFID II."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Perfil (orientativo)", "Prioridade", "O que tolera"],
+          "filas": [
+            ["Conservador", "Preservar o capital e ter liquidez.", "Poucas oscilações; aceita retornos baixos."],
+            ["Moderado", "Equilíbrio entre crescimento e estabilidade.", "Quedas temporárias moderadas."],
+            ["Arrojado ou agressivo", "Crescimento no longo prazo.", "Quedas fortes e longas em troca de maior retorno esperado."]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Os nomes e o número de perfis mudam entre intermediários e países; o que importa são os critérios abaixo, não o rótulo."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Sua lista de metas com valor e data: aposentadoria, casa, estudos. Se ainda não a tem, comece pelas suas [[metas-de-ahorro|metas de poupança]].",
+            "Sua renda e seus gastos mensais, e quão estável é a sua renda.",
+            "Suas dívidas, com a taxa de juros de cada uma.",
+            "Quanto você tem na sua [[fondo-de-emergencia|reserva de emergência]].",
+            "Uma ideia honesta de quais investimentos você conhece e quais já teve."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "O questionário de perfil é aplicado pelo intermediário autorizado; ninguém legítimo precisa das suas senhas nem que você transfira dinheiro para uma conta pessoal para «fazer o seu perfil».",
+            "Se um assessor sugerir que você responda de outro jeito para «poder oferecer» um produto mais arriscado, é um sinal de alerta: o perfil existe para proteger você.",
+            "Desconfie de quem promete retornos altos e constantes seja qual for o seu perfil: é o sinal clássico de fraude [f5].",
+            "Verifique se o intermediário é autorizado pelo regulador do seu país (no México, a CNBV)."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "**Resolva primeiro o urgente.** Antes de investir com risco, tenha uma reserva de emergência e pague as dívidas caras: nenhum investimento rende com segurança o que custa o rotativo do cartão (veja [[metodo-avalancha|método avalanche]])." },
+            { "texto": "**Defina para quê e para quando.** Dê a cada meta seu prazo: curto (menos de 3 anos), médio ou longo (mais de 10). O prazo é o fator que mais pesa; quem o explica é o [[horizonte-de-inversion|horizonte de investimento]] [f2]." },
+            { "texto": "**Meça sua capacidade de assumir risco.** Ela é objetiva: quanto você poderia perder sem afetar sua vida. Renda estável, sem dependentes e com prazo longo = mais capacidade; renda variável ou metas próximas = menos." },
+            { "texto": "**Meça sua tolerância.** Ela é psicológica: como você reagiria se o seu investimento caísse 20 % ou 30 % em poucos meses [f1]. Se você sabe que venderia em pânico, seu perfil real é mais conservador do que os seus números permitem." },
+            { "texto": "**Avalie seu conhecimento e sua experiência.** Invista só no que você entende: como ganha dinheiro, quanto cobra e como você pode perder." },
+            { "texto": "**Fique com o menor dos dois.** Se sua capacidade e sua tolerância não coincidem, use a mais baixa: investir acima da sua tolerância leva a vender no pior momento." },
+            { "texto": "**Traduza isso numa distribuição.** Decida que porcentagem vai para investimentos de crescimento (como [[acciones|ações]]) e que parte para estabilidade (como [[bonos-y-renta-fija|títulos e renda fixa]]) para cada meta [f2]." },
+            { "texto": "**Escreva e revise.** Anote seu perfil e sua distribuição; revise-os uma vez por ano e quando algo grande mudar: emprego, filhos, herança, proximidade da meta." }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Erro", "O que acontece", "Como evitar"],
+          "filas": [
+            ["Responder o questionário como «investidor ideal»", "Oferecem a você produtos que você não vai aguentar numa queda.", "Responda pelo que você faria, não pelo que gostaria de fazer."],
+            ["Um só perfil para tudo", "O dinheiro da entrada do ano que vem é investido igual ao da aposentadoria.", "Um perfil por meta, conforme o prazo."],
+            ["Medir a tolerância num mercado em alta", "Todo mundo se sente arrojado quando tudo sobe.", "Imagine números concretos de perda, em dinheiro e não em porcentagem."],
+            ["Copiar o perfil de outra pessoa", "O prazo, a renda e o temperamento dela não são os seus.", "Parta das suas metas e da sua situação."],
+            ["Nunca revisá-lo", "Com os anos o risco deixa de se encaixar.", "Revise-o todo ano e a cada mudança grande."]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Muitos desses erros vêm de vieses estudados pela [[economia-del-comportamiento|economia comportamental]], como o excesso de confiança ou a aversão à perda."
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Você consegue dizer, para cada meta, seu prazo e que porcentagem está em investimentos de crescimento.",
+            "Se sua carteira caísse 25 % amanhã, você sabe o que faria e não precisaria desse dinheiro.",
+            "Você entende como ganha e como perde cada investimento que tem.",
+            "O perfil que o seu intermediário atribuiu a você coincide com o que você definiu."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Organizar minhas metas",
+    "texto": "Em Metas · Poupança/Investimento crie cada meta com seu valor e sua data: o prazo de cada uma é o primeiro dado do seu perfil."
+  },
+  "comprueba": [
+    {
+      "p": "Sua capacidade de assumir risco é alta, mas você sabe que venderia tudo se visse uma queda de 20 %. Que perfil usar?",
+      "o": ["O arrojado, pela capacidade", "O mais conservador dos dois", "Tanto faz"],
+      "c": 1,
+      "x": "Fica-se com o menor: um perfil acima da sua tolerância leva a vender no pior momento."
+    },
+    {
+      "p": "Você está no rotativo do cartão e quer começar a investir na bolsa. O que vem primeiro?",
+      "o": ["Investir, para o dinheiro crescer", "Pagar a dívida cara e ter reserva de emergência", "Fazer o questionário do banco"],
+      "c": 1,
+      "x": "Nenhum investimento rende com segurança o que custa uma dívida cara."
+    },
+    {
+      "p": "Você poupa para a entrada do ano que vem e para a sua aposentadoria daqui a 30 anos. Como aplica o perfil?",
+      "o": ["Um perfil para tudo", "Um por meta, conforme o prazo", "O da aposentadoria, que é o mais importante"],
+      "c": 1,
+      "x": "O prazo muda quanto risco você pode assumir: o dinheiro de que você precisa logo não deve depender da bolsa."
+    },
+    {
+      "p": "Um assessor sugere que você marque «arrojado» para poder vender um produto. O que isso indica?",
+      "o": ["Que ele está ajudando você", "Um sinal de alerta", "Uma formalidade normal"],
+      "c": 1,
+      "x": "O perfil existe para proteger você de produtos que não lhe convêm; forçá-lo é má prática."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "error", "texto": "Responder o questionário de investidor como quem você gostaria de ser, não como quem você é." },
+    { "tipo": "dato", "texto": "Se sua capacidade e sua tolerância ao risco não coincidem, manda a mais baixa." },
+    { "tipo": "pregunta", "texto": "Se o seu investimento caísse 25 % amanhã, você venderia ou esperaria?" }
+  ]
+}

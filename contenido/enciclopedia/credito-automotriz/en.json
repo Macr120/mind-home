@@ -1,0 +1,235 @@
+{
+  "titulo": "Auto loan",
+  "esencial": "An auto loan finances the purchase of a car with the vehicle itself as collateral: you make a down payment, pay the rest in monthly installments and, if you stop paying, the lender can keep the car. What changes its cost most is the term: the longer it is, the more interest and the greater the risk of owing more than the car is worth.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "It is a fixed-payment [[como-funciona-un-credito|loan]] for buying a new or used vehicle. It is offered by banks, carmakers' finance companies (through the dealership), cooperatives and other entities [f2]. The car serves as **collateral**: depending on the country, the lender keeps the invoice or a lien until you finish paying and can repossess it if you don't pay."
+        },
+        {
+          "t": "imagen",
+          "archivo": "agencia-autos.jpg",
+          "alt": "Car dealership with a circular glass building and a row of cars in the parking lot, next to a roundabout.",
+          "pie": "A car dealership. They usually offer financing on the spot; compare it with your bank's before signing."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Element",
+            "What it is"
+          ],
+          "filas": [
+            [
+              "Price of the car",
+              "It is negotiated separately from the financing: first the price, then the loan [f1]."
+            ],
+            [
+              "Down payment",
+              "What you pay in cash; it reduces the amount financed and the interest."
+            ],
+            [
+              "Term",
+              "Typically 12 to 72 months or more; stretching it lowers the payment and raises the cost."
+            ],
+            [
+              "Rate and CAT",
+              "The price of the loan; in Mexico compare it by the CAT [f3] and the total to be paid."
+            ],
+            [
+              "Car insurance",
+              "While you owe, the lender usually requires [[seguro-de-auto|car insurance]] with comprehensive coverage, which adds to your monthly spending."
+            ],
+            [
+              "Fees and extras",
+              "Origination, extended warranties, life insurance or accessories added to the financing: each one raises the total [f1]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Work out how much you can pay** in total to own the car: monthly payment, insurance, fuel, maintenance, vehicle tax (tenencia) or other taxes, and parking [f1]."
+            },
+            {
+              "texto": "**Check your [[historial-crediticio|credit history]]** and, if you can, get preapproved by a bank or cooperative before going to the dealership: it gives you a benchmark rate to compare [f2]."
+            },
+            {
+              "texto": "**Negotiate the price of the car** without talking about the monthly payment yet; then compare the dealership's offer with the one you already have [f1]."
+            },
+            {
+              "texto": "**Compare by CAT and total to be paid**, at the same down payment and term, and check which extras were added to the amount financed."
+            },
+            {
+              "texto": "**Read the contract**: fixed or variable rate, prepayment penalty, what happens if you fall behind and when they release the title to you."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "A car loses value over the years while the loan balance falls slowly at first, because the first payments are mostly interest [f4]. With a small down payment and a long term it is common to have a **balance greater than the car's value** for much of the loan: if you crash it, it is stolen or you need to sell it, the sale or the insurance may not be enough to pay off the debt [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "A widely cited rule of thumb, the **20/4/10** rule, suggests at least a 20% down payment, a term of no more than 4 years and car expenses of no more than 10% of your income. It is not a law and doesn't work the same for everyone, but it helps you avoid buying more car than your [[presupuesto-personal|budget]] can handle."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "You finance 250,000 of a car at 14% a year with a fixed payment. How do the monthly payment and interest change with the term?",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Term",
+            "Monthly payment",
+            "Total interest"
+          ],
+          "filas": [
+            [
+              "36 months",
+              "8,544",
+              "57,599"
+            ],
+            [
+              "48 months",
+              "6,832",
+              "77,918"
+            ],
+            [
+              "60 months",
+              "5,817",
+              "99,024"
+            ],
+            [
+              "72 months",
+              "5,151",
+              "120,903"
+            ]
+          ]
+        }
+      ],
+      "pasos": [
+        {
+          "texto": "Monthly rate: 14% / 12 ≈ 1.167%. Payment over 48 months:",
+          "tex": "C = 250{,}000 \\cdot \\frac{0.14/12}{1-(1+0.14/12)^{-48}} \\approx 6{,}832"
+        },
+        {
+          "texto": "Interest: 48 · 6,832 − 250,000 ≈ 77,918 (using the unrounded payment)."
+        },
+        {
+          "texto": "Going from 36 to 72 months lowers the payment by 3,393 a month but costs 63,304 more in interest, not counting insurance for the extra years."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**A car is rarely an investment**: it loses value; financing it makes sense if you need it and its total cost fits in your budget.",
+            "**A bigger down payment and a shorter term** reduce interest and the risk of owing more than the car is worth.",
+            "**Look at the full monthly cost**: loan plus insurance plus usage; the loan payment alone is misleading [f1].",
+            "**Compare against alternatives**: a cheaper or used car, saving for a few months for a bigger down payment, or a [[prestamos-personales|personal loan]] if it comes out cheaper, comparing by [[tasa-de-interes-y-costo-total|total cost]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "What actually happens"
+          ],
+          "filas": [
+            [
+              "“What matters is that I can afford the monthly payment”",
+              "A low monthly payment usually comes from a long term and a much higher total cost [f1]."
+            ],
+            [
+              "“The dealership's rate is the only option”",
+              "You can bring a preapproval from another institution and compare [f2]."
+            ],
+            [
+              "“The extras pay for themselves inside the loan”",
+              "Everything added to the amount financed generates interest for the whole term."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Try the 20/4/10 rule",
+    "texto": "Among Finance's financial calculators, the Car 20/4/10 one suggests a down payment, term and maximum spending with your numbers; adjust the percentages if you like."
+  },
+  "comprueba": [
+    {
+      "p": "What should you negotiate first at the dealership?",
+      "o": [
+        "The monthly payment",
+        "The price of the car",
+        "The term"
+      ],
+      "c": 1,
+      "x": "Negotiating by monthly payment lets them hide a high price in a longer term."
+    },
+    {
+      "p": "You finance 250,000 at 14%. Which term pays the least interest?",
+      "o": [
+        "36 months",
+        "60 months",
+        "72 months"
+      ],
+      "c": 0,
+      "x": "At 36 months you pay about 57,599 in interest; at 72, more than double."
+    },
+    {
+      "p": "Why, with a small down payment and a long term, can you owe more than the car is worth?",
+      "o": [
+        "Because the car depreciates faster than the balance falls at first",
+        "Because the insurance is added to the debt",
+        "Because the rate rises every year"
+      ],
+      "c": 0,
+      "x": "The first payments are mostly interest, while the car loses value from the moment it leaves the dealership."
+    },
+    {
+      "p": "What is the 20/4/10 rule NOT?",
+      "o": [
+        "A guide to avoid buying more car than you can pay for",
+        "A legal requirement",
+        "A suggested down payment, term and maximum spending"
+      ],
+      "c": 1,
+      "x": "It is a rough rule of thumb, not a law."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Financing 250,000 over 72 months instead of 36 costs you more than 63,000 extra in interest."
+    },
+    {
+      "tipo": "error",
+      "texto": "Negotiating the car by the monthly payment and not by the price."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Can you owe more on your car than it's worth? With a small down payment and a long term, yes."
+    }
+  ]
+}

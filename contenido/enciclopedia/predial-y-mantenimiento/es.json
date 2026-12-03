@@ -1,0 +1,126 @@
+{
+  "titulo": "Impuesto predial y cuotas de mantenimiento",
+  "esencial": "El **predial** es un impuesto local que paga cada año el dueño de un inmueble, calculado sobre su valor catastral; las **cuotas de mantenimiento** son lo que aporta cada propietario de un condominio para los gastos comunes. Junto con las reparaciones de la propia vivienda, son costos permanentes de ser dueño que hay que presupuestar desde antes de comprar.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**Predial.** Es un impuesto sobre la propiedad inmobiliaria. En México lo cobran los municipios (en la Ciudad de México, el gobierno local): la Constitución les reserva las contribuciones sobre la propiedad inmobiliaria, y los ayuntamientos proponen a los congresos estatales las tarifas y las **tablas de valores unitarios de suelo y construcciones** que sirven de base para cobrarlas [f1]. Con ese dinero se pagan servicios locales como alumbrado, calles o recolección de basura. Ver [[para-que-sirven-los-impuestos|para qué sirven los impuestos]]."
+        },
+        {
+          "t": "p",
+          "texto": "**Cuotas de mantenimiento.** Cuando vives en un condominio (edificio de departamentos o fraccionamiento con áreas comunes), cada propietario es dueño de su unidad y copropietario de lo común: elevadores, jardines, vigilancia, limpieza, bombas de agua. La ley de condominios de cada lugar obliga a todos a contribuir a esos gastos, en proporción a su parte, con las cuotas que aprueba la asamblea de condóminos [f2]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Concepto", "Quién lo fija", "Cada cuánto", "Para qué"],
+          "filas": [
+            ["Predial", "La ley local (tarifas y valores catastrales)", "Anual o por bimestres, según el lugar", "Servicios públicos locales."],
+            ["Cuota ordinaria de mantenimiento", "La asamblea del condominio", "Mensual, por lo general", "Gastos comunes del día a día: limpieza, vigilancia, luz de áreas comunes, administración."],
+            ["Fondo de reserva", "La asamblea del condominio", "Junto con la cuota ordinaria", "Reparaciones mayores y reposición de equipos comunes."],
+            ["Cuota extraordinaria", "La asamblea del condominio", "Cuando se aprueba", "Obras o gastos no previstos, como impermeabilizar o cambiar un elevador."],
+            ["Mantenimiento de tu vivienda", "Tú", "Cuando toca o cuando algo falla", "Pintura, plomería, impermeabilización, electrodomésticos, jardín."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "El predial se calcula aplicando una tarifa al **valor catastral** del inmueble, que la autoridad determina con la superficie del terreno y la construcción, la zona y el tipo de construcción, a partir de las tablas de valores [f1]. Muchas tarifas son por rangos: a mayor valor, mayor tasa. Las reglas exactas cambian **según el país** y, en México, según el municipio."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Descuentos**: muchos municipios descuentan el predial si pagas todo el año en enero o febrero, y algunos tienen reducciones para personas adultas mayores, jubilados o con discapacidad. Consulta la tesorería de tu municipio.",
+            "**Recargos**: si no pagas a tiempo se acumulan actualizaciones, recargos y multas, y el adeudo puede cobrarse con el propio inmueble.",
+            "**Al vender o escriturar**, el notario pide estar al corriente del predial y el agua, así que un adeudo frena la operación. Ver [[avaluo-y-escrituras|avalúo y escrituras]].",
+            "**Si rentas**, el predial normalmente lo paga el dueño; las cuotas de mantenimiento dependen de lo que diga el [[contrato-de-arrendamiento|contrato]]."
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "En un condominio, la cuota de cada unidad suele calcularse según su porcentaje de propiedad sobre el conjunto (el **indiviso**) o como lo determine el reglamento. Quien no paga genera adeudos que el administrador puede cobrar, y en la Ciudad de México la ley prevé vías para exigirlos [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Compras un departamento: el predial anual es de 3 600, la cuota de mantenimiento de 1 200 al mes y quieres apartar 6 000 al año para reparaciones de tu unidad. ¿Cuánto debes reservar cada mes?",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Predial mensualizado:", "tex": "3\\,600 / 12 = 300" },
+        { "texto": "Reparaciones mensualizadas:", "tex": "6\\,000 / 12 = 500" },
+        { "texto": "Total mensual:", "tex": "300 + 1\\,200 + 500 = 2\\,000" },
+        { "texto": "Son 24 000 al año que se suman a la mensualidad del crédito. Si pagas el predial en enero con descuento, ten ese dinero apartado desde el año anterior." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Son costos que olvida quien compara rentar con comprar**: el dueño los paga además de la mensualidad [f3]. Ver [[rentar-o-comprar|¿rentar o comprar?]].",
+            "**Deben ir en tu presupuesto**: la cuota es un gasto fijo mensual y el predial uno anual que conviene prorratear. Ver [[presupuesto-personal|presupuesto personal]] y [[gastos-fijos-y-variables|gastos fijos y variables]].",
+            "**Antes de comprar en condominio**, pide el monto de la cuota, el estado del fondo de reserva, las actas recientes y si hay cuotas extraordinarias aprobadas: un edificio sin reserva puede cobrarte una obra grande al poco tiempo.",
+            "**Las reparaciones grandes llegan sin avisar**: un ahorro para la vivienda, aparte del [[fondo-de-emergencia|fondo de emergencia]], y un [[seguro-de-hogar|seguro de hogar]] evitan endeudarte."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Idea", "Lo que pasa en realidad"],
+          "filas": [
+            ["«Si no me llega la boleta, no tengo que pagar el predial.»", "La obligación existe aunque no llegue la boleta; consulta el monto en tu tesorería local."],
+            ["«La cuota de mantenimiento es voluntaria.»", "Es obligatoria para todos los condóminos, aunque no usen ciertas áreas comunes [f2]."],
+            ["«Una casa pagada ya no cuesta nada.»", "Sigue costando predial, mantenimiento, seguros y reparaciones mientras seas dueño [f3]."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Agregarlos en el Despacho",
+    "texto": "En Gastos registra la cuota de mantenimiento como gasto fijo mensual y el predial como gasto anual para que tu presupuesto los tenga en cuenta."
+  },
+  "comprueba": [
+    {
+      "p": "En México, ¿quién cobra el impuesto predial?",
+      "o": ["El gobierno federal (SAT)", "El municipio (o el gobierno local en la Ciudad de México)", "El banco que dio la hipoteca"],
+      "c": 1,
+      "x": "La Constitución reserva a los municipios las contribuciones sobre la propiedad inmobiliaria."
+    },
+    {
+      "p": "¿Sobre qué base se calcula normalmente el predial?",
+      "o": ["Sobre el valor catastral del inmueble", "Sobre tu ingreso anual", "Sobre la renta que cobras"],
+      "c": 0,
+      "x": "Se aplica una tarifa al valor catastral, que sale de las tablas de valores de suelo y construcción."
+    },
+    {
+      "p": "Vives en un condominio y no usas el gimnasio común. ¿Puedes dejar de pagar la parte de la cuota que le corresponde?",
+      "o": ["Sí, solo pago lo que uso", "No, la cuota la aprueba la asamblea y es obligatoria para todos", "Solo si lo anuncio por escrito"],
+      "c": 1,
+      "x": "Los gastos comunes se reparten entre todos los condóminos según su parte, los usen o no."
+    },
+    {
+      "p": "Predial de 4 800 al año y cuota de 900 al mes. ¿Cuánto debes reservar al mes para ambos?",
+      "o": ["1 300", "900", "5 700"],
+      "c": 0,
+      "x": "4 800 / 12 = 400; 400 + 900 = 1 300."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "mito", "texto": "«Una casa pagada ya no cuesta nada»: el predial y el mantenimiento siguen cada año." },
+    { "tipo": "error", "texto": "Comprar en un condominio sin preguntar cuánto hay en el fondo de reserva." },
+    { "tipo": "dato", "texto": "En México el predial lo cobra el municipio, no el SAT, y muchos descuentan si pagas en enero." }
+  ]
+}

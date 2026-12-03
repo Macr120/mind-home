@@ -1,0 +1,257 @@
+{
+  "titulo": "Reserva de emergência",
+  "esencial": "É um dinheiro separado só para imprevistos (um conserto, uma doença, ficar sem renda), guardado num lugar seguro e disponível na hora. A meta habitual é cobrir de três a seis meses de gastos essenciais, começando por uma quantia pequena.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Uma reserva de dinheiro para gastos que você não planejou —consertar o carro ou a casa, uma conta médica, uma perda de renda—, separada do dinheiro do dia a dia [f1]. Sua função não é render, mas **evitar que um imprevisto vire dívida** ou obrigue a vender algo às pressas e por um preço ruim."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "É emergência",
+            "Não é emergência"
+          ],
+          "filas": [
+            [
+              "Perder o emprego ou uma queda forte da renda.",
+              "Promoções, férias, o celular novo."
+            ],
+            [
+              "Gasto médico urgente não coberto por um seguro.",
+              "Gastos que você já sabia que viriam: imposto predial, matrículas, o seguro anual (esses vão no orçamento)."
+            ],
+            [
+              "Conserto indispensável do carro com que você trabalha ou da casa.",
+              "Presentes e festas de fim de ano."
+            ]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Defina por escrito o que conta como emergência para você e aplique sempre do mesmo jeito; assim a reserva não se dilui em gastos que eram previsíveis [f1]."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Ela é calculada sobre os **gastos essenciais**, os que você teria que continuar pagando mesmo se deixasse de ganhar: moradia, comida, contas, transporte, saúde e mínimos das dívidas (sobretudo os [[gastos-fijos-y-variables|gastos fixos]] necessários). A referência mais usada é de três a seis meses desses gastos [f2]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Sua situação",
+            "Para onde mirar"
+          ],
+          "filas": [
+            [
+              "Emprego estável, duas rendas em casa, sem dependentes",
+              "Cerca de 3 meses."
+            ],
+            [
+              "Uma única renda, filhos ou pessoas a seu cargo",
+              "Cerca de 6 meses."
+            ],
+            [
+              "Renda variável, autônomo ou carreira muito especializada",
+              "Mais de 6 meses: você leva mais tempo para recuperar a renda [f2]. Veja [[presupuesto-con-ingresos-variables|orçamento com renda variável]]."
+            ]
+          ]
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "m",
+            "nombre": "Meses poupando",
+            "desde": 0,
+            "hasta": 60
+          },
+          "y": {
+            "nombre": "Pesos"
+          },
+          "series": [
+            {
+              "expr": "A*m",
+              "nombre": "Reserva acumulada"
+            },
+            {
+              "expr": "k*G",
+              "nombre": "Meta da reserva"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "A",
+              "nombre": "Aporte mensal",
+              "min": 500,
+              "max": 10000,
+              "paso": 250,
+              "valor": 1500
+            },
+            {
+              "var": "G",
+              "nombre": "Gastos essenciais por mês",
+              "min": 3000,
+              "max": 40000,
+              "paso": 500,
+              "valor": 12000
+            },
+            {
+              "var": "k",
+              "nombre": "Meses de cobertura",
+              "min": 1,
+              "max": 12,
+              "paso": 1,
+              "valor": 3
+            }
+          ],
+          "pie": "O cruzamento das duas linhas é o mês em que você completa a reserva. Aumente o aporte ou reduza os gastos essenciais e veja quanto ele se antecipa."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Onde guardar**: com liquidez e segurança, numa conta de poupança de um banco ou cooperativa regulados, separada da conta do dia a dia [f1][f2]. No México, o IPAB, o fundo garantidor de depósitos bancários, protege os depósitos até 400.000 UDIS (unidades de investimento indexadas à inflação) por pessoa e por banco [f5].",
+            "**Onde não**: em investimentos que podem cair justamente quando você precisa deles, nem em algo que leve dias para virar dinheiro. Render alguma coisa ajuda contra a [[rendimiento-real-e-inflacion|inflação]], mas a prioridade é a disponibilidade.",
+            "**Como se enche**: com uma meta concreta, aportes constantes, transferências automáticas e o dinheiro extraordinário (o *aguinaldo* ou bônus de fim de ano, restituição de impostos, presentes em dinheiro) [f1]. Veja [[ahorro-automatico|poupança automática]].",
+            "**Depois de usá-la**: recompõe-se com as mesmas estratégias antes de voltar a outras metas [f1]."
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "alcancia.jpg",
+          "alt": "Recipiente de plástico transparente cheio de notas e moedas, sobre um tapete.",
+          "pie": "Uma poupança guardada em casa fica à mão, mas não rende e pode ser perdida ou roubada. Para a reserva de emergência convém uma conta protegida e disponível."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "F = k \\cdot G \\qquad m = \\frac{F - S}{A}",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$F$: tamanho da reserva.",
+            "$k$: meses de cobertura (em geral de 3 a 6).",
+            "$G$: gastos essenciais de um mês.",
+            "$S$: o que você já tem poupado para isso.",
+            "$A$: aporte mensal; $m$: meses que você levará para completá-la."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Seus gastos essenciais são de 12.000 por mês, você não tem nada poupado e consegue separar 1.500 por mês. Quanto tempo leva para ter um mês de cobertura, e quanto para ter três?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Primeira meta, um mês de gastos.",
+          "tex": "m = 12.000 / 1.500 = 8 \\text{ meses}"
+        },
+        {
+          "texto": "Meta de três meses.",
+          "tex": "F = 3 \\cdot 12.000 = 36.000 \\qquad m = 36.000 / 1.500 = 24 \\text{ meses}"
+        },
+        {
+          "texto": "Se além disso você colocar metade de um aguinaldo de 9.000, tira 4.500 do que falta: três meses de cobertura em 21 meses em vez de 24."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Muitas famílias não a têm.** Nos Estados Unidos, 63 % dos adultos disseram em 2025 que cobririam um gasto imprevisto de 400 dólares com dinheiro ou equivalente; o resto teria que pedir emprestado, vender algo ou não conseguiria pagar [f3].",
+            "**No México o colchão costuma ser curto**: em 2023, 52,0 % dos adultos tinham alguma poupança, e para 57,3 % deles ela equivalia a uma quinzena de renda ou menos; só 10,3 % tinham mais de três meses. 34,6 % disseram ter pouca ou nenhuma capacidade para enfrentar gastos inesperados [f4].",
+            "**Evita a dívida cara**: sem reserva, o imprevisto acaba no [[tarjeta-de-credito|cartão de crédito]] ou em empréstimos com juros altos [f1].",
+            "**Dá margem diante do [[desempleo|desemprego]]**: procurar trabalho com meses cobertos permite escolher melhor.",
+            "**Protege seus investimentos**: com uma reserva à parte você não precisa vender quando o mercado está em baixa [f2]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Três a seis meses é uma referência, não um número exato: especialistas diferentes propõem mais ou menos conforme a estabilidade da renda. Uma reserva não substitui um seguro: um acidente ou uma internação grande podem custar muito mais que seis meses de gastos, e para isso existe o [[seguro-de-gastos-medicos|seguro saúde]]."
+        },
+        {
+          "t": "nota",
+          "texto": "Se você tem dívidas com juros muito altos, uma estratégia frequente é juntar primeiro uma reserva pequena (por exemplo, um mês de gastos) e depois dividir o esforço entre a dívida e completar a reserva."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Criar minha reserva em Finanças",
+    "texto": "Em Metas › Poupança/Investimento crie a meta «Reserva de emergência» com o valor de três meses dos seus gastos essenciais e registre cada aporte."
+  },
+  "comprueba": [
+    {
+      "p": "Seus gastos essenciais são de 10.000 por mês. Qual faixa de reserva é a referência habitual?",
+      "o": [
+        "De 10.000 a 20.000",
+        "De 30.000 a 60.000",
+        "De 100.000 a 120.000"
+      ],
+      "c": 1,
+      "x": "De três a seis meses de gastos essenciais: 3 × 10.000 a 6 × 10.000."
+    },
+    {
+      "p": "Qual é o melhor lugar para a reserva de emergência?",
+      "o": [
+        "Ações de uma única empresa",
+        "Uma conta de poupança regulada, separada e disponível",
+        "Uma aplicação de prazo fixo de cinco anos"
+      ],
+      "c": 1,
+      "x": "Ela deve estar disponível na hora e não perder valor justamente quando você precisar."
+    },
+    {
+      "p": "Você trabalha por conta própria e sua renda muda muito de um mês para outro. O que você faz com a meta?",
+      "o": [
+        "Reduzo para um mês",
+        "Aumento para mais de seis meses",
+        "Não preciso de reserva"
+      ],
+      "c": 1,
+      "x": "Com renda variável ou difícil de substituir convém uma reserva maior."
+    },
+    {
+      "p": "Você usou metade da reserva num conserto. E agora?",
+      "o": [
+        "Recompô-la antes de voltar a outras metas",
+        "Deixar assim: ela já cumpriu seu papel",
+        "Pegar um empréstimo para recompô-la"
+      ],
+      "c": 0,
+      "x": "A reserva existe para ser usada, e depois é reconstruída com aportes."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "No México, entre quem poupa, mais da metade tem só uma quinzena guardada."
+    },
+    {
+      "tipo": "error",
+      "texto": "Usar a reserva de emergência para as férias ou o imposto predial: isso não é emergência."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Se amanhã você ficar sem renda, quantos meses aguenta?"
+    }
+  ]
+}

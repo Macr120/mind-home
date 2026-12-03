@@ -1,0 +1,116 @@
+{
+  "titulo": "Privatkredite",
+  "esencial": "Ein Privatkredit gibt dir auf einmal eine Geldsumme, die du in festen Raten über eine feste Laufzeit zurückzahlst, fast immer ohne Sicherheit. Er ist günstiger als die revolvierende Schuld einer Kreditkarte, aber teurer als ein besicherter Kredit; vergleiche ihn nach seinen Gesamtkosten und nimm ihn nur bei registrierten Instituten auf.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Er ist ein [[como-funciona-un-credito|Ratenkredit]]: Du beantragst einen Betrag, erhältst ihn am Anfang vollständig und zahlst ihn in Raten (meist monatlich) zurück, die in der Regel über die ganze Laufzeit gleich sind [f1]. Er ist nicht an einen bestimmten Kauf gebunden: Du verwendest ihn, wofür du ihn brauchst. Da er im Allgemeinen keine Sicherheit hat, verlangt der Gläubiger einen höheren Zinssatz als bei einer Hypothek oder einem Autokredit."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Art", "Wie er ist"],
+          "filas": [
+            ["Bankkredit", "Eine Bank gewährt ihn anhand deines Einkommens und deiner Kreditgeschichte."],
+            ["Gehaltskredit", "Die Bank, bei der du dein Gehalt bekommst, gewährt ihn und zieht die Rate direkt vom Gehalt ab; wegen des geringeren Risikos hat er meist einen niedrigeren Zinssatz."],
+            ["Von Finanzierungsgesellschaften und Genossenschaften", "Regulierte Nichtbanken; die Konditionen unterscheiden sich stark."],
+            ["Pfandkredit (Pfandleihe)", "Du hinterlegst einen Gegenstand als Sicherheit; zahlst du nicht, verlierst du ihn."],
+            ["Per App oder online", "Schnell und mit wenigen Voraussetzungen; viele sind legal, aber hier gibt es besonders viel Betrug und überhöhte Kosten. Siehe [[creditos-abusivos|Wucherkredite]]."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Der Gläubiger prüft dein Einkommen, deine Schulden und deine [[historial-crediticio|Kreditgeschichte]] und legt danach Betrag, Zinssatz und Laufzeit fest. Die Rate wird mit der Annuitätenformel berechnet: $C = P\\,i/(1-(1+i)^{-n})$ [f4]. Neben den Zinsen kann es eine **Bearbeitungsgebühr** geben (manchmal vom ausgezahlten Betrag abgezogen), eine Lebens- oder Arbeitslosigkeits**versicherung** und Mahngebühren; all das fließt in die CAT ein, die in Mexiko die Vergleichszahl ist [f2]."
+        },
+        {
+          "t": "p",
+          "texto": "Prüfe vor dem Unterschreiben: fester oder variabler Zinssatz, CAT, Gesamtbetrag, Gebühren, ob die Versicherung Pflicht ist und ob du den Versicherer wählen kannst, was bei Verzug passiert und ob du ohne Vertragsstrafe **Sondertilgungen** leisten und auf das Kapital anrechnen lassen kannst. Siehe [[tasa-de-interes-y-costo-total|Zinssatz und Gesamtkosten]]."
+        },
+        {
+          "t": "nota",
+          "texto": "In Mexiko kannst du im SIPRES, dem Register der CONDUSEF (der Verbraucherschutzbehörde für Finanzdienstleistungen), prüfen, ob ein Institut registriert ist, bevor du ihm deine Daten gibst oder Geld beantragst [f3]."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Dir werden 30.000 über 24 Monate zu 36 % pro Jahr (3 % pro Monat) angeboten, mit einer Bearbeitungsgebühr von 3 %, die bei der Auszahlung abgezogen wird. Wie viel zahlst du und wie viel erhältst du?",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Monatsrate.", "tex": "C = 30\\,000 \\cdot \\frac{0{,}03}{1-1{,}03^{-24}} \\approx 1\\,771{,}42" },
+        { "texto": "Gesamtzahlung und Zinsen.", "tex": "24 \\cdot 1\\,771{,}42 = 42\\,514{,}14 \\;\\Rightarrow\\; \\text{Zinsen} \\approx 12\\,514{,}14" },
+        { "texto": "Gebühr: 3 % von 30.000 = 900, du erhältst also nur 29.100. Die Gesamtkosten betragen 42.514,14 − 29.100 = 13.414,14: Deshalb unterschätzt der Zinssatz allein die Kosten, und die CAT, die die Gebühr einschließt, liegt über den 36 %." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Er kann eine teure Schuld verbilligen**: Kartensaldo gegen ein Darlehen mit niedrigerem Zinssatz und fester Laufzeit zu tauschen ist die Idee der [[consolidar-deudas|Umschuldung]].",
+            "**Er ist kein Notgroschen**: Sich für Unvorhergesehenes Geld zu leihen, verteuert jeden Notfall; ein [[fondo-de-emergencia|Notgroschen]] verhindert das.",
+            "**Die Rate muss bequem hineinpassen**: Bleibt dir zusammen mit deinen anderen Schulden kein Spielraum für Ausgaben und Sparen, ist der Kredit zu groß.",
+            "**Lieber kurze Laufzeit**: Bei gleichem Zinssatz kostet jeder zusätzliche Monat Zinsen."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Annahme", "Was tatsächlich passiert"],
+          "filas": [
+            ["„Kredit ohne Auskunftei-Abfrage = einfacher und guter Kredit“", "Dass deine Kreditgeschichte nicht geprüft wird, wird meist mit viel höheren Zinsen und Kosten ausgeglichen, oder es ist ein Betrugsanzeichen."],
+            ["„Wenn sie für die Genehmigung Vorkasse verlangen, ist das normal“", "Eine Vorab-Einzahlung zu verlangen, um einen Kredit freizugeben, ist ein typisches Betrugsanzeichen."],
+            ["„Die Kreditversicherung ist ein Geschenk“", "Sie ist ein weiterer Kostenpunkt innerhalb der CAT; frag, ob sie Pflicht ist und was sie kostet [f2]."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Den Kredit im Bereich Finanzen erfassen",
+    "texto": "Trage den Kredit mit Restschuld, Zinssatz und Rate im Schuldenplan des Bereichs Finanzen ein und erfasse jede Zahlung."
+  },
+  "comprueba": [
+    {
+      "p": "Was unterscheidet einen Privatkredit von einer Kreditkarte?",
+      "o": ["Du erhältst alles am Anfang und zahlst in festen Raten über eine feste Laufzeit", "Er kostet keine Zinsen", "Du kannst das Zurückgezahlte erneut nutzen"],
+      "c": 0,
+      "x": "Er ist ein Ratenkredit; die Karte ist revolvierend."
+    },
+    {
+      "p": "Zwei Kredite haben denselben Zinssatz, aber bei einem wird eine Bearbeitungsgebühr abgezogen. Was passiert mit seiner CAT?",
+      "o": ["Sie ist gleich", "Der mit Gebühr hat eine höhere CAT", "Der mit Gebühr hat eine niedrigere CAT"],
+      "c": 1,
+      "x": "Du erhältst weniger Geld und zahlst dasselbe: Die tatsächlichen Kosten steigen, und die CAT spiegelt das wider."
+    },
+    {
+      "p": "Eine App verlangt eine Einzahlung, um deinen Kredit freizugeben. Was tust du?",
+      "o": ["Ich zahle: Das gehört zum Verfahren", "Ich werde misstrauisch: Das ist ein typisches Betrugsanzeichen", "Ich bitte darum, es vom Kredit abzuziehen"],
+      "c": 1,
+      "x": "Seriöse Institute verlangen kein Geld im Voraus, um dir etwas zu leihen; prüfe, ob sie registriert sind."
+    },
+    {
+      "p": "Warum hat ein Gehaltskredit meist einen niedrigeren Zinssatz?",
+      "o": ["Weil er länger läuft", "Weil die Bank die Rate von deinem Gehalt abzieht und ihr Risiko geringer ist", "Weil er keine Gebühren hat"],
+      "c": 1,
+      "x": "Der direkte Einzug vom Gehalt verringert das Ausfallrisiko."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Eine Bearbeitungsgebühr von 3 % macht einen Kredit teurer, als sein Zinssatz sagt." },
+    { "tipo": "error", "texto": "Eine „Einzahlung zur Freigabe des Kredits“ leisten: So beginnen viele Betrugsfälle." },
+    { "tipo": "pregunta", "texto": "Privatkredit oder Kreditkarte: Was lohnt sich bei einem großen Kauf?" }
+  ]
+}

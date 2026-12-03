@@ -1,0 +1,18 @@
+{
+  "id": "historial-crediticio",
+  "codigo": "8.1.28",
+  "temaId": "eco-credito",
+  "plantilla": "concepto",
+  "cuartos": [{ "plantillaId": "despacho", "seccion": "deuda" }],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    { "id": "f1", "titulo": "Ley para Regular las Sociedades de Información Crediticia (arts. 23, 24, 28, 40, 41 y 42)", "autor": "Cámara de Diputados del H. Congreso de la Unión", "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LRSIC.pdf" },
+    { "id": "f2", "titulo": "What is a credit report?", "autor": "Consumer Financial Protection Bureau (CFPB)", "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-report-en-309/" },
+    { "id": "f3", "titulo": "What's in my FICO Scores?", "autor": "myFICO (Fair Isaac Corporation)", "url": "https://www.myfico.com/crediteducation/whatsinyourscore.aspx" },
+    { "id": "f4", "titulo": "Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros", "autor": "CONDUSEF", "url": "https://www.condusef.gob.mx/" }
+  ],
+  "imagenes": [],
+  "revisada": "2026-12-02",
+  "version": 1
+}

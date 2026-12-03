@@ -1,0 +1,249 @@
+{
+  "titulo": "Realrendite und Inflation",
+  "esencial": "Die Realrendite ist das, um was deine Kaufkraft tatsächlich wächst: die Nominalrendite nach Abzug der Inflation. Sie wird als $(1+i)/(1+\\pi) - 1$ berechnet; übersteigt die Inflation den Zinssatz, verlierst du, auch wenn der Saldo steigt.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Eine Geldanlage bringt Rendite in Pesos (oder in welcher Währung auch immer), aber was dich interessiert, ist, wie viel du mit diesem Geld kaufen kannst. Die **Nominalrendite** ist der Prozentsatz, um den der Saldo wächst; die **Realrendite** ist der Prozentsatz, um den deine Kaufkraft wächst, nachdem die [[inflacion|Inflation]] abgezogen ist [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Begriff",
+            "Bedeutung"
+          ],
+          "filas": [
+            [
+              "Nominalrendite ($i$)",
+              "Um wie viel Prozent der Saldo in einem Jahr wächst. Das ist der Zinssatz, den Bank oder Fonds angeben."
+            ],
+            [
+              "Inflation ($\\pi$)",
+              "Um wie viel die Preise im Durchschnitt in einem Jahr steigen. In Mexiko misst sie das Statistikamt INEGI mit dem Verbraucherpreisindex INPC [f3]."
+            ],
+            [
+              "Realrendite ($r$)",
+              "Um wie viel deine Kaufkraft wächst: die Nominalrendite nach Abzug der Inflation."
+            ],
+            [
+              "Erwartete Inflation",
+              "Die für die nächsten Monate prognostizierte Inflation; mit ihr berechnet man die Realrendite, *bevor* man anlegt."
+            ],
+            [
+              "Inflationsrisiko",
+              "Die Möglichkeit, dass die Inflation die Rendite einer Anlage auffrisst [f4]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Legst du $C$ zu einem Nominalzins $i$ an, hast du nach einem Jahr $C(1+i)$. Die Preise sind aber um den Faktor $(1+\\pi)$ gestiegen, sodass das in heutigem Geld $C(1+i)/(1+\\pi)$ entspricht. Das reale Wachstum ist dieser Quotient minus eins: die **Fisher-Gleichung** [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "Für kleine Zinssätze nutzt man die Näherung $r \\approx i - \\pi$. Sie ist bequem, übertreibt das Ergebnis aber bei hohen Zinssätzen: Bei 30 % nominal und 25 % Inflation ergibt die Subtraktion 5 %, der exakte Wert ist $1{,}30/1{,}25 - 1 = 4$ %."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "n",
+            "nombre": "Jahre",
+            "desde": 0,
+            "hasta": 30
+          },
+          "y": {
+            "nombre": "Wert"
+          },
+          "series": [
+            {
+              "expr": "C*(1+i)^n",
+              "nombre": "Nominaler Saldo"
+            },
+            {
+              "expr": "C*((1+i)/(1+p))^n",
+              "nombre": "Saldo in heutigem Geld"
+            },
+            {
+              "expr": "C",
+              "nombre": "Was du angelegt hast"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "i",
+              "nombre": "Nominalrendite",
+              "min": 0,
+              "max": 0.2,
+              "paso": 0.005,
+              "valor": 0.07,
+              "formato": "%"
+            },
+            {
+              "var": "p",
+              "nombre": "Inflation",
+              "min": 0,
+              "max": 0.2,
+              "paso": 0.005,
+              "valor": 0.05,
+              "formato": "%"
+            },
+            {
+              "var": "C",
+              "nombre": "Anfangskapital",
+              "min": 1000,
+              "max": 100000,
+              "paso": 1000,
+              "valor": 10000
+            }
+          ],
+          "pie": "Erhöhe die Inflation, bis sie der Nominalrendite entspricht: Der Saldo wächst weiter, aber die Kurve in heutigem Geld bleibt flach. Gehst du darüber hinaus, fällt sie unter das, was du angelegt hast."
+        },
+        {
+          "t": "p",
+          "texto": "**Steuern** werden auf die Nominalrendite erhoben, nicht auf die reale, und kosten daher ebenfalls Kaufkraft. Beispiel: Du erzielst 10 %, zahlst eine angenommene Steuer von 20 % auf diesen Gewinn, und die Inflation liegt bei 4 %. Dir bleiben 8 % nominal und real $1{,}08/1{,}04 - 1 \\approx 3{,}8$ %, nicht die 5,8 %, die sich aus 10 % und 4 % ohne Steuer ergäben. Die tatsächlichen Sätze jeder [[impuesto-sobre-la-renta|Einkommensteuer]] hängen vom Land ab."
+        },
+        {
+          "t": "p",
+          "texto": "In Mexiko weisen die Spar- und Anlageprodukte der Banken die **GAT nominal** und die **GAT real** aus (die nominale und die reale Gesamtrendite); die reale zieht die erwartete Inflation ab und kann negativ sein, wenn die nominale unter dieser Inflation liegt. Die Banco de México, die mexikanische Zentralbank, bietet einen offiziellen Rechner an [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "r = \\frac{1+i}{1+\\pi} - 1",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$r$: Realrendite des Zeitraums, als Dezimalzahl.",
+            "$i$: Nominalrendite des Zeitraums.",
+            "$\\pi$: Inflation im selben Zeitraum.",
+            "Näherung für niedrige Zinssätze: $r \\approx i - \\pi$.",
+            "Über mehrere Jahre wird genauso verzinst wie beim [[interes-compuesto|Zinseszins]]: $C_n^{\\text{real}} = C_0\\,[(1+i)/(1+\\pi)]^n$."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Du hast 50.000 auf einem Konto, das 6 % im Jahr zahlt. Die Inflation des Jahres lag bei 4,5 %. Wie viel hast du wirklich gewonnen?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Nominaler Saldo am Jahresende.",
+          "tex": "50\\,000 \\cdot 1{,}06 = 53\\,000"
+        },
+        {
+          "texto": "Realrendite mit der Fisher-Gleichung.",
+          "tex": "r = 1{,}06 / 1{,}045 - 1 \\approx 1{,}44\\,\\%"
+        },
+        {
+          "texto": "In Geld vom Jahresanfang entsprechen deine 53.000 etwa 50.718: Du hast rund 718 an Kaufkraft gewonnen, nicht 3.000.",
+          "tex": "53\\,000 / 1{,}045 \\approx 50\\,718"
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Bargeld zu halten ist nicht neutral**: Bei positiver Inflation verliert ruhendes Geld jedes Jahr an Kaufkraft. Trotzdem wird der [[fondo-de-emergencia|Notgroschen]] bewusst liquide gehalten: Seine Aufgabe ist es, verfügbar zu sein, nicht Rendite zu bringen.",
+            "**Anlagen zu vergleichen erfordert dieselbe Sprache**: Ein Zinssatz von 11 % in einem Land mit 9 % Inflation bringt real weniger als 5 % dort, wo die Inflation 2 % beträgt.",
+            "**Langfristige Ziele werden in heutigem Geld geplant**: Wenn du in 15 Jahren „das, was heute 100.000 sind“ haben willst, brauchst du mehr nominale Pesos.",
+            "**Negative Realzinsen** entstehen, wenn die Inflation die Zinssätze übersteigt; diese legt zum Teil die [[banco-central-y-tasas|Zentralbank]] fest, und sie treffen vor allem jene, die in festverzinslichen Instrumenten wie [[bonos-y-renta-fija|Anleihen]] sparen."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Die offizielle Inflation ist ein Durchschnitt über einen Warenkorb [f3]; deine persönliche Inflation kann höher oder niedriger sein, je nachdem, wofür du Geld ausgibst (Miete, Schulgebühren, Lebensmittel). Außerdem verwendet die beim Anlegen berechnete Realrendite die *erwartete* Inflation: Die tatsächliche kennt man erst hinterher."
+        },
+        {
+          "t": "nota",
+          "texto": "In Phasen von [[hiperinflacion|Hyperinflation]] taugt die Näherung $i - \\pi$ überhaupt nicht mehr; verwende immer die exakte Formel."
+        },
+        {
+          "t": "imagen",
+          "archivo": "billetes-zimbabue.jpg",
+          "alt": "Fächer aus simbabwischen Banknoten von 2008 mit Nennwerten von zehn bis hundert Milliarden Dollar.",
+          "pie": "Simbabwische Banknoten von 2008, während der Hyperinflation: Innerhalb von Monaten mussten Scheine über hundert Milliarden gedruckt werden."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "In Finanzen simulieren",
+    "texto": "Trage unter Vermögen · Prognose die Inflation ein, von der du ausgehst, und aktiviere „In heutigem Geldwert ansehen“, um dein künftiges Vermögen in heutiger Kaufkraft zu sehen."
+  },
+  "comprueba": [
+    {
+      "p": "Deine Anlage bringt 8 %, und die Inflation liegt bei 8 %. Was passiert mit deiner Kaufkraft?",
+      "o": [
+        "Sie steigt um 8 %",
+        "Sie bleibt gleich",
+        "Sie sinkt um 8 %"
+      ],
+      "c": 1,
+      "x": "(1,08 / 1,08) − 1 = 0: Der Saldo wächst, aber die Preise wachsen genauso."
+    },
+    {
+      "p": "Wie hoch ist die exakte Realrendite bei 30 % nominal und 25 % Inflation?",
+      "o": [
+        "5 %",
+        "4 %",
+        "55 %"
+      ],
+      "c": 1,
+      "x": "1,30 / 1,25 − 1 = 0,04. Die einfache Subtraktion (5 %) überschätzt bei hohen Zinssätzen."
+    },
+    {
+      "p": "Auf welche Rendite werden Steuern auf Kapitalanlagen normalerweise erhoben?",
+      "o": [
+        "Auf die reale",
+        "Auf die nominale",
+        "Auf die Inflation"
+      ],
+      "c": 1,
+      "x": "Sie werden auf den Gewinn in Pesos erhoben und können daher die Realrendite weit unter die nominale drücken."
+    },
+    {
+      "p": "Eine Bank gibt eine nominale GAT von 4 % und eine negative reale GAT an. Was bedeutet das?",
+      "o": [
+        "Dass du Pesos verlieren wirst",
+        "Dass die erwartete Inflation über 4 % liegt",
+        "Dass es ein Fehler der Bank ist"
+      ],
+      "c": 1,
+      "x": "Der Saldo wächst in Pesos, aber es wird erwartet, dass die Preise stärker steigen."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Bringt dein Geld 6 % und liegt die Inflation bei 4,5 %, gewinnst du wirklich nur 1,44 %."
+    },
+    {
+      "tipo": "mito",
+      "texto": "„Wenn der Saldo steigt, gewinne ich“: nicht, wenn die Inflation schneller steigt."
+    },
+    {
+      "tipo": "error",
+      "texto": "Die Inflation vom Zinssatz abziehen, wenn beide hoch sind: Bei 30 % und 25 % gewinnst du nicht 5 %, sondern 4 %."
+    }
+  ]
+}

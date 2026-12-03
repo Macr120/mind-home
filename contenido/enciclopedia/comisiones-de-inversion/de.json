@@ -1,0 +1,142 @@
+{
+  "titulo": "Anlagekosten",
+  "esencial": "Anlagekosten sind das, was du Vermittlern und Verwaltern für das Investieren zahlst: für Kauf und Verkauf, für die Verwaltung deines Geldes, für dessen Verwahrung oder für Beratung. Sie wirken klein, weil sie als jährliche Prozentsätze angegeben werden, aber sie werden jedes Jahr auf einen wachsenden Saldo erhoben, und ihre Wirkung summiert sich mit Zinseszins: Über Jahrzehnte können sie einen großen Teil des Ergebnisses aufzehren.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Jeder Vermittler lässt sich seine Dienstleistung bezahlen. Manche Kosten werden separat berechnet und erscheinen auf deinem Kontoauszug; andere werden innerhalb des Produkts abgezogen, wie die laufenden Kosten eines Fonds, die seinen Wert mindern, ohne als Belastung aufzutauchen [f1] [f2]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Art", "Wann sie anfällt", "Beispiel"],
+          "filas": [
+            ["Transaktions- oder Maklerprovision", "Bei jedem Kauf oder Verkauf.", "Ein Prozentsatz oder ein fester Betrag pro Order [f3]."],
+            ["Spanne zwischen Kauf- und Verkaufskurs", "Beim Handeln: Du kaufst etwas teurer, als du verkaufen könntest.", "Üblich bei Devisen, [[criptomonedas|Kryptowerten]] und wenig gehandelten Wertpapieren."],
+            ["Laufende Kosten oder Verwaltungsgebühr", "Jedes Jahr, auf den Saldo.", "Die Gesamtkostenquote eines Fonds [f2]."],
+            ["Ausgabeaufschlag oder Rücknahmeabschlag", "Beim Kauf oder Verkauf von Fondsanteilen.", "Ein Prozentsatz dessen, was du anlegst oder abziehst [f1]."],
+            ["Erfolgsabhängige Gebühr", "Wenn der Verwalter ein Ziel übertrifft.", "Ein Prozentsatz des Gewinns oberhalb eines Index."],
+            ["Beratungs- oder Vermögensverwaltungsgebühr", "Jedes Jahr auf den Saldo oder pro Stunde.", "Ein Prozentsatz des Vermögens, das für dich verwaltet wird [f3]."],
+            ["Depot- oder Kontoführungsgebühr", "Regelmäßig, für das Führen des Kontos.", "Monatliche oder jährliche Gebühr, manchmal nur bei niedrigem Saldo."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Eine jährliche Gebühr $c$ wird jedes Jahr vom bereits gewachsenen Saldo abgezogen, sodass der jährliche Wachstumsfaktor von $(1+r)$ auf $(1+r)(1-c)$ sinkt. Nach $n$ Jahren bleibt dir im Vergleich zu einer Anlage ohne Gebühr $(1-c)^n$: Bei 1 % pro Jahr behältst du nach 10 Jahren etwa 90 % des Ergebnisses, nach 20 Jahren 82 %, nach 30 Jahren 74 %. Es ist derselbe Mechanismus wie beim [[interes-compuesto|Zinseszins]], nur gegen dich [f4]."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": { "var": "n", "nombre": "Jahre", "desde": 0, "hasta": 40 },
+          "y": { "nombre": "Saldo" },
+          "series": [
+            { "expr": "C*(1+r)^n", "nombre": "Ohne Kosten" },
+            { "expr": "C*((1+r)*(1-c))^n", "nombre": "Mit jährlicher Gebühr" }
+          ],
+          "parametros": [
+            { "var": "r", "nombre": "Jährliche Rendite vor Kosten", "min": 0, "max": 0.12, "paso": 0.005, "valor": 0.06, "formato": "%" },
+            { "var": "c", "nombre": "Jährliche Gebühr", "min": 0, "max": 0.03, "paso": 0.001, "valor": 0.01, "formato": "%" },
+            { "var": "C", "nombre": "Anfangsinvestition", "min": 10000, "max": 1000000, "paso": 10000, "valor": 100000 }
+          ],
+          "pie": "Der Abstand zwischen den Kurven wird jedes Jahr größer. Schieb die Gebühr von 0,2 % auf 2 % und sieh, wie sich der Saldo nach 30 Jahren verändert."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["100.000 zu 6 % pro Jahr über 30 Jahre", "Endsaldo", "Im Vergleich zu ohne Gebühr"],
+          "filas": [
+            ["Ohne Gebühr", "574.349", "—"],
+            ["0,2 % pro Jahr", "540.869", "−5,8 %"],
+            ["1 % pro Jahr", "424.846", "−26 %"],
+            ["2 % pro Jahr", "313.298", "−45 %"]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Die Berechnungen gehen nur zur Veranschaulichung von einer konstanten Rendite aus. Die Gebühr wird auch erhoben, wenn der Markt fällt, während die Rendite nicht garantiert ist: Kosten von 2 % bei einer erwarteten Rendite von 6 % sind ein Drittel des erwarteten Gewinns."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Zwei Fonds investieren in dasselbe, und das Portfolio bringt 7 % pro Jahr. Fonds A berechnet 0,3 % laufende Kosten, Fonds B 1,8 %. Du legst 50.000 für 25 Jahre an. Wie viel hast du jeweils?",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Fonds A: jährlicher Faktor 1,07 · 0,997.", "tex": "50\\,000 \\cdot (1{,}07 \\cdot 0{,}997)^{25} \\approx 50\\,000 \\cdot 5{,}035 \\approx 251\\,700" },
+        { "texto": "Fonds B: jährlicher Faktor 1,07 · 0,982.", "tex": "50\\,000 \\cdot (1{,}07 \\cdot 0{,}982)^{25} \\approx 50\\,000 \\cdot 3{,}447 \\approx 172\\,300" },
+        { "texto": "Bei gleichem Portfolio lässt der Unterschied von 1,5 Prozentpunkten Gebühr in Fonds B rund 79.400 weniger übrig." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Sie sind das einzig Sichere an der Rendite**: Den Markt kontrollierst du nicht, wohl aber, wie viel du zahlst. Die Kostenquote ähnlicher [[fondos-de-inversion|Investmentfonds]] zu vergleichen, gehört zu den nützlichsten Vergleichen überhaupt [f2].",
+            "**Sie erklären einen guten Teil der Attraktivität von [[fondos-indexados-y-etf|Indexfonds]]**: Diese erzielen die Marktrendite zu niedrigen Kosten.",
+            "**Sie wiegen umso schwerer, je länger der Zeitraum ist**, deshalb sind sie bei der [[ahorro-para-el-retiro|Altersvorsorge]] so wichtig.",
+            "**Sie kommen zu anderen Abzügen hinzu**: Nach den Kosten folgen die [[impuesto-sobre-la-renta|Einkommensteuer]] und die Inflation; was übrig bleibt, ist deine [[rendimiento-real-e-inflacion|reale Rendite]].",
+            "**Frag immer nach**: Was kostet es insgesamt pro Jahr, welche Gebühren fallen beim Ein- oder Ausstieg an, und wie verdient dein Berater sein Geld [f3]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Annahme", "Was tatsächlich passiert"],
+          "filas": [
+            ["„1 % ist fast nichts“", "Über 30 Jahre kann es ein Viertel des Endsaldos aufzehren."],
+            ["„Wenn ich mehr zahle, erzielt der Verwalter mehr“", "Eine hohe Gebühr garantiert kein besseres Ergebnis; die Kosten dagegen sind sicher."],
+            ["„Ich zahle keine Gebühren, weil die Plattform kostenlos ist“", "Sie kann über die Spanne oder die Verwahrung verdienen oder Zahlungen von Dritten erhalten; lies das Kosteninformationsblatt."],
+            ["„Nur die Kaufgebühr zählt“", "Bei langfristigen Anlagen wiegen die wiederkehrenden laufenden Kosten schwerer."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Im Bereich Finanzen simulieren",
+    "texto": "Nutze unter Ziele · Sparen/Investieren den Zinseszinsrechner zweimal: mit dem erwarteten Zinssatz und mit diesem Satz abzüglich der Gebühr deines Produkts. Die Differenz am Ende ist das, was es dich kosten würde."
+  },
+  "comprueba": [
+    {
+      "p": "Welchen Anteil des Ergebnisses ohne Gebühr behältst du bei 1 % jährlicher Gebühr nach 30 Jahren?",
+      "o": ["Etwa 99 %", "Etwa 74 %", "Etwa 30 %"],
+      "c": 1,
+      "x": "0,99³⁰ ≈ 0,74: Die Gebühr summiert sich Jahr für Jahr."
+    },
+    {
+      "p": "Wo sieht man die laufende Kostenquote eines Fonds?",
+      "o": ["Als separate Belastung auf dem Kontoauszug", "Abgezogen im Wert des Fonds und angegeben in seinem Prospekt", "Es gibt sie nicht"],
+      "c": 1,
+      "x": "Sie wird vom Fondsvermögen abgezogen, deshalb lohnt es sich, sie in den Fondsunterlagen nachzulesen."
+    },
+    {
+      "p": "Zwei Fonds investieren in dasselbe; einer kostet 0,3 %, der andere 1,8 %. Was erwartest du langfristig?",
+      "o": ["Dasselbe", "Mehr beim günstigen, wegen des Kostenunterschieds", "Mehr beim teuren, weil er mehr verlangt"],
+      "c": 1,
+      "x": "Bei gleichem Portfolio sind die Kosten der einzige Unterschied, und sie summieren sich."
+    },
+    {
+      "p": "Der Markt fällt in einem Jahr um 10 %. Was passiert mit der jährlichen Fondsgebühr?",
+      "o": ["Sie wird trotzdem erhoben", "Sie wird nicht erhoben", "Sie wird erstattet"],
+      "c": 0,
+      "x": "Die Gebühr wird auf den Saldo erhoben, ob der Markt steigt oder fällt."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Eine Gebühr von 1 % pro Jahr kann in 30 Jahren ein Viertel deiner Ersparnisse aufzehren." },
+    { "tipo": "mito", "texto": "„Wenn ich mehr Gebühr zahle, bringt mein Fonds mehr.“" },
+    { "tipo": "pregunta", "texto": "Was kostet dich die „kleine“ Gebühr deines Fonds wirklich?" }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "seguro-de-gastos-medicos",
+  "codigo": "8.1.36",
+  "temaId": "eco-seguros",
+  "plantilla": "concepto",
+  "cuartos": [{ "plantillaId": "despacho", "seccion": "gastos" }],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    { "id": "f1", "titulo": "Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros (seguros de gastos médicos, comparadores y quejas)", "autor": "CONDUSEF", "url": "https://www.condusef.gob.mx/" },
+    { "id": "f2", "titulo": "Glossary (deductible, coinsurance, copayment, out-of-pocket maximum)", "autor": "HealthCare.gov, Centers for Medicare & Medicaid Services (EE. UU.)", "url": "https://www.healthcare.gov/glossary/" },
+    { "id": "f3", "titulo": "Instituto Mexicano del Seguro Social", "autor": "IMSS", "url": "https://www.imss.gob.mx/" },
+    { "id": "f4", "titulo": "Ley del Impuesto sobre la Renta, art. 151 (deducciones personales)", "autor": "Cámara de Diputados de México", "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf" },
+    { "id": "f5", "titulo": "Principles of Risk Management and Insurance", "autor": "George E. Rejda y Michael J. McNamara", "anio": 2020 }
+  ],
+  "imagenes": [],
+  "revisada": "2026-12-02",
+  "version": 1
+}

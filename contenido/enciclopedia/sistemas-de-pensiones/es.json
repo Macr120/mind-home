@@ -1,0 +1,211 @@
+{
+  "titulo": "Sistemas de pensiones",
+  "esencial": "Un sistema de pensiones es el conjunto de reglas con que un país asegura un ingreso a las personas cuando dejan de trabajar por vejez, invalidez o muerte del sostén. Hay dos grandes modelos: el de reparto, donde los trabajadores de hoy pagan las pensiones de hoy, y el de capitalización individual, donde cada quien acumula en su propia cuenta; casi todos los países combinan varios pilares.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Una pensión es un ingreso periódico que sustituye al salario. La organiza normalmente el Estado como parte de la [[seguridad-social|seguridad social]], financiada con aportaciones de trabajadores, empleadores y gobierno, y la complementan planes de empresa y ahorro personal [f2]. La primera ley de pensiones obligatorias para obreros fue la de Alemania en 1889, con Bismarck."
+        },
+        {
+          "t": "imagen",
+          "archivo": "bismarck.jpg",
+          "alt": "Retrato al óleo de un hombre mayor de bigote blanco, con sombrero negro y abrigo oscuro, apoyado en un bastón.",
+          "pie": "Otto von Bismarck, retratado por Franz von Lenbach hacia 1890. Su gobierno creó en Alemania, en 1889, uno de los primeros seguros públicos de vejez."
+        },
+        {
+          "t": "p",
+          "texto": "El Banco Mundial ordena los sistemas en **pilares** [f2]:"
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Pilar",
+            "Qué es",
+            "Ejemplo en México"
+          ],
+          "filas": [
+            [
+              "**0 · No contributivo**",
+              "Pensión básica pagada con impuestos, sin haber cotizado, para evitar la pobreza en la vejez.",
+              "Pensión para el Bienestar de las Personas Adultas Mayores, desde los 65 años."
+            ],
+            [
+              "**1 · Público obligatorio**",
+              "Pensión del sistema de seguridad social, casi siempre de reparto.",
+              "Régimen de la Ley del Seguro Social de 1973 (para quien cotizó antes de julio de 1997) [f4]."
+            ],
+            [
+              "**2 · Obligatorio de cuentas individuales**",
+              "Aportaciones obligatorias a una cuenta a tu nombre, que se invierte.",
+              "Afore, con la Ley del Seguro Social de 1997 [f3][f4]."
+            ],
+            [
+              "**3 · Voluntario**",
+              "Ahorro adicional, a menudo con beneficios fiscales.",
+              "Aportaciones voluntarias a la Afore, planes personales de retiro."
+            ],
+            [
+              "**4 · Apoyos informales**",
+              "Familia, vivienda propia, salud pública.",
+              "La red familiar, muy importante en América Latina."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "",
+            "Reparto (beneficio definido)",
+            "Capitalización individual (contribución definida)"
+          ],
+          "filas": [
+            [
+              "Quién paga tu pensión",
+              "Los que trabajan cuando tú estás retirado.",
+              "Tu propio saldo acumulado."
+            ],
+            [
+              "Cómo se calcula",
+              "Con una fórmula: salario promedio, años cotizados, edad.",
+              "Según lo aportado, los rendimientos y las comisiones."
+            ],
+            [
+              "Riesgo principal",
+              "Demográfico y fiscal: si hay menos trabajadores por pensionado, hay que subir aportaciones, bajar pensiones o retrasar la edad.",
+              "De mercado y de aportaciones bajas: si cotizaste poco o rindió poco, la pensión es baja."
+            ],
+            [
+              "Ventaja",
+              "Comparte riesgos entre generaciones; la pensión es previsible.",
+              "Cada peso es tuyo y heredable; la relación entre aporte y pensión es clara."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**El problema demográfico.** Al aumentar la esperanza de vida y bajar la natalidad, cada vez hay menos personas en edad de trabajar por cada persona mayor. La OCDE vigila este indicador y la **tasa de reemplazo**, el porcentaje del último ingreso que representa la pensión, para comparar sistemas [f1]. Muchas reformas recientes suben la edad de retiro o la ligan a la esperanza de vida."
+        },
+        {
+          "t": "p",
+          "texto": "**México como ejemplo (según el país).** Desde el 1 de julio de 1997 los trabajadores del sector privado afiliados al IMSS ahorran en una **Afore**, una cuenta individual que regula la CONSAR [f3][f4]. Las reglas principales del régimen de 1997, tras la reforma de 2020 [f3][f4]:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Aportación**: entre trabajador, empleador y gobierno; la total sube de forma gradual del 6,5 % del salario base de cotización a cerca del 15 % en 2030, y la mayor parte del aumento la paga el empleador [f3].",
+            "**Semanas cotizadas** para pensionarse: bajaron a 750 en 2021 y suben 25 por año hasta 1 000 en 2031 (en 2026 son 875) [f3][f4].",
+            "**Edad**: 60 años para cesantía en edad avanzada y 65 para vejez [f4].",
+            "**Pensión garantizada**: un piso pagado por el gobierno para quien cumple los requisitos y no alcanza con su saldo; su monto depende de la edad, las semanas y el salario [f4].",
+            "**Si no reúnes las semanas**, puedes retirar tu saldo en una sola exhibición, pero no tendrás pensión mensual.",
+            "**Fondo de Pensiones para el Bienestar** (2024): complementa la pensión de vejez de quien se retira a los 65 años o más bajo la ley de 1997, para acercarla a su último salario, con un tope ligado al salario promedio del IMSS [f5].",
+            "Los trabajadores del Estado tienen su propio régimen (ISSSTE, con PENSIONISSSTE como administradora) y la [[trabajo-independiente|gente que trabaja por su cuenta]] puede abrir una Afore y aportar de forma voluntaria [f3]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Saber qué sistema te toca te dice **cuánto puedes esperar** y cuánto te falta ahorrar por tu cuenta: ve [[cuanto-ahorrar-para-el-retiro|cuánto ahorrar para el retiro]].",
+            "En un sistema de cuentas individuales, **tus decisiones cuentan**: los años cotizados, el salario con que te registran, la administradora y sus [[comisiones-de-inversion|comisiones]] y las aportaciones voluntarias cambian tu pensión. El [[interes-compuesto|interés compuesto]] trabaja durante décadas en tu cuenta.",
+            "El trabajo informal o sin registro no genera semanas ni saldo: en países con mucha informalidad, como México, muchas personas llegan a la vejez solo con la pensión no contributiva [f1].",
+            "Revisa periódicamente tu estado de cuenta y que tus datos y beneficiarios estén actualizados; en México se consulta en tu Afore o en la app AforeMóvil [f3]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "«La pensión será igual a mi sueldo.» En la mayoría de los sistemas la tasa de reemplazo es menor al 100 % del último salario; la OCDE la compara entre países [f1].",
+            "«Mi Afore es del gobierno.» El saldo es tuyo; lo administra una empresa autorizada y lo supervisa la CONSAR [f3].",
+            "«Las cuentas individuales garantizan una buena pensión.» Garantizan que tu saldo es tuyo, no su monto: depende de cuánto y cuánto tiempo se aportó."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "nota",
+          "texto": "Las reglas de pensiones cambian con las reformas y son distintas en cada país; las cifras de esta entrada son las de México a la fecha de revisión. Para tu caso, consulta la autoridad de tu país: en México, la CONSAR, el IMSS o el ISSSTE [f3][f5]. Para comparar sistemas, la OCDE publica cada dos años *Pensions at a Glance* [f1]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Registrar mi Afore",
+    "texto": "Anota en Patrimonio del Despacho el saldo de tu cuenta de retiro como activo y actualízalo con cada estado de cuenta."
+  },
+  "comprueba": [
+    {
+      "p": "En un sistema de reparto, ¿de dónde sale el dinero de las pensiones actuales?",
+      "o": [
+        "De la cuenta individual de cada jubilado",
+        "De las aportaciones de quienes trabajan hoy",
+        "De la venta de bonos del jubilado"
+      ],
+      "c": 1,
+      "x": "En el reparto, las cotizaciones de hoy pagan las pensiones de hoy; por eso le afecta tanto la demografía."
+    },
+    {
+      "p": "¿Qué riesgo pesa más en un sistema de capitalización individual?",
+      "o": [
+        "Que haya menos jóvenes que jubilados",
+        "Haber aportado poco o que el ahorro rinda poco",
+        "Que el gobierno cambie la fórmula"
+      ],
+      "c": 1,
+      "x": "Tu pensión depende de tu saldo: aportaciones, años, rendimientos y comisiones."
+    },
+    {
+      "p": "¿Qué es la tasa de reemplazo?",
+      "o": [
+        "La comisión de la Afore",
+        "El porcentaje del último ingreso que representa la pensión",
+        "La edad de retiro"
+      ],
+      "c": 1,
+      "x": "Mide cuánto del ingreso de trabajo sustituye la pensión; la OCDE la usa para comparar países."
+    },
+    {
+      "p": "Una persona nunca cotizó porque trabajó en la informalidad. ¿Qué pilar puede protegerla en la vejez?",
+      "o": [
+        "El pilar no contributivo",
+        "El de cuentas individuales",
+        "Ninguno"
+      ],
+      "c": 0,
+      "x": "El pilar 0 se paga con impuestos y no exige haber cotizado."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "La primera pensión obligatoria para obreros la creó Bismarck en Alemania en 1889."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "¿Quién pagará tu pensión: tú mismo o los jóvenes del futuro?"
+    },
+    {
+      "tipo": "mito",
+      "texto": "«Mi pensión será igual a mi último sueldo»: casi nunca lo es."
+    }
+  ]
+}

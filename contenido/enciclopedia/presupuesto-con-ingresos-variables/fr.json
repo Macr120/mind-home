@@ -1,0 +1,285 @@
+{
+  "titulo": "Budget avec des revenus variables",
+  "esencial": "Fais ton budget sur un revenu de base prudent (celui de tes mois faibles, pas la moyenne), verse tout ce que tu encaisses sur un compte tampon et verse-toi depuis celui-ci un « salaire » fixe chaque mois ; ce qui reste les bons mois renfloue le tampon, le fonds d'urgence et tes objectifs.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Vivre avec des dépenses stables même si ce que tu encaisses monte et descend : commissions, pourboires, travail à la mission, saisons, [[trabajo-independiente|travail indépendant]] ou entreprise personnelle. Un [[presupuesto-personal|budget]] mensuel classique suppose un revenu qui se répète ; ici, il faut séparer **quand l'argent arrive** de **quand il se dépense**."
+        },
+        {
+          "t": "p",
+          "texto": "Ce n'est pas un problème rare : le suivi des revenus et des dépenses de centaines de ménages américains pendant un an a montré que les hauts et les bas d'un mois à l'autre, et pas seulement le niveau de revenu, sont une source centrale d'insécurité financière [f3]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Tes revenus nets des 12 derniers mois (relevés, factures, reçus).",
+            "Ta liste de [[gastos-fijos-y-variables|dépenses fixes et variables]], en séparant les besoins du superflu.",
+            "Deux comptes : un compte **tampon** où arrive tout ce que tu encaisses et un compte de **dépenses** sur lequel tu vis.",
+            "Si tu travailles à ton compte, savoir quels impôts tu dois payer et à quelle fréquence."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Mets les impôts de côté à l'encaissement**, pas au moment de la déclaration : l'argent d'un bon mois semble être à toi, mais une partie appartient au fisc. Le pourcentage dépend de ton régime et de ton pays ; voir [[impuestos-del-trabajo-independiente|impôts du travail indépendant]].",
+            "**N'utilise pas le crédit pour lisser les mauvais mois** : la [[tarjeta-de-credito|carte]] ou les prêts rapides transforment un creux passager en dette avec intérêts ; les prêts informels ou « gota a gota » (prêts usuraires de rue) peuvent être [[creditos-abusivos|abusifs]] et dangereux.",
+            "**Ton fonds d'urgence doit être plus important** que celui de quelqu'un qui a un salaire fixe : avec un revenu variable, il faut plus de réserve [f2]. Place-le sur un compte réglementé et disponible.",
+            "Ne partage jamais tes identifiants bancaires avec des clients ou des plateformes pour « accélérer les paiements » ; encaisse par des moyens officiels et garde les justificatifs."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Cartographie tes revenus sur 12 mois** et classe-les : réguliers, irréguliers, saisonniers et ponctuels [f1]. Tu vois ainsi quelle part tu peux considérer comme sûre et quels sont tes mois creux."
+            },
+            {
+              "texto": "**Calcule ton revenu de base** : la moyenne de tes trois mois les plus faibles de l'année, ou le mois le plus faible si tu veux plus de marge. N'utilise pas la moyenne générale : elle te laisse à court la moitié des mois."
+            },
+            {
+              "texto": "**Construis un budget de base** qui tienne dans ce revenu : besoins, minimums des dettes et une petite épargne. Ce total sera ton « salaire » mensuel."
+            },
+            {
+              "texto": "**Fais une liste de coupes par niveaux**, écrite à l'avance : ce que tu supprimes d'abord si un mois ne suffit pas (sorties, abonnements), ce qui vient ensuite."
+            },
+            {
+              "texto": "**Tout encaissement va sur le compte tampon.** Sur chaque encaissement, mets d'abord le pourcentage d'impôts de côté sur un sous-compte."
+            },
+            {
+              "texto": "**Verse-toi ton salaire** le même jour chaque mois : un virement fixe du compte tampon vers le compte de dépenses. Tu peux l'automatiser (voir [[ahorro-automatico|épargne automatique]])."
+            },
+            {
+              "texto": "**Fixe un plafond pour le tampon**, par exemple deux ou trois salaires. Ce qui dépasse va, dans cet ordre, à compléter ton [[fondo-de-emergencia|fonds d'urgence]], à rembourser les dettes chères et à tes objectifs."
+            },
+            {
+              "texto": "**Lors d'un mauvais mois**, le tampon paie le salaire complet. Si le tampon descend sous un salaire, applique ta liste de coupes jusqu'à ce qu'il se reconstitue."
+            },
+            {
+              "texto": "**Recalcule tous les trois mois** le revenu de base avec les nouvelles données ; si tes mois faibles s'améliorent, augmente ton salaire sans précipitation."
+            }
+          ]
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Mois",
+            "Encaissé",
+            "Salaire que tu te verses",
+            "Tampon à la clôture"
+          ],
+          "filas": [
+            [
+              "Départ",
+              "—",
+              "—",
+              "12 000"
+            ],
+            [
+              "1",
+              "9 000",
+              "12 000",
+              "9 000"
+            ],
+            [
+              "2",
+              "22 000",
+              "12 000",
+              "19 000"
+            ],
+            [
+              "3",
+              "15 000",
+              "12 000",
+              "22 000"
+            ],
+            [
+              "4",
+              "8 000",
+              "12 000",
+              "18 000"
+            ],
+            [
+              "5",
+              "26 000",
+              "12 000",
+              "32 000 → 8 000 aux objectifs → 24 000"
+            ],
+            [
+              "6",
+              "12 000",
+              "12 000",
+              "24 000"
+            ]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Exemple avec un plafond de tampon de 24 000 (deux salaires) et des impôts déjà mis de côté. L'encaissé fait en moyenne environ 15 300 par mois, mais le salaire de 12 000 est versé en entier même au mois 4, quand seuls 8 000 sont entrés."
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Erreur",
+            "Ce qui se passe",
+            "Comment l'éviter"
+          ],
+          "filas": [
+            [
+              "Budgéter avec le bon mois ou la moyenne",
+              "Tu dépenses au niveau haut et les mois faibles finissent en dette.",
+              "Utilise le revenu de base de tes mois faibles."
+            ],
+            [
+              "Dépenser chaque mois ce qui est entré ce mois-là",
+              "Ton niveau de vie monte et descend avec le revenu, et chaque creux est une crise.",
+              "Compte tampon et salaire fixe."
+            ],
+            [
+              "Oublier les impôts",
+              "La déclaration arrive et il n'y a pas de quoi payer.",
+              "Mets-les de côté à l'encaissement, sur un sous-compte dédié."
+            ],
+            [
+              "Augmenter ton salaire après un bon mois",
+              "Un bon mois isolé ne change pas ton revenu de base.",
+              "Revois le salaire chaque trimestre avec les données de toute l'année."
+            ],
+            [
+              "Pas de liste de coupes",
+              "Le mauvais mois, tu décides dans l'urgence et tu coupes ce qu'il ne fallait pas.",
+              "Écris-la quand tu es tranquille."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Situation",
+            "Ajustement"
+          ],
+          "filas": [
+            [
+              "Salaire de base plus commissions ou pourboires",
+              "Budgète avec le salaire de base ; les commissions vont directement au tampon et aux objectifs."
+            ],
+            [
+              "Revenu saisonnier (tourisme, récoltes, fin d'année)",
+              "Planifie l'année entière : ce que rapporte la haute saison doit couvrir les mois de basse saison."
+            ],
+            [
+              "Paiements importants et espacés (missions)",
+              "Divise chaque paiement par le nombre de mois qu'il doit couvrir avant de le dépenser."
+            ],
+            [
+              "Foyer avec un revenu fixe et un autre variable",
+              "Dépenses fixes avec le revenu stable ; le variable va au tampon, à l'épargne et aux dépenses flexibles."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Chaque mois, tu te verses le même salaire, même si tu as encaissé moins.",
+            "Au cours des 12 derniers mois, tu n'as utilisé ni la carte ni des prêts pour couvrir un mois faible.",
+            "Ton tampon se situe entre un et trois salaires et ton fonds d'urgence grossit avec les excédents.",
+            "Quand arrive la déclaration d'impôts, l'argent est déjà de côté."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Voir mes revenus dans Finances",
+    "texto": "Dans Trésorerie › Revenus, note chaque encaissement avec sa date ; compare les mois dans Solde pour trouver ton revenu de base et fixe avec lui ton budget mensuel."
+  },
+  "comprueba": [
+    {
+      "p": "Tes revenus de l'année vont de 8 000 à 30 000 et la moyenne est de 16 000. Sur quel chiffre construis-tu le budget de base ?",
+      "o": [
+        "30 000, le meilleur mois",
+        "16 000, la moyenne",
+        "Autour de ce que tu encaisses lors de tes mois faibles"
+      ],
+      "c": 2,
+      "x": "Avec la moyenne, il te manquerait de l'argent la moitié des mois ; le revenu de base protège les mois creux."
+    },
+    {
+      "p": "À quoi sert le compte tampon ?",
+      "o": [
+        "À investir en actions",
+        "À recevoir tout ce que tu encaisses et à te verser un salaire stable",
+        "À payer la carte"
+      ],
+      "c": 1,
+      "x": "Il sépare le moment où l'argent arrive de celui où il se dépense."
+    },
+    {
+      "p": "Tu as encaissé une mission de 40 000 qui va te prendre quatre mois. Que fais-tu ?",
+      "o": [
+        "Je le dépense ce mois-ci",
+        "Je mets les impôts de côté et je le répartis comme salaire sur les quatre mois",
+        "J'augmente mon salaire à 40 000"
+      ],
+      "c": 1,
+      "x": "Un gros paiement doit te faire vivre pendant toute la période qu'il couvre, et une partie revient aux impôts."
+    },
+    {
+      "p": "Avec un revenu variable, comment doit être ton fonds d'urgence par rapport à celui de quelqu'un qui a un salaire fixe ?",
+      "o": [
+        "Plus petit",
+        "Identique",
+        "Plus grand"
+      ],
+      "c": 2,
+      "x": "Avec un revenu variable, il faut plus de réserve, car les creux sont plus probables et plus difficiles à prévoir."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "error",
+      "texto": "Faire ton budget avec le bon mois : c'est comme ça que les freelances s'endettent."
+    },
+    {
+      "tipo": "dato",
+      "texto": "Avec un salaire fixe de 12 000 et un tampon, le mois où tu n'as encaissé que 8 000 cesse d'être une crise."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Et si tu te versais un salaire à toi-même, même sans patron ?"
+    }
+  ]
+}

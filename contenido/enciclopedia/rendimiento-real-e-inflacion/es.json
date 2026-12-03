@@ -1,0 +1,249 @@
+{
+  "titulo": "Rendimiento real e inflación",
+  "esencial": "El rendimiento real es lo que de verdad crece tu poder de compra: el rendimiento nominal descontada la inflación. Se calcula como $(1+i)/(1+\\pi) - 1$; si la inflación supera a la tasa, pierdes aunque el saldo suba.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Una inversión rinde en pesos (o en la moneda que sea), pero lo que te importa es cuántas cosas podrás comprar con ese dinero. El **rendimiento nominal** es el porcentaje que crece el saldo; el **rendimiento real** es el porcentaje que crece tu poder de compra, una vez descontada la [[inflacion|inflación]] [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Término",
+            "Significado"
+          ],
+          "filas": [
+            [
+              "Rendimiento nominal ($i$)",
+              "Lo que crece el saldo en un año, en porcentaje. Es la tasa que anuncia el banco o el fondo."
+            ],
+            [
+              "Inflación ($\\pi$)",
+              "Lo que suben los precios en promedio en un año. En México la mide el INEGI con el INPC [f3]."
+            ],
+            [
+              "Rendimiento real ($r$)",
+              "Lo que crece tu poder de compra: el nominal descontada la inflación."
+            ],
+            [
+              "Inflación esperada",
+              "La que se prevé para los próximos meses; con ella se calcula el rendimiento real *antes* de invertir."
+            ],
+            [
+              "Riesgo de inflación",
+              "La posibilidad de que la inflación se coma el rendimiento de una inversión [f4]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Si inviertes $C$ a una tasa nominal $i$, al año tienes $C(1+i)$. Pero los precios subieron en un factor $(1+\\pi)$, así que en dinero de hoy eso equivale a $C(1+i)/(1+\\pi)$. El crecimiento real es esa razón menos uno: la **ecuación de Fisher** [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "Para tasas pequeñas se usa la aproximación $r \\approx i - \\pi$. Es cómoda, pero exagera el resultado cuando las tasas son altas: con 30 % nominal y 25 % de inflación la resta da 5 %, y el valor exacto es $1{,}30/1{,}25 - 1 = 4$ %."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "n",
+            "nombre": "Años",
+            "desde": 0,
+            "hasta": 30
+          },
+          "y": {
+            "nombre": "Valor"
+          },
+          "series": [
+            {
+              "expr": "C*(1+i)^n",
+              "nombre": "Saldo nominal"
+            },
+            {
+              "expr": "C*((1+i)/(1+p))^n",
+              "nombre": "Saldo en dinero de hoy"
+            },
+            {
+              "expr": "C",
+              "nombre": "Lo que invertiste"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "i",
+              "nombre": "Rendimiento nominal",
+              "min": 0,
+              "max": 0.2,
+              "paso": 0.005,
+              "valor": 0.07,
+              "formato": "%"
+            },
+            {
+              "var": "p",
+              "nombre": "Inflación",
+              "min": 0,
+              "max": 0.2,
+              "paso": 0.005,
+              "valor": 0.05,
+              "formato": "%"
+            },
+            {
+              "var": "C",
+              "nombre": "Capital inicial",
+              "min": 1000,
+              "max": 100000,
+              "paso": 1000,
+              "valor": 10000
+            }
+          ],
+          "pie": "Sube la inflación hasta igualar el rendimiento nominal: el saldo sigue creciendo, pero la curva en dinero de hoy se queda plana. Si la pasas, cae por debajo de lo que invertiste."
+        },
+        {
+          "t": "p",
+          "texto": "Los **impuestos** se cobran sobre el rendimiento nominal, no sobre el real, así que también restan poder de compra. Ejemplo: rindes 10 %, pagas un impuesto hipotético del 20 % sobre esa ganancia y la inflación es 4 %. Te queda un 8 % nominal y un real de $1{,}08/1{,}04 - 1 \\approx 3{,}8$ %, no el 5,8 % que darían 10 % y 4 % sin impuesto. Las tasas reales de cada [[impuesto-sobre-la-renta|impuesto sobre la renta]] dependen del país."
+        },
+        {
+          "t": "p",
+          "texto": "En México, los productos de ahorro e inversión bancarios informan la **GAT nominal** y la **GAT real**; la real descuenta la inflación esperada y puede ser negativa cuando la nominal es menor que esa inflación. El Banco de México ofrece una calculadora oficial [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "r = \\frac{1+i}{1+\\pi} - 1",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$r$: rendimiento real del periodo, en decimal.",
+            "$i$: rendimiento nominal del periodo.",
+            "$\\pi$: inflación del mismo periodo.",
+            "Aproximación para tasas bajas: $r \\approx i - \\pi$.",
+            "Para varios años, se compone igual que el [[interes-compuesto|interés compuesto]]: $C_n^{\\text{real}} = C_0\\,[(1+i)/(1+\\pi)]^n$."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Tienes 50 000 en una cuenta que paga 6 % anual. La inflación del año fue 4,5 %. ¿Cuánto ganaste de verdad?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Saldo nominal al final del año.",
+          "tex": "50\\,000 \\cdot 1{,}06 = 53\\,000"
+        },
+        {
+          "texto": "Rendimiento real con la ecuación de Fisher.",
+          "tex": "r = 1{,}06 / 1{,}045 - 1 \\approx 1{,}44\\,\\%"
+        },
+        {
+          "texto": "En dinero de principios de año, tus 53 000 equivalen a unos 50 718: ganaste unos 718 de poder de compra, no 3 000.",
+          "tex": "53\\,000 / 1{,}045 \\approx 50\\,718"
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Guardar efectivo no es neutral**: con inflación positiva, el dinero inmóvil pierde poder de compra cada año. Aun así, el [[fondo-de-emergencia|fondo de emergencia]] se guarda líquido a propósito: su trabajo es estar disponible, no rendir.",
+            "**Comparar inversiones exige el mismo lenguaje**: una tasa de 11 % en un país con 9 % de inflación rinde menos en términos reales que un 5 % donde la inflación es 2 %.",
+            "**Las metas de largo plazo se planean en dinero de hoy**: si quieres tener «lo que hoy son 100 000» dentro de 15 años, necesitarás más pesos nominales.",
+            "**Tasas reales negativas** ocurren cuando la inflación supera a las tasas de interés; las fija en parte el [[banco-central-y-tasas|banco central]] y afectan sobre todo a quien ahorra en instrumentos de tasa fija como los [[bonos-y-renta-fija|bonos]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "La inflación oficial es un promedio de una canasta de bienes [f3]; tu inflación personal puede ser mayor o menor según en qué gastes (renta, colegiaturas, alimentos). Además, el rendimiento real que se calcula al invertir usa la inflación *esperada*: la real se conoce solo después."
+        },
+        {
+          "t": "nota",
+          "texto": "En episodios de [[hiperinflacion|hiperinflación]] la aproximación $i - \\pi$ deja de servir del todo; usa siempre la fórmula exacta."
+        },
+        {
+          "t": "imagen",
+          "archivo": "billetes-zimbabue.jpg",
+          "alt": "Abanico de billetes de Zimbabue de 2008 con denominaciones de diez hasta cien mil millones de dólares.",
+          "pie": "Billetes de Zimbabue de 2008, durante su hiperinflación: en meses hubo que imprimir denominaciones de cien mil millones."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Simularlo en el Despacho",
+    "texto": "En Patrimonio · Simulación escribe la inflación que supones y activa «Verlo en dinero de hoy» para ver tu patrimonio futuro en poder de compra actual."
+  },
+  "comprueba": [
+    {
+      "p": "Tu inversión rinde 8 % y la inflación es 8 %. ¿Qué pasa con tu poder de compra?",
+      "o": [
+        "Sube un 8 %",
+        "Se queda igual",
+        "Baja un 8 %"
+      ],
+      "c": 1,
+      "x": "(1,08 / 1,08) − 1 = 0: el saldo crece, pero los precios crecen igual."
+    },
+    {
+      "p": "Con 30 % nominal y 25 % de inflación, ¿cuál es el rendimiento real exacto?",
+      "o": [
+        "5 %",
+        "4 %",
+        "55 %"
+      ],
+      "c": 1,
+      "x": "1,30 / 1,25 − 1 = 0,04. La resta simple (5 %) sobrestima cuando las tasas son altas."
+    },
+    {
+      "p": "¿Sobre qué rendimiento se cobran normalmente los impuestos a la inversión?",
+      "o": [
+        "Sobre el real",
+        "Sobre el nominal",
+        "Sobre la inflación"
+      ],
+      "c": 1,
+      "x": "Se cobran sobre la ganancia en pesos, así que pueden dejar el rendimiento real muy por debajo del nominal."
+    },
+    {
+      "p": "Un banco anuncia GAT nominal de 4 % y GAT real negativa. ¿Qué significa?",
+      "o": [
+        "Que perderás pesos",
+        "Que la inflación esperada supera al 4 %",
+        "Que es un error del banco"
+      ],
+      "c": 1,
+      "x": "El saldo crecerá en pesos, pero se espera que los precios suban más que eso."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Si tu dinero rinde 6 % y la inflación es 4,5 %, solo ganas 1,44 % de verdad."
+    },
+    {
+      "tipo": "mito",
+      "texto": "«Si el saldo sube, estoy ganando»: no si la inflación sube más rápido."
+    },
+    {
+      "tipo": "error",
+      "texto": "Restar inflación a la tasa cuando las dos son altas: con 30 % y 25 % no ganas 5 %, sino 4 %."
+    }
+  ]
+}

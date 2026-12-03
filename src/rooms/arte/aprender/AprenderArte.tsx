@@ -20,7 +20,7 @@ export function AprenderArte({ leccionInicial, onAbrirDibujo }: { leccionInicial
       ruta={RUTA_ARTE}
       generadores={GEN_ARTE}
       contenido={contenido}
-      tituloPilar={t('biblioteca.nodo.artes', 'Artes y expresión')}
+      tituloPilar={t('biblioteca.nodo.artes', 'Artes, diseño y ocio')}
       color={COLOR}
       opTutor={OP_TUTOR}
       leccionInicial={leccionInicial}

@@ -1,0 +1,285 @@
+{
+  "titulo": "Budget bei schwankendem Einkommen",
+  "esencial": "Plane dein Budget auf Basis eines vorsichtig angesetzten Grundeinkommens (das deiner schwachen Monate, nicht der Durchschnitt), lass alle Einnahmen auf ein Pufferkonto fließen und zahl dir von dort jeden Monat ein festes „Gehalt“; was in guten Monaten übrig bleibt, füllt den Puffer, den Notgroschen und deine Ziele auf.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Mit gleichbleibenden Ausgaben leben, auch wenn deine Einnahmen steigen und fallen: Provisionen, Trinkgelder, Projektarbeit, Saisongeschäft, [[trabajo-independiente|selbstständige Arbeit]] oder ein eigenes Geschäft. Ein normales monatliches [[presupuesto-personal|Budget]] setzt ein Einkommen voraus, das sich wiederholt; hier musst du trennen, **wann das Geld kommt** und **wann es ausgegeben wird**."
+        },
+        {
+          "t": "p",
+          "texto": "Das ist kein seltenes Problem: Die einjährige Beobachtung der Einnahmen und Ausgaben Hunderter US-Haushalte zeigte, dass die Schwankungen von Monat zu Monat, und nicht nur die Höhe des Einkommens, eine zentrale Quelle finanzieller Unsicherheit sind [f3]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Deine Nettoeinnahmen der letzten 12 Monate (Kontoauszüge, Rechnungen, Quittungen).",
+            "Deine Liste der [[gastos-fijos-y-variables|Fixkosten und variablen Kosten]], getrennt nach Notwendigem und Verzichtbarem.",
+            "Zwei Konten: ein **Pufferkonto**, auf dem alle Einnahmen landen, und ein **Ausgabenkonto**, von dem du lebst.",
+            "Wenn du selbstständig bist: welche Steuern für dich anfallen und wann sie zu zahlen sind."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Lege die Steuern beim Kassieren zurück**, nicht erst bei der Steuererklärung: Das Geld eines guten Monats fühlt sich an wie deins, aber ein Teil gehört dem Finanzamt. Der Prozentsatz hängt von deiner Steuerform und deinem Land ab; siehe [[impuestos-del-trabajo-independiente|Steuern bei selbstständiger Arbeit]].",
+            "**Nutze keinen Kredit, um schlechte Monate auszugleichen**: Die [[tarjeta-de-credito|Kreditkarte]] oder Schnellkredite machen aus einem vorübergehenden Tief eine verzinste Schuld; informelle Kredite oder „gota a gota“-Kredite (Wucherkredite mit täglicher Rückzahlung) können [[creditos-abusivos|missbräuchlich]] und gefährlich sein.",
+            "**Dein Notgroschen muss größer sein** als der von jemandem mit festem Gehalt: Bei schwankendem Einkommen braucht man mehr Reserve [f2]. Bewahre ihn auf einem regulierten, verfügbaren Konto auf.",
+            "Gib niemals deine Bankzugangsdaten an Kunden oder Plattformen weiter, um „Zahlungen zu beschleunigen“; lass dich über offizielle Wege bezahlen und bewahre die Belege auf."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Erfasse deine Einnahmen aus 12 Monaten** und ordne sie ein: regelmäßige, unregelmäßige, saisonale und einmalige [f1]. So siehst du, welchen Teil du als sicher annehmen kannst und welche deine schwachen Monate sind."
+            },
+            {
+              "texto": "**Berechne dein Grundeinkommen**: den Durchschnitt deiner drei schwächsten Monate im Jahr oder den schwächsten Monat, wenn du mehr Spielraum willst. Nimm nicht den Gesamtdurchschnitt: Mit ihm reicht es in der Hälfte der Monate nicht."
+            },
+            {
+              "texto": "**Stell ein Grundbudget auf**, das in dieses Einkommen passt: Bedürfnisse, Mindestraten auf Schulden und ein kleiner Sparbetrag. Diese Summe ist dein monatliches „Gehalt“."
+            },
+            {
+              "texto": "**Mach eine Liste mit Kürzungen in Stufen**, vorab schriftlich: was du zuerst streichst, wenn es in einem Monat nicht reicht (Ausgehen, Abos), und was danach."
+            },
+            {
+              "texto": "**Jede Einnahme geht aufs Pufferkonto.** Lege von jeder Zahlung zuerst den Steueranteil auf ein Unterkonto."
+            },
+            {
+              "texto": "**Zahl dir dein Gehalt** jeden Monat am selben Tag: eine feste Überweisung vom Pufferkonto aufs Ausgabenkonto. Du kannst sie automatisieren (siehe [[ahorro-automatico|automatisches Sparen]])."
+            },
+            {
+              "texto": "**Leg eine Obergrenze für den Puffer fest**, zum Beispiel zwei oder drei Gehälter. Was darüber hinausgeht, fließt in dieser Reihenfolge in deinen [[fondo-de-emergencia|Notgroschen]], in die Tilgung teurer Schulden und in deine Ziele."
+            },
+            {
+              "texto": "**In einem schlechten Monat** zahlt der Puffer das volle Gehalt. Fällt der Puffer unter ein Gehalt, wende deine Kürzungsliste an, bis er sich erholt hat."
+            },
+            {
+              "texto": "**Berechne alle drei Monate** das Grundeinkommen mit den neuen Daten neu; verbessern sich deine schwachen Monate, erhöhe das Gehalt mit Bedacht."
+            }
+          ]
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Monat",
+            "Eingenommen",
+            "Gehalt, das du dir zahlst",
+            "Puffer am Monatsende"
+          ],
+          "filas": [
+            [
+              "Start",
+              "—",
+              "—",
+              "12.000"
+            ],
+            [
+              "1",
+              "9.000",
+              "12.000",
+              "9.000"
+            ],
+            [
+              "2",
+              "22.000",
+              "12.000",
+              "19.000"
+            ],
+            [
+              "3",
+              "15.000",
+              "12.000",
+              "22.000"
+            ],
+            [
+              "4",
+              "8.000",
+              "12.000",
+              "18.000"
+            ],
+            [
+              "5",
+              "26.000",
+              "12.000",
+              "32.000 → 8.000 in Ziele → 24.000"
+            ],
+            [
+              "6",
+              "12.000",
+              "12.000",
+              "24.000"
+            ]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Beispiel mit einer Pufferobergrenze von 24.000 (zwei Gehälter) und bereits zurückgelegten Steuern. Die Einnahmen liegen im Schnitt bei etwa 15.300 im Monat, aber das Gehalt von 12.000 wird sogar in Monat 4 voll gezahlt, als nur 8.000 hereinkamen."
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Fehler",
+            "Was passiert",
+            "Wie du ihn vermeidest"
+          ],
+          "filas": [
+            [
+              "Mit dem guten Monat oder dem Durchschnitt budgetieren",
+              "Du gibst auf hohem Niveau aus, und die schwachen Monate enden in Schulden.",
+              "Nimm das Grundeinkommen deiner schwachen Monate."
+            ],
+            [
+              "Jeden Monat ausgeben, was in diesem Monat hereinkam",
+              "Dein Lebensstandard steigt und fällt mit dem Einkommen, und jedes Tief wird zur Krise.",
+              "Pufferkonto und festes Gehalt."
+            ],
+            [
+              "Die Steuern vergessen",
+              "Die Steuererklärung kommt, und es ist nichts da, um zu zahlen.",
+              "Lege sie beim Kassieren zurück, auf einem eigenen Unterkonto."
+            ],
+            [
+              "Das Gehalt nach einem guten Monat erhöhen",
+              "Ein einzelner guter Monat ändert dein Grundeinkommen nicht.",
+              "Überprüfe das Gehalt jedes Quartal mit den Daten des ganzen Jahres."
+            ],
+            [
+              "Keine Kürzungsliste",
+              "Im schlechten Monat entscheidest du hastig und kürzt das Falsche.",
+              "Schreib sie auf, wenn du ruhig bist."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Situation",
+            "Anpassung"
+          ],
+          "filas": [
+            [
+              "Grundgehalt plus Provisionen oder Trinkgelder",
+              "Budgetiere mit dem Grundgehalt; Provisionen gehen direkt in den Puffer und in die Ziele."
+            ],
+            [
+              "Saisonales Einkommen (Tourismus, Ernten, Jahresende)",
+              "Plane das ganze Jahr: Was in der Hochsaison hereinkommt, muss die Monate der Nebensaison abdecken."
+            ],
+            [
+              "Große Zahlungen in großen Abständen (Projekte)",
+              "Teile jede Zahlung durch die Monate, die sie reichen muss, bevor du sie ausgibst."
+            ],
+            [
+              "Haushalt mit einem festen und einem schwankenden Einkommen",
+              "Fixkosten mit dem stabilen Einkommen; das schwankende in Puffer, Sparen und flexible Ausgaben."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Du zahlst dir jeden Monat dasselbe Gehalt, auch wenn du weniger eingenommen hast.",
+            "In den letzten 12 Monaten hast du weder Kreditkarte noch Kredite genutzt, um einen schwachen Monat zu überbrücken.",
+            "Dein Puffer liegt zwischen einem und drei Gehältern, und dein Notgroschen wächst mit den Überschüssen.",
+            "Wenn die Steuererklärung kommt, ist das Geld schon zurückgelegt."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Meine Einnahmen in Finanzen ansehen",
+    "texto": "Erfasse unter Cashflow › Einnahmen jede Zahlung mit ihrem Datum; vergleiche die Monate unter Saldo, um dein Grundeinkommen zu finden, und lege damit dein Monatsbudget fest."
+  },
+  "comprueba": [
+    {
+      "p": "Deine Einnahmen im Jahr liegen zwischen 8.000 und 30.000, der Durchschnitt beträgt 16.000. Auf welche Zahl baust du das Grundbudget auf?",
+      "o": [
+        "30.000, den besten Monat",
+        "16.000, den Durchschnitt",
+        "Etwa das, was du in deinen schwachen Monaten einnimmst"
+      ],
+      "c": 2,
+      "x": "Mit dem Durchschnitt würde dir in der Hälfte der Monate Geld fehlen; das Grundeinkommen schützt die schwachen Monate."
+    },
+    {
+      "p": "Wozu dient das Pufferkonto?",
+      "o": [
+        "Um in Aktien anzulegen",
+        "Um alle Einnahmen aufzunehmen und dir ein stabiles Gehalt zu zahlen",
+        "Um die Kreditkarte zu bezahlen"
+      ],
+      "c": 1,
+      "x": "Es trennt, wann das Geld kommt, von dem, wann es ausgegeben wird."
+    },
+    {
+      "p": "Du hast für ein Projekt 40.000 bekommen, das dich vier Monate beschäftigen wird. Was tust du?",
+      "o": [
+        "Ich gebe es diesen Monat aus",
+        "Ich lege die Steuern zurück und verteile den Rest als Gehalt auf die vier Monate",
+        "Ich erhöhe mein Gehalt auf 40.000"
+      ],
+      "c": 1,
+      "x": "Eine große Zahlung muss dich über die ganze Zeit tragen, die sie abdeckt, und ein Teil davon gehört den Steuern."
+    },
+    {
+      "p": "Wie sollte dein Notgroschen bei schwankendem Einkommen im Vergleich zu jemandem mit festem Gehalt sein?",
+      "o": [
+        "Kleiner",
+        "Gleich groß",
+        "Größer"
+      ],
+      "c": 2,
+      "x": "Bei schwankendem Einkommen braucht man mehr Reserve, weil Tiefs wahrscheinlicher und schwerer vorherzusehen sind."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "error",
+      "texto": "Dein Budget mit dem guten Monat planen: So verschulden sich Freelancer."
+    },
+    {
+      "tipo": "dato",
+      "texto": "Mit 12.000 festem Gehalt und einem Puffer ist der Monat, in dem du nur 8.000 eingenommen hast, keine Krise mehr."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Was wäre, wenn du dir selbst ein Gehalt zahlen würdest, auch ohne Chef?"
+    }
+  ]
+}

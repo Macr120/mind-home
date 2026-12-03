@@ -1,0 +1,17 @@
+{
+  "id": "presupuesto-con-ingresos-variables",
+  "codigo": "8.1.10",
+  "temaId": "eco-presupuesto",
+  "plantilla": "procedimiento",
+  "cuartos": [{ "plantillaId": "despacho", "seccion": "ingresos" }],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    { "id": "f1", "titulo": "Income and benefits tracker (Your Money, Your Goals)", "autor": "Consumer Financial Protection Bureau (CFPB)", "url": "https://files.consumerfinance.gov/f/documents/cfpb_income-benefits-tracker_tool_2021-08.pdf" },
+    { "id": "f2", "titulo": "Financial Foundations: start an emergency fund", "autor": "FINRA", "url": "https://www.finra.org/investors/personal-finance/start-emergency-fund" },
+    { "id": "f3", "titulo": "The Financial Diaries: How American Families Cope in a World of Uncertainty", "autor": "Jonathan Morduch y Rachel Schneider (Princeton University Press)", "anio": 2017 }
+  ],
+  "imagenes": [],
+  "revisada": "2026-12-02",
+  "version": 1
+}

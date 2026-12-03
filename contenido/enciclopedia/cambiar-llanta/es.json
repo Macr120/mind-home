@@ -1,0 +1,219 @@
+{
+  "titulo": "Cambiar una llanta",
+  "esencial": "Detén el auto en un lugar firme y seguro, afloja las tuercas con la llanta todavía apoyada en el suelo, levanta el auto por su punto de gato, cambia la rueda y aprieta las tuercas en estrella, primero a mano y al final con el auto ya en el suelo.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Sustituir una llanta ponchada por la de refacción para llegar por tus medios a una vulcanizadora o taller. La refacción, sobre todo si es temporal («galleta»), es una solución provisional, no un arreglo [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Llanta de refacción con la presión correcta (revísala cada mes; una refacción desinflada no sirve) [f1].",
+            "Gato y llave de cruz o de tuercas que vienen con el auto.",
+            "Llave o adaptador de la tuerca de seguridad, si tus rines la usan.",
+            "Triángulos o señales de emergencia y, de noche, una linterna o chaleco reflejante.",
+            "Una calza para bloquear otra rueda (una piedra grande o un trozo de madera sirven).",
+            "El manual del propietario: indica los puntos de apoyo del gato y el apriete de las tuercas [f2]."
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "kit-refaccion.jpg",
+          "alt": "Gato de tijera, llave de tuercas y llanta de refacción temporal sobre el suelo de un garaje.",
+          "pie": "El kit que suele venir en la cajuela: gato de tijera, llave de tuercas y refacción temporal («galleta»)."
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Sal del tráfico: busca un acotamiento amplio, un estacionamiento o una calle lateral. Si no puedes hacerlo sin riesgo, pide asistencia vial (muchas veces la incluye tu [[seguro-de-auto|seguro de auto]]).",
+            "El suelo debe ser firme y plano: en pendiente, tierra suelta o asfalto blando el gato puede hundirse o deslizarse.",
+            "Enciende las intermitentes, pon el freno de mano y deja la palanca en P (automático) o en primera o reversa (manual).",
+            "Bloquea con la calza la rueda diagonalmente opuesta a la que vas a cambiar.",
+            "Nunca metas ninguna parte del cuerpo bajo el auto sostenido solo por el gato: el gato de emergencia sirve para levantar, no para sostener a alguien debajo.",
+            "Que los pasajeros bajen del auto y esperen lejos del tráfico."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "Coloca los triángulos detrás del auto, a una distancia suficiente para que los demás conductores reaccionen (la ley de cada país fija la distancia y cuántos se exigen)."
+            },
+            {
+              "texto": "Saca la refacción, el gato y la llave. Quita el tapón o embellecedor si cubre las tuercas."
+            },
+            {
+              "texto": "Con la llanta aún en el suelo, afloja cada tuerca media vuelta en sentido contrario a las manecillas del reloj. Si están muy duras, empuja la llave con el pie y el peso del cuerpo; no las saques todavía."
+            },
+            {
+              "texto": "Coloca el gato en el punto de apoyo que indica el manual (suele ser una pestaña reforzada del bajo de la carrocería, junto a la rueda) y levanta hasta que la llanta se separe unos centímetros del suelo [f2]."
+            },
+            {
+              "texto": "Termina de quitar las tuercas, guárdalas juntas y retira la rueda tirando de ella hacia ti."
+            },
+            {
+              "texto": "Monta la refacción alineando sus orificios con los birlos y enrosca todas las tuercas a mano, con el lado cónico hacia el rin."
+            },
+            {
+              "texto": "Aprieta las tuercas con la llave sin forzar, en estrella (cada tuerca y luego la opuesta), para que la rueda asiente centrada."
+            },
+            {
+              "texto": "Baja el auto hasta que la llanta apoye y retira el gato."
+            },
+            {
+              "texto": "Da el apriete final en estrella con firmeza. Si tienes torquímetro, usa el par que indica el manual [f2]."
+            },
+            {
+              "texto": "Guarda la llanta ponchada, las herramientas y los triángulos. Revisa la presión de la refacción en cuanto puedas."
+            }
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "cambio-rueda.jpg",
+          "alt": "Auto rojo levantado con un gato hidráulico bajo el costado, sin la rueda trasera; la rueda y una llave de cruz están en el suelo.",
+          "pie": "Rueda ya retirada: el auto descansa en el gato y las tuercas se quitaron con la llave de cruz. Aquí es un gato hidráulico de taller; el de emergencia se coloca en el punto que marca el manual."
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Error",
+            "Qué pasa",
+            "Cómo evitarlo"
+          ],
+          "filas": [
+            [
+              "Levantar el auto antes de aflojar",
+              "La rueda gira en el aire y no puedes aflojar las tuercas.",
+              "Afloja primero, con la llanta en el suelo."
+            ],
+            [
+              "Apretar en círculo",
+              "La rueda queda descentrada y vibra; puede dañar birlos o frenos.",
+              "Aprieta siempre en estrella."
+            ],
+            [
+              "Gato fuera del punto de apoyo",
+              "Abolla la carrocería o el auto resbala del gato.",
+              "Busca el punto que marca el manual."
+            ],
+            [
+              "Tuercas al revés",
+              "No asientan y se aflojan al rodar.",
+              "El lado cónico va hacia el rin."
+            ],
+            [
+              "Usar la galleta como llanta normal",
+              "Menos agarre y desgaste rápido.",
+              "Respeta su límite de velocidad y distancia, impreso en ella o en el manual, y repara la llanta original pronto [f2]."
+            ]
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "galleta.jpg",
+          "alt": "Llanta de refacción temporal montada, con la leyenda «Temporary use only» y una etiqueta amarilla de 80 km/h.",
+          "pie": "Una refacción temporal montada: el aviso «Temporary use only» y la etiqueta con la velocidad máxima (80 km/h en esta) dicen sus límites."
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Todas las tuercas quedan firmes y la rueda no tiene juego al moverla con las manos antes de bajar el auto del todo.",
+            "En los primeros metros el auto no vibra, no jala hacia un lado ni hace ruidos metálicos.",
+            "La refacción tiene la presión indicada en la etiqueta de la puerta o en el manual [f1].",
+            "Vuelve a revisar el apriete tras un trayecto corto, como recomienda el manual [f2]."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Anotarlo en el Garage",
+    "texto": "Registra el cambio y la reparación pendiente de la llanta en el historial de tu vehículo."
+  },
+  "comprueba": [
+    {
+      "p": "¿Cuándo se aflojan las tuercas?",
+      "o": [
+        "Con el auto ya levantado",
+        "Con la llanta todavía en el suelo",
+        "Después de quitar la rueda"
+      ],
+      "c": 1,
+      "x": "Con la llanta apoyada, el suelo impide que la rueda gire mientras haces fuerza."
+    },
+    {
+      "p": "¿En qué orden se aprietan las tuercas?",
+      "o": [
+        "En círculo",
+        "En estrella, alternando opuestas",
+        "Da igual"
+      ],
+      "c": 1,
+      "x": "En estrella la rueda asienta centrada y la presión se reparte de forma pareja."
+    },
+    {
+      "p": "¿Qué rueda se bloquea con la calza?",
+      "o": [
+        "La de al lado",
+        "La diagonalmente opuesta",
+        "Ninguna, basta el freno de mano"
+      ],
+      "c": 1,
+      "x": "La diagonal opuesta es la que mejor impide que el auto ruede al levantar una esquina."
+    },
+    {
+      "p": "¿Puedes meter la mano bajo el auto sostenido solo por el gato?",
+      "o": [
+        "Sí, si es un momento",
+        "No, nunca",
+        "Sí, si el suelo es plano"
+      ],
+      "c": 1,
+      "x": "El gato de emergencia puede ceder o resbalar; nadie debe estar bajo el auto."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "error",
+      "texto": "El error número uno: levantar el auto antes de aflojar las tuercas."
+    },
+    {
+      "tipo": "dato",
+      "texto": "Las tuercas se aprietan en estrella, no en círculo, y hay una razón."
+    },
+    {
+      "tipo": "mito",
+      "texto": "«La galleta es una llanta como cualquier otra»: no lo es."
+    }
+  ]
+}

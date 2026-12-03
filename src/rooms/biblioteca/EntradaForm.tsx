@@ -10,6 +10,8 @@ export interface EntradaFormInicial {
   puntosClave: string[]
   pilarId: string
   temaId?: string
+  /** «Mis notas» de una entrada de fábrica: la nota queda enlazada a ella. */
+  deFabrica?: string
 }
 
 /**
@@ -56,7 +58,13 @@ export function EntradaForm({
       actualizadoEn: ahora,
     }
     if (entradaId != null) await entradasBiblioRepo.update(entradaId, datos)
-    else await entradasBiblioRepo.add({ ...datos, conversacionId, creadoEn: ahora })
+    else
+      await entradasBiblioRepo.add({
+        ...datos,
+        conversacionId,
+        ...(inicial.deFabrica ? { deFabrica: inicial.deFabrica } : {}),
+        creadoEn: ahora,
+      })
     onCerrar()
   }
 

@@ -1,0 +1,130 @@
+{
+  "titulo": "Enganche y gastos de compra",
+  "esencial": "El **enganche** es la parte del precio de la vivienda que pagas con tu dinero; el crédito cubre el resto. Aparte están los **gastos de compra** (impuestos, notario, registro, avalúo y comisiones), que casi nunca se financian: en México, los notariales rondan del 6 % al 8 % del valor, según CONDUSEF. Necesitas juntar ambos y no quedarte sin colchón.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Un banco o instituto rara vez presta el 100 % del valor de la vivienda. La parte que financia se llama **aforo**; la que pones tú, **enganche**: si el aforo es del 80 %, el enganche es del 20 %. El enganche no es un gasto: queda como patrimonio tuyo dentro de la casa. Los gastos de compra, en cambio, se pagan una vez y no se recuperan [f5]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Gasto", "Qué es", "Quién lo paga normalmente"],
+          "filas": [
+            ["Impuesto por adquirir el inmueble", "Impuesto local sobre la compra; en México, el ISAI, con tasa que fija cada estado o municipio.", "El comprador."],
+            ["Honorarios del notario", "Por revisar la operación, redactar la escritura y tramitarla. Ver [[que-hace-un-notario|qué hace un notario]].", "El comprador, salvo pacto."],
+            ["Derechos de registro", "Por inscribir la compra (y la hipoteca) en el registro público de la propiedad.", "El comprador."],
+            ["Avalúo", "Dictamen del valor de la vivienda que exige el crédito. Ver [[avaluo-y-escrituras|avalúo y escrituras]].", "El comprador."],
+            ["Comisión por apertura y otros cargos del crédito", "Lo que cobra la institución por otorgar el crédito: apertura, investigación, primeras primas de seguros.", "El comprador."],
+            ["Impuesto sobre la ganancia de la venta", "En México, el ISR del vendedor, que puede estar exento si es su casa habitación, con límites.", "El vendedor."]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "En México, CONDUSEF estima los gastos notariales —honorarios, ISAI y registros— entre el 6 % y el 8 % del valor de la vivienda [f1]. Las cifras exactas dependen del estado, del valor y de la institución: pide un presupuesto por escrito al notario y al banco."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "El **efectivo que necesitas** el día de la firma es el enganche más los gastos de compra; conviene sumar un margen para mudanza, reparaciones iniciales y muebles, y no tocar tu [[fondo-de-emergencia|fondo de emergencia]]:"
+        },
+        {
+          "t": "p",
+          "texto": "$\\text{Efectivo} = V \\cdot (e + g) + \\text{margen}$, donde $V$ es el valor de la vivienda, $e$ el porcentaje de enganche y $g$ el de gastos de compra."
+        },
+        {
+          "t": "p",
+          "texto": "El desembolso inicial cambia mucho de una institución a otra. En un ejemplo de 2026 con el simulador de CONDUSEF, para una vivienda de 2 000 000 con 20 % de enganche a 15 años, el desembolso inicial iba de 400 000 en un banco a 553 916 en otro, aunque este último tenía la mensualidad más baja [f2][f3]. Compara las dos cosas, no solo una."
+        },
+        {
+          "t": "p",
+          "texto": "**Más enganche** significa un crédito menor: baja la mensualidad, bajan los intereses totales y a veces mejora la tasa. **Menos enganche** te permite comprar antes y conservar liquidez, pero encarece el [[credito-hipotecario|crédito hipotecario]]. A una tasa del 10,5 % y 20 años, cada 100 000 de enganche adicional reduce la mensualidad en unos 998 y los intereses totales en unos 139 611."
+        },
+        {
+          "t": "nota",
+          "texto": "Según el país existen apoyos para el enganche. En México, el saldo de la subcuenta de vivienda del Infonavit, que forma el patrón con el 5 % del salario, puede aplicarse al crédito como parte del pago [f4]; el Fovissste tiene un esquema similar para trabajadores del Estado."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Quieres una vivienda de 2 000 000. Calculas gastos de compra del 7 % (dentro del rango de CONDUSEF) y un crédito al 10,5 % a 20 años. Compara dar 10 % o 20 % de enganche.",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Gastos de compra en ambos casos:", "tex": "2\\,000\\,000 \\times 0{,}07 = 140\\,000" },
+        { "texto": "Enganche del 10 %: efectivo = 200 000 + 140 000 = 340 000; crédito de 1 800 000 → mensualidad ≈ 17 970,84; intereses totales ≈ 2 513 001." },
+        { "texto": "Enganche del 20 %: efectivo = 400 000 + 140 000 = 540 000; crédito de 1 600 000 → mensualidad ≈ 15 974,08; intereses totales ≈ 2 233 779." },
+        { "texto": "Juntar 200 000 más ahorra unos 1 997 al mes y unos 279 222 de intereses en 20 años. Si juntarlos te tomara varios años de renta, compara con [[rentar-o-comprar|rentar o comprar]]." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Olvidar los gastos de compra deja a muchas compras a medias**: con un 7 %, en una vivienda de 2 000 000 son 140 000 que no cubre el crédito.",
+            "**El enganche es una meta de ahorro grande y con fecha**: divídela en aportaciones mensuales. Ver [[metas-de-ahorro|metas de ahorro]] y [[ahorro-automatico|ahorro automático]].",
+            "**Un buen enganche reduce el riesgo**: si los precios bajan, es menos probable que debas más de lo que vale la casa.",
+            "**Liquidez después de comprar**: quedarte sin ahorros justo al estrenar deudas y gastos de dueño (predial, mantenimiento, reparaciones) es la situación más frágil."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Idea", "Lo que pasa en realidad"],
+          "filas": [
+            ["«Con tener el enganche ya puedo comprar.»", "Faltan los gastos de compra, que en México suelen ser del 6 % al 8 % del valor solo en lo notarial [f1]."],
+            ["«El enganche es dinero perdido.»", "Es capital tuyo dentro de la vivienda; lo que no se recupera son los gastos de compra y los intereses."],
+            ["«Siempre conviene el enganche más chico.»", "Conservas liquidez, pero pagas más intereses; lo ideal depende de tu colchón y de la tasa."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Crear la meta en el Despacho",
+    "texto": "En Ahorro crea una meta con el enganche más los gastos de compra y la fecha en que quieres comprar; verás cuánto apartar cada mes."
+  },
+  "comprueba": [
+    {
+      "p": "El banco financia el 85 % del valor de la vivienda. ¿Qué porcentaje es tu enganche?",
+      "o": ["85 %", "15 %", "Depende del notario"],
+      "c": 1,
+      "x": "El enganche es lo que no cubre el aforo: 100 % − 85 % = 15 %."
+    },
+    {
+      "p": "¿Cuál de estos pagos NO se recupera al comprar una vivienda?",
+      "o": ["El enganche", "Los gastos notariales", "El abono a capital"],
+      "c": 1,
+      "x": "El enganche y el capital pagado quedan como patrimonio; los gastos notariales se pagan y no vuelven."
+    },
+    {
+      "p": "Vivienda de 1 500 000, enganche del 10 % y gastos de compra del 7 %. ¿Cuánto efectivo necesitas como mínimo?",
+      "o": ["150 000", "255 000", "105 000"],
+      "c": 1,
+      "x": "150 000 de enganche más 105 000 de gastos: 1 500 000 × 0,17 = 255 000, sin contar el margen."
+    },
+    {
+      "p": "Dos bancos: uno tiene menor mensualidad, otro menor desembolso inicial. ¿Qué haces?",
+      "o": ["Elijo siempre la menor mensualidad", "Comparo ambas cosas y el pago total con mi efectivo disponible", "Elijo el de menor desembolso sin mirar más"],
+      "c": 1,
+      "x": "En el simulador de CONDUSEF el banco con menor mensualidad pedía casi 154 000 más al inicio: hay que ver todo."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "error", "texto": "Juntar solo el enganche y olvidar los gastos de compra: en México, entre 6 % y 8 % del valor." },
+    { "tipo": "dato", "texto": "Para la misma casa, el desembolso inicial varió de 400 000 a casi 554 000 según el banco." },
+    { "tipo": "pregunta", "texto": "¿Cuánto te ahorras en intereses por dar 20 % de enganche en vez de 10 %?" }
+  ]
+}

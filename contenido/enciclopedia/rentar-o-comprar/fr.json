@@ -1,0 +1,303 @@
+{
+  "titulo": "Louer ou acheter ?",
+  "esencial": "Il n'y a pas de réponse universelle : il faut comparer ce que tu **ne récupères pas** dans chaque option (le loyer face aux intérêts, aux impôts, à l'entretien, aux frais d'acquisition et à ce que ton apport cesserait de rapporter). Acheter est généralement plus avantageux plus tu restes longtemps et plus le logement prend de la valeur ; louer, quand tu resteras peu de temps ou que le loyer est bas par rapport au prix.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Louer et acheter sont deux façons de payer le même service : avoir un endroit où vivre. L'erreur la plus courante consiste à comparer le loyer avec la mensualité d'un [[credito-hipotecario|crédit immobilier]]. Cette comparaison laisse de côté presque tout : l'apport, les frais d'acquisition, la taxe foncière, l'entretien et ce que ton argent rapporterait s'il n'était pas immobilisé dans la maison [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "La bonne comparaison additionne, pour chaque option, les **coûts non récupérables** : ce que tu paies et qui ne te revient pas, même sous forme de patrimoine."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Poste",
+            "Si tu loues",
+            "Si tu achètes"
+          ],
+          "filas": [
+            [
+              "À l'entrée",
+              "Dépôt de garantie, récupéré au départ s'il n'y a ni impayés ni dégâts.",
+              "Apport (il reste à toi, dans la maison) plus frais d'acquisition : notaire, impôts, expertise et commissions, qui ne se récupèrent pas."
+            ],
+            [
+              "Chaque mois",
+              "Tout le loyer est un coût.",
+              "La mensualité se divise : les intérêts sont un coût ; le remboursement du capital est une épargne qui reste dans le logement."
+            ],
+            [
+              "Chaque année",
+              "Presque rien en dehors du loyer.",
+              "[[predial-y-mantenimiento|Taxe foncière, charges de copropriété]], réparations et assurances."
+            ],
+            [
+              "Coût d'opportunité",
+              "L'argent que tu n'as pas mis en apport peut être placé et rapporter.",
+              "L'apport cesse de rapporter dans un autre placement."
+            ],
+            [
+              "Au départ",
+              "Préavis et restitution selon le [[contrato-de-arrendamiento|bail]].",
+              "Vendre coûte (commissions, impôts) et peut prendre des mois."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Chaque année, le coût non récupérable d'être propriétaire est à peu près : intérêts du crédit + taxe foncière, entretien et assurances + rendement que tu cesses de gagner avec ton capital − plus-value du logement. Celui du locataire, c'est surtout le loyer. Celui qui a le coût non récupérable le plus bas sur la durée pendant laquelle il vivra là est gagnant [f1][f3]."
+        },
+        {
+          "t": "p",
+          "texto": "Le graphique compare le **patrimoine** de deux personnes ayant le même budget pendant les 20 ans d'un crédit. Tout est exprimé pour 100 du prix du logement. L'acheteur paie 20 d'apport et 6 de frais d'acquisition, emprunte 80 sur 20 ans et dépense 1,5 par an en taxe foncière et entretien ; son patrimoine est la valeur de la maison moins ce qu'il doit encore. Le locataire place ces mêmes 26 au départ et, chaque année, la différence entre ce que paierait l'acheteur et son loyer, qui augmente avec une inflation supposée de 3,5 % ; son patrimoine est ce qu'il a placé."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "t",
+            "nombre": "Années",
+            "desde": 0,
+            "hasta": 20
+          },
+          "y": {
+            "nombre": "Patrimoine (prix du logement = 100)"
+          },
+          "series": [
+            {
+              "expr": "100*(1+g)^t - 80*((1+h)^20 - (1+h)^t)/((1+h)^20 - 1)",
+              "nombre": "Achat"
+            },
+            {
+              "expr": "26*(1+r)^t + (80*h/(1-(1+h)^(-20)) + 1.5)*((1+r)^t - 1)/r - 100*k*((1+r)^t - 1.035^t)/(r - 0.035)",
+              "nombre": "Location et placement de la différence"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "g",
+              "nombre": "Plus-value annuelle du logement",
+              "min": 0,
+              "max": 0.08,
+              "paso": 0.005,
+              "valor": 0.045,
+              "formato": "%"
+            },
+            {
+              "var": "k",
+              "nombre": "Loyer annuel (% du prix)",
+              "min": 0.03,
+              "max": 0.08,
+              "paso": 0.005,
+              "valor": 0.055,
+              "formato": "%"
+            },
+            {
+              "var": "h",
+              "nombre": "Taux du crédit",
+              "min": 0.06,
+              "max": 0.15,
+              "paso": 0.005,
+              "valor": 0.1,
+              "formato": "%"
+            },
+            {
+              "var": "r",
+              "nombre": "Rendement du placement",
+              "min": 0.04,
+              "max": 0.12,
+              "paso": 0.005,
+              "valor": 0.06,
+              "formato": "%"
+            }
+          ],
+          "pie": "Au début, le locataire est devant, car l'acheteur a perdu les frais d'acquisition. Avec le temps, la plus-value et la dette qui s'amortit poussent l'acheteur. Augmente la plus-value ou le loyer et l'achat passe devant plus tôt ; augmente le taux du crédit ou le rendement du placement et la location gagne du terrain."
+        },
+        {
+          "t": "p",
+          "texto": "Si la ligne de l'acheteur reste en dessous les premières années, c'est à cause des frais d'acquisition et parce que la mensualité, au début, est presque entièrement constituée d'intérêts. C'est pourquoi la **durée pendant laquelle tu comptes rester** pèse autant : si tu déménages dans peu d'années, tu as rarement le temps de récupérer ce que coûtent l'achat et la revente."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Fait pencher vers l'achat",
+            "Fait pencher vers la location"
+          ],
+          "filas": [
+            [
+              "Tu comptes rester de nombreuses années dans la même ville et le même quartier.",
+              "Tu pourrais déménager bientôt pour le travail, les études ou la famille."
+            ],
+            [
+              "Les loyers du quartier sont élevés par rapport aux prix de vente.",
+              "Les prix de vente sont élevés par rapport aux loyers."
+            ],
+            [
+              "Tu obtiens un taux de crédit bas et stable.",
+              "Les taux immobiliers sont élevés."
+            ],
+            [
+              "Tu as l'apport, les frais d'acquisition et un fonds à part.",
+              "Acheter laisserait ton foyer sans matelas de sécurité."
+            ],
+            [
+              "Des revenus stables qui supportent la mensualité et les coûts fixes.",
+              "Des revenus variables ou incertains."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Avec les valeurs initiales du graphique (plus-value de 4,5 %, loyer annuel de 5,5 % du prix, crédit à 10 % et rendement du placement de 6 %), qui a le plus de patrimoine à 5, 15 et 20 ans ?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Année 0 : l'acheteur a versé 26, mais 6 étaient des frais d'acquisition ; son patrimoine est la maison (100) moins la dette (80) : 20. Le locataire a placé les 26."
+        },
+        {
+          "texto": "Annuité de l'acheteur sur 80 empruntés sur 20 ans à 10 % :",
+          "tex": "A = \\frac{80 \\cdot 0{,}10}{1-1{,}10^{-20}} \\approx 9{,}40"
+        },
+        {
+          "texto": "Année 5 : acheteur ≈ 53,1 ; locataire ≈ 63,1. La location est devant."
+        },
+        {
+          "texto": "Année 15 : acheteur ≈ 157,9 ; locataire ≈ 157,3. Ils sont pratiquement à égalité."
+        },
+        {
+          "texto": "Année 20 : acheteur ≈ 241,2 (la maison est payée) ; locataire ≈ 216,4. Avec ces hypothèses, acheter l'emporte si tu restes plus d'environ 15 ans. Pour un logement de 2 000 000, multiplie par 20 000."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**C'est la plus grosse décision financière de beaucoup de foyers** : elle engage une part importante du revenu pendant des décennies.",
+            "**Acheter concentre le patrimoine dans un seul bien**, dans une seule ville : c'est le contraire de la diversification. Voir [[bienes-raices-como-inversion|l'immobilier comme placement]].",
+            "**L'apport a un coût d'opportunité** : ce que tu cesses de gagner avec cet argent est un coût réel, même s'il ne sort pas de ta poche [f3]. Voir [[escasez-y-costo-de-oportunidad|coût d'opportunité]].",
+            "**Louer donne de la souplesse** ; acheter donne de la stabilité et la liberté de modifier le logement. Les deux ont une valeur monétaire, même s'ils n'apparaissent pas sur le graphique.",
+            "**Avant d'acheter**, mieux vaut avoir réuni l'[[enganche-y-gastos-de-compra|apport et les frais d'acquisition]] sans toucher au [[fondo-de-emergencia|fonds d'urgence]], et comparer les crédits avec le simulateur officiel de ton pays (au Mexique, celui de la CONDUSEF, l'organisme de protection des usagers des services financiers) [f2]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Le modèle du graphique suppose des taux constants, ignore les impôts, la commission à la revente et les grosses réparations, et considère que le locataire **place effectivement** la différence chaque année. Si cette différence est dépensée, l'avantage de la location disparaît. La plus-value n'est pas garantie : les prix de l'immobilier baissent aussi, comme lors de la [[crisis-financiera-de-2008|crise financière de 2008]]."
+        },
+        {
+          "t": "p",
+          "texto": "Tout est mesuré en pesos de chaque année. Pour comparer en pouvoir d'achat réel, il faut déduire l'inflation ; au Mexique, la Banque du Mexique (Banco de México) vise une inflation annuelle de 3 % avec une marge de ±1 point [f4]."
+        },
+        {
+          "t": "nota",
+          "texto": "Selon le pays, les règles qui font varier le résultat changent : crédits au logement pour les salariés (au Mexique, Infonavit et Fovissste, les fonds publics de logement), déduction fiscale des intérêts d'emprunt, impôts à l'achat et à la vente, et protection juridique du locataire. Cette entrée est pédagogique, pas une recommandation personnelle."
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idée",
+            "Ce qui se passe en réalité"
+          ],
+          "filas": [
+            [
+              "« Louer, c'est jeter son argent par les fenêtres. »",
+              "Louer, c'est payer un service. Acheter comporte aussi de l'argent qui ne revient pas : intérêts, taxe foncière, entretien, frais d'acquisition et rendement perdu de l'apport."
+            ],
+            [
+              "« Si la mensualité coûte autant que le loyer, mieux vaut acheter. »",
+              "Cette comparaison oublie l'apport, les frais d'acquisition et les coûts annuels du propriétaire."
+            ],
+            [
+              "« Une maison prend toujours de la valeur. »",
+              "Elle peut augmenter moins que l'inflation, stagner ou baisser, selon le quartier et le cycle économique."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Le simuler dans l'espace Finances",
+    "texto": "Dans Simulation, projette ton patrimoine avec le loyer ou avec la mensualité, la taxe foncière et l'entretien comme dépenses, et compare les deux scénarios."
+  },
+  "comprueba": [
+    {
+      "p": "Quelle partie de la mensualité d'un crédit immobilier est un coût non récupérable ?",
+      "o": [
+        "Toute la mensualité",
+        "Les intérêts",
+        "Le remboursement du capital"
+      ],
+      "c": 1,
+      "x": "Le remboursement du capital réduit ta dette et reste sous forme de patrimoine dans le logement ; les intérêts sont le coût de l'argent emprunté."
+    },
+    {
+      "p": "Tu comptes changer de ville dans deux ans. Selon le modèle, qu'est-ce qui convient en général ?",
+      "o": [
+        "Acheter, parce que la maison prend de la valeur",
+        "Louer, parce que tu n'as pas le temps de récupérer les frais d'acquisition",
+        "C'est égal"
+      ],
+      "c": 1,
+      "x": "Les frais d'achat (et de revente) sont perdus au début ; il faut du temps pour que la plus-value et l'amortissement les compensent."
+    },
+    {
+      "p": "Sur le graphique, tu fais passer le rendement du placement de 6 % à 9 %. Que se passe-t-il ?",
+      "o": [
+        "L'option location s'améliore",
+        "L'option achat s'améliore",
+        "Rien ne change"
+      ],
+      "c": 0,
+      "x": "Un rendement plus élevé augmente le coût d'opportunité de l'apport et fait davantage croître ce que place le locataire."
+    },
+    {
+      "p": "Pourquoi la comparaison du modèle exige-t-elle que le locataire place la différence ?",
+      "o": [
+        "Parce que la loi l'exige",
+        "Parce que s'il la dépense, il n'accumule pas de patrimoine et l'avantage de la location disparaît",
+        "Parce que le loyer est déductible"
+      ],
+      "c": 1,
+      "x": "L'acheteur épargne de force en remboursant sa dette ; le locataire n'accumule que s'il place avec discipline."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "mito",
+      "texto": "« Louer, c'est jeter son argent par les fenêtres » : acheter a aussi des coûts qui ne reviennent jamais."
+    },
+    {
+      "tipo": "dato",
+      "texto": "Avec des hypothèses raisonnables, acheter peut mettre environ 15 ans à dépasser le fait de louer et placer la différence."
+    },
+    {
+      "tipo": "error",
+      "texto": "Comparer le loyer avec la mensualité en oubliant l'apport, le notaire, la taxe foncière et l'entretien."
+    }
+  ]
+}

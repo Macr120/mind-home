@@ -1,0 +1,235 @@
+{
+  "titulo": "Financiamento de veículos",
+  "esencial": "Um financiamento de veículo paga a compra de um carro tendo o próprio veículo como garantia: você dá uma entrada, paga o restante em parcelas mensais e, se deixar de pagar, o credor pode ficar com o carro. O que mais muda o seu custo é o prazo: quanto mais longo, mais juros e mais risco de dever mais do que o carro vale.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "É um [[como-funciona-un-credito|crédito]] de parcelas fixas destinado a comprar um veículo novo ou usado. É concedido por bancos, financeiras das montadoras (por meio da concessionária), cooperativas e outras entidades [f2]. O carro fica como **garantia**: dependendo do país, o credor guarda a nota fiscal ou registra um gravame até você terminar de pagar e pode retomá-lo se você não pagar."
+        },
+        {
+          "t": "imagen",
+          "archivo": "agencia-autos.jpg",
+          "alt": "Concessionária de carros com um prédio circular de vidro e uma fila de carros no estacionamento, ao lado de uma rotatória.",
+          "pie": "Uma concessionária de carros. Ali costumam oferecer o financiamento na hora; compare-o com o do seu banco antes de assinar."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Elemento",
+            "O que é"
+          ],
+          "filas": [
+            [
+              "Preço do carro",
+              "É negociado separadamente do financiamento: primeiro o preço, depois o crédito [f1]."
+            ],
+            [
+              "Entrada",
+              "O que você paga à vista; reduz o valor financiado e os juros."
+            ],
+            [
+              "Prazo",
+              "Normalmente de 12 a 72 meses ou mais; alongá-lo reduz a parcela e aumenta o custo."
+            ],
+            [
+              "Taxa e CAT",
+              "O preço do crédito; no México, compare-o pelo CAT [f3] e pelo total a pagar."
+            ],
+            [
+              "Seguro do carro",
+              "Enquanto você deve, o credor costuma exigir um [[seguro-de-auto|seguro de automóvel]] com cobertura completa, que se soma ao seu gasto mensal."
+            ],
+            [
+              "Tarifas e extras",
+              "Abertura, garantias estendidas, seguros de vida ou acessórios incluídos no financiamento: cada um aumenta o total [f1]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Calcule quanto você pode pagar** no total para ter o carro: parcela, seguro, combustível, manutenção, impostos sobre o veículo e estacionamento [f1]."
+            },
+            {
+              "texto": "**Revise o seu [[historial-crediticio|histórico de crédito]]** e, se puder, consiga uma pré-aprovação de um banco ou cooperativa antes de ir à concessionária: ela dá uma taxa de referência para comparar [f2]."
+            },
+            {
+              "texto": "**Negocie o preço do carro** sem falar ainda da parcela; depois compare a oferta da concessionária com a que você já tem [f1]."
+            },
+            {
+              "texto": "**Compare pelo CAT e pelo total a pagar**, com a mesma entrada e o mesmo prazo, e veja que extras foram somados ao valor financiado."
+            },
+            {
+              "texto": "**Leia o contrato**: taxa fixa ou variável, multa por pagamento antecipado, o que acontece se você atrasar e quando liberam a nota fiscal."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Um carro perde valor com os anos, enquanto o saldo do financiamento cai devagar no início, porque as primeiras parcelas são sobretudo juros [f4]. Com pouca entrada e prazo longo, é comum ficar com **saldo maior que o valor do carro** durante boa parte do financiamento: se você bate o carro, ele é roubado ou você precisa vendê-lo, a venda ou o seguro podem não bastar para quitar a dívida [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "Uma regra prática muito citada, a **20/4/10**, propõe pelo menos 20 % de entrada, no máximo 4 anos de prazo e que os gastos com o carro não passem de 10 % da sua renda. Não é uma lei nem serve igualmente para todos, mas ajuda a não comprar mais carro do que o seu [[presupuesto-personal|orçamento]] aguenta."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Você financia 250.000 de um carro a 14 % ao ano com parcela fixa. Como mudam a parcela e os juros conforme o prazo?",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Prazo",
+            "Parcela mensal",
+            "Juros totais"
+          ],
+          "filas": [
+            [
+              "36 meses",
+              "8.544",
+              "57.599"
+            ],
+            [
+              "48 meses",
+              "6.832",
+              "77.918"
+            ],
+            [
+              "60 meses",
+              "5.817",
+              "99.024"
+            ],
+            [
+              "72 meses",
+              "5.151",
+              "120.903"
+            ]
+          ]
+        }
+      ],
+      "pasos": [
+        {
+          "texto": "Taxa mensal: 14 % / 12 ≈ 1,167 %. Parcela em 48 meses:",
+          "tex": "C = 250.000 \\cdot \\frac{0{,}14/12}{1-(1+0{,}14/12)^{-48}} \\approx 6.832"
+        },
+        {
+          "texto": "Juros: 48 · 6.832 − 250.000 ≈ 77.918 (com a parcela sem arredondar)."
+        },
+        {
+          "texto": "Passar de 36 para 72 meses reduz a parcela em 3.393 por mês, mas custa 63.304 a mais em juros, sem contar o seguro dos anos extras."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Um carro raramente é um investimento**: ele perde valor; financiá-lo faz sentido se você precisa dele e se o custo total cabe no seu orçamento.",
+            "**Mais entrada e menos prazo** reduzem os juros e o risco de dever mais do que o carro vale.",
+            "**Olhe a parcela completa**: financiamento mais seguro mais uso; a parcela do financiamento sozinha engana [f1].",
+            "**Compare com alternativas**: um carro mais barato ou usado, poupar alguns meses para dar mais entrada ou um [[prestamos-personales|empréstimo pessoal]] se sair mais barato, comparando pelo [[tasa-de-interes-y-costo-total|custo total]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Ideia",
+            "O que acontece na realidade"
+          ],
+          "filas": [
+            [
+              "«O importante é a parcela caber no bolso»",
+              "Uma parcela baixa costuma vir de um prazo longo e de um custo total muito maior [f1]."
+            ],
+            [
+              "«A taxa da concessionária é a única opção»",
+              "Você pode levar uma pré-aprovação de outra instituição e comparar [f2]."
+            ],
+            [
+              "«Os extras se pagam sozinhos dentro do financiamento»",
+              "Tudo o que se soma ao valor financiado gera juros durante todo o prazo."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Testar a regra 20/4/10",
+    "texto": "Nas calculadoras financeiras de Finanças, a de Carro 20/4/10 propõe entrada, prazo e gasto máximo com os seus números; ajuste as porcentagens se quiser."
+  },
+  "comprueba": [
+    {
+      "p": "O que convém negociar primeiro na concessionária?",
+      "o": [
+        "A parcela",
+        "O preço do carro",
+        "O prazo"
+      ],
+      "c": 1,
+      "x": "Negociar pela parcela permite esconder um preço alto em um prazo mais longo."
+    },
+    {
+      "p": "Você financia 250.000 a 14 %. Que prazo paga menos juros?",
+      "o": [
+        "36 meses",
+        "60 meses",
+        "72 meses"
+      ],
+      "c": 0,
+      "x": "Em 36 meses você paga cerca de 57.599 de juros; em 72, mais que o dobro."
+    },
+    {
+      "p": "Por que, com pouca entrada e prazo longo, você pode dever mais do que o carro vale?",
+      "o": [
+        "Porque o carro se deprecia mais rápido do que o saldo cai no início",
+        "Porque o seguro se soma à dívida",
+        "Porque a taxa sobe todo ano"
+      ],
+      "c": 0,
+      "x": "As primeiras parcelas são sobretudo juros, enquanto o carro perde valor desde que sai da concessionária."
+    },
+    {
+      "p": "O que a regra 20/4/10 NÃO é?",
+      "o": [
+        "Um guia para não comprar mais carro do que você pode pagar",
+        "Uma obrigação legal",
+        "Uma proposta de entrada, prazo e gasto máximo"
+      ],
+      "c": 1,
+      "x": "É uma regra prática orientativa, não uma lei."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Financiar 250.000 em 72 meses em vez de 36 custa a você mais de 63.000 extras em juros."
+    },
+    {
+      "tipo": "error",
+      "texto": "Negociar o carro pela parcela e não pelo preço."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Você pode dever mais pelo seu carro do que ele vale? Com pouca entrada e prazo longo, sim."
+    }
+  ]
+}

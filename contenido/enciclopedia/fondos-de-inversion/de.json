@@ -1,0 +1,128 @@
+{
+  "titulo": "Investmentfonds",
+  "esencial": "Ein Investmentfonds sammelt das Geld vieler Menschen, und ein professioneller Verwalter legt es nach einer schriftlich festgelegten Anlagepolitik in ein Portfolio aus Aktien, Anleihen oder anderen Vermögenswerten an. Jeder Anleger besitzt einen proportionalen Anteil am Fonds; er gewinnt oder verliert, was das Portfolio gewinnt oder verliert, abzüglich der Kosten.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Statt jede Aktie oder jede Anleihe selbst zu kaufen, kaufst du **Fondsanteile** an einem Vehikel, das bereits ein großes Portfolio hält. Eine Verwaltungsgesellschaft entscheidet, was gekauft und verkauft wird, innerhalb der Grenzen des **Verkaufsprospekts**, des Dokuments, das Ziel, Risiken und Kosten des Fonds festlegt [f1] [f2]. In Mexiko gilt das Gesetz über Investmentfonds (Ley de Fondos de Inversión), und die Aufsicht liegt bei der CNBV, der nationalen Banken- und Wertpapieraufsicht; in anderen Ländern bei der jeweiligen Wertpapieraufsicht."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Fondsart", "Was er kauft", "Wofür er meist genutzt wird"],
+          "filas": [
+            ["Renten- oder Anleihefonds", "Kurz- oder langfristige [[bonos-y-renta-fija|Anleihen]] von Staaten oder Unternehmen.", "Stabilität und kurz- bis mittelfristige Ziele."],
+            ["Aktienfonds", "[[acciones|Aktien]] eines Landes, einer Branche oder einer Region.", "Langfristiges Wachstum."],
+            ["Misch- oder ausgewogener Fonds", "Eine Kombination aus Aktien und Anleihen in festgelegten Anteilen.", "Eine fertige Aufteilung in einem einzigen Produkt."],
+            ["Geldmarktfonds", "Sehr kurzfristige Instrumente hoher Qualität.", "Liquidität bei geringem Kursrisiko."],
+            ["Indexfonds", "Bildet einen Index nach, ohne Wertpapiere auszuwählen.", "Breite Streuung zu niedrigen Kosten; siehe [[fondos-indexados-y-etf|Indexfonds und ETFs]]."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Jeden Tag berechnet der Fonds seinen **Nettoinventarwert pro Anteil** (englisch NAV): den Wert von allem, was er hält, abzüglich seiner Kosten und Verbindlichkeiten, geteilt durch die umlaufenden Anteile. Du kaufst und verkaufst zu diesem Preis, der einmal täglich festgestellt wird, nicht sofort wie bei einer Aktie [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "Steigt das Portfolio in einem Jahr um 8 % und berechnet der Fonds 1,5 % laufende Kosten pro Jahr, steigt dein Anteil um etwa 6,5 %. Die Kosten werden nach und nach vom Fondsvermögen abgezogen, deshalb siehst du keine separate Belastung: Sie spiegeln sich im Preis wider [f4]. Ihre kumulierte Wirkung wird unter [[comisiones-de-inversion|Anlagekosten]] erklärt."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Verwaltung", "Wie entschieden wird", "Typische Kosten"],
+          "filas": [
+            ["Aktiv", "Der Verwalter wählt aus, was er kauft, um einen Vergleichsindex zu schlagen.", "Höher: Er bezahlt das Analyseteam und handelt mehr."],
+            ["Passiv oder indexiert", "Bildet einen Index nach; versucht nicht, ihn zu schlagen.", "Niedriger."]
+          ]
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Liquidität**: Jeder Fonds legt fest, wann du verkaufen kannst (täglich, wöchentlich, monatlich) und wann du dein Geld erhältst; manche berechnen eine Gebühr, wenn du vor einer bestimmten Frist aussteigst.",
+            "**Mindestbeträge**: Sie sind meist niedrig, sodass du schon mit wenig Geld [[diversificacion|streuen]] kannst.",
+            "**Steuern**: Sie hängen vom Land und von der Fondsart ab; oft behält der Vermittler einen Teil ein. Prüfe die Regeln deiner [[impuesto-sobre-la-renta|Einkommensteuer]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Streuung und professionelle Verwaltung schon für kleine Beträge** [f1].",
+            "**Sie sind nicht garantiert**: Der Fonds kann weniger wert sein, als du bezahlt hast. Ein Fonds ist keine Bankeinlage; in Mexiko schützt die Einlagensicherung des IPAB Einlagen bei Banken, nicht Anlagen in Fonds [f3] [f1].",
+            "**Kosten wirken über Jahre**: Ein Unterschied von einem Prozentpunkt pro Jahr verzinst sich über die gesamte Anlagedauer [f4].",
+            "**Die Wahl ist eine Frage der Passung**: Die Fondsart sollte zu deinem [[perfil-de-inversionista|Anlegerprofil]] und zum Zeithorizont des Ziels passen."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Annahme", "Was tatsächlich passiert"],
+          "filas": [
+            ["„Der Fonds mit der besten Rendite im letzten Jahr wird der beste sein“", "Vergangene Rendite garantiert keine zukünftige; die Spitzenplätze wechseln von Jahr zu Jahr stark [f2]."],
+            ["„Rentenfonds können nicht verlieren“", "Steigen die Zinsen oder fällt ein Emittent aus, sinkt der Wert des Anteils."],
+            ["„Wenn ich keine Belastung sehe, gibt es keine Kosten“", "Die Kosten werden im Anteilspreis abgezogen."],
+            ["„Viele Fonds zu haben heißt zu streuen“", "Wenn sie in dasselbe investieren, addierst du nur Kosten."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Lies vor dem Investieren den Verkaufsprospekt und das Basisinformationsblatt: Ziel, Risiken, Kosten, Liquidität und wer der Verwalter ist [f1]. Prüfe, ob Verwaltungsgesellschaft und Vertriebsstelle von der Aufsichtsbehörde deines Landes zugelassen sind."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Meine Fonds eintragen",
+    "texto": "Erfasse unter Vermögen · Anlagen jeden Fonds mit seinem Saldo und der erwarteten jährlichen Nettorendite, um sein Gewicht in deinem Vermögen zu sehen."
+  },
+  "comprueba": [
+    {
+      "p": "Ein Fonds hat 10 Millionen an Vermögenswerten, 0 Verbindlichkeiten und eine Million Anteile. Wie hoch ist sein Wert pro Anteil?",
+      "o": ["1", "10", "100"],
+      "c": 1,
+      "x": "10.000.000 / 1.000.000 = 10: der Nettowert geteilt durch die Anteile."
+    },
+    {
+      "p": "Das Portfolio eines Fonds steigt um 8 %, seine jährlichen Kosten betragen 1,5 %. Um wie viel steigt dein Anteil ungefähr?",
+      "o": ["8 %", "6,5 %", "9,5 %"],
+      "c": 1,
+      "x": "Die Kosten werden vom Fondsvermögen abgezogen: 8 − 1,5 ≈ 6,5 %."
+    },
+    {
+      "p": "Schützt die Einlagensicherung der Banken dein Geld in einem Investmentfonds?",
+      "o": ["Ja, genau wie ein Konto", "Nein, ein Fonds ist keine Einlage", "Nur bei Rentenfonds"],
+      "c": 1,
+      "x": "Der Fonds ist eine Anlage: Sein Wert kann fallen, und die Einlagensicherung deckt ihn nicht ab."
+    },
+    {
+      "p": "Was zeichnet einen passiv verwalteten Fonds aus?",
+      "o": ["Dass er kein Risiko hat", "Dass er einen Index nachbildet, statt ihn schlagen zu wollen", "Dass man ihn nicht verkaufen kann"],
+      "c": 1,
+      "x": "Er folgt einem Index; deshalb handelt er weniger und kostet meist weniger."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "mito", "texto": "„Mir werden keine Kosten berechnet, weil ich sie nicht sehe“: Sie stecken im Fondspreis." },
+    { "tipo": "error", "texto": "Den Fonds wählen, der im letzten Jahr am besten lief." },
+    { "tipo": "dato", "texto": "Ein Fonds ist kein Bankkonto: Die Einlagensicherung schützt ihn nicht." }
+  ]
+}

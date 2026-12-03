@@ -1,0 +1,18 @@
+{
+  "id": "rentar-o-comprar",
+  "codigo": "8.1.44",
+  "temaId": "eco-vivienda",
+  "plantilla": "concepto",
+  "cuartos": [{ "plantillaId": "despacho", "seccion": "simulacion" }],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    { "id": "f1", "titulo": "Owning a Home", "autor": "Consumer Financial Protection Bureau (CFPB)", "url": "https://www.consumerfinance.gov/owning-a-home/" },
+    { "id": "f2", "titulo": "Simulador de crédito hipotecario", "autor": "Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros (CONDUSEF)", "url": "https://phpapps.condusef.gob.mx/condusefhipotecario/datos.php" },
+    { "id": "f3", "titulo": "Principles of Corporate Finance, cap. 2 y 5: valor presente y costo de oportunidad del capital", "autor": "Brealey, Myers y Allen", "anio": 2020 },
+    { "id": "f4", "titulo": "Política monetaria: objetivo de inflación", "autor": "Banco de México", "url": "https://www.banxico.org.mx/" }
+  ],
+  "imagenes": [],
+  "revisada": "2026-12-02",
+  "version": 1
+}

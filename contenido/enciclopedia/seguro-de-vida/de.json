@@ -1,0 +1,154 @@
+{
+  "titulo": "Lebensversicherung",
+  "esencial": "Eine Lebensversicherung zahlt den Personen, die du bestimmst (Begünstigte), eine Geldsumme, wenn du während ihrer Laufzeit stirbst. Sie soll es denen, die von deinem Einkommen abhängen, ermöglichen, Schulden zu bezahlen und weiterzuleben; hängt niemand von dir ab, brauchst du sie normalerweise wenig oder gar nicht.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Sie ist eine [[que-es-un-seguro|Personenversicherung]]: Gegen eine Prämie verpflichtet sich der Versicherer, deinen **Begünstigten** die **Versicherungssumme** zu zahlen, wenn du stirbst. Sie ersetzt keinen verlorenen Gegenstand, sondern das Einkommen und den Unterhalt, die deiner Familie dann fehlen [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Art", "Wie sie funktioniert", "Kosten und Einsatz"],
+          "filas": [
+            ["**Risikolebensversicherung** (befristet)", "Deckt nur einen Zeitraum (1, 10, 20 Jahre oder bis zu einem bestimmten Alter). Lebst du am Ende noch, zahlt sie nichts.", "Die günstigste pro Einheit Schutz. Ideal, solange es kleine Kinder oder Schulden gibt."],
+            ["**Lebenslange Todesfallversicherung**", "Deckt das ganze Leben; sie baut einen Rückkaufswert auf, den du entnehmen oder bei Kündigung nutzen kannst.", "Viel höhere Prämie. Nützlich für Bestattungskosten oder Nachlassplanung."],
+            ["**Kapitallebensversicherung** (gemischte)", "Zahlt, wenn du während der Laufzeit stirbst, oder zahlt dir die Summe am Ende aus, wenn du überlebst.", "Mischt Schutz und Sparen; der Sparanteil bringt meist weniger, als getrennt anzulegen."],
+            ["**Fondsgebunden** (Universal Life, Unit-Linked)", "Ein Teil der Prämie wird angelegt; der Wert hängt von den Märkten ab.", "Flexibler und komplexer; prüfe Gebühren und Garantien."]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Viele Arbeitgeber bieten eine **Gruppenlebensversicherung** als [[prestaciones-laborales|Zusatzleistung]], fast immer über einige Monats- oder Jahresgehälter, die beim Verlassen der Stelle endet [f1]."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Die Prämie hängt von der Wahrscheinlichkeit ab, während der Laufzeit zu sterben: von deinem **Alter**, deiner **Gesundheit**, ob du rauchst, deinem Beruf und Risikosportarten, außerdem von Versicherungssumme und Laufzeit. Deshalb stellt der Versicherer Gesundheitsfragen und verlangt bei hohen Summen ärztliche Untersuchungen; falsche Angaben können dazu führen, dass die Zahlung verweigert wird [f1]."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Begünstigte**: Du bestimmst sie und kannst sie jederzeit ändern. Gib sie mit vollem Namen und Prozentsatz an; gibt es keinen gültigen Begünstigten, fällt die Summe in den Nachlass und kann sich in einem Gerichtsverfahren verzögern (siehe [[herencia-sin-testamento|Erbe ohne Testament]]).",
+            "**Minderjährige**: Je nach Land können sie die Summe nicht direkt erhalten; meist ist ein Vormund oder ein Treuhandvermögen nötig. Es lohnt sich, das zusammen mit deinem [[testamento|Testament]] zu regeln.",
+            "**Typische Ausschlüsse**: Suizid während einer anfänglichen Frist (in Mexiko meist die ersten zwei Jahre) und falsche Angaben beim Abschluss [f2].",
+            "**Zusatzdeckungen**: Unfalltod (zahlt doppelt), vollständige und dauerhafte Invalidität (zahlt dir oder befreit von den Prämien), schwere Krankheiten."
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Stirbt jemand, legt der Begünstigte die Sterbeurkunde, die Police oder ihre Daten und einen Ausweis vor. Glaubst du, begünstigt zu sein, hast aber die Police nicht, bietet in Mexiko die CONDUSEF, die Verbraucherschutzbehörde für Finanzdienstleistungen, einen kostenlosen Dienst namens **SIAB-Vida** an, mit dem du prüfen kannst, ob dich eine verstorbene Person in einer Lebensversicherung als Begünstigten eingesetzt hat [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "S = D + G + I_a \\cdot n - A",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Eine einfache Art, die nötige Versicherungssumme zu schätzen, ist die **Bedarfsmethode** [f1]:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "$S$: nötige Versicherungssumme.",
+            "$D$: Schulden, die zurückblieben (solche mit eigener Versicherung, wie viele Hypothekenkredite, zählen nicht).",
+            "$G$: Bestattungskosten und feste Ziele (Beerdigung, Ausbildung der Kinder).",
+            "$I_a \\cdot n$: das Jahreseinkommen, das deine Familie von dir braucht, mal die Jahre, in denen sie es brauchen wird.",
+            "$A$: was schon vorhanden ist: Ersparnisse, andere Versicherungen, die deines Arbeitgebers.",
+            "Es ist eine einfache Abschätzung: Sie ignoriert die Erträge aus der Anlage der Summe und die [[inflacion|Inflation]], die sich über lange Zeiträume teilweise ausgleichen."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Du verdienst 15.000 im Monat, und deine Familie bräuchte dieses Einkommen 10 Jahre lang. Es gibt eine Schuld von 300.000 ohne Versicherung, du rechnest mit 60.000 Bestattungskosten und hast bereits 200.000 aus Ersparnissen und der Versicherung deines Arbeitgebers. Welche Versicherungssumme solltest du anstreben?",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Einkommen, das ersetzt werden muss.", "tex": "15\\,000 \\cdot 12 \\cdot 10 = 1\\,800\\,000" },
+        { "texto": "Bedarf addieren und das Vorhandene abziehen.", "tex": "S = 300\\,000 + 60\\,000 + 1\\,800\\,000 - 200\\,000 = 1\\,960\\,000" },
+        { "texto": "Eine Risikolebensversicherung über 10 oder 20 Jahre mit rund 2 Millionen deckt diesen Bedarf, solange er besteht." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Hängt deine Familie von deinem Einkommen ab, wäre dein Tod für sie genau der seltene, aber unbezahlbare Verlust, für den es die Versicherung gibt.",
+            "Hängt niemand von dir ab und hinterließest du anderen keine Schulden, liegt die Priorität meist woanders: [[fondo-de-emergencia|Notgroschen]], [[seguro-de-gastos-medicos|Krankenversicherung]] und Altersvorsorge.",
+            "Der Bedarf ändert sich mit dem Leben: Er wächst mit Heirat, Kindern oder einer Hypothek und sinkt, wenn die Kinder selbstständig sind und die Schulden bezahlt. Überprüfe ihn bei jeder Veränderung.",
+            "**Eine Risikolebensversicherung kaufen und die Differenz anlegen** ist eine Alternative zu Versicherungen mit Sparanteil, die man vergleichen sollte: Sie trennt Schutz und Sparen und macht die Gebühren sichtbar [f1]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "„Singles ohne Kinder brauchen sie genauso.“ Hängt niemand von deinem Einkommen ab, ist der Nutzen gering.",
+            "„Die Versicherung von der Arbeit reicht.“ Sie deckt meist wenige Jahresgehälter und fällt weg, wenn du die Stelle wechselst.",
+            "„Das Testament entscheidet, wer die Versicherung bekommt.“ In der Regel gilt die Begünstigtenbestimmung der Police; halte sie aktuell [f2].",
+            "„Eine Versicherung mit Sparanteil ist immer besser, weil man „sein Geld zurückbekommt“.“ Du bekommst es zurück, aber gegen viel höhere Prämien; vergleiche mit Risikolebensversicherung plus Geldanlage."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "nota",
+          "texto": "Regeln zu minderjährigen Begünstigten, Steuern auf die Versicherungssumme und Ausschlussfristen sind je nach Land und Police verschieden. In Mexiko berät die CONDUSEF zu Lebensversicherungen und nimmt Beschwerden entgegen [f2]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Mein Vermögen ansehen",
+    "texto": "Prüfe unter Vermögen im Bereich Finanzen deine Schulden und deine Ersparnisse: Sie sind das D und das A in der Berechnung der Versicherungssumme."
+  },
+  "comprueba": [
+    {
+      "p": "Welche Art von Lebensversicherung bietet den meisten Schutz pro Einheit Prämie?",
+      "o": ["Lebenslange Todesfallversicherung", "Risikolebensversicherung", "Kapitallebensversicherung"],
+      "c": 1,
+      "x": "Die Risikolebensversicherung deckt nur einen Zeitraum und baut kein Sparguthaben auf, daher ist ihre Prämie die niedrigste."
+    },
+    {
+      "p": "Wer braucht eine Lebensversicherung am dringendsten?",
+      "o": ["Eine alleinstehende Person ohne Schulden", "Wer mit seinem Gehalt kleine Kinder versorgt", "Ein Rentner ohne Angehörige, die von ihm abhängen"],
+      "c": 1,
+      "x": "Die Lebensversicherung ersetzt das Einkommen, von dem andere abhängen."
+    },
+    {
+      "p": "Was passiert meist mit der Versicherungssumme, wenn es in der Police keinen gültigen Begünstigten gibt?",
+      "o": ["Der Versicherer behält sie", "Sie fällt in den Nachlass des Versicherten", "Sie wird unter den Nachbarn aufgeteilt"],
+      "c": 1,
+      "x": "Sie wird Teil des Erbes und nach Testament oder Gesetz verteilt, was dauern kann."
+    },
+    {
+      "p": "Dein Bedarf beträgt 2.000.000, und du hast bereits 500.000 an Ersparnissen und Versicherungen. Welche Versicherungssumme fehlt dir?",
+      "o": ["2.500.000", "1.500.000", "500.000"],
+      "c": 1,
+      "x": "Das Vorhandene wird abgezogen: 2.000.000 − 500.000."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "pregunta", "texto": "Brauchst du eine Lebensversicherung, wenn niemand von deinem Gehalt abhängt?" },
+    { "tipo": "error", "texto": "Vergessen, die Begünstigten nach einer Scheidung oder der Geburt von Kindern zu aktualisieren." },
+    { "tipo": "dato", "texto": "In Mexiko kannst du bei der CONDUSEF kostenlos prüfen, ob dich jemand als Begünstigten einer Lebensversicherung eingesetzt hat." }
+  ]
+}

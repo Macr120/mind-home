@@ -1,0 +1,159 @@
+{
+  "titulo": "Regroupement de dettes",
+  "esencial": "Regrouper, c'est réunir plusieurs dettes en une seule, idéalement à un taux plus bas : un nouveau prêt solde les anciens et tu ne paies qu'une mensualité. Cela n'est intéressant que si le coût total baisse (taux, frais et durée compris) et si tu cesses d'utiliser le crédit qui a causé les dettes ; sinon, tu ne fais que repousser le problème.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Remplacer des dettes chères et dispersées (plusieurs [[tarjeta-de-credito|cartes de crédit]], crédits de magasins) par une seule dette à taux plus bas, à durée fermée et avec une seule date de paiement. Bien fait, tu paies moins d'intérêts et tu sais quand tu auras fini. Mal fait, une mensualité plus basse cache une durée plus longue et un coût total plus élevé [f1]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "La liste de tes dettes : solde, taux, paiement mensuel, et si elles appliquent une pénalité de remboursement anticipé.",
+            "Ton [[presupuesto-personal|budget]], pour comprendre pourquoi tu t'es endetté et combien tu peux payer par mois [f1].",
+            "Ton [[historial-crediticio|historique de crédit]] : c'est de lui que dépend le taux qu'on te proposera [f1].",
+            "Au moins deux ou trois offres écrites avec le taux, le CAT (Coût annuel total), les frais, la durée et le total à payer [f2]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Méfie-toi des entreprises qui se font payer d'avance** en promettant de « regrouper » ou de « solder » tes dettes, ou qui te demandent de cesser de payer tes créanciers pour leur verser l'argent à elles : beaucoup sont des sociétés de règlement de dettes, et le retard te coûte des frais et nuit à ton historique [f1].",
+            "**Vérifie l'établissement** : au Mexique, assure-toi qu'il est inscrit au SIPRES de la CONDUSEF (l'organisme de protection des usagers des services financiers) avant de donner tes données [f3]. Voir [[creditos-abusivos|crédits abusifs]].",
+            "**Attention à mettre ta maison en garantie** : un crédit avec garantie hypothécaire a généralement un taux plus bas, mais si tu ne paies pas, tu peux perdre ton logement [f1].",
+            "**Ne signe pas par téléphone ni par message** une offre que tu n'as pas demandée."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "**Traite la cause** : examine ton budget ; si tu dépenses plus que tu ne gagnes, regrouper ne fait que repousser le problème [f1]." },
+            { "texto": "**Demande d'abord à tes créanciers** : certains acceptent de baisser le taux, de supprimer des frais, de restructurer ou de changer la date de paiement [f1]." },
+            { "texto": "**Compare les options** (voir Variantes) et demande par écrit le taux, le CAT, les frais, la durée et le total à payer de chacune [f2]." },
+            { "texto": "**Compare avec ta situation actuelle à paiement mensuel égal** : calcule combien de mois et d'intérêts il te reste aujourd'hui et combien tu paierais avec le nouveau crédit, frais compris." },
+            { "texto": "**Choisis la durée la plus courte que tu peux assumer** : une mensualité plus basse sur une durée plus longue peut coûter plus au total [f1]." },
+            { "texto": "**Solde les anciennes dettes** (de préférence en faisant payer directement le nouveau créancier) et demande à chacune une attestation de solde nul." },
+            { "texto": "**Cesse d'utiliser les cartes soldées** ou baisse leurs limites ; si tu les remplis de nouveau, tu auras les anciennes dettes et la nouvelle." },
+            { "texto": "**Paie à l'heure et rembourse du capital** quand tu le peux pour finir plus tôt." }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Exemple.** Tu dois 18 000 sur une carte à 60 % par an et 12 000 sur une autre à 48 % (sans TVA ni nouveaux achats) ; le premier mois, elles génèrent 1 380 d'intérêts. Tu peux payer 1 677 par mois. On te propose un prêt de 30 000 à 30 % par an avec des frais de dossier de 900 payés à part."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Option", "Paiement mensuel", "Mois", "Intérêts", "Surcoût total"],
+          "filas": [
+            ["Garder les cartes (avalanche)", "1 677", "36", "28 827", "28 827"],
+            ["Regrouper sur 24 mois", "1 677", "24", "10 257", "11 157 (avec frais)"],
+            ["Regrouper sur 48 mois", "1 080", "48", "21 849", "22 749 (avec frais)"]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Avec le même paiement, regrouper sur 24 mois fait économiser environ 17 670 et se termine un an plus tôt. Allonger à 48 mois baisse la mensualité de près de 600, mais double le coût du prêt par rapport à la version sur 24 mois. Mensualités du prêt calculées en amortissement à échéances constantes ; les cartes, en payant d'abord celle au taux le plus élevé comme dans la [[metodo-avalancha|méthode avalanche]]."
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Erreur", "Ce qui se passe", "Comment l'éviter"],
+          "filas": [
+            ["Réutiliser les cartes soldées", "Tu doubles la dette : l'ancienne à nouveau, plus la nouvelle.", "Range-les, baisse leur limite ou résilie-les."],
+            ["Choisir selon la mensualité la plus basse", "La durée longue augmente le coût total [f1].", "Compare le total à payer à paiement mensuel égal."],
+            ["Ignorer les frais et les assurances", "Le taux paraît bas, mais pas le CAT.", "Compare selon le CAT et le total [f2]."],
+            ["Se laisser séduire par un taux promotionnel temporaire", "À la fin de la promotion, le taux monte [f1].", "Demande le taux après la promotion et sa date de fin."],
+            ["Cesser de payer pendant qu'on « te regroupe »", "Intérêts de retard, recouvrement et dommages à l'historique [f1].", "Continue de payer jusqu'à ce que tes dettes soient réellement soldées."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Forme", "Ce que c'est", "Attention à"],
+          "filas": [
+            ["Prêt de regroupement", "Un [[prestamos-personales|prêt personnel]] qui rembourse tes dettes ; mensualité et durée fixes.", "Les taux d'appel temporaires et les durées longues [f1]."],
+            ["Transfert de solde", "Tu transfères le solde sur une carte à taux promotionnel bas.", "Les frais de transfert, la fin de la promotion et les nouveaux achats sans délai de grâce [f1]."],
+            ["Restructuration avec ton créancier", "Le même créancier modifie le taux, la durée ou la mensualité.", "Que ce soit écrit ; cela peut être noté dans ton historique."],
+            ["Crédit avec garantie", "Tu utilises ta maison (ou un autre bien) pour obtenir un taux plus bas.", "Tu peux perdre le bien ; voir [[credito-hipotecario|crédit immobilier]] [f1]."],
+            ["Conseil gratuit", "Des organismes de protection des consommateurs ou des conseillers à but non lucratif t'aident à négocier.", "Qu'il soit gratuit et qu'on ne te demande pas d'argent d'avance."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Tu as par écrit la preuve que les anciennes dettes sont à zéro.",
+            "Tu ne paies qu'une mensualité et le total que tu paieras est inférieur à celui qui t'attendait.",
+            "Les cartes soldées sont toujours à zéro plusieurs mois plus tard.",
+            "Ton solde total baisse chaque mois selon le tableau du nouveau crédit."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Comparer dans le plan de dettes",
+    "texto": "Enregistre tes dettes actuelles dans le plan de dettes de l'espace Finances ; si tu regroupes, marque-les comme payées et ajoute le nouveau prêt."
+  },
+  "comprueba": [
+    {
+      "p": "Quand est-il intéressant de regrouper ?",
+      "o": ["Chaque fois que la mensualité baisse", "Quand le coût total baisse et que tu cesses d'utiliser le crédit qui a créé les dettes", "Quand une entreprise te le propose par téléphone"],
+      "c": 1,
+      "x": "Une mensualité plus basse peut venir d'une durée plus longue et coûter plus au total."
+    },
+    {
+      "p": "Dans l'exemple, pourquoi regrouper sur 48 mois coûte-t-il plus que sur 24 ?",
+      "o": ["À cause des frais", "Parce que tu paies des intérêts pendant deux fois plus de mois", "Parce que le taux augmente"],
+      "c": 1,
+      "x": "À taux égal, une durée plus longue signifie plus de mois avec un solde qui produit des intérêts : 21 849 contre 10 257."
+    },
+    {
+      "p": "Une entreprise te demande de cesser de payer tes banques et de lui verser l'argent pour « négocier » tes dettes. Quel est le risque ?",
+      "o": ["Aucun : c'est normal", "Intérêts de retard, recouvrement et dommages à ton historique, en plus de ses frais", "Qu'on réduise trop ta dette"],
+      "c": 1,
+      "x": "Tant que tu ne paies pas, tes dettes continuent de générer des frais et des retards enregistrés."
+    },
+    {
+      "p": "Tu as regroupé tes cartes. Qu'est-ce qui est le plus important ensuite ?",
+      "o": ["Utiliser les cartes libérées pour de gros achats", "Ne plus y remettre de solde", "Demander un autre prêt"],
+      "c": 1,
+      "x": "Si tu les remplis de nouveau, tu auras les anciennes dettes plus la nouvelle."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Avec le même paiement mensuel, regrouper deux cartes dans un prêt à 30 % a fait économiser environ 17 670 dans notre exemple." },
+    { "tipo": "error", "texto": "Regrouper tes cartes puis les remplir de nouveau : te voilà avec deux fois plus de dettes." },
+    { "tipo": "mito", "texto": "« Si la mensualité baisse, j'économise déjà » : pas toujours." }
+  ]
+}

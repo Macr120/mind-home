@@ -1,0 +1,50 @@
+{
+  "id": "contrato-de-arrendamiento",
+  "codigo": "8.1.45",
+  "temaId": "eco-vivienda",
+  "plantilla": "concepto",
+  "cuartos": [
+    {
+      "plantillaId": "despacho",
+      "seccion": "gastos"
+    }
+  ],
+  "relacionadas": [],
+  "aviso": "legal",
+  "fuentes": [
+    {
+      "id": "f1",
+      "titulo": "Código Civil Federal, Libro Cuarto, Título Sexto: Del arrendamiento (arts. 2398 a 2496)",
+      "autor": "Cámara de Diputados del H. Congreso de la Unión",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CCF.pdf"
+    },
+    {
+      "id": "f2",
+      "titulo": "Código Civil para el Distrito Federal (vigente en la Ciudad de México), capítulo del arrendamiento de fincas urbanas destinadas a la habitación, reforma de 2024",
+      "autor": "Congreso de la Ciudad de México",
+      "anio": 2024
+    },
+    {
+      "id": "f3",
+      "titulo": "Renta en CDMX: cuánto puede subir el casero, la ley fija un tope",
+      "autor": "El Imparcial",
+      "url": "https://www.elimparcial.com/mexico/2026/09/23/renta-en-cdmx-cuanto-puede-subir-el-casero-la-ley-fija-un-tope/"
+    },
+    {
+      "id": "f4",
+      "titulo": "Procuraduría Federal del Consumidor",
+      "autor": "Profeco",
+      "url": "https://www.gob.mx/profeco"
+    }
+  ],
+  "imagenes": [
+    {
+      "archivo": "cartel-renta.jpg",
+      "autor": "Eric Fischer",
+      "licencia": "CC BY 2.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Rent_control_placard_(18792062025).jpg"
+    }
+  ],
+  "revisada": "2026-12-02",
+  "version": 1
+}

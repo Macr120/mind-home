@@ -1,0 +1,269 @@
+{
+  "titulo": "Épargne retraite",
+  "esencial": "Épargner pour la retraite, c'est mettre de côté chaque mois une partie de ton revenu, en plus de ce que verse le régime obligatoire, et l'investir à long terme pour vivre quand tu cesseras de travailler. Ce qui pèse le plus, c'est de commencer tôt : chaque décennie de retard oblige à épargner beaucoup plus pour arriver au même résultat.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Constituer un capital qui, avec ta pension publique, te donne un revenu suffisant pendant la vieillesse. Dans beaucoup de systèmes, la pension obligatoire ne couvre qu'une partie du dernier salaire [f4] ; l'épargne volontaire comble donc la différence (voir [[sistemas-de-pensiones|systèmes de retraite]])."
+        },
+        {
+          "t": "p",
+          "texto": "Le moteur, ce sont les [[interes-compuesto|intérêts composés]] : ce que tu verses à 25 ans travaille pendant 40 ans ; ce que tu verses à 55 ans, seulement 10 [f3]. Le graphique montre le solde à 65 ans selon l'âge auquel tu commences, avec le même versement mensuel."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "e",
+            "nombre": "Âge auquel tu commences",
+            "desde": 20,
+            "hasta": 60
+          },
+          "y": {
+            "nombre": "Solde à 65 ans (en argent d'aujourd'hui)"
+          },
+          "series": [
+            {
+              "expr": "A * 12 * ((1 + r)^(65 - e) - 1) / r",
+              "nombre": "Solde avec rendement"
+            },
+            {
+              "expr": "A * 12 * (65 - e)",
+              "nombre": "Seulement ce que tu as versé"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "A",
+              "nombre": "Versement mensuel",
+              "min": 500,
+              "max": 10000,
+              "paso": 500,
+              "valor": 2000
+            },
+            {
+              "var": "r",
+              "nombre": "Rendement réel annuel",
+              "min": 0.01,
+              "max": 0.08,
+              "paso": 0.005,
+              "valor": 0.04,
+              "formato": "%"
+            }
+          ],
+          "pie": "On suppose des versements annuels égaux et un rendement réel (inflation déjà déduite) constant. L'écart entre les courbes est ce que t'ont rapporté les rendements : il disparaît presque si tu commences tard."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Tu commences à",
+            "Années de versement",
+            "Tu as versé",
+            "Solde à 65 ans (4 % réel)"
+          ],
+          "filas": [
+            [
+              "25",
+              "40",
+              "960 000",
+              "≈ 2 280 600"
+            ],
+            [
+              "35",
+              "30",
+              "720 000",
+              "≈ 1 346 000"
+            ],
+            [
+              "45",
+              "20",
+              "480 000",
+              "≈ 714 700"
+            ]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Avec 2 000 par mois. Les rendements réels d'un placement ne sont ni constants ni garantis ; le chiffre illustre l'effet du temps, il ne promet pas un résultat."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Un [[presupuesto-personal|budget]] qui laisse une marge mensuelle pour épargner.",
+            "Un [[fondo-de-emergencia|fonds d'urgence]] à part, pour ne pas avoir à puiser dans l'épargne retraite au moindre imprévu.",
+            "Tes dettes coûteuses sous contrôle : rembourser une dette qui coûte plus que ce que tu espères gagner en investissant équivaut à un placement sans risque à ce rendement.",
+            "Ton relevé du régime obligatoire (au Mexique, celui de ton Afore) pour savoir où tu en es [f1].",
+            "Une idée de ton objectif : voir [[cuanto-ahorrar-para-el-retiro|combien épargner pour la retraite]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Méfie-toi de tout produit qui promet des rendements élevés et sûrs : plus le rendement attendu est élevé, plus le risque l'est aussi (voir [[riesgo-y-rendimiento|risque et rendement]]).",
+            "N'utilise que des institutions agréées et contrôlées dans ton pays ; au Mexique, les Afores sont contrôlées par la CONSAR, l'autorité de l'épargne retraite [f1].",
+            "Aucun interlocuteur légitime ne te demande ton mot de passe ou ton code PIN (NIP) pour « transférer » ou « récupérer » ton Afore ; les démarches se font auprès de l'Afore elle-même ou par ses canaux officiels [f1].",
+            "Retirer l'épargne avant l'heure a généralement un coût : impôts, perte d'avantages ou, pour l'Afore, moins de semaines de cotisation reconnues si tu fais un retrait pour chômage [f1][f2]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Repère ce que tu as déjà.** Retrouve ton compte obligatoire, vérifie le solde et que tes données et bénéficiaires sont à jour. Au Mexique : identifie ton Afore auprès de la CONSAR ou dans AforeMóvil [f1]."
+            },
+            {
+              "texto": "**Fixe un pourcentage, pas un montant au hasard.** Décide quelle part de ton revenu tu épargnes (par exemple 10 %) et augmente-la chaque fois que ton revenu augmente."
+            },
+            {
+              "texto": "**Automatise-le.** Programme le versement le jour de la paie, comme une [[ahorro-automatico|épargne automatique]], pour qu'il ne dépende pas de ta volonté."
+            },
+            {
+              "texto": "**Choisis le support.** Selon le pays : versements volontaires sur le compte obligatoire, plans personnels de retraite avec avantage fiscal ou fonds d'investissement à long terme. Au Mexique, les versements complémentaires de retraite et les plans personnels peuvent être déduits dans la déclaration annuelle, dans certaines limites (LISR, la loi de l'impôt sur le revenu, art. 151 fr. V), et il existe des comptes spéciaux pour l'épargne (art. 185) [f2]."
+            },
+            {
+              "texto": "**Investis selon ton horizon.** Avec des décennies devant toi, tu peux supporter davantage d'actions ; à l'approche de la retraite, mieux vaut réduire le risque. Les SIEFORES générationnelles des Afores font cet ajustement toutes seules selon ton année de naissance [f1]. Voir [[horizonte-de-inversion|horizon de placement]]."
+            },
+            {
+              "texto": "**Surveille les frais.** Un écart de 1 point par an, composé sur 30 ou 40 ans, mange une grande partie du solde final. Compare les frais et le rendement net de ton gestionnaire [f1]."
+            },
+            {
+              "texto": "**N'y touche pas et fais le point une fois par an.** Compare ton solde à ton objectif, ajuste le pourcentage et rééquilibre si la répartition de tes placements a dérivé."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Erreur",
+            "Ce qui se passe",
+            "Comment l'éviter"
+          ],
+          "filas": [
+            [
+              "Attendre de « gagner plus » pour commencer",
+              "Tu perds les années où les intérêts composés rapportent le plus.",
+              "Commence petit et augmente le pourcentage à chaque augmentation."
+            ],
+            [
+              "Compter uniquement sur la pension obligatoire",
+              "La pension peut n'être qu'une fraction de ton revenu [f4].",
+              "Calcule ton écart et épargne-le par toi-même."
+            ],
+            [
+              "Être trop prudent à 30 ans",
+              "Un placement qui égale à peine l'inflation ne croît presque pas en termes réels.",
+              "Adapte le risque à ton horizon, pas à la peur du moment."
+            ],
+            [
+              "Retirer l'épargne en changeant d'emploi ou lors d'une urgence",
+              "Tu interromps la croissance et tu paies des coûts.",
+              "Aie un fonds d'urgence à part."
+            ],
+            [
+              "Ignorer les frais",
+              "Ils rongent le solde année après année.",
+              "Compare-les avant de choisir et vérifie-les chaque année."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Tes versements partent automatiquement chaque mois et tu ne les as pas interrompus dans l'année.",
+            "Ton solde, mesuré en argent d'aujourd'hui, progresse au rythme qu'exige ton objectif de retraite.",
+            "Tes données et bénéficiaires sont à jour sur ton compte retraite [f1].",
+            "Tu sais quels frais tu paies et dans quoi ton argent est investi."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Créer un objectif retraite",
+    "texto": "Dans Épargne et investissement de l'espace Finances, crée un objectif retraite avec ton versement mensuel et suis l'évolution de ton solde."
+  },
+  "comprueba": [
+    {
+      "p": "Ana commence à épargner 2 000 par mois à 25 ans et Beto à 45 ans, avec le même rendement. Pourquoi Ana finit-elle avec beaucoup plus que ce qu'elle a versé en plus ?",
+      "o": [
+        "Parce qu'elle a versé le double",
+        "Parce que son argent s'est composé pendant 20 ans de plus",
+        "Parce qu'elle a choisi une meilleure Afore"
+      ],
+      "c": 1,
+      "x": "Elle a versé le double, mais son solde est plus que triple : les années supplémentaires d'intérêts composés font la différence."
+    },
+    {
+      "p": "Que vaut-il mieux avoir avant d'épargner pour la retraite ?",
+      "o": [
+        "Une voiture neuve",
+        "Un fonds d'urgence et les dettes coûteuses sous contrôle",
+        "Rien, il faut commencer sans conditions"
+      ],
+      "c": 1,
+      "x": "Sans fonds, le moindre imprévu t'oblige à retirer ton épargne ; et les dettes coûteuses coûtent plus que ce que rapporte le placement."
+    },
+    {
+      "p": "Pourquoi recommande-t-on d'épargner un pourcentage du revenu plutôt qu'un montant fixe ?",
+      "o": [
+        "Parce que le pourcentage augmente quand ton revenu augmente",
+        "Parce que c'est plus facile à calculer",
+        "Il n'y a aucune différence"
+      ],
+      "c": 0,
+      "x": "Ainsi, ton épargne suit ton niveau de vie et ne prend pas de retard sur l'inflation."
+    },
+    {
+      "p": "Que font les SIEFORES générationnelles des Afores ?",
+      "o": [
+        "Elles garantissent un rendement fixe",
+        "Elles réduisent le risque du placement à mesure que tu approches de la retraite",
+        "Elles te remboursent les frais"
+      ],
+      "c": 1,
+      "x": "Elles investissent selon ton année de naissance et réduisent le risque avec l'âge."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Avec 2 000 par mois, commencer à 25 ans plutôt qu'à 45 peut tripler ton épargne à 65 ans."
+    },
+    {
+      "tipo": "error",
+      "texto": "Attendre de gagner plus pour commencer à épargner pour la retraite."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Sais-tu dans quelle Afore se trouve ton argent et combien tu as accumulé ?"
+    }
+  ]
+}

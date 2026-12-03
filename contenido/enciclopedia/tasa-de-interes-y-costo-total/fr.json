@@ -1,0 +1,151 @@
+{
+  "titulo": "Taux d'intérêt et coût total du crédit",
+  "esencial": "Le taux d'intérêt n'est qu'une partie du prix d'un crédit : le coût total additionne intérêts, frais et assurances, et il augmente avec la durée. Pour comparer des crédits, utilise un indicateur annuel qui inclut tout (le CAT au Mexique, l'APR aux États-Unis, la TAE en Espagne) et le total que tu paieras en pesos.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Le **taux d'intérêt** est le pourcentage que facture le créancier pour te prêter de l'argent pendant une période. Le **coût total** du crédit est tout ce que tu paies au-delà de ce que tu as reçu : intérêts, frais, assurances obligatoires et, selon le pays, taxes sur les intérêts [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Type de taux", "Ce que cela signifie"],
+          "filas": [
+            ["Nominal annuel", "Le taux annoncé par an ; s'il est appliqué chaque mois, le taux mensuel est le taux annuel divisé par 12."],
+            ["Effectif annuel", "Ce que cela coûte réellement sur un an en composant les périodes : $(1+r/m)^m - 1$ [f3]."],
+            ["Fixe", "Il ne change pas pendant la durée : la mensualité est connue dès le départ."],
+            ["Variable", "Il s'ajuste sur un taux de référence plus une marge ; la mensualité peut augmenter si les [[banco-central-y-tasas|taux de la banque centrale]] montent."],
+            ["Ordinaire", "Celui qui s'applique tant que tu paies à temps."],
+            ["De retard", "Un taux plus élevé appliqué aux sommes échues quand tu es en retard."]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**CAT, APR et TAE.** Au Mexique, le **Coût annuel total (CAT, Costo Anual Total)** est une mesure standardisée du coût du financement, en pourcentage annuel, qui intègre intérêts, frais, dépenses et assurances lorsqu'ils s'appliquent ; il se calcule hors TVA sur les intérêts et les frais [f1]. Aux États-Unis, son équivalent est l'**APR** (annual percentage rate) et en Espagne la **TAE**. Ils servent à comparer sur la même échelle des produits aux durées et aux frais différents [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Avec un taux nominal annuel de 30 % payé chaque mois, le taux mensuel est de 2,5 % et le taux effectif annuel de $1{,}025^{12}-1 \\approx 34{,}49\\,\\%$ : les intérêts se composent comme dans les [[interes-compuesto|intérêts composés]] [f3]. C'est pourquoi deux crédits au même taux nominal mais à fréquence de prélèvement différente ne coûtent pas la même chose."
+        },
+        {
+          "t": "p",
+          "texto": "La **durée** est le levier le plus trompeur : l'allonger baisse la mensualité, mais le solde diminue plus lentement et tu paies des intérêts pendant plus de mois. Le graphique montre les intérêts totaux d'un crédit à mensualité fixe selon la durée."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": { "var": "n", "nombre": "Durée (mois)", "desde": 6, "hasta": 72 },
+          "y": { "nombre": "Pesos" },
+          "series": [
+            { "expr": "P*(n*(r/12)/(1-(1+r/12)^(-n)) - 1)", "nombre": "Intérêts totaux" },
+            { "expr": "P + 0*n", "nombre": "Montant prêté" }
+          ],
+          "parametros": [
+            { "var": "r", "nombre": "Taux annuel", "min": 0.05, "max": 0.8, "paso": 0.01, "valor": 0.3, "formato": "%" },
+            { "var": "P", "nombre": "Montant prêté", "min": 10000, "max": 200000, "paso": 5000, "valor": 50000 }
+          ],
+          "pie": "Augmente le taux ou allonge la durée : avec des taux élevés et des durées longues, les intérêts finissent par dépasser ce qu'on t'a prêté."
+        },
+        {
+          "t": "p",
+          "texto": "**Comment lire le CAT.** Il est utile pour comparer des crédits du même type, du même montant et de la même durée : entre deux offres, celle qui a le CAT le plus bas est la moins chère. Il ne remplace pas le total en pesos : un CAT bas sur une durée très longue peut te coûter plus d'argent qu'un CAT un peu plus élevé sur une durée courte. La Banque du Mexique (Banco de México) publie des calculateurs de CAT pour les crédits et les cartes [f1] [f4]."
+        },
+        {
+          "t": "nota",
+          "texto": "Sur des durées très courtes, le taux annualisé s'envole même si les frais paraissent faibles : des frais de 15 pour 100 sur un prêt de deux semaines équivalent à une APR de près de 400 % [f2]. Voir [[creditos-abusivos|crédits abusifs]]."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "On te prête 50 000 à 30 % par an (2,5 % par mois) avec une mensualité fixe et sans frais. Combien paies-tu selon la durée ?",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Durée", "Mensualité", "Total payé", "Intérêts"],
+          "filas": [
+            ["12 mois", "4 874,36", "58 492,28", "8 492,28"],
+            ["24 mois", "2 795,64", "67 095,38", "17 095,38"],
+            ["36 mois", "2 122,58", "76 412,84", "26 412,84"],
+            ["48 mois", "1 800,30", "86 414,39", "36 414,39"],
+            ["60 mois", "1 617,67", "97 060,19", "47 060,19"]
+          ]
+        }
+      ],
+      "pasos": [
+        { "texto": "Mensualité sur 24 mois avec la formule de l'amortissement à échéances constantes.", "tex": "C = 50\\,000 \\cdot \\frac{0{,}025}{1-1{,}025^{-24}} \\approx 2\\,795{,}64" },
+        { "texto": "Total et intérêts : multiplie la mensualité par le nombre de paiements et retranche le montant prêté.", "tex": "24 \\cdot 2\\,795{,}64 - 50\\,000 \\approx 17\\,095{,}38" },
+        { "texto": "Passer de 12 à 60 mois divise la mensualité par trois, mais multiplie les intérêts par plus de cinq." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Bien comparer fait économiser de l'argent** : demande le CAT (ou l'APR ou la TAE) et le total à payer de chaque offre, pour le même montant et la même durée [f1].",
+            "**Choisis la durée la plus courte dont la mensualité te permet de continuer à payer tes dépenses et à épargner** ; voir [[presupuesto-personal|budget personnel]].",
+            "**Demande si le taux est fixe ou variable** : avec un taux variable, ta mensualité future n'est pas garantie.",
+            "**Les frais pèsent plus lourd sur les petits crédits courts**, car ils se répartissent sur moins d'intérêts."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Le CAT suppose que tu paies ponctuellement et selon le contrat ; il n'inclut ni les intérêts de retard, ni les pénalités de retard, ni la TVA sur les intérêts et les frais [f1]. Pour les cartes de crédit, il dépend de l'usage que tu fais de ta ligne et du fait que tu paies ou non le total : c'est donc une donnée de référence, pas ton coût exact."
+        },
+        {
+          "t": "p",
+          "texto": "Une dette à taux fixe devient moins chère en termes réels quand il y a de l'[[inflacion|inflation]], car tu rembourses des pesos qui achètent moins ; mais cela ne rend pas bon marché un crédit cher : ce qui compte, c'est le taux moins l'inflation et ce que tu paies en pesos."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Enregistrer le taux dans l'espace Finances",
+    "texto": "Note chaque dette avec son taux et sa mensualité dans le plan de dettes de l'espace Finances pour voir laquelle te coûte le plus."
+  },
+  "comprueba": [
+    {
+      "p": "Deux crédits de 50 000 sur 24 mois : l'un avec un CAT de 35 % et l'autre avec un CAT de 42 %. Lequel coûte le moins ?",
+      "o": ["Celui à 35 %", "Celui à 42 %", "Impossible à savoir"],
+      "c": 0,
+      "x": "Pour le même montant et la même durée, le CAT le plus bas implique le coût total le plus bas."
+    },
+    {
+      "p": "Tu allonges un prêt de 12 à 60 mois au même taux. Que se passe-t-il ?",
+      "o": ["La mensualité baisse et les intérêts baissent", "La mensualité baisse et les intérêts augmentent", "La mensualité augmente et les intérêts baissent"],
+      "c": 1,
+      "x": "Tu paies moins chaque mois, mais pendant plus de mois et sur un solde qui baisse plus lentement."
+    },
+    {
+      "p": "Quel taux effectif annuel donne un taux nominal de 24 % par an appliqué chaque mois ?",
+      "o": ["Moins de 24 %", "Exactement 24 %", "Plus de 24 %"],
+      "c": 2,
+      "x": "1,02¹² − 1 ≈ 26,8 % : les intérêts de chaque mois produisent des intérêts."
+    },
+    {
+      "p": "Qu'est-ce que le CAT n'inclut PAS ?",
+      "o": ["Les frais", "Les intérêts de retard en cas de paiement tardif", "Les assurances obligatoires"],
+      "c": 1,
+      "x": "Le CAT suppose des paiements ponctuels ; si tu es en retard, le coût réel dépasse le CAT."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Un prêt de 50 000 sur 60 mois à 30 % te coûte plus de 47 000 rien qu'en intérêts." },
+    { "tipo": "error", "texto": "Choisir le crédit à la mensualité la plus basse sans regarder le total à payer." },
+    { "tipo": "pregunta", "texto": "Comment des frais de 15 pour 100 peuvent-ils correspondre à un taux de près de 400 % par an ?" }
+  ]
+}

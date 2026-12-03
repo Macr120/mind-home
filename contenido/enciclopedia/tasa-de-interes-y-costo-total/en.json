@@ -1,0 +1,263 @@
+{
+  "titulo": "Interest rate and total cost of credit",
+  "esencial": "The interest rate is only part of the price of a loan: the total cost adds up interest, fees and insurance, and it grows with the term. To compare loans, use an annual measure that includes everything (the CAT in Mexico, the APR in the US, the TAE in Spain) and the total you will pay in pesos.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "The **interest rate** is the percentage the creditor charges for lending you money over a period. The **total cost** of the loan is everything you pay above what you received: interest, fees, mandatory insurance and, depending on the country, taxes on the interest [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Type of rate",
+            "What it means"
+          ],
+          "filas": [
+            [
+              "Nominal annual",
+              "The advertised rate per year; if it is charged monthly, the monthly rate is the annual rate divided by 12."
+            ],
+            [
+              "Effective annual",
+              "What it really costs in a year once the periods compound: $(1+r/m)^m - 1$ [f3]."
+            ],
+            [
+              "Fixed",
+              "It doesn't change during the term: the payment is known from the start."
+            ],
+            [
+              "Variable",
+              "It adjusts to a benchmark rate plus a margin; the payment can rise if [[banco-central-y-tasas|central bank rates]] rise."
+            ],
+            [
+              "Regular",
+              "The one charged while you pay on time."
+            ],
+            [
+              "Default (penalty)",
+              "A higher rate charged on overdue amounts when you fall behind."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**CAT, APR and TAE.** In Mexico the **Costo Anual Total (CAT, total annual cost)** is a standardized measure of the cost of financing, as an annual percentage, that includes interest, fees, expenses and insurance where they apply; it is calculated without the IVA (value-added tax) on interest and fees [f1]. In the US its equivalent is the **APR** (annual percentage rate) and in Spain the **TAE**. They make it possible to compare products with different terms and charges on the same scale [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "With a 30% nominal annual rate paid monthly, the monthly rate is 2.5% and the effective annual rate is $1.025^{12}-1 \\approx 34.49\\,\\%$: interest compounds as in [[interes-compuesto|compound interest]] [f3]. That is why two loans with the same nominal rate but different charging frequency don't cost the same."
+        },
+        {
+          "t": "p",
+          "texto": "The **term** is the most deceptive lever: stretching it lowers the monthly payment, but the balance takes longer to fall and you pay interest for more months. The chart shows the total interest on a fixed-payment loan by term."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "n",
+            "nombre": "Term (months)",
+            "desde": 6,
+            "hasta": 72
+          },
+          "y": {
+            "nombre": "Pesos"
+          },
+          "series": [
+            {
+              "expr": "P*(n*(r/12)/(1-(1+r/12)^(-n)) - 1)",
+              "nombre": "Total interest"
+            },
+            {
+              "expr": "P + 0*n",
+              "nombre": "Amount borrowed"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "r",
+              "nombre": "Annual rate",
+              "min": 0.05,
+              "max": 0.8,
+              "paso": 0.01,
+              "valor": 0.3,
+              "formato": "%"
+            },
+            {
+              "var": "P",
+              "nombre": "Amount borrowed",
+              "min": 10000,
+              "max": 200000,
+              "paso": 5000,
+              "valor": 50000
+            }
+          ],
+          "pie": "Raise the rate or stretch the term: with high rates and long terms, the interest ends up exceeding what you were lent."
+        },
+        {
+          "t": "p",
+          "texto": "**How to read the CAT.** It is useful for comparing loans of the same type, amount and term: between two offers, the one with the lower CAT is cheaper. It does not replace the total in pesos: a low CAT over a very long term can cost you more money than a somewhat higher CAT over a short term. Banco de México (the central bank) publishes CAT calculators for loans and cards [f1] [f4]."
+        },
+        {
+          "t": "nota",
+          "texto": "Over very short terms the annualized rate skyrockets even if the charge looks small: a charge of 15 per 100 on a two-week loan is equivalent to an APR of almost 400% [f2]. See [[creditos-abusivos|predatory loans]]."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "You are lent 50,000 at 30% a year (2.5% a month) with a fixed payment and no fees. How much do you pay depending on the term?",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Term",
+            "Monthly payment",
+            "Total paid",
+            "Interest"
+          ],
+          "filas": [
+            [
+              "12 months",
+              "4,874.36",
+              "58,492.28",
+              "8,492.28"
+            ],
+            [
+              "24 months",
+              "2,795.64",
+              "67,095.38",
+              "17,095.38"
+            ],
+            [
+              "36 months",
+              "2,122.58",
+              "76,412.84",
+              "26,412.84"
+            ],
+            [
+              "48 months",
+              "1,800.30",
+              "86,414.39",
+              "36,414.39"
+            ],
+            [
+              "60 months",
+              "1,617.67",
+              "97,060.19",
+              "47,060.19"
+            ]
+          ]
+        }
+      ],
+      "pasos": [
+        {
+          "texto": "Payment over 24 months with the French amortization formula.",
+          "tex": "C = 50{,}000 \\cdot \\frac{0.025}{1-1.025^{-24}} \\approx 2{,}795.64"
+        },
+        {
+          "texto": "Total and interest: multiply the payment by the number of payments and subtract the amount borrowed.",
+          "tex": "24 \\cdot 2{,}795.64 - 50{,}000 \\approx 17{,}095.38"
+        },
+        {
+          "texto": "Going from 12 to 60 months cuts the payment to a third, but multiplies the interest by more than five."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Comparing well saves money**: ask for the CAT (or the APR or TAE) and the total to be paid for each offer, at the same amount and term [f1].",
+            "**Choose the shortest term whose payment still lets you cover your expenses and keep saving**; see [[presupuesto-personal|personal budget]].",
+            "**Ask whether the rate is fixed or variable**: with a variable rate your future payment is not guaranteed.",
+            "**Fees weigh more on small, short loans**, because they are spread over less interest."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "The CAT assumes you pay on time and as the contract says; it does not include default interest or late fees, nor the IVA on interest and fees [f1]. On credit cards it depends on how much of the line you use and whether you pay in full, so it is a reference figure, not your exact cost."
+        },
+        {
+          "t": "p",
+          "texto": "A fixed-rate debt becomes cheaper in real terms when there is [[inflacion|inflation]], because you repay pesos that buy less; but that doesn't make an expensive loan cheap: what counts is the rate minus inflation and what you pay in pesos."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Record the rate in Finance",
+    "texto": "Record each debt with its rate and payment in Finance's debt plan to see which one costs you the most."
+  },
+  "comprueba": [
+    {
+      "p": "Two loans of 50,000 over 24 months: one with a 35% CAT and the other with a 42% CAT. Which costs less?",
+      "o": [
+        "The 35% one",
+        "The 42% one",
+        "There's no way to tell"
+      ],
+      "c": 0,
+      "x": "With the same amount and term, the lower CAT means a lower total cost."
+    },
+    {
+      "p": "You stretch a loan from 12 to 60 months at the same rate. What happens?",
+      "o": [
+        "The payment falls and the interest falls",
+        "The payment falls and the interest rises",
+        "The payment rises and the interest falls"
+      ],
+      "c": 1,
+      "x": "You pay less each month, but for more months and on a balance that falls more slowly."
+    },
+    {
+      "p": "What effective annual rate does a 24% nominal annual rate charged monthly give?",
+      "o": [
+        "Less than 24%",
+        "Exactly 24%",
+        "More than 24%"
+      ],
+      "c": 2,
+      "x": "1.02¹² − 1 ≈ 26.8%: each month's interest earns interest."
+    },
+    {
+      "p": "What does the CAT NOT include?",
+      "o": [
+        "Fees",
+        "Default interest for paying late",
+        "Mandatory insurance"
+      ],
+      "c": 1,
+      "x": "The CAT assumes on-time payments; if you fall behind, the real cost rises above the CAT."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "A 50,000 loan over 60 months at 30% costs you more than 47,000 in interest alone."
+    },
+    {
+      "tipo": "error",
+      "texto": "Choosing the loan with the lowest monthly payment without looking at the total to be paid."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "How can a charge of 15 per 100 be a rate of almost 400% a year?"
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "titulo": "Profil d'investisseur",
+  "esencial": "Ton profil d'investisseur résume le niveau de risque qu'il te convient de prendre selon tes objectifs, tes horizons, ta situation financière, tes connaissances et ta capacité à supporter de voir ton argent baisser. Il se définit avant de choisir des placements et se revoit quand ta vie change.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Savoir quels types de placements te conviennent et lesquels non, avec ton propre critère plutôt que la recommandation du moment. C'est la base pour décider comment répartir ton argent ([[diversificacion|allocation d'actifs]]) [f2]. Beaucoup d'intermédiaires sont tenus de déterminer ton profil avant de te recommander quoi que ce soit : au Mexique, la CNBV (l'autorité de supervision bancaire et boursière) l'exige dans les règles sur les services d'investissement [f4] ; aux États-Unis, c'est la règle d'adéquation de la FINRA [f3] ; dans l'Union européenne, la réglementation MiFID II."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Profil (indicatif)",
+            "Priorité",
+            "Ce qu'il tolère"
+          ],
+          "filas": [
+            [
+              "Prudent",
+              "Préserver le capital et disposer de liquidités.",
+              "Peu de variations ; accepte des rendements faibles."
+            ],
+            [
+              "Équilibré",
+              "Équilibre entre croissance et stabilité.",
+              "Des baisses temporaires modérées."
+            ],
+            [
+              "Offensif ou dynamique",
+              "Croissance à long terme.",
+              "Des baisses fortes et longues en échange d'un rendement espéré plus élevé."
+            ]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Les noms et le nombre de profils varient selon les intermédiaires et les pays ; ce qui compte, ce sont les critères ci-dessous, pas l'étiquette."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Ta liste d'objectifs avec montant et date : retraite, logement, études. Si tu ne l'as pas encore, commence par tes [[metas-de-ahorro|objectifs d'épargne]].",
+            "Tes revenus et dépenses mensuels, et la stabilité de ton revenu.",
+            "Tes dettes, avec leur taux d'intérêt.",
+            "Combien tu as dans ton [[fondo-de-emergencia|fonds d'urgence]].",
+            "Une idée honnête des placements que tu connais et de ceux que tu as eus."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Le questionnaire de profil est administré par l'intermédiaire agréé ; aucune personne légitime n'a besoin de tes mots de passe ni que tu vires de l'argent sur un compte personnel pour « établir ton profil ».",
+            "Si un conseiller te suggère de répondre autrement pour « pouvoir te proposer » un produit plus risqué, c'est un signal d'alarme : le profil existe pour te protéger.",
+            "Méfie-toi de quiconque promet des rendements élevés et constants quel que soit ton profil : c'est le signe classique d'une fraude [f5].",
+            "Vérifie que l'intermédiaire est agréé par le régulateur de ton pays (au Mexique, la CNBV)."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Règle d'abord l'urgent.** Avant d'investir avec du risque, constitue un fonds d'urgence et rembourse les dettes chères : aucun placement ne rapporte de façon sûre ce que coûte une carte de crédit renouvelable (voir [[metodo-avalancha|méthode de l'avalanche]])."
+            },
+            {
+              "texto": "**Définis pour quoi et pour quand.** Attribue à chaque objectif son horizon : court (moins de 3 ans), moyen ou long (plus de 10). L'horizon est le facteur qui pèse le plus ; c'est ce qu'explique [[horizonte-de-inversion|horizon de placement]] [f2]."
+            },
+            {
+              "texto": "**Mesure ta capacité à prendre des risques.** Elle est objective : combien tu pourrais perdre sans que cela affecte ta vie. Revenu stable, sans personnes à charge et horizon long = plus de capacité ; revenu variable ou objectifs proches = moins."
+            },
+            {
+              "texto": "**Mesure ta tolérance.** Elle est psychologique : comment tu réagirais si ton placement baissait de 20 % ou 30 % en quelques mois [f1]. Si tu sais que tu vendrais dans la panique, ton profil réel est plus prudent que ce que tes chiffres permettent."
+            },
+            {
+              "texto": "**Évalue tes connaissances et ton expérience.** N'investis que dans ce que tu comprends : comment cela rapporte, combien cela coûte et comment tu peux perdre."
+            },
+            {
+              "texto": "**Retiens le plus bas des deux.** Si ta capacité et ta tolérance ne coïncident pas, utilise la plus faible : investir au-delà de ta tolérance mène à vendre au pire moment."
+            },
+            {
+              "texto": "**Traduis-le en répartition.** Décide quel pourcentage va aux placements de croissance (comme les [[acciones|actions]]) et quelle part à la stabilité (comme les [[bonos-y-renta-fija|obligations et titres à revenu fixe]]) pour chaque objectif [f2]."
+            },
+            {
+              "texto": "**Écris-le et revois-le.** Note ton profil et ta répartition ; revois-les une fois par an et à chaque grand changement : emploi, enfants, héritage, approche de l'objectif."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Erreur",
+            "Ce qui se passe",
+            "Comment l'éviter"
+          ],
+          "filas": [
+            [
+              "Répondre au questionnaire comme un « investisseur idéal »",
+              "On te propose des produits que tu ne supporteras pas lors d'une baisse.",
+              "Réponds selon ce que tu ferais, pas selon ce que tu aimerais faire."
+            ],
+            [
+              "Un seul profil pour tout",
+              "L'argent de l'apport de l'an prochain est placé comme celui de la retraite.",
+              "Un profil par objectif, selon son horizon."
+            ],
+            [
+              "Mesurer sa tolérance dans un marché haussier",
+              "Tout le monde se sent offensif quand tout monte.",
+              "Imagine des chiffres concrets de perte, en argent et non en pourcentage."
+            ],
+            [
+              "Copier le profil de quelqu'un d'autre",
+              "Son horizon, son revenu et son tempérament ne sont pas les tiens.",
+              "Pars de tes objectifs et de ta situation."
+            ],
+            [
+              "Ne jamais le revoir",
+              "Avec les années, le risque cesse de convenir.",
+              "Revois-le chaque année et à chaque grand changement."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Beaucoup de ces erreurs viennent de biais étudiés par l'[[economia-del-comportamiento|économie comportementale]], comme l'excès de confiance ou l'aversion aux pertes."
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Tu peux dire, pour chaque objectif, son horizon et quel pourcentage est placé en investissements de croissance.",
+            "Si ton portefeuille chutait de 25 % demain, tu sais ce que tu ferais et tu n'aurais pas besoin de cet argent.",
+            "Tu comprends comment chacun de tes placements rapporte et comment il peut perdre.",
+            "Le profil que t'a attribué ton intermédiaire correspond à celui que tu as défini."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Organiser mes objectifs",
+    "texto": "Dans Objectifs · Épargne/Investissement, crée chaque objectif avec son montant et sa date : l'horizon de chacun est la première donnée de ton profil."
+  },
+  "comprueba": [
+    {
+      "p": "Ta capacité à prendre des risques est élevée, mais tu sais que tu vendrais tout face à une baisse de 20 %. Quel profil utiliser ?",
+      "o": [
+        "L'offensif, à cause de la capacité",
+        "Le plus prudent des deux",
+        "Peu importe"
+      ],
+      "c": 1,
+      "x": "On retient le plus bas : un profil au-dessus de ta tolérance mène à vendre au pire moment."
+    },
+    {
+      "p": "Tu as une carte avec un solde renouvelable et tu veux commencer à investir en Bourse. Qu'est-ce qui vient en premier ?",
+      "o": [
+        "Investir, pour que l'argent fructifie",
+        "Rembourser la dette chère et avoir un fonds d'urgence",
+        "Remplir le questionnaire de la banque"
+      ],
+      "c": 1,
+      "x": "Aucun placement ne rapporte de façon sûre ce que coûte une dette chère."
+    },
+    {
+      "p": "Tu épargnes pour l'apport de l'an prochain et pour ta retraite dans 30 ans. Comment appliques-tu le profil ?",
+      "o": [
+        "Un profil pour tout",
+        "Un par objectif, selon son horizon",
+        "Celui de la retraite, qui est le plus important"
+      ],
+      "c": 1,
+      "x": "L'horizon change le risque que tu peux prendre : l'argent dont tu as besoin bientôt ne doit pas dépendre de la Bourse."
+    },
+    {
+      "p": "Un conseiller te suggère de cocher « offensif » pour pouvoir te vendre un produit. Qu'est-ce que cela indique ?",
+      "o": [
+        "Qu'il t'aide",
+        "Un signal d'alarme",
+        "Une formalité normale"
+      ],
+      "c": 1,
+      "x": "Le profil existe pour te protéger des produits qui ne te conviennent pas ; le forcer est une mauvaise pratique."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "error",
+      "texto": "Répondre au questionnaire d'investisseur comme celui que tu voudrais être, pas comme celui que tu es."
+    },
+    {
+      "tipo": "dato",
+      "texto": "Si ta capacité et ta tolérance au risque ne coïncident pas, c'est la plus basse qui l'emporte."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Si ton placement baissait de 25 % demain, vendrais-tu ou attendrais-tu ?"
+    }
+  ]
+}

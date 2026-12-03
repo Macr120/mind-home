@@ -16,7 +16,7 @@ export default function Aprender({ leccion }: { leccion?: string }) {
       ruta={RUTA_OFICIOS}
       generadores={GEN_TALLER}
       contenido={useContenidoRuta()}
-      tituloPilar={t('biblioteca.nodo.tecnologia', 'Tecnología e ingeniería')}
+      tituloPilar={t('biblioteca.nodo.tecnologia', 'Tecnología, ingeniería y oficios')}
       color={COLOR}
       opTutor={OP_TUTOR}
       leccionInicial={leccion}

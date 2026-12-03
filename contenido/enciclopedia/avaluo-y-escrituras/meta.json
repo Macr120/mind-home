@@ -1,0 +1,56 @@
+{
+  "id": "avaluo-y-escrituras",
+  "codigo": "8.1.49",
+  "temaId": "eco-vivienda",
+  "plantilla": "procedimiento",
+  "cuartos": [
+    {
+      "plantillaId": "despacho",
+      "seccion": "patrimonio"
+    }
+  ],
+  "relacionadas": [],
+  "aviso": "legal",
+  "fuentes": [
+    {
+      "id": "f1",
+      "titulo": "Reglas de carácter general que establecen la metodología para la valuación de inmuebles objeto de créditos garantizados a la vivienda",
+      "autor": "Sociedad Hipotecaria Federal (SHF)",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/235513/Reglas_de_Cara_cter_General_que_establecen_Metodologi_a_27_09_2004.pdf"
+    },
+    {
+      "id": "f2",
+      "titulo": "Código Civil Federal: compraventa de inmuebles (arts. 2316, 2320 y 2322)",
+      "autor": "Cámara de Diputados del H. Congreso de la Unión",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CCF.pdf"
+    },
+    {
+      "id": "f3",
+      "titulo": "NOM-247-SE-2021, Prácticas comerciales: información comercial y publicidad de inmuebles destinados a casa habitación y elementos mínimos de los contratos",
+      "autor": "Secretaría de Economía y Profeco",
+      "url": "https://platiica.economia.gob.mx/normalizacion/nom-247-se-2021/"
+    },
+    {
+      "id": "f4",
+      "titulo": "Ley del Impuesto sobre la Renta, art. 93, fracción XIX",
+      "autor": "Cámara de Diputados del H. Congreso de la Unión",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
+    },
+    {
+      "id": "f5",
+      "titulo": "Costos ocultos al comprar una casa",
+      "autor": "Expansión (con datos de CONDUSEF)",
+      "url": "https://expansion.mx/finanzas-personales/2025/09/05/costos-ocultos-al-comprar-una-casa"
+    }
+  ],
+  "imagenes": [
+    {
+      "archivo": "registro-publico.jpg",
+      "autor": "Miss Atomic Bomb",
+      "licencia": "CC BY-SA 3.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Registro_P%C3%BAblico_de_la_Propiedad_en_M%C3%A9xico.JPG"
+    }
+  ],
+  "revisada": "2026-12-02",
+  "version": 1
+}

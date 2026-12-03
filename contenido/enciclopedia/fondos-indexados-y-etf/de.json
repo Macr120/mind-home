@@ -1,0 +1,126 @@
+{
+  "titulo": "Indexfonds und ETFs",
+  "esencial": "Ein Indexfonds versucht nicht, den Markt zu schlagen: Er bildet einen Index nach, etwa den der größten Unternehmen eines Landes, und ist deshalb meist breit gestreut und günstig. Ein ETF ist ein Fonds, der wie eine Aktie an der Börse gehandelt wird; viele ETFs sind Indexfonds, aber nicht alle.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Ein **Index** ist eine Liste von Wertpapieren nach festen Regeln (zum Beispiel die größten Unternehmen einer Börse, gewichtet nach ihrer Größe). Ein **Indexfonds** kauft genau diese Wertpapiere in denselben Anteilen, um die Rendite des Index abzüglich seiner Kosten zu erzielen [f1]. Er ist die häufigste Form der **passiven** Verwaltung, im Gegensatz zur **aktiven** der klassischen [[fondos-de-inversion|Investmentfonds]]."
+        },
+        {
+          "t": "p",
+          "texto": "Ein **ETF** (*exchange-traded fund*, börsengehandelter Fonds) ist ein Fonds, dessen Anteile während der gesamten Handelszeit an der Börse zum Marktpreis über einen Broker gekauft und verkauft werden [f2]. Er kann einen Index aus Aktien, [[bonos-y-renta-fija|Anleihen]] oder Rohstoffen oder eine bestimmte Strategie abbilden."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["", "Klassischer Indexfonds", "ETF"],
+          "filas": [
+            ["Wo man ihn kauft", "Bei der Fondsgesellschaft oder einer Vertriebsstelle.", "An der Börse, über einen Broker."],
+            ["Preis", "Nettoinventarwert pro Anteil, einmal täglich.", "Marktpreis, der sich im Tagesverlauf ändert und meist sehr nah am Nettowert liegt [f2]."],
+            ["Kaufkosten", "Je nach Fonds (manchmal keine).", "Brokerprovision und Spanne zwischen Kauf- und Verkaufskurs."],
+            ["Verwaltung", "Immer passiv.", "Meist passiv; es gibt auch aktive ETFs."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Der Grund für ihre Beliebtheit ist arithmetisch. Vor Kosten ist die Rendite des gesamten Marktes der Durchschnitt aller Anleger; wenn die passiven diesen Durchschnitt erzielen, erzielen ihn die aktiven insgesamt ebenfalls. Nach Kosten liegt der durchschnittliche aktive Anleger hinter dem durchschnittlichen passiven, weil die aktiven mehr kosten. Das ist das Argument von William Sharpe aus dem Jahr 1991 [f4]."
+        },
+        {
+          "t": "p",
+          "texto": "Die Daten spiegeln das wider: Die SPIVA-Berichte von S&P Dow Jones Indices vergleichen seit Jahren aktive Fonds mit ihren Vergleichsindizes und stellen fest, dass über 10 oder 15 Jahre die meisten aktiven Aktienfonds in fast allen untersuchten Märkten hinter ihrem Index zurückbleiben [f5]."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Tracking Error**: die Abweichung zwischen der Rendite des Fonds und der des Index. Er entsteht durch Kosten und die Art der Nachbildung; je kleiner, desto besser.",
+            "**Physische oder synthetische Nachbildung**: Der Fonds kauft die Wertpapiere des Index oder nutzt Derivateverträge mit einer Bank, um dessen Rendite zu erzielen (was ein Kontrahentenrisiko hinzufügt) [f3].",
+            "**Laufende Kosten**: Bei breiten Indexfonds sind sie meist niedrig, schwanken aber stark; vergleiche sie immer (siehe [[comisiones-de-inversion|Anlagekosten]])."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Sofortige [[diversificacion|Streuung]]**: Ein einziger ETF auf einen breiten Index kann Hunderte oder Tausende Unternehmen enthalten.",
+            "**Niedrige Kosten, die sich zu deinen Gunsten aufsummieren** über den gesamten [[horizonte-de-inversion|Anlagehorizont]].",
+            "**Transparenz**: Du weißt, was er enthält, weil der Index öffentlich ist.",
+            "**Zugang zu anderen Märkten**: In Mexiko kann man zum Beispiel ausländische ETFs über das Internationale Notierungssystem (Sistema Internacional de Cotizaciones) kaufen, mit dem damit verbundenen [[tipo-de-cambio|Wechselkursrisiko]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Ein Indexfonds erzielt die Marktrendite, **einschließlich ihrer Einbrüche**: Fällt der Index um 30 %, fällt auch der Fonds. Er schützt nicht vor dem Marktrisiko, sondern beseitigt nur das Risiko, einzelne Unternehmen falsch auszuwählen. Außerdem streut ein Index, der stark auf wenige Unternehmen oder eine einzige Branche konzentriert ist, weniger, als es scheint."
+        },
+        {
+          "t": "p",
+          "texto": "Nicht alle ETFs sind einfach. **Gehebelte** ETFs wollen die tägliche Bewegung eines Index vervielfachen, **inverse** die entgegengesetzte Bewegung erzielen; wegen ihrer täglichen Neugewichtung können ihre Ergebnisse über lange Zeiträume stark vom Erwarteten abweichen, und sie sind nicht zum Halten gedacht [f3]."
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Annahme", "Was tatsächlich passiert"],
+          "filas": [
+            ["„ETF ist dasselbe wie Indexfonds“", "Viele ETFs folgen Indizes, aber „ETF“ sagt nur, wie er gehandelt wird; es gibt aktive, thematische und gehebelte."],
+            ["„Indexiert heißt sicher“", "Es heißt gestreut und günstig; der Wert steigt und fällt mit dem Markt."],
+            ["„Ich kann den ganzen Tag kaufen und verkaufen, also sollte ich es tun“", "Häufiges Handeln summiert Provisionen und Spannen und verschlechtert meist das Ergebnis."]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Indizes im Bereich Finanzen verfolgen",
+    "texto": "Füge unter Märkte · Aktien das Kürzel eines Index oder ETFs hinzu und beobachte, wie er sich im Vergleich zu einzelnen Aktien bewegt."
+  },
+  "comprueba": [
+    {
+      "p": "Was strebt ein Indexfonds an?",
+      "o": ["Den Markt zu schlagen", "Die Rendite eines Index abzüglich seiner Kosten zu erzielen", "Nie zu verlieren"],
+      "c": 1,
+      "x": "Er bildet einen Index nach; er versucht nicht, ihn zu übertreffen."
+    },
+    {
+      "p": "Warum liegt laut Sharpes Argument der durchschnittliche aktive Anleger hinter dem durchschnittlichen passiven?",
+      "o": ["Weil er schlechter auswählt", "Weil vor Kosten beide den Marktdurchschnitt erzielen und der aktive mehr Kosten zahlt", "Wegen der Steuern"],
+      "c": 1,
+      "x": "Zusammen sind alle der Markt; den Unterschied machen die Kosten."
+    },
+    {
+      "p": "Der Index, dem dein ETF folgt, fällt um 25 %. Was erwartest du von deinem ETF?",
+      "o": ["Dass er nicht fällt, weil er gestreut ist", "Dass er um etwa 25 % fällt", "Dass er steigt"],
+      "c": 1,
+      "x": "Ein Indexfonds bildet den Index nach, auch bei Einbrüchen."
+    },
+    {
+      "p": "Für welche Art der Anlage sind gehebelte ETFs NICHT gedacht?",
+      "o": ["Um sie langfristig zu halten", "Für Geschäfte innerhalb eines Tages", "Für professionelle Anleger"],
+      "c": 0,
+      "x": "Sie werden täglich neu gewichtet; über lange Zeiträume kann ihr Ergebnis stark vom erwarteten Vielfachen abweichen."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Über 15 Jahre schaffen es die meisten Aktienfonds, die ihren Index schlagen wollen, nicht." },
+    { "tipo": "mito", "texto": "„Alle ETFs sind Indexfonds und sicher“: Manche sind gehebelt und taugen nicht für die lange Frist." },
+    { "tipo": "pregunta", "texto": "Wie kann es sein, dass man mehr erzielt, wenn man gar nicht versucht, den Markt zu schlagen?" }
+  ]
+}

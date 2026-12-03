@@ -1,0 +1,177 @@
+{
+  "titulo": "Deposit, guarantor and aval",
+  "esencial": "They are guarantees so the landlord gets paid if the tenant doesn't comply: the **deposit** is the tenant's money, held and returned at the end if there are no debts or damage; the **guarantor** (fiador) is a person who undertakes to pay if the tenant doesn't; and the **aval**, strictly speaking, guarantees a promissory note or a bill of exchange, although in rentals the guarantor is often called that.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Whoever rents out a property runs the risk that the tenant will stop paying or hand it back damaged. That is why the [[contrato-de-arrendamiento|lease]] usually asks for one or more guarantees. The names are used loosely in everyday life, but legally they are different figures, with different consequences for whoever provides them. The legal examples are from Mexico; the figures exist with variations **depending on the country**."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Guarantee",
+            "What it is",
+            "Who answers and how"
+          ],
+          "filas": [
+            [
+              "Security deposit",
+              "Money the tenant hands over when signing; the amount is set by the contract (often one month's rent).",
+              "The landlord holds it and at the end deducts only proven debts and damage; the rest is returned."
+            ],
+            [
+              "Guarantor (civil surety, fianza)",
+              "A contract by which a person undertakes to the creditor to pay for the debtor if the debtor doesn't [f1].",
+              "In principle, only after the tenant has been claimed against and their assets used to pay (benefits of order and discussion), unless the guarantor waives them [f1]."
+            ],
+            [
+              "Joint obligor (obligado solidario)",
+              "A person who takes on the obligation together with the tenant, as a debtor at the same level.",
+              "The landlord can collect the full amount directly from them, without first claiming against the tenant."
+            ],
+            [
+              "Aval",
+              "A guarantee on a negotiable instrument, such as a bill of exchange or a promissory note, signed on the document itself [f2].",
+              "The avalista is jointly liable with the person guaranteed, and their obligation holds even if the guaranteed obligation is void [f2]."
+            ],
+            [
+              "Bond from a surety company",
+              "An authorized company that, in exchange for a premium, guarantees payment; in Mexico it is regulated by the Law of Insurance and Surety Institutions [f3].",
+              "The surety company pays and then collects from the tenant what it paid."
+            ],
+            [
+              "Legal policy (póliza jurídica)",
+              "A private service often offered by real estate agencies or law firms: tenant screening and legal advice.",
+              "Its scope depends on the service contract: read what it covers and what it doesn't before accepting it as a substitute for a guarantor."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**The deposit.** It is not a rent payment: it is your money held as security. When the contract ends, the landlord inspects the property and deducts only what must be repaired due to damage or debts (rent, electricity, water, maintenance). Normal wear from use and time is not charged: the tenant must return the property as received, except for what deteriorated over time or from unavoidable causes [f1]. If there was no description of its condition when you moved in, the law presumes you received it in good condition [f1]; a photo inventory signed by both parties avoids disputes."
+        },
+        {
+          "t": "p",
+          "texto": "**The guarantor.** Their obligation is accessory: it does not exist without a valid obligation of the tenant [f1]. They have two protections that the contract usually asks them to **waive**: the benefit of **order** (the tenant must be claimed against first) and the benefit of **discussion** (the tenant's assets must be used first, and only what is missing can be demanded from the guarantor) [f1]. If the guarantor pays, they can later collect from the tenant everything they paid [f1]. Under the Federal Civil Code, third-party guarantees on a lease end when the fixed term expires, unless agreed otherwise [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "In practice, many landlords ask for a guarantor who owns property in their name, free of debts and in the same city, because that way they can seize it if there is a lawsuit. That requirement is a market custom, not a general legal rule."
+        },
+        {
+          "t": "p",
+          "texto": "**The aval.** It is a figure from the law of negotiable instruments: it is signed on the promissory note or bill, with the words \"por aval\" or with just the signature when it cannot be given any other meaning [f2]. When a rental contract also asks for promissory notes signed by the tenant and guaranteed by a third party, that third party can be sued through the fast-track procedure for negotiable instruments. In [[como-funciona-un-credito|loans]] and credit the aval is common."
+        },
+        {
+          "t": "nota",
+          "texto": "Depending on the country, the law may limit the deposit (for example, to one or two months' rent), require it to be held in a public account or set deadlines for returning it. Check the housing law of your country or state."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Being a guarantor or joint obligor is a real risk**: you can be sued and your assets seized for someone else's debt. Sign only if you could pay that debt.",
+            "**Read what you are waiving**: a clause that makes you waive the benefits of order and discussion turns you, in practice, into a direct debtor. See [[antes-de-firmar|before signing a contract]].",
+            "**Ask for a receipt for the deposit** and for the contract to state when and how it is returned and what can be deducted. If your deposit is withheld without justification, that is a [[incumplimiento-de-contrato|breach of contract]].",
+            "**Disproportionate demands** (several deposits, promissory notes for the entire term, waivers of non-waivable rights) may be [[clausulas-abusivas|unfair terms]] or invalid under local law.",
+            "A bond from a surety company is not [[que-es-un-seguro|insurance]] for the tenant: if the surety company pays, it will collect from you."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "What really happens"
+          ],
+          "filas": [
+            [
+              "\"Aval and guarantor are the same thing.\"",
+              "The guarantor backs a contract and has the benefits of order and discussion; the aval backs a negotiable instrument and is jointly liable [f1][f2]."
+            ],
+            [
+              "\"The deposit is for paying the last month.\"",
+              "Only if the contract allows it; otherwise the last month is paid and the deposit is returned after the property is inspected."
+            ],
+            [
+              "\"Being a guarantor is just putting down a signature.\"",
+              "It puts your assets on the line: if the tenant doesn't pay, they can come after you."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "comprueba": [
+    {
+      "p": "You hand back the apartment with the walls somewhat worn from years of normal use. Can the landlord deduct it from the deposit?",
+      "o": [
+        "Yes, any wear is charged",
+        "No, deterioration over time is not charged",
+        "Only if more than a year has passed"
+      ],
+      "c": 1,
+      "x": "You must return the property as you received it, except for what deteriorates over time or from unavoidable causes."
+    },
+    {
+      "p": "The guarantor did NOT waive the benefit of discussion. If the tenant stops paying, what must the landlord do first?",
+      "o": [
+        "Collect directly from the guarantor",
+        "Collect from the tenant's assets and ask the guarantor only for what is missing",
+        "Terminate and forget about the debt"
+      ],
+      "c": 1,
+      "x": "Discussion means first applying the debtor's unencumbered assets to the payment; the guarantor answers for what isn't covered."
+    },
+    {
+      "p": "How does a joint obligor differ from an ordinary guarantor?",
+      "o": [
+        "The joint obligor can be made to pay the full amount directly",
+        "The joint obligor only pays half",
+        "There is no difference"
+      ],
+      "c": 0,
+      "x": "By taking on the obligation at the same level as the debtor, the creditor can demand everything from them without first claiming against the tenant."
+    },
+    {
+      "p": "Where is an aval, strictly speaking, granted?",
+      "o": [
+        "In the lease",
+        "On the negotiable instrument, such as a promissory note or a bill of exchange",
+        "Before the Public Property Registry"
+      ],
+      "c": 1,
+      "x": "The aval must appear on the instrument itself or on an attached sheet, with the words \"por aval\" or the signature."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "mito",
+      "texto": "\"Aval and guarantor are the same thing\": they're not, and the difference could cost you your house."
+    },
+    {
+      "tipo": "error",
+      "texto": "Signing as a guarantor without reading that you waive the benefits of order and discussion."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Can they charge normal wear and tear on the apartment to your deposit?"
+    }
+  ]
+}

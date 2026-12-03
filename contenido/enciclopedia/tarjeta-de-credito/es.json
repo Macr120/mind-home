@@ -1,0 +1,216 @@
+{
+  "titulo": "Tarjeta de crédito",
+  "esencial": "Una tarjeta de crédito es una línea de crédito revolvente: el banco paga tus compras y tú le devuelves el dinero después. Si cada mes pagas el total antes de la fecha límite no pagas intereses; si dejas saldo, ese saldo genera intereses altos que se acumulan.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Es un medio de pago ligado a un [[como-funciona-un-credito|crédito]] revolvente: tienes un **límite de crédito**, cada compra lo consume y cada pago lo libera para volver a usarlo [f1]. A diferencia de la tarjeta de débito, no gastas tu dinero sino dinero prestado."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Término",
+            "Significado"
+          ],
+          "filas": [
+            [
+              "Límite o línea de crédito",
+              "Lo máximo que puedes deber a la vez."
+            ],
+            [
+              "Fecha de corte",
+              "El día en que se cierra el periodo y se calcula tu estado de cuenta."
+            ],
+            [
+              "Fecha límite de pago",
+              "Hasta cuándo puedes pagar lo del periodo sin recargos; llega unos días después del corte."
+            ],
+            [
+              "Pago para no generar intereses",
+              "Lo que debes pagar para no pagar intereses: normalmente el total de las compras del periodo más las mensualidades que vencen."
+            ],
+            [
+              "Pago mínimo",
+              "Lo mínimo para estar al corriente; deja saldo que genera intereses. Ver [[pago-minimo|el pago mínimo]] [f2]."
+            ],
+            [
+              "Tasa y CAT",
+              "La tasa anual sobre el saldo revolvente y el costo anual total que la resume con comisiones [f3]."
+            ],
+            [
+              "Anualidad",
+              "Comisión anual por tener la tarjeta; algunas no la cobran o la perdonan."
+            ],
+            [
+              "Disposición de efectivo",
+              "Sacar dinero en un cajero con la tarjeta: suele cobrar comisión e intereses desde el primer día."
+            ]
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "tarjeta.png",
+          "alt": "Esquema del frente de una tarjeta bancaria con sus elementos numerados del 1 al 8.",
+          "pie": "Frente de una tarjeta: 1, banco emisor; 2, chip; 3, holograma; 4, número; 5, logotipo de la red de pagos; 6, fecha de vencimiento; 7, nombre del titular; 8, pago sin contacto."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "Durante el periodo haces compras; se suman a tu saldo."
+            },
+            {
+              "texto": "En la fecha de corte el banco emite tu estado de cuenta con el saldo, el pago mínimo y el pago para no generar intereses."
+            },
+            {
+              "texto": "Si pagas el total del periodo antes de la fecha límite, usaste el dinero del banco unas semanas gratis: no hay intereses sobre esas compras [f1]."
+            },
+            {
+              "texto": "Si pagas menos, el saldo que queda es **saldo revolvente** y genera intereses diarios o mensuales a la tasa de la tarjeta, que en muchos países lleva además impuesto (en México, IVA sobre los intereses) [f2]."
+            },
+            {
+              "texto": "Lo que no pagas se suma al saldo y los intereses del mes siguiente se calculan sobre una base mayor: [[interes-compuesto|interés compuesto]] en tu contra."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Meses sin intereses (MSI)**: divides una compra en mensualidades iguales sin intereses. Cada mensualidad entra en tu pago para no generar intereses; si no la cubres, el banco puede cobrar intereses sobre el saldo. Varios MSI al mismo tiempo comprometen tus ingresos de meses futuros aunque no cueste interés."
+        },
+        {
+          "t": "p",
+          "texto": "**Uso de la línea**: deber una proporción alta de tu límite empeora tu calificación crediticia; en el modelo FICO de EE. UU. «lo que debes», incluida esa proporción, pesa 30 % de la puntuación y el historial de pagos 35 % [f4]. Ver [[historial-crediticio|historial crediticio]]."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Tu tarjeta tiene un límite de 30 000. En el mes compras 8 000 con ella. Al corte te piden 8 000 como pago para no generar intereses y 375 como pago mínimo. La tasa es 42 % anual (3,5 % mensual) más IVA de 16 % sobre los intereses. ¿Qué pasa en cada caso el mes siguiente?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Pagas los 8 000 antes de la fecha límite: no hay intereses; financiaste tus compras gratis unas semanas."
+        },
+        {
+          "texto": "Pagas solo 375: quedan 7 625 de saldo revolvente. Interés aproximado del mes siguiente:",
+          "tex": "7\\,625 \\cdot 0{,}035 \\cdot 1{,}16 \\approx 309{,}58"
+        },
+        {
+          "texto": "De tu siguiente pago, unos 310 se van en intereses e IVA antes de reducir un peso del saldo, y cualquier compra nueva se suma encima."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Bien usada es gratis y útil**: protege contra cargos no reconocidos mejor que el efectivo, sirve para compras en línea y construye historial.",
+            "**Mal usada es de las deudas más caras**: su tasa suele ser mayor que la de un préstamo personal o un crédito con garantía; compara con el CAT [f3] y la [[tasa-de-interes-y-costo-total|tasa y costo total]].",
+            "**Regla práctica**: si no puedes pagar el total este mes, no lo compres con la tarjeta, salvo emergencia.",
+            "**Si ya acumulaste saldo**, ordena el pago de tus deudas (por ejemplo con el [[metodo-avalancha|método avalancha]]) y evalúa [[consolidar-deudas|consolidar]] a una tasa menor."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "Lo que pasa en realidad"
+          ],
+          "filas": [
+            [
+              "«Pagando el mínimo voy bien»",
+              "Estás al corriente, pero el saldo genera intereses y puede tardar años en saldarse [f2]."
+            ],
+            [
+              "«Dejar un poco de saldo sube mi calificación»",
+              "Lo que construye historial es usar la tarjeta y pagar puntual; dejar saldo solo te hace pagar intereses."
+            ],
+            [
+              "«El límite que me dieron es lo que puedo gastar»",
+              "El límite es lo que el banco te presta, no lo que tu presupuesto aguanta."
+            ],
+            [
+              "«Sacar efectivo con la tarjeta es como usar el cajero con débito»",
+              "Suele cobrar comisión e intereses desde el día de la disposición."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Registrar mi tarjeta en el Despacho",
+    "texto": "Si tu tarjeta tiene saldo, regístrala en el plan de deudas del Despacho y anota cada pago para ver cuánto falta."
+  },
+  "comprueba": [
+    {
+      "p": "¿Qué pago evita intereses sobre las compras del periodo?",
+      "o": [
+        "El pago mínimo",
+        "El pago para no generar intereses",
+        "Cualquier pago antes del corte"
+      ],
+      "c": 1,
+      "x": "Cubre el total del periodo; el mínimo deja saldo que genera intereses."
+    },
+    {
+      "p": "Compras 5 000 y pagas el total antes de la fecha límite. ¿Cuánto interés pagas?",
+      "o": [
+        "Cero",
+        "El 3,5 % de 5 000",
+        "Depende del CAT"
+      ],
+      "c": 0,
+      "x": "Si liquidas el periodo a tiempo, no hay saldo revolvente sobre el que cobrar interés."
+    },
+    {
+      "p": "¿Por qué la deuda de tarjeta crece rápido si solo pagas poco?",
+      "o": [
+        "Porque el banco sube el límite",
+        "Porque los intereses no pagados se suman al saldo",
+        "Porque cobran la anualidad cada mes"
+      ],
+      "c": 1,
+      "x": "El interés del mes siguiente se calcula sobre un saldo que ya incluye intereses anteriores."
+    },
+    {
+      "p": "Tienes 4 compras a meses sin intereses. ¿Qué riesgo corres?",
+      "o": [
+        "Ninguno: no cuestan interés",
+        "Comprometer tus ingresos futuros y quedarte sin margen",
+        "Que te cobren IVA doble"
+      ],
+      "c": 1,
+      "x": "Aunque no cobren interés, las mensualidades se suman y reducen lo que te queda cada mes."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "mito",
+      "texto": "«Dejar saldo en la tarjeta mejora tu historial»: falso, solo pagas intereses."
+    },
+    {
+      "tipo": "dato",
+      "texto": "Pagando el total antes de la fecha límite, la tarjeta te presta gratis unas semanas."
+    },
+    {
+      "tipo": "error",
+      "texto": "Sacar efectivo con la tarjeta de crédito: comisión e intereses desde el primer día."
+    }
+  ]
+}

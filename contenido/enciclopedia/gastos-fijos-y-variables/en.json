@@ -1,0 +1,217 @@
+{
+  "titulo": "Fixed and variable expenses",
+  "esencial": "Fixed expenses repeat every period with the same amount (rent, tuition, a loan installment); variable expenses change with what you consume (food, transportation, leisure). Telling them apart shows you what part of your spending is committed and what part you can move this month.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "It is a way of classifying household expenses by **how they behave over time**. A fixed expense arrives with a known date and amount; a variable one depends on your decisions and the circumstances of the month. Between the two there is a third class worth remembering: **periodic** expenses, which are fixed but not monthly."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Type",
+            "How it behaves",
+            "Examples"
+          ],
+          "filas": [
+            [
+              "Fixed",
+              "Same amount, same date, every month.",
+              "Rent or mortgage, tuition, phone plan, internet, car payment, subscriptions."
+            ],
+            [
+              "Variable",
+              "The amount changes with use or choice.",
+              "Groceries, eating out, gasoline, taxis and ride-hailing apps, clothing, outings."
+            ],
+            [
+              "Semi-variable",
+              "One part fixed and another based on usage.",
+              "Electricity, water and gas: a base charge plus what you use."
+            ],
+            [
+              "Periodic",
+              "Fixed and predictable, but every 2, 6 or 12 months.",
+              "[[predial-y-mantenimiento|Property tax]], [[seguro-de-auto|car insurance]], enrollment fees, vehicle tax or registration renewal, bimonthly utility bills."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "In a business people speak of [[costos-fijos-y-variables|fixed and variable costs]] depending on whether they change with production; in a household the criterion is simpler: whether the amount and the date repeat or not."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**Fixed is not the same as necessary.** They are two different questions: does it repeat unchanged? and do I need it? Crossing them gives four boxes that tell you how easy each expense is to cut."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "",
+            "Necessary",
+            "Dispensable"
+          ],
+          "filas": [
+            [
+              "**Fixed**",
+              "Rent, tuition, the minimum loan payment. Lowering it takes a big decision (moving, renegotiating).",
+              "Subscriptions, a gym you don't use, a data plan bigger than you need. Cut with one call or one click."
+            ],
+            [
+              "**Variable**",
+              "Basic groceries, transportation to work, medicine. You optimize it (comparing prices, routes); you don't eliminate it.",
+              "Eating out, treats, impulse purchases. The first thing you can move this month."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "When you track a month, circle what repeats unchanged every month: these are usually needs or obligations, and they serve as the base for the budget; what you could eliminate or reduce is usually a want [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "So that periodic expenses don't break the month they fall in, they are turned into a monthly installment and set aside every month: $\\text{monthly installment} = \\text{amount} / \\text{months between payments}$. A payment calendar with the dates of each fixed expense helps make sure income arrives before the charges do [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "You pay 7,200 a year for car insurance, 2,400 a year in property tax and 900 for electricity every two months. How much should you set aside each month for these three expenses?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Annual insurance.",
+          "tex": "7{,}200 / 12 = 600"
+        },
+        {
+          "texto": "Annual property tax.",
+          "tex": "2{,}400 / 12 = 200"
+        },
+        {
+          "texto": "Bimonthly electricity.",
+          "tex": "900 / 2 = 450"
+        },
+        {
+          "texto": "Total to set aside each month.",
+          "tex": "600 + 200 + 450 = 1{,}250"
+        },
+        {
+          "texto": "With 1,250 a month in a separate savings pot, the insurance month stops being a \"surprise\"."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**It tells you how much room you really have.** If fixed expenses eat up most of your income, any surprise turns into debt; at that point the fix is structural, not cutting back on coffee.",
+            "**It shows where to act first.** Dispensable variable expenses can move this month; dispensable fixed ones, with a phone call; necessary fixed ones, with long-term decisions.",
+            "**It sets the size of the [[fondo-de-emergencia|emergency fund]]**: it is calculated on what you would have to pay even if you stopped earning, which is mainly the necessary fixed expenses.",
+            "**Every new fixed expense is a decision lasting many months.** An installment of 1,500 over 36 months commits 54,000 of your future income.",
+            "**It organizes the split of the [[regla-50-30-20|50/30/20 rule]]**: necessary fixed expenses are the core of the 50% for needs."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "What actually happens"
+          ],
+          "filas": [
+            [
+              "\"Fixed expenses can't be lowered\"",
+              "Many can: phone and internet plans, insurance, subscriptions and even loan rates can be renegotiated or switched."
+            ],
+            [
+              "\"Variable means whatever is left over\"",
+              "Groceries and transportation are variable and necessary; they can't be budgeted at zero."
+            ],
+            [
+              "\"Periodic expenses are surprises\"",
+              "You know when they're coming; the problem is not setting money aside in time."
+            ],
+            [
+              "\"Food doesn't add up to much\"",
+              "In Mexico, food, beverages and tobacco were 37.7% of households' monetary spending in 2024 [f3]: it is the largest variable category."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Classify in Finance",
+    "texto": "In Cash flow › Expenses, choose \"fixed\" or \"variable\" when you add a transaction; fixed ones ask how often they repeat and are recorded automatically."
+  },
+  "comprueba": [
+    {
+      "p": "The electricity bill has a base charge and then charges according to what you use. What type of expense is it?",
+      "o": [
+        "Fixed",
+        "Semi-variable",
+        "Dispensable periodic"
+      ],
+      "c": 1,
+      "x": "It has one part that doesn't change and another that depends on usage."
+    },
+    {
+      "p": "A streaming subscription you hardly use is an expense that is…",
+      "o": [
+        "Fixed and dispensable",
+        "Variable and necessary",
+        "Fixed and necessary"
+      ],
+      "c": 0,
+      "x": "It repeats with the same amount (fixed), but you can cancel it with no serious consequences (dispensable)."
+    },
+    {
+      "p": "The 6,000 school enrollment fee is paid once a year. How much should you set aside each month?",
+      "o": [
+        "500",
+        "600",
+        "6,000 in August"
+      ],
+      "c": 0,
+      "x": "6,000 / 12 = 500 a month, so the payment doesn't overflow the month it falls in."
+    },
+    {
+      "p": "You need to free up money this very month. Where is it quickest to cut?",
+      "o": [
+        "Necessary fixed expenses, such as rent",
+        "Dispensable variable expenses, such as eating out",
+        "Periodic expenses, such as insurance"
+      ],
+      "c": 1,
+      "x": "Dispensable variable expenses depend on day-to-day decisions; necessary fixed ones require big changes."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "mito",
+      "texto": "\"Fixed\" doesn't mean \"necessary\": your unused gym membership is fixed and dispensable."
+    },
+    {
+      "tipo": "error",
+      "texto": "Treating annual insurance as a surprise: you set aside a little each month."
+    },
+    {
+      "tipo": "dato",
+      "texto": "Food takes more than a third of household spending in Mexico."
+    }
+  ]
+}

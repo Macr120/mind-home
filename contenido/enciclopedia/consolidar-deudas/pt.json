@@ -1,0 +1,159 @@
+{
+  "titulo": "Consolidar dívidas",
+  "esencial": "Consolidar é juntar várias dívidas em uma só, idealmente com taxa menor: um empréstimo novo quita as anteriores e você paga uma parcela. Só compensa se o custo total cair (taxa, tarifas e prazo incluídos) e se você parar de usar o crédito que causou as dívidas; caso contrário, você só adia o problema.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Trocar dívidas caras e dispersas (vários [[tarjeta-de-credito|cartões de crédito]], crediários de lojas) por uma única dívida com taxa menor, prazo fechado e uma só data de pagamento. Bem feito, você paga menos juros e sabe quando termina. Mal feito, uma parcela mais baixa esconde um prazo mais longo e um custo total maior [f1]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "A lista das suas dívidas: saldo, taxa, pagamento mensal e se cobram multa por pagamento antecipado.",
+            "O seu [[presupuesto-personal|orçamento]], para entender por que você se endividou e quanto pode pagar por mês [f1].",
+            "O seu [[historial-crediticio|histórico de crédito]]: dele depende a taxa que vão oferecer a você [f1].",
+            "Pelo menos duas ou três ofertas por escrito com taxa, CAT, tarifas, prazo e total a pagar [f2]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Desconfie de empresas que cobram adiantado** prometendo «consolidar» ou «quitar» suas dívidas, ou que pedem que você pare de pagar seus credores e deposite para elas: muitas são empresas de liquidação de dívidas, e o atraso gera cobranças e prejudica o seu histórico [f1].",
+            "**Verifique a instituição**: no México, confira se ela está registrada no SIPRES da CONDUSEF (o órgão mexicano de defesa do consumidor financeiro) antes de passar seus dados [f3]. Ver [[creditos-abusivos|créditos abusivos]].",
+            "**Cuidado ao dar sua casa como garantia**: um crédito com garantia imobiliária costuma ter taxa menor, mas, se você não pagar, pode perder o imóvel [f1].",
+            "**Não assine por telefone nem por mensagem** uma oferta que você não pediu."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "**Cuide da causa**: revise o seu orçamento; se você gasta mais do que ganha, consolidar só empurra o problema para a frente [f1]." },
+            { "texto": "**Pergunte primeiro aos seus credores**: alguns aceitam reduzir a taxa, retirar tarifas, renegociar ou mudar a data de pagamento [f1]." },
+            { "texto": "**Faça cotações** (ver Variantes) e peça por escrito a taxa, o CAT, as tarifas, o prazo e o total a pagar de cada uma [f2]." },
+            { "texto": "**Compare com a sua situação atual com o mesmo pagamento mensal**: calcule quantos meses e juros faltam hoje e quanto você pagaria com o novo crédito, tarifas incluídas." },
+            { "texto": "**Escolha o prazo mais curto que você puder pagar**: uma parcela menor por um prazo mais longo pode custar mais no total [f1]." },
+            { "texto": "**Quite as dívidas anteriores** (de preferência com o novo credor pagando diretamente) e peça a cada uma a declaração de saldo zero." },
+            { "texto": "**Pare de usar os cartões quitados** ou reduza seus limites; se voltar a enchê-los, você terá as dívidas antigas e a nova." },
+            { "texto": "**Pague em dia e amortize o principal** quando puder, para terminar antes." }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Exemplo.** Você deve 18.000 em um cartão a 60 % ao ano e 12.000 em outro a 48 % (sem IVA nem compras novas); no primeiro mês eles geram 1.380 de juros. Você pode pagar 1.677 por mês. Oferecem um empréstimo de 30.000 a 30 % ao ano com tarifa de abertura de 900 paga à parte."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Opção", "Pagamento mensal", "Meses", "Juros", "Custo total extra"],
+          "filas": [
+            ["Continuar com os cartões (avalanche)", "1.677", "36", "28.827", "28.827"],
+            ["Consolidar em 24 meses", "1.677", "24", "10.257", "11.157 (com tarifa)"],
+            ["Consolidar em 48 meses", "1.080", "48", "21.849", "22.749 (com tarifa)"]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Com o mesmo pagamento, consolidar em 24 meses economiza cerca de 17.670 e termina um ano antes. Alongar para 48 meses reduz a parcela em quase 600, mas dobra o custo do empréstimo em comparação com a versão de 24 meses. Parcelas do empréstimo calculadas pela tabela Price; os cartões, pagando primeiro o de maior taxa, como no [[metodo-avalancha|método avalanche]]."
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Erro", "O que acontece", "Como evitar"],
+          "filas": [
+            ["Voltar a usar os cartões quitados", "Você duplica a dívida: a antiga de novo e a nova.", "Guarde-os, reduza o limite ou cancele-os."],
+            ["Escolher pela parcela mais baixa", "O prazo longo aumenta o custo total [f1].", "Compare o total a pagar com o mesmo pagamento mensal."],
+            ["Ignorar tarifas e seguros", "A taxa parece baixa, mas o CAT não.", "Compare pelo CAT e pelo total [f2]."],
+            ["Cair em uma taxa promocional temporária", "Quando a promoção termina, a taxa sobe [f1].", "Pergunte a taxa depois da promoção e a data."],
+            ["Parar de pagar enquanto «consolidam» suas dívidas", "Juros de mora, cobrança e dano ao histórico [f1].", "Continue pagando até que suas dívidas estejam quitadas de verdade."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Forma", "Como é", "Cuidado com"],
+          "filas": [
+            ["Empréstimo de consolidação", "Um [[prestamos-personales|empréstimo pessoal]] que paga suas dívidas; parcela e prazo fixos.", "Taxas «isca» temporárias e prazos longos [f1]."],
+            ["Transferência de saldo", "Você passa o saldo para um cartão com taxa promocional baixa.", "Tarifa de transferência, fim da promoção e compras novas sem período de carência [f1]."],
+            ["Renegociação com o seu credor", "O mesmo credor muda taxa, prazo ou parcela.", "Que fique por escrito; pode ser anotada no seu histórico."],
+            ["Crédito com garantia", "Você usa sua casa (ou outro bem) para obter uma taxa menor.", "Você pode perder o bem; ver [[credito-hipotecario|financiamento imobiliário]] [f1]."],
+            ["Orientação gratuita", "Órgãos de defesa do consumidor ou consultores sem fins lucrativos orientam você a negociar.", "Que seja gratuita e não peça dinheiro adiantado."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Você tem por escrito que as dívidas anteriores ficaram zeradas.",
+            "Você paga uma única parcela e o total que vai pagar é menor do que o que tinha pela frente.",
+            "Os cartões quitados continuam zerados vários meses depois.",
+            "Seu saldo total cai todo mês conforme a tabela do novo crédito."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Comparar no plano de dívidas",
+    "texto": "Registre suas dívidas atuais no plano de dívidas de Finanças; se consolidar, marque-as como pagas e cadastre o novo empréstimo."
+  },
+  "comprueba": [
+    {
+      "p": "Quando compensa consolidar?",
+      "o": ["Sempre que a parcela cair", "Quando o custo total cai e você para de usar o crédito que gerou as dívidas", "Quando uma empresa oferece por telefone"],
+      "c": 1,
+      "x": "Uma parcela menor pode vir de um prazo mais longo e custar mais no total."
+    },
+    {
+      "p": "No exemplo, por que consolidar em 48 meses custa mais do que em 24?",
+      "o": ["Por causa da tarifa", "Porque você paga juros durante o dobro de meses", "Porque a taxa sobe"],
+      "c": 1,
+      "x": "Com a mesma taxa, mais prazo significa mais meses com saldo gerando juros: 21.849 contra 10.257."
+    },
+    {
+      "p": "Uma empresa pede que você pare de pagar seus bancos e deposite para ela para «negociar» suas dívidas. Que risco existe?",
+      "o": ["Nenhum: é o normal", "Juros de mora, cobrança e dano ao seu histórico, além das tarifas dela", "Que reduzam demais a sua dívida"],
+      "c": 1,
+      "x": "Enquanto você não paga, suas dívidas continuam gerando cobranças e atrasos registrados."
+    },
+    {
+      "p": "Você consolidou seus cartões. O que é mais importante depois?",
+      "o": ["Usar os cartões liberados para compras grandes", "Não voltar a lançar saldo neles", "Pedir outro empréstimo"],
+      "c": 1,
+      "x": "Se voltar a enchê-los, você terá as dívidas antigas mais a nova."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Com o mesmo pagamento mensal, consolidar dois cartões em um empréstimo a 30 % economizou cerca de 17.670 no nosso exemplo." },
+    { "tipo": "error", "texto": "Consolidar seus cartões e voltar a enchê-los: agora você tem o dobro de dívida." },
+    { "tipo": "mito", "texto": "«Se a parcela caiu, já estou economizando»: nem sempre." }
+  ]
+}

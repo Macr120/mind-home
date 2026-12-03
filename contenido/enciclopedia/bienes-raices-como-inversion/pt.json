@@ -1,0 +1,132 @@
+{
+  "titulo": "Imóveis como investimento",
+  "esencial": "Investir em imóveis é comprar propriedades —ou participações nelas— para obter aluguéis e valorização. Sua rentabilidade real é medida descontando todos os custos (compra, impostos, manutenção, meses vazios, financiamento) e, em troca, exige muito capital, tem pouca liquidez e concentra o risco.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Um imóvel de investimento gera dinheiro por duas vias: o **aluguel** pago pelos inquilinos e a **valorização**, o aumento de seu valor com o tempo. A casa própria também é um ativo, mas não produz renda em dinheiro: seu benefício é não pagar aluguel (a comparação está em [[rentar-o-comprar|alugar ou comprar?]])."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Forma de investir", "O que é", "Características"],
+          "filas": [
+            ["Imóvel direto", "Comprar uma casa, apartamento, loja ou terreno para alugar ou revender.", "Controle total; muito capital, gestão e pouca liquidez."],
+            ["Fundos imobiliários negociados em bolsa", "Veículos que possuem e alugam imóveis e distribuem a maior parte de suas receitas; são negociados em bolsa. Nos EUA se chamam REITs; no México, FIBRAS [f3].", "Valores pequenos, liquidez de bolsa e diversificação entre muitos imóveis; seu preço oscila como o das ações."],
+            ["Fundos imobiliários não negociados e plataformas de investimento coletivo", "Participações em projetos ou carteiras de imóveis.", "Podem ser difíceis de vender e menos transparentes [f3]."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "A medida básica é a **rentabilidade líquida do aluguel** (*cap rate*): o que o imóvel rende em um ano depois das despesas operacionais, dividido pelo seu valor [f4]. A isso se soma ou subtrai a variação do valor do imóvel."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Item anual (exemplo)", "Valor"],
+          "filas": [
+            ["Preço do apartamento", "2.000.000"],
+            ["Aluguel bruto: 12.000 × 12 meses", "144.000"],
+            ["Um mês vazio por ano", "−12.000"],
+            ["[[predial-y-mantenimiento|Imposto predial, taxas de condomínio]] e reparos", "−20.000"],
+            ["Seguro e administração", "−8.000"],
+            ["Receita operacional líquida", "104.000"],
+            ["Rentabilidade líquida sobre o preço", "5,2 %"]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Os 7,2 % brutos (144.000 / 2.000.000) se reduzem a 5,2 % líquidos, antes dos impostos sobre a renda de aluguel, que dependem do país (ver [[impuesto-sobre-la-renta|imposto de renda]]). Além disso, no primeiro ano é preciso descontar os [[enganche-y-gastos-de-compra|custos de compra]] (impostos de transmissão, cartório, avaliação), que só se recuperam com anos de aluguel. Os números são ilustrativos."
+        },
+        {
+          "t": "p",
+          "texto": "Com um [[credito-hipotecario|financiamento imobiliário]] entra a **alavancagem**: você investe apenas a entrada e o banco coloca o resto. Se o imóvel rende mais que os juros do financiamento, o ganho sobre o seu dinheiro se multiplica; se rende menos ou perde valor, a perda também, e a parcela precisa ser paga mesmo sem inquilino."
+        },
+        {
+          "t": "p",
+          "texto": "No longo prazo, um estudo de 16 economias avançadas entre 1870 e 2015 constatou que a habitação rendeu em média cerca de 7 % reais ao ano somando aluguéis e valorização, algo semelhante às ações e com cerca de metade da sua volatilidade [f1] [f2]. São índices nacionais e diversificados: um único imóvel pode se sair muito melhor ou muito pior."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**É o maior investimento de muitas famílias**, por isso costuma dominar seu patrimônio e seu risco: pouca [[diversificacion|diversificação]] se tudo está em um imóvel ou em uma cidade.",
+            "**O aluguel tende a acompanhar a inflação** ao longo do tempo, o que protege parte do poder de compra, embora os contratos fixem o aluguel por períodos.",
+            "**Tem pouca liquidez**: vender pode levar meses e custa comissões e impostos; não serve como reserva de emergência.",
+            "**Exige trabalho**: procurar inquilinos, cobrar, consertar e conhecer as regras do [[contrato-de-arrendamiento|contrato de locação]], ou pagar alguém para fazer isso.",
+            "**Os fundos imobiliários negociados em bolsa** permitem se expor ao setor com pouco dinheiro e de forma distribuída entre muitos imóveis [f3]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Ideia", "O que acontece na realidade"],
+          "filas": [
+            ["«Imóveis nunca desvalorizam»", "Desvalorizam, sim: na [[crisis-financiera-de-2008|crise de 2008]] os preços da habitação caíram com força em vários países e muitos proprietários ficaram devendo mais do que valia a casa."],
+            ["«O aluguel é lucro puro»", "É preciso descontar vacância, manutenção, imposto predial, seguros, impostos e o custo do financiamento."],
+            ["«Comprar na planta sempre compensa»", "Acrescenta risco de atraso, de mudanças no projeto ou de a obra não ser entregue."],
+            ["«Minha casa é meu melhor investimento»", "É um ativo valioso, mas custa mantê-la e ela não gera renda enquanto você mora nela."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "As rentabilidades históricas da habitação são difíceis de medir com exatidão (despesas de manutenção, aluguéis imputados, qualidade dos dados) e variam muito por país, cidade e época [f1]. As regras de impostos, locação e crédito dependem do país."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Registrar meus imóveis",
+    "texto": "Em Patrimônio · Ativos, adicione o imóvel em «Bens e propriedades» com a porcentagem anual que você espera que ele suba ou caia, e o financiamento em Passivos."
+  },
+  "comprueba": [
+    {
+      "p": "Uma loja vale 1.000.000, é alugada por 90.000 ao ano e suas despesas anuais somam 30.000. Qual é a rentabilidade líquida sobre o preço?",
+      "o": ["9 %", "6 %", "3 %"],
+      "c": 1,
+      "x": "(90.000 − 30.000) / 1.000.000 = 6 %."
+    },
+    {
+      "p": "O que a alavancagem faz em um financiamento imobiliário?",
+      "o": ["Elimina o risco", "Multiplica o ganho e também a perda sobre o seu dinheiro", "Só reduz os impostos"],
+      "c": 1,
+      "x": "Você investe menos dinheiro próprio, então qualquer variação de valor pesa mais sobre ele."
+    },
+    {
+      "p": "Por que um imóvel não serve como reserva de emergência?",
+      "o": ["Porque desvaloriza", "Porque vendê-lo demora e custa caro", "Porque paga impostos"],
+      "c": 1,
+      "x": "Tem pouca liquidez: você não consegue transformá-lo em dinheiro rapidamente sem custo."
+    },
+    {
+      "p": "Que vantagem um fundo imobiliário negociado em bolsa (FIBRA ou REIT) tem em relação a comprar um apartamento?",
+      "o": ["Não pode cair", "Investe-se com pouco dinheiro em muitos imóveis e se vende na bolsa", "Nunca paga impostos"],
+      "c": 1,
+      "x": "Diversifica e tem liquidez, embora seu preço oscile como o das ações."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Um aluguel de 7,2 % bruto pode ficar em 5,2 % líquido antes dos impostos." },
+    { "tipo": "mito", "texto": "«Imóveis nunca desvalorizam»: pergunte a quem comprou em 2006." },
+    { "tipo": "error", "texto": "Calcular a rentabilidade de um apartamento sem descontar meses vazios nem manutenção." }
+  ]
+}

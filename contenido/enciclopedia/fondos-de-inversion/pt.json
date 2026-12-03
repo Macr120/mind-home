@@ -1,0 +1,128 @@
+{
+  "titulo": "Fundos de investimento",
+  "esencial": "Um fundo de investimento reúne o dinheiro de muitas pessoas, e um gestor profissional o aplica em uma carteira de ações, títulos de renda fixa ou outros ativos segundo uma política escrita. Cada investidor é dono de uma parte proporcional do fundo; ganha ou perde o que a carteira ganhar ou perder, menos as taxas.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Em vez de comprar você mesmo cada ação ou cada título, você compra **cotas** de um veículo que já tem uma carteira grande. Uma gestora decide o que comprar e vender dentro dos limites do **prospecto**, o documento que define o objetivo do fundo, seus riscos e suas taxas [f1] [f2]. No México, os fundos são regidos pela Lei de Fundos de Investimento e supervisionados pela CNBV (Comissão Nacional Bancária e de Valores); em outros países, pelo respectivo regulador do mercado de valores."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Tipo de fundo", "O que compra", "Para que costuma ser usado"],
+          "filas": [
+            ["De dívida ou renda fixa", "[[bonos-y-renta-fija|Títulos]] de governos ou empresas, de curto ou longo prazo.", "Estabilidade e metas de curto ou médio prazo."],
+            ["De renda variável", "[[acciones|Ações]] de um país, setor ou região.", "Crescimento no longo prazo."],
+            ["Misto ou balanceado", "Combinação de ações e títulos em proporções definidas.", "Uma divisão já pronta em um único produto."],
+            ["Do mercado monetário", "Instrumentos de prazo muito curto e alta qualidade.", "Liquidez, com baixo risco de preço."],
+            ["Indexado", "Réplica de um índice, sem escolher papéis.", "Diversificação ampla com custos baixos; ver [[fondos-indexados-y-etf|fundos indexados e ETFs]]."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Todos os dias o fundo calcula o **valor da cota** (em inglês, NAV): o valor de tudo o que ele possui, menos suas despesas e dívidas, dividido pelo número de cotas em circulação. Você compra e vende por esse preço, que é fixado uma vez por dia, e não instantaneamente como uma ação [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "Se a carteira sobe 8 % em um ano e o fundo cobra 1,5 % de despesas anuais, sua cota sobe cerca de 6,5 %. As despesas são descontadas do patrimônio do fundo aos poucos; por isso você não vê uma cobrança separada: elas se refletem no preço [f4]. Seu efeito acumulado é explicado em [[comisiones-de-inversion|taxas de investimento]]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Gestão", "Como decide", "Custo típico"],
+          "filas": [
+            ["Ativa", "O gestor escolhe o que comprar para tentar superar um índice de referência.", "Maior: paga a equipe de análise e negocia mais."],
+            ["Passiva ou indexada", "Copia um índice; não tenta superá-lo.", "Menor."]
+          ]
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Liquidez**: cada fundo informa quando você pode resgatar (diariamente, semanalmente, mensalmente) e quando recebe o dinheiro; alguns cobram para sair antes de um prazo.",
+            "**Valores mínimos**: costumam ser baixos, o que permite [[diversificacion|diversificar]] com pouco dinheiro.",
+            "**Impostos**: dependem do país e do tipo de fundo; muitas vezes o intermediário retém uma parte. Confira as regras do seu [[impuesto-sobre-la-renta|imposto de renda]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Diversificação e gestão profissional ao alcance de valores pequenos** [f1].",
+            "**Não são garantidos**: o fundo pode valer menos do que você pagou. Um fundo não é um depósito bancário; no México, o seguro do IPAB (o fundo de proteção a depósitos) protege depósitos em bancos, não investimentos em fundos [f3] [f1].",
+            "**As taxas pesam por anos**: uma diferença de um ponto ao ano se compõe durante todo o investimento [f4].",
+            "**Escolher um é questão de encaixe**: seu tipo deve combinar com o seu [[perfil-de-inversionista|perfil]] e com o prazo da meta."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Ideia", "O que acontece na realidade"],
+          "filas": [
+            ["«O fundo que mais rendeu no ano passado será o melhor»", "Rentabilidade passada não garante a futura; as primeiras posições mudam muito de um ano para outro [f2]."],
+            ["«Fundos de renda fixa não podem perder»", "Se os juros sobem ou um emissor dá calote, o valor da cota cai."],
+            ["«Se não vejo a cobrança, não há taxa»", "As despesas são descontadas dentro do preço da cota."],
+            ["«Ter muitos fundos é diversificar»", "Se investem nas mesmas coisas, você só soma taxas."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Antes de investir, leia o prospecto e o documento com as informações essenciais: objetivo, riscos, taxas, liquidez e quem é o gestor [f1]. Verifique se a gestora e o distribuidor são autorizados pelo regulador do seu país."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Anotar meus fundos",
+    "texto": "Em Patrimônio · Ativos, registre cada fundo com seu saldo e a rentabilidade anual líquida que você espera, para ver o peso dele no seu patrimônio."
+  },
+  "comprueba": [
+    {
+      "p": "Um fundo tem ativos de 10 milhões, dívidas de 0 e um milhão de cotas. Qual é o valor da cota?",
+      "o": ["1", "10", "100"],
+      "c": 1,
+      "x": "10.000.000 / 1.000.000 = 10: o valor líquido dividido pelo número de cotas."
+    },
+    {
+      "p": "A carteira de um fundo sobe 8 % e suas despesas anuais são de 1,5 %. Quanto sobe, aproximadamente, a sua cota?",
+      "o": ["8 %", "6,5 %", "9,5 %"],
+      "c": 1,
+      "x": "As despesas são descontadas do patrimônio do fundo: 8 − 1,5 ≈ 6,5 %."
+    },
+    {
+      "p": "O seguro de depósitos bancários protege o seu dinheiro em um fundo de investimento?",
+      "o": ["Sim, igual a uma conta", "Não, um fundo não é um depósito", "Só se for de renda fixa"],
+      "c": 1,
+      "x": "O fundo é um investimento: seu valor pode cair e o seguro de depósitos não o cobre."
+    },
+    {
+      "p": "O que distingue um fundo de gestão passiva?",
+      "o": ["Não ter risco", "Copiar um índice em vez de tentar superá-lo", "Não poder ser resgatado"],
+      "c": 1,
+      "x": "Ele segue um índice; por isso negocia menos e costuma cobrar menos."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "mito", "texto": "«Não me cobram taxa porque eu não vejo»: ela está escondida no preço do fundo." },
+    { "tipo": "error", "texto": "Escolher o fundo que mais rendeu no ano passado." },
+    { "tipo": "dato", "texto": "Um fundo não é uma conta de banco: o seguro de depósitos não o protege." }
+  ]
+}

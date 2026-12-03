@@ -1,0 +1,145 @@
+{
+  "titulo": "Registrar os gastos",
+  "esencial": "Anote cada gasto com data, valor e categoria durante pelo menos um mês completo, incluindo os pagamentos pequenos e os automáticos; ao fechar o mês, some por categoria e compare com o seu orçamento.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Um retrato fiel de para onde vai o seu dinheiro, que é a matéria-prima de qualquer [[presupuesto-personal|orçamento pessoal]]. Registrar um mês inteiro, e não só uma ou duas semanas, permite ver todas as receitas e despesas juntas, inclusive as que só aparecem uma vez por mês [f1]. Assim, muitas pessoas descobrem gastos pequenos que se somam e não batem com as suas prioridades [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "É um hábito pouco comum: no México, 53,2 % dos adultos faziam algum tipo de registro de receitas e despesas em 2023, e só 32,8 % consideraram cumpri-lo [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Um lugar único para anotar: um app (como a seção Gastos de Finanças), uma planilha ou um caderno. O que importa é que seja sempre o mesmo.",
+            "Os extratos do mês do banco e dos cartões, para conferir o que você pagou com cartão ou transferência.",
+            "Um envelope ou uma pasta no celular para notinhas e comprovantes [f1].",
+            "Uma lista curta de categorias (8 a 12): moradia e contas, supermercado, comida fora, transporte, saúde, educação, lazer, roupa, dívidas, outros.",
+            "Cinco minutos por dia ou dez no fim de cada semana."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Se você usa um app de finanças, veja quais dados ele pede e o que faz com eles antes de dar acesso às suas contas; o CFPB, órgão de proteção ao consumidor financeiro dos Estados Unidos, recomenda ler suas dicas de proteção para apps de dinheiro digital [f1]. Veja [[proteccion-de-datos-personales|proteção de dados pessoais]].",
+            "Nunca compartilhe senhas, PIN nem códigos de verificação com um app ou uma pessoa para «sincronizar» seus gastos; baixe apps só da loja oficial.",
+            "Não guarde fotos de cartões frente e verso nem números completos de conta na sua planilha de gastos.",
+            "Revisar seus lançamentos toda semana também serve para detectar cobranças que você não reconhece: se aparecer uma, informe imediatamente o seu banco."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "Escolha suas categorias e escreva-as antes de começar. Poucas e claras: se você fica em dúvida sobre onde algo entra, sobra uma categoria ou falta outra." },
+            { "texto": "Anote de uma só vez os gastos fixos do mês (aluguel, contas, mensalidades escolares, assinaturas, parcelas de empréstimos). Marque cada um como fixo (veja [[gastos-fijos-y-variables|gastos fixos e variáveis]])." },
+            { "texto": "Registre cada gasto variável no mesmo dia: valor, categoria e, se ajudar, uma nota (com quem, por quê). O que não se anota na hora se esquece." },
+            { "texto": "Inclua os gastos pequenos em dinheiro vivo: o café, a gorjeta, o estacionamento. São os que mais escapam (veja [[gastos-hormiga|gastos formiga]])." },
+            { "texto": "Toda semana, confira seu registro com os extratos: acrescente o que passou e as cobranças automáticas." },
+            { "texto": "No fechamento do mês, some por categoria e obtenha o total do mês [f1]." },
+            { "texto": "Marque o que se repete todo mês (costuma ser necessidade ou obrigação) e o que você poderia cortar (costuma ser desejo) [f1]." },
+            { "texto": "Compare com o seu orçamento ou com a [[regla-50-30-20|regra 50/30/20]] e decida uma ou duas mudanças concretas para o mês seguinte." }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Erro", "O que acontece", "Como evitar"],
+          "filas": [
+            ["Registrar só o cartão", "O dinheiro vivo some do mapa, e costuma ser justamente o gasto pequeno.", "Anote o dinheiro vivo na hora, ou saque uma quantia fixa e registre-a como «dinheiro da semana»."],
+            ["Categorias demais", "Classificar fica cansativo e é abandonado em duas semanas.", "Comece com 8–12; divida uma só se precisar vê-la em separado."],
+            ["Registrar uma semana e tirar conclusões", "Não aparecem os pagamentos mensais nem os de fim de mês.", "Registre o mês completo; se for difícil, comece com uma ou duas semanas, mas complete o mês depois [f1]."],
+            ["Esquecer os gastos anuais", "Seguro, imposto predial ou matrículas parecem «imprevistos» todo ano.", "Faça uma lista à parte e divida cada um por 12."],
+            ["Registrar sem olhar", "Você anota tudo, mas nada muda.", "Reserve dez minutos no fechamento do mês para comparar e decidir."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Método", "Vantagem", "Desvantagem"],
+          "filas": [
+            ["App ou Finanças", "Soma e faz gráficos sozinho; os fixos se repetem sem precisar lançá-los de novo.", "Depende do celular e da constância para anotar o dinheiro vivo."],
+            ["Planilha", "Controle total de categorias e fórmulas.", "É preciso lançar à mão ou importar extratos."],
+            ["Caderno e envelope de notinhas", "Não exige tecnologia e obriga a ver cada gasto.", "Somar e comparar meses leva mais tempo."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "O seu total do mês coincide, com pouca diferença, com o que saiu das suas contas mais o dinheiro vivo que você sacou.",
+            "Você consegue dizer sem procurar quanto gastou no mês passado nas suas três maiores categorias.",
+            "Você está há pelo menos um mês completo sem lacunas de mais de dois ou três dias.",
+            "Todo mês você toma pelo menos uma decisão a partir do que registrou [f3]."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Registrar em Finanças",
+    "texto": "Em Fluxo › Gastos adicione cada lançamento com sua categoria; marque como fixos os que se repetem e Finanças os anotará sozinho a cada período."
+  },
+  "comprueba": [
+    {
+      "p": "Por que convém registrar um mês completo e não uma semana?",
+      "o": ["Porque uma semana não deixa ver os pagamentos mensais", "Porque os bancos só dão extratos mensais", "Não há diferença"],
+      "c": 0,
+      "x": "Aluguel, contas ou mensalidades escolares caem uma vez por mês; numa semana podem não aparecer."
+    },
+    {
+      "p": "Você paga quase tudo com cartão e um pouco em dinheiro vivo. Qual gasto escapa com mais facilidade?",
+      "o": ["O aluguel", "Os pequenos pagamentos em dinheiro vivo", "As parcelas do empréstimo"],
+      "c": 1,
+      "x": "Os pagamentos com cartão ficam no extrato; o dinheiro vivo só existe se você anotar."
+    },
+    {
+      "p": "Um app pede a senha do seu banco e o código que chegou por SMS para «sincronizar». O que você faz?",
+      "o": ["Passo os dois: é para registrar meus gastos", "Não compartilho códigos nem senhas; registro à mão ou com um serviço autorizado pelo meu banco", "Passo só o código"],
+      "c": 1,
+      "x": "Os códigos de verificação e as senhas são a chave da sua conta; quem os tem pode movimentar o seu dinheiro."
+    },
+    {
+      "p": "No fechamento do mês, qual passo transforma o registro numa melhoria?",
+      "o": ["Guardar as notinhas", "Somar por categoria, comparar com o plano e decidir uma mudança", "Apagar o que foi anotado e começar do zero"],
+      "c": 1,
+      "x": "O registro serve se alimentar uma decisão; se não, só descreve."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Mais da metade dos adultos no México diz registrar seus gastos, mas só um terço consegue cumprir." },
+    { "tipo": "error", "texto": "Registrar só o que você paga com cartão: o dinheiro vivo é o buraco." },
+    { "tipo": "pregunta", "texto": "Quanto você gastou ontem? Se precisa pensar mais de dez segundos, este vídeo é para você." }
+  ]
+}

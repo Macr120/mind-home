@@ -1,0 +1,151 @@
+{
+  "titulo": "Taxa de juros e custo total do crédito",
+  "esencial": "A taxa de juros é só uma parte do preço de um crédito: o custo total soma juros, tarifas e seguros, e cresce com o prazo. Para comparar créditos, use um indicador anual que inclua tudo (o CAT no México, a APR nos EUA, a TAE na Espanha) e o total que você vai pagar em pesos.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "A **taxa de juros** é a porcentagem que o credor cobra por emprestar dinheiro a você durante um período. O **custo total** do crédito é tudo o que você paga além do que recebeu: juros, tarifas, seguros obrigatórios e, dependendo do país, impostos sobre os juros [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Tipo de taxa", "O que significa"],
+          "filas": [
+            ["Nominal anual", "A taxa anunciada por ano; se é cobrada todo mês, a taxa mensal é a anual dividida por 12."],
+            ["Efetiva anual", "O que realmente custa em um ano ao compor os períodos: $(1+r/m)^m - 1$ [f3]."],
+            ["Fixa", "Não muda durante o prazo: a parcela é conhecida desde o início."],
+            ["Variável", "Ajusta-se a uma taxa de referência mais uma margem; a parcela pode subir se os [[banco-central-y-tasas|juros do banco central]] subirem."],
+            ["Remuneratória", "A que se cobra enquanto você paga em dia."],
+            ["De mora", "Uma taxa maior cobrada sobre o valor vencido quando você atrasa."]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**CAT, APR e TAE.** No México, o **Custo Anual Total (CAT)** é uma medida padronizada do custo do financiamento, em porcentagem anual, que incorpora juros, tarifas, despesas e seguros quando se aplicam; é calculado sem o IVA (imposto sobre o valor agregado) dos juros e das tarifas [f1]. Nos EUA, seu equivalente é a **APR** (annual percentage rate) e, na Espanha, a **TAE**. Servem para comparar, na mesma escala, produtos com prazos e cobranças diferentes [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Com taxa nominal anual de 30 % paga todo mês, a taxa mensal é 2,5 % e a efetiva anual é $1{,}025^{12}-1 \\approx 34{,}49\\,\\%$: os juros se compõem como nos [[interes-compuesto|juros compostos]] [f3]. Por isso dois créditos com a mesma taxa nominal, mas frequência de cobrança diferente, não custam o mesmo."
+        },
+        {
+          "t": "p",
+          "texto": "O **prazo** é a alavanca mais enganosa: esticá-lo reduz a parcela, mas o saldo demora mais a cair e você paga juros durante mais meses. O gráfico mostra os juros totais de um crédito com parcela fixa de acordo com o prazo."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": { "var": "n", "nombre": "Prazo (meses)", "desde": 6, "hasta": 72 },
+          "y": { "nombre": "Pesos" },
+          "series": [
+            { "expr": "P*(n*(r/12)/(1-(1+r/12)^(-n)) - 1)", "nombre": "Juros totais" },
+            { "expr": "P + 0*n", "nombre": "Valor emprestado" }
+          ],
+          "parametros": [
+            { "var": "r", "nombre": "Taxa anual", "min": 0.05, "max": 0.8, "paso": 0.01, "valor": 0.3, "formato": "%" },
+            { "var": "P", "nombre": "Valor emprestado", "min": 10000, "max": 200000, "paso": 5000, "valor": 50000 }
+          ],
+          "pie": "Aumente a taxa ou alongue o prazo: com taxas altas e prazos longos, os juros chegam a superar o valor que emprestaram a você."
+        },
+        {
+          "t": "p",
+          "texto": "**Como ler o CAT.** Ele é útil para comparar créditos do mesmo tipo, valor e prazo: entre duas ofertas, a de menor CAT é a mais barata. Não substitui o total em pesos: um CAT baixo em um prazo muito longo pode custar mais dinheiro do que um CAT um pouco maior em um prazo curto. O Banco do México publica calculadoras do CAT para créditos e cartões [f1] [f4]."
+        },
+        {
+          "t": "nota",
+          "texto": "Em prazos muito curtos a taxa anualizada dispara, ainda que a cobrança pareça pequena: uma cobrança de 15 a cada 100 em um empréstimo de duas semanas equivale a uma APR de quase 400 % [f2]. Ver [[creditos-abusivos|créditos abusivos]]."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Emprestam a você 50.000 a 30 % ao ano (2,5 % ao mês), com parcela fixa e sem tarifas. Quanto você paga de acordo com o prazo?",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Prazo", "Parcela mensal", "Total pago", "Juros"],
+          "filas": [
+            ["12 meses", "4.874,36", "58.492,28", "8.492,28"],
+            ["24 meses", "2.795,64", "67.095,38", "17.095,38"],
+            ["36 meses", "2.122,58", "76.412,84", "26.412,84"],
+            ["48 meses", "1.800,30", "86.414,39", "36.414,39"],
+            ["60 meses", "1.617,67", "97.060,19", "47.060,19"]
+          ]
+        }
+      ],
+      "pasos": [
+        { "texto": "Parcela em 24 meses pela fórmula da tabela Price.", "tex": "C = 50.000 \\cdot \\frac{0{,}025}{1-1{,}025^{-24}} \\approx 2.795{,}64" },
+        { "texto": "Total e juros: multiplique a parcela pelo número de pagamentos e subtraia o valor emprestado.", "tex": "24 \\cdot 2.795{,}64 - 50.000 \\approx 17.095{,}38" },
+        { "texto": "Passar de 12 para 60 meses reduz a parcela a um terço, mas multiplica os juros por mais de cinco." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Comparar bem economiza dinheiro**: peça o CAT (ou a APR ou a TAE) e o total a pagar de cada oferta, com o mesmo valor e prazo [f1].",
+            "**Escolha o prazo mais curto cuja parcela ainda permita pagar seus gastos e poupar**; ver [[presupuesto-personal|orçamento pessoal]].",
+            "**Pergunte se a taxa é fixa ou variável**: com taxa variável, sua parcela futura não está garantida.",
+            "**As tarifas pesam mais em créditos pequenos e curtos**, porque se diluem em menos juros."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "O CAT supõe que você paga em dia e conforme o contrato; não inclui juros de mora nem cobranças por atraso, nem o IVA dos juros e das tarifas [f1]. Nos cartões de crédito, ele depende de quanto você usa da linha e de se você paga o total, então é um dado de referência, não o seu custo exato."
+        },
+        {
+          "t": "p",
+          "texto": "Uma dívida a taxa fixa fica mais barata em termos reais quando há [[inflacion|inflação]], porque você devolve pesos que compram menos; mas isso não torna barato um crédito caro: o que conta é a taxa menos a inflação e o que você paga em pesos."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Registrar a taxa em Finanças",
+    "texto": "Anote cada dívida com sua taxa e sua parcela no plano de dívidas de Finanças para ver qual custa mais para você."
+  },
+  "comprueba": [
+    {
+      "p": "Dois créditos de 50.000 em 24 meses: um com CAT de 35 % e outro com CAT de 42 %. Qual custa menos?",
+      "o": ["O de 35 %", "O de 42 %", "Não dá para saber"],
+      "c": 0,
+      "x": "Com o mesmo valor e prazo, o CAT menor implica menor custo total."
+    },
+    {
+      "p": "Você alonga um empréstimo de 12 para 60 meses com a mesma taxa. O que acontece?",
+      "o": ["A parcela cai e os juros caem", "A parcela cai e os juros sobem", "A parcela sobe e os juros caem"],
+      "c": 1,
+      "x": "Você paga menos por mês, mas durante mais meses e sobre um saldo que cai mais devagar."
+    },
+    {
+      "p": "Uma taxa nominal de 24 % ao ano cobrada todo mês dá qual taxa efetiva anual?",
+      "o": ["Menos de 24 %", "Exatamente 24 %", "Mais de 24 %"],
+      "c": 2,
+      "x": "1,02¹² − 1 ≈ 26,8 %: os juros de cada mês geram juros."
+    },
+    {
+      "p": "O que o CAT NÃO inclui?",
+      "o": ["As tarifas", "Os juros de mora por pagar atrasado", "Os seguros obrigatórios"],
+      "c": 1,
+      "x": "O CAT supõe pagamentos em dia; se você atrasa, o custo real sobe acima do CAT."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Um empréstimo de 50.000 em 60 meses a 30 % custa a você mais de 47.000 só em juros." },
+    { "tipo": "error", "texto": "Escolher o crédito com a menor parcela sem olhar o total a pagar." },
+    { "tipo": "pregunta", "texto": "Como uma cobrança de 15 a cada 100 pode ser uma taxa de quase 400 % ao ano?" }
+  ]
+}

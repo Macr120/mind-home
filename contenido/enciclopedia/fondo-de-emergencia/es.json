@@ -1,0 +1,257 @@
+{
+  "titulo": "Fondo de emergencia",
+  "esencial": "Es dinero apartado solo para imprevistos (una reparación, una enfermedad, quedarte sin ingreso), guardado en un lugar seguro y disponible de inmediato. La meta habitual es cubrir de tres a seis meses de gastos esenciales, empezando por una cantidad pequeña.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Una reserva de efectivo para gastos que no planeaste —reparar el auto o la casa, una cuenta médica, una pérdida de ingresos—, separada del dinero del día a día [f1]. Su función no es rendir, sino **evitar que un imprevisto se convierta en deuda** o en vender algo con prisa y a mal precio."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Sí es emergencia",
+            "No es emergencia"
+          ],
+          "filas": [
+            [
+              "Perder el empleo o una caída fuerte del ingreso.",
+              "Ofertas, vacaciones, el teléfono nuevo."
+            ],
+            [
+              "Gasto médico urgente no cubierto por un seguro.",
+              "Gastos que ya sabías que venían: predial, inscripciones, el seguro anual (esos van en el presupuesto)."
+            ],
+            [
+              "Reparación indispensable del auto con que trabajas o de la casa.",
+              "Regalos y fiestas de fin de año."
+            ]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Define por escrito qué cuenta como emergencia para ti y aplícalo siempre igual; así el fondo no se diluye en gastos que sí eran previsibles [f1]."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Se calcula sobre los **gastos esenciales**, los que tendrías que seguir pagando aunque dejaras de ganar: vivienda, comida, servicios, transporte, salud y mínimos de deudas (sobre todo los [[gastos-fijos-y-variables|gastos fijos]] necesarios). La referencia más usada es de tres a seis meses de esos gastos [f2]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Tu situación",
+            "Hacia dónde apuntar"
+          ],
+          "filas": [
+            [
+              "Empleo estable, dos ingresos en casa, sin dependientes",
+              "Cerca de 3 meses."
+            ],
+            [
+              "Un solo ingreso, hijos o personas a tu cargo",
+              "Cerca de 6 meses."
+            ],
+            [
+              "Ingreso variable, independiente o carrera muy especializada",
+              "Más de 6 meses: tardas más en recuperar ingresos [f2]. Ver [[presupuesto-con-ingresos-variables|presupuesto con ingresos variables]]."
+            ]
+          ]
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "m",
+            "nombre": "Meses ahorrando",
+            "desde": 0,
+            "hasta": 60
+          },
+          "y": {
+            "nombre": "Pesos"
+          },
+          "series": [
+            {
+              "expr": "A*m",
+              "nombre": "Fondo acumulado"
+            },
+            {
+              "expr": "k*G",
+              "nombre": "Meta del fondo"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "A",
+              "nombre": "Aportación mensual",
+              "min": 500,
+              "max": 10000,
+              "paso": 250,
+              "valor": 1500
+            },
+            {
+              "var": "G",
+              "nombre": "Gastos esenciales al mes",
+              "min": 3000,
+              "max": 40000,
+              "paso": 500,
+              "valor": 12000
+            },
+            {
+              "var": "k",
+              "nombre": "Meses de cobertura",
+              "min": 1,
+              "max": 12,
+              "paso": 1,
+              "valor": 3
+            }
+          ],
+          "pie": "El cruce de las dos líneas es el mes en que completas el fondo. Sube la aportación o baja los gastos esenciales y mira cuánto se adelanta."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Dónde guardarlo**: líquido y seguro, en una cuenta de ahorro de un banco o cooperativa regulados, separada de la cuenta de gastos [f1][f2]. En México, el IPAB protege los depósitos bancarios hasta 400 000 UDIS por persona y por banco [f5].",
+            "**Dónde no**: en inversiones que pueden bajar justo cuando las necesitas, ni en algo que tarde días en convertirse en dinero. Que rinda algo ayuda contra la [[rendimiento-real-e-inflacion|inflación]], pero la prioridad es la disponibilidad.",
+            "**Cómo se llena**: con una meta concreta, aportaciones constantes, transferencias automáticas y lo extraordinario (aguinaldo, devolución de impuestos, regalos en efectivo) [f1]. Ver [[ahorro-automatico|ahorro automático]].",
+            "**Después de usarlo**: se rellena con las mismas estrategias antes de volver a otras metas [f1]."
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "alcancia.jpg",
+          "alt": "Recipiente de plástico transparente lleno de billetes y monedas, sobre una alfombra.",
+          "pie": "Un ahorro guardado en casa está a la mano, pero no rinde y se puede perder o robar. Para el fondo de emergencia conviene una cuenta protegida y disponible."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "F = k \\cdot G \\qquad m = \\frac{F - S}{A}",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$F$: tamaño del fondo.",
+            "$k$: meses de cobertura (por lo común de 3 a 6).",
+            "$G$: gastos esenciales de un mes.",
+            "$S$: lo que ya tienes ahorrado para esto.",
+            "$A$: aportación mensual; $m$: meses que tardarás en completarlo."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Tus gastos esenciales son 12 000 al mes, no tienes nada ahorrado y puedes apartar 1 500 al mes. ¿Cuánto tardas en tener un mes de cobertura y cuánto en tener tres?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Primera meta, un mes de gastos.",
+          "tex": "m = 12\\,000 / 1\\,500 = 8 \\text{ meses}"
+        },
+        {
+          "texto": "Meta de tres meses.",
+          "tex": "F = 3 \\cdot 12\\,000 = 36\\,000 \\qquad m = 36\\,000 / 1\\,500 = 24 \\text{ meses}"
+        },
+        {
+          "texto": "Si además metes la mitad de un aguinaldo de 9 000, restas 4 500 de lo que falta: tres meses de cobertura en 21 meses en vez de 24."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Muchos hogares no lo tienen.** En Estados Unidos, el 63 % de los adultos dijo en 2025 que cubriría un gasto imprevisto de 400 dólares con efectivo o su equivalente; el resto tendría que pedir prestado, vender algo o no podría pagarlo [f3].",
+            "**En México el colchón suele ser corto**: en 2023 el 52,0 % de los adultos tenía algún ahorro, y de ellos el 57,3 % equivalía a una quincena de ingreso o menos; solo el 10,3 % tenía más de tres meses. El 34,6 % dijo tener poca o ninguna capacidad para enfrentar gastos inesperados [f4].",
+            "**Evita la deuda cara**: sin fondo, el imprevisto acaba en la [[tarjeta-de-credito|tarjeta de crédito]] o en préstamos con intereses altos [f1].",
+            "**Te da margen ante el [[desempleo|desempleo]]**: buscar trabajo con meses cubiertos permite elegir mejor.",
+            "**Protege tus inversiones**: con un fondo aparte no tienes que vender cuando el mercado está abajo [f2]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Tres a seis meses es una referencia, no una cifra exacta: distintos especialistas proponen más o menos según la estabilidad del ingreso. Un fondo no sustituye a un seguro: un accidente o una hospitalización grande pueden costar mucho más que seis meses de gastos, y para eso existe el [[seguro-de-gastos-medicos|seguro de gastos médicos]]."
+        },
+        {
+          "t": "nota",
+          "texto": "Si tienes deudas con intereses muy altos, una estrategia frecuente es juntar primero un fondo pequeño (por ejemplo, un mes de gastos) y luego dividir el esfuerzo entre la deuda y completar el fondo."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Crear mi fondo en el Despacho",
+    "texto": "En Metas › Ahorro e inversión crea la meta «Fondo de emergencia» con el monto de tres meses de tus gastos esenciales y registra cada aportación."
+  },
+  "comprueba": [
+    {
+      "p": "Tus gastos esenciales son 10 000 al mes. ¿Qué rango de fondo es la referencia habitual?",
+      "o": [
+        "De 10 000 a 20 000",
+        "De 30 000 a 60 000",
+        "De 100 000 a 120 000"
+      ],
+      "c": 1,
+      "x": "De tres a seis meses de gastos esenciales: 3 × 10 000 a 6 × 10 000."
+    },
+    {
+      "p": "¿Cuál es el mejor lugar para el fondo de emergencia?",
+      "o": [
+        "Acciones de una sola empresa",
+        "Una cuenta de ahorro regulada, separada y disponible",
+        "Un plazo fijo a cinco años"
+      ],
+      "c": 1,
+      "x": "Debe estar disponible de inmediato y no perder valor justo cuando lo necesites."
+    },
+    {
+      "p": "Trabajas por tu cuenta y tus ingresos cambian mucho de un mes a otro. ¿Qué haces con la meta?",
+      "o": [
+        "La bajo a un mes",
+        "La subo por encima de seis meses",
+        "No necesito fondo"
+      ],
+      "c": 1,
+      "x": "Con ingreso variable o difícil de reemplazar conviene una reserva mayor."
+    },
+    {
+      "p": "Usaste la mitad del fondo en una reparación. ¿Qué sigue?",
+      "o": [
+        "Rellenarlo antes de volver a otras metas",
+        "Dejarlo así: ya cumplió",
+        "Pedir un préstamo para rellenarlo"
+      ],
+      "c": 0,
+      "x": "El fondo existe para usarse, y después se reconstruye con aportaciones."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "En México, de quienes ahorran, más de la mitad tiene solo una quincena guardada."
+    },
+    {
+      "tipo": "error",
+      "texto": "Usar el fondo de emergencia para las vacaciones o el predial: eso no es emergencia."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Si mañana te quedas sin ingreso, ¿cuántos meses aguantas?"
+    }
+  ]
+}

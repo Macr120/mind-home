@@ -1,0 +1,17 @@
+{
+  "id": "consolidar-deudas",
+  "codigo": "8.1.33",
+  "temaId": "eco-credito",
+  "plantilla": "procedimiento",
+  "cuartos": [{ "plantillaId": "despacho", "seccion": "deuda" }],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    { "id": "f1", "titulo": "What do I need to know if I'm thinking about consolidating my credit card debt?", "autor": "Consumer Financial Protection Bureau (CFPB)", "url": "https://www.consumerfinance.gov/ask-cfpb/what-do-i-need-to-know-if-im-thinking-about-consolidating-my-credit-card-debt-en-1861/" },
+    { "id": "f2", "titulo": "Calculadora del Costo Anual Total (CAT): explicaciones", "autor": "Banco de México", "url": "https://www.banxico.org.mx/CAT/Explicaciones.html" },
+    { "id": "f3", "titulo": "Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros (registro SIPRES de instituciones)", "autor": "CONDUSEF", "url": "https://www.condusef.gob.mx/" }
+  ],
+  "imagenes": [],
+  "revisada": "2026-12-02",
+  "version": 1
+}

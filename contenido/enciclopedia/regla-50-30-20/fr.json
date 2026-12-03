@@ -1,0 +1,231 @@
+{
+  "titulo": "La règle des 50/30/20",
+  "esencial": "C'est un repère pour répartir le revenu net : environ 50 % pour les besoins, 30 % pour les envies et 20 % pour l'épargne et le remboursement supplémentaire des dettes. Elle sert de point de départ, pas de loi : avec de faibles revenus, les besoins dépassent souvent 50 %.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Elle a été proposée par Elizabeth Warren et sa fille Amelia Warren Tyagi dans le livre *All Your Worth* (2005) comme une façon simple d'équilibrer le [[presupuesto-personal|budget personnel]] sans tenir des dizaines de catégories [f1]. Elle s'applique au **revenu net**, c'est-à-dire ce qui arrive après impôts et retenues sur salaire."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Bloc",
+            "Ce qui y entre",
+            "Test pour classer"
+          ],
+          "filas": [
+            [
+              "50 % Besoins",
+              "Logement, services de base, courses alimentaires, transport pour aller au travail, assurances obligatoires, garde des enfants et le [[pago-minimo|paiement minimum]] des dettes.",
+              "Devrais-tu le payer même si tu perdais ton emploi demain ? [f1]"
+            ],
+            [
+              "30 % Envies",
+              "Restaurants, divertissement, abonnements, vêtements au-delà de l'essentiel, voyages, améliorations que tu pourrais reporter.",
+              "Pourrais-tu t'en passer un mois sans conséquences graves ?"
+            ],
+            [
+              "20 % Épargne et dettes",
+              "[[fondo-de-emergencia|Fonds d'urgence]], [[ahorro-para-el-retiro|épargne retraite]], objectifs et investissement ; aussi ce que tu verses sur tes dettes **au-delà** du minimum.",
+              "Cela améliore-t-il ta situation future ?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "Calcule ton revenu net mensuel (si tu es payé tous les quinze jours, additionne les deux paies ; si ton revenu varie, prends un mois faible)."
+            },
+            {
+              "texto": "Multiplie par 0,5, 0,3 et 0,2 pour obtenir les trois plafonds."
+            },
+            {
+              "texto": "Classe chaque dépense avec le test du tableau. Un même poste peut se diviser : les courses alimentaires sont un besoin ; la livraison de repas, une envie."
+            },
+            {
+              "texto": "Compare ta répartition réelle à la répartition idéale et décide quel bloc ajuster."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "La règle ne dit pas quoi dépenser à l'intérieur de chaque bloc : elle fixe seulement des limites aux trois grands. C'est pourquoi elle est facile à tenir, et c'est aussi pourquoi elle ne remplace pas un suivi détaillé quand il faut trouver où part l'argent."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "I",
+            "nombre": "Revenu net mensuel",
+            "desde": 5000,
+            "hasta": 60000
+          },
+          "y": {
+            "nombre": "% du revenu"
+          },
+          "series": [
+            {
+              "expr": "100*N/I",
+              "nombre": "Ce que prennent tes besoins"
+            },
+            {
+              "expr": "50",
+              "nombre": "Plafond de la règle (50 %)"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "N",
+              "nombre": "Coût mensuel de tes besoins",
+              "min": 3000,
+              "max": 20000,
+              "paso": 500,
+              "valor": 8000
+            }
+          ],
+          "pie": "Des besoins qui coûtent la même somme pèsent bien plus lourd sur un petit revenu : à gauche du croisement avec la ligne des 50 %, la règle ne peut pas être respectée telle quelle."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "N = 0{,}5\\,I \\qquad D = 0{,}3\\,I \\qquad A = 0{,}2\\,I",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$I$ : revenu net du mois.",
+            "$N$ : plafond pour les besoins.",
+            "$D$ : plafond pour les envies.",
+            "$A$ : minimum pour l'épargne et le remboursement supplémentaire des dettes."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Ton revenu net est de 20 000 par mois. Aujourd'hui, tu dépenses 11 500 en besoins, 6 500 en envies et tu épargnes 2 000. Comment te situes-tu par rapport à la règle ?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Plafonds de la règle.",
+          "tex": "N = 10\\,000 \\quad D = 6\\,000 \\quad A = 4\\,000"
+        },
+        {
+          "texto": "Besoins : tu dépasses de 1 500 (57,5 % du revenu)."
+        },
+        {
+          "texto": "Envies : tu dépasses de 500 (32,5 %). Épargne : il te manque 2 000 (10 %)."
+        },
+        {
+          "texto": "Le bloc le plus rapide à faire bouger est en général celui des envies ; les besoins baissent plus lentement (déménager, changer de forfait téléphonique, renégocier un crédit)."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Donne un ordre de priorités clair** : d'abord l'indispensable, ensuite l'avenir, et le reste avec ce qui reste.",
+            "**Protège l'épargne** : en fixant 20 %, l'épargne cesse d'être « ce qui reste ».",
+            "**Remet les dettes à leur place** : le minimum est une obligation (un besoin) ; ce que tu verses en plus accélère la sortie et compte comme un progrès, par exemple avec la [[metodo-avalancha|méthode de l'avalanche]].",
+            "**Sert de diagnostic rapide** : si les besoins dépassent 50 %, le problème est structurel (logement, voiture, dettes) et ne se règle pas en supprimant des cafés."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Les pourcentages viennent de la réalité de la classe moyenne des États-Unis. Au Mexique, en 2024, l'alimentation, les boissons et le tabac ont représenté 37,7 % des dépenses monétaires des ménages, et le transport et les communications 19,5 % : ces deux postes font déjà plus de la moitié de la dépense moyenne [f2]. Avec de faibles revenus, les besoins peuvent facilement dépasser 50 %."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Adapte les proportions à ton cas** : 60/20/20 ou 70/20/10 sont des variantes courantes ; l'important est que l'épargne existe et que les envies ne dévorent pas l'avenir.",
+            "**Avec des dettes chères ou sans fonds d'urgence**, mieux vaut faire passer une partie des 30 % vers les 20 % jusqu'à en sortir.",
+            "**Avec des revenus qui montent et descendent**, la règle s'applique à un revenu de base prudent, pas au bon mois (voir [[presupuesto-con-ingresos-variables|budget avec des revenus variables]]).",
+            "**La frontière besoin–envie est personnelle** : la règle fonctionne si tu classes honnêtement, pas si tout finit dans les « besoins »."
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "C'est une règle pratique d'éducation financière, pas une norme officielle ; les organismes publics recommandent en général de suivre ses dépenses et de se fixer des objectifs, avec la répartition que chaque ménage peut tenir [f3]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Vérifier ma répartition dans Finances",
+    "texto": "Dans Trésorerie › Solde, regarde tes dépenses par catégorie et compare le total à 50 % et à 30 % de tes revenus du mois."
+  },
+  "comprueba": [
+    {
+      "p": "Avec un revenu net de 15 000, combien devrait aller à l'épargne et aux dettes selon la règle ?",
+      "o": [
+        "1 500",
+        "3 000",
+        "4 500"
+      ],
+      "c": 1,
+      "x": "20 % de 15 000, c'est 3 000."
+    },
+    {
+      "p": "Le paiement minimum de ta carte, dans quel bloc va-t-il ?",
+      "o": [
+        "Besoins",
+        "Envies",
+        "Épargne et dettes"
+      ],
+      "c": 0,
+      "x": "Le minimum est une obligation ; seul ce que tu paies au-delà du minimum compte dans les 20 %."
+    },
+    {
+      "p": "Tes besoins fixes coûtent 9 000 et ton revenu net est de 12 000. Qu'est-ce que cela indique ?",
+      "o": [
+        "Que tu dépenses trop en envies",
+        "Que la règle ne tient pas telle quelle et que l'ajustement est structurel",
+        "Que tu épargnes déjà 25 %"
+      ],
+      "c": 1,
+      "x": "9 000 / 12 000 = 75 % en besoins : réduire les envies ne suffit pas ; il faut agir sur le logement, le transport, les dettes ou le revenu."
+    },
+    {
+      "p": "Sur quel revenu calcule-t-on la règle ?",
+      "o": [
+        "Le brut, avant impôts",
+        "Le net, ce qui arrive vraiment",
+        "Celui du meilleur mois de l'année"
+      ],
+      "c": 1,
+      "x": "Warren et Tyagi la posent sur le revenu après impôts."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Au Mexique, la nourriture et le transport prennent déjà plus de la moitié des dépenses d'un ménage moyen."
+    },
+    {
+      "tipo": "error",
+      "texto": "Mettre Netflix et les restaurants dans les « besoins » pour que la règle tombe juste."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Devrais-tu le payer même si tu perdais ton travail demain ? C'est ainsi qu'on distingue un besoin d'une envie."
+    }
+  ]
+}

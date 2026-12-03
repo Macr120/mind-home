@@ -1,0 +1,293 @@
+{
+  "titulo": "Crédit immobilier",
+  "esencial": "C'est un prêt à long terme (généralement de 10 à 30 ans) pour acheter, construire ou rénover un logement, garanti par le logement lui-même : si tu cesses de payer, le prêteur peut se rembourser sur celui-ci. Il se rembourse par mensualités qui, au début, sont presque entièrement constituées d'intérêts, et son coût réel se compare avec le CAT, pas seulement avec le taux.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "C'est un [[como-funciona-un-credito|crédit]] avec **garantie hypothécaire** : le logement est grevé au profit de la banque ou de l'organisme jusqu'à ce que tu aies fini de payer, et cette hypothèque est inscrite au registre public de la propriété avec ton acte (voir [[avaluo-y-escrituras|expertise et acte de vente]]). Grâce à cette garantie, les durées sont plus longues et les taux plus bas que pour un prêt personnel."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Terme",
+            "Signification"
+          ],
+          "filas": [
+            [
+              "Valeur du logement",
+              "La plus basse entre le prix et la valeur d'expertise ; c'est sur elle qu'on calcule combien on te prête."
+            ],
+            [
+              "Quotité de financement",
+              "Pourcentage de la valeur que finance le crédit ; le reste est ton [[enganche-y-gastos-de-compra|apport]]."
+            ],
+            [
+              "Durée",
+              "Les années pour rembourser. Une durée plus longue baisse la mensualité mais augmente fortement les intérêts totaux."
+            ],
+            [
+              "Taux fixe",
+              "Le taux ne change pas pendant tout le crédit : la mensualité est prévisible."
+            ],
+            [
+              "Taux variable",
+              "Il suit un taux de référence : la mensualité peut monter ou baisser."
+            ],
+            [
+              "CAT (Costo Anual Total)",
+              "Au Mexique, l'indicateur qui réunit taux, commissions et autres coûts en un seul pourcentage annuel pour comparer les offres, proche du TAEG. Voir [[tasa-de-interes-y-costo-total|taux d'intérêt et coût total]]."
+            ],
+            [
+              "Assurances",
+              "On exige généralement une assurance décès (qui solde la dette si tu meurs) et une assurance dommages sur le logement ; leur prime est incluse dans la mensualité. Voir [[seguro-de-vida|assurance vie]]."
+            ],
+            [
+              "Crédit en unités indexées",
+              "Certains crédits sont libellés en unités qui augmentent avec l'inflation (au Mexique, les UDIS) ; le solde en pesos peut augmenter même si tu paies."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Presque tous les crédits à taux fixe se remboursent par **mensualités constantes** (amortissement à la française). Chaque mois, on calcule l'intérêt sur ce que tu dois encore ; le reste de la mensualité rembourse le capital. Comme au début la dette est importante, la majeure partie du paiement part en intérêts et le solde baisse lentement ; à la fin, c'est l'inverse [f5]."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "t",
+            "nombre": "Années écoulées",
+            "desde": 0,
+            "hasta": 30
+          },
+          "y": {
+            "nombre": "Pesos (prêt de 1 000 000)"
+          },
+          "series": [
+            {
+              "expr": "1000000*((1+a/12)^(12*N) - (1+a/12)^(12*min(t,N)))/((1+a/12)^(12*N) - 1)",
+              "nombre": "Capital restant dû"
+            },
+            {
+              "expr": "1000000*(a/12)/(1-(1+a/12)^(-12*N))*12*min(t,N) - 1000000*((1+a/12)^(12*min(t,N)) - 1)/((1+a/12)^(12*N) - 1)",
+              "nombre": "Intérêts payés cumulés"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "a",
+              "nombre": "Taux annuel",
+              "min": 0.06,
+              "max": 0.16,
+              "paso": 0.005,
+              "valor": 0.105,
+              "formato": "%"
+            },
+            {
+              "var": "N",
+              "nombre": "Durée (années)",
+              "min": 5,
+              "max": 30,
+              "paso": 5,
+              "valor": 20
+            }
+          ],
+          "pie": "Le solde baisse lentement au début et vite à la fin. Allonge la durée : la courbe des intérêts finit beaucoup plus haut. À 10,5 % sur 20 ans, tu paies en intérêts plus que ce qu'on t'a prêté."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Durée (taux de 10,5 %)",
+            "Mensualité pour 1 000 000",
+            "Intérêts totaux"
+          ],
+          "filas": [
+            [
+              "10 ans",
+              "13 493,50",
+              "619 220"
+            ],
+            [
+              "15 ans",
+              "11 053,99",
+              "989 718"
+            ],
+            [
+              "20 ans",
+              "9 983,80",
+              "1 396 112"
+            ],
+            [
+              "25 ans",
+              "9 441,82",
+              "1 832 545"
+            ],
+            [
+              "30 ans",
+              "9 147,39",
+              "2 293 061"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Passer de 20 à 30 ans ne baisse la mensualité que de 8 %, mais augmente les intérêts de 64 %. Le taux pèse tout autant : sur 20 ans, chaque 1 000 000 coûte 8 997,26 par mois à 9 % et 11 010,86 à 12 %. C'est pourquoi la banque ne te prête pas selon le prix de la maison, mais selon ton revenu justifiable, ton [[historial-crediticio|historique de crédit]] et ton âge ; les simulateurs officiels indiquent aussi le revenu qu'on te demandera de justifier [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "**Remboursements anticipés.** Rembourser du capital par anticipation réduit le solde sur lequel se calculent les intérêts ; tu peux demander de réduire la durée (ce qui économise plus d'intérêts) ou la mensualité. Les conditions de remboursement anticipé doivent figurer dans le contrat [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "M = \\frac{P\\,j}{1-(1+j)^{-n}}",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$M$ : mensualité (hors assurances et commissions).",
+            "$P$ : montant emprunté.",
+            "$j$ : taux mensuel, le taux annuel divisé par 12 ($j = a/12$).",
+            "$n$ : nombre de mensualités (années × 12).",
+            "Solde après $m$ paiements : $S_m = P\\,\\dfrac{(1+j)^n-(1+j)^m}{(1+j)^n-1}$."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Tu empruntes 1 600 000 sur 20 ans, à taux fixe de 10,5 % par an. Quelle est la mensualité, quelle part du premier paiement est de l'intérêt et combien paies-tu au total ?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Taux mensuel et nombre de paiements :",
+          "tex": "j = 0{,}105/12 = 0{,}00875,\\quad n = 240"
+        },
+        {
+          "texto": "Mensualité :",
+          "tex": "M = \\frac{1\\,600\\,000 \\cdot 0{,}00875}{1-1{,}00875^{-240}} \\approx 15\\,974{,}08"
+        },
+        {
+          "texto": "Premier mois : l'intérêt est de 1 600 000 × 0,00875 = 14 000 ; seuls 1 974,08 remboursent le capital."
+        },
+        {
+          "texto": "Total payé : 15 974,08 × 240 ≈ 3 833 779, dont 2 233 779 d'intérêts (plus les assurances et commissions)."
+        },
+        {
+          "texto": "Au bout de 10 ans, à mi-durée, tu dois encore environ 1 183 835 : 74 % de la somme empruntée."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Comparer les offres fait économiser beaucoup d'argent** : un demi-point de taux sur 20 ans représente des dizaines de milliers. Au Mexique, le simulateur de la CONDUSEF, l'organisme de protection des usagers des services financiers, compare les banques par mensualité, apport initial, total payé, taux et CAT [f1].",
+            "**Offre ferme** : au Mexique, la banque doit te remettre gratuitement une offre écrite avec les conditions du crédit, qui l'engage pendant 20 jours calendaires ; elle sert à comparer les établissements [f2].",
+            "**Tu peux changer de banque** : la loi mexicaine prévoit la subrogation du créancier, c'est-à-dire qu'un autre établissement rembourse ton crédit et le reprend à de meilleures conditions ; pour les crédits à taux variable, la commission pour ce remboursement anticipé ne peut dépasser 1 % du solde [f2].",
+            "**Avantage fiscal selon le pays** : au Mexique, les intérêts réels payés sur un crédit immobilier pour la résidence principale sont déductibles dans la déclaration annuelle si le crédit ne dépasse pas 750 000 UDIS [f3]. Voir [[deducciones-personales|déductions personnelles]].",
+            "**Crédits pour les salariés** : au Mexique, l'Infonavit (avec le sous-compte logement que l'employeur alimente avec 5 % du salaire) et le Fovissste accordent des crédits propres ou combinés avec des banques [f4].",
+            "**Si tu ne peux pas payer**, parle à l'établissement avant d'être en retard : une restructuration vaut mieux que perdre le logement. L'[[seguro-de-hogar|assurance dommages]] et l'assurance décès protègent la garantie et ta famille."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idée",
+            "Ce qui se passe en réalité"
+          ],
+          "filas": [
+            [
+              "« La durée la plus longue est la meilleure, car je paie moins chaque mois. »",
+              "Tu paies un peu moins chaque mois et beaucoup plus au total : de 20 à 30 ans, les intérêts augmentent de 64 % à 10,5 %."
+            ],
+            [
+              "« Le taux, c'est tout ce que ça coûte. »",
+              "Commissions, assurances et frais augmentent le coût ; compare le CAT et l'apport initial."
+            ],
+            [
+              "« Rembourser en plus au début ne sert à rien. »",
+              "C'est au début que cela fait le plus économiser : on réduit le solde sur lequel se calculent presque tous les intérêts."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "L'enregistrer dans l'espace Finances",
+    "texto": "Note ton crédit immobilier dans Patrimoine · Passifs avec son solde, son taux et sa mensualité pour voir comment ta dette baisse dans la simulation."
+  },
+  "comprueba": [
+    {
+      "p": "Pendant les premières années d'un crédit immobilier à mensualités constantes, à quoi sert la plus grande partie de chaque paiement ?",
+      "o": [
+        "Au capital",
+        "Aux intérêts",
+        "Toujours moitié-moitié"
+      ],
+      "c": 1,
+      "x": "L'intérêt se calcule sur le solde, qui au début correspond à presque tout le prêt."
+    },
+    {
+      "p": "Tu allonges la durée de 20 à 30 ans avec le même taux. Que se passe-t-il ?",
+      "o": [
+        "La mensualité baisse et les intérêts totaux baissent",
+        "La mensualité baisse un peu et les intérêts totaux augmentent beaucoup",
+        "Rien ne change"
+      ],
+      "c": 1,
+      "x": "Tu paies des intérêts pendant 10 ans de plus sur un solde qui baisse plus lentement."
+    },
+    {
+      "p": "Deux banques proposent le même taux, mais l'une a des frais de dossier et des assurances plus chères. Quel indicateur les distingue ?",
+      "o": [
+        "Le taux nominal",
+        "Le CAT",
+        "La durée"
+      ],
+      "c": 1,
+      "x": "Le CAT intègre les commissions et autres coûts en plus du taux."
+    },
+    {
+      "p": "Tu reçois une somme supplémentaire et tu l'affectes au capital en demandant de réduire la durée. Qu'obtiens-tu ?",
+      "o": [
+        "Rien, tu avances juste des paiements",
+        "Tu paies moins d'intérêts au total",
+        "Ta mensualité augmente"
+      ],
+      "c": 1,
+      "x": "Le solde sur lequel se calculent les intérêts de tous les mois restants diminue."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Avec un crédit immobilier à 10,5 % sur 20 ans, tu paies en intérêts plus que ce qu'on t'a prêté."
+    },
+    {
+      "tipo": "error",
+      "texto": "Choisir la durée la plus longue juste pour baisser la mensualité : de 20 à 30 ans, les intérêts augmentent de 64 %."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Savais-tu que tu peux transférer ton crédit immobilier vers une autre banque qui t'offre un meilleur taux ?"
+    }
+  ]
+}

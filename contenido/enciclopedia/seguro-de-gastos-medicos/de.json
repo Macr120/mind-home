@@ -1,0 +1,149 @@
+{
+  "titulo": "Private Krankenversicherung (Krankheitskosten)",
+  "esencial": "Diese Versicherung zahlt Krankenhaus, Operationen, Ärzte und Medikamente, wenn du eine gedeckte Krankheit oder einen gedeckten Unfall hast, und dafür zahlst du eine Prämie. Zuerst trägst du den Selbstbehalt, danach einen Prozentsatz (Kostenbeteiligung) bis zu einer Obergrenze; den Rest zahlt der Versicherer bis zur Versicherungssumme.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Sie ist eine [[que-es-un-seguro|Personenversicherung]], die dein Geld vor den Kosten medizinischer Behandlung schützt. Je nach Land besteht sie neben einem öffentlichen System (in Mexiko IMSS, ISSSTE oder IMSS-Bienestar, die staatlichen Sozial- und Gesundheitsträger [f3]) oder ist der Hauptzugang zur Gesundheitsversorgung, wie in den USA [f2]. Es gibt zwei Hauptvarianten:"
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Art", "Was sie abdeckt", "Wozu sie dient"],
+          "filas": [
+            ["**Versicherung für große Krankheitskosten** (SGMM)", "Krankenhausaufenthalt, Operationen, Intensivstation, teure Behandlungen (Krebs, Transplantationen), Arzthonorare und Medikamente während der Erkrankung.", "Verhindern, dass dich eine schwere Krankheit ruiniert. Sie ist die wichtigste."],
+            ["**Versicherung für kleine Krankheitskosten**", "Arztbesuche, Untersuchungen und Routinemedikamente, manchmal mit Ärztenetz und fester Zuzahlung.", "Bequemlichkeit und Vorsorge; schützt kaum vor dem Katastrophenfall."],
+            ["**Unfallversicherung**", "Nur Verletzungen durch Unfall und manchmal eine Entschädigung bei Verlust von Gliedmaßen oder Organfunktionen oder bei Tod.", "Günstige Ergänzung; deckt keine Krankheiten."]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Sie kann eine **Einzel- oder Familienversicherung** sein, die du selbst abschließt, oder eine **Gruppenversicherung**, die dein Arbeitgeber als [[prestaciones-laborales|Zusatzleistung]] bietet; die Gruppenversicherung endet meist, wenn du die Stelle verlässt. Prüfe also, ob sie sich ohne Verlust der Vorversicherungszeit in eine Einzelversicherung umwandeln lässt [f1]."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Tritt eine gedeckte Erkrankung ein, wird die Rechnung in Schichten aufgeteilt [f1][f2]:"
+        },
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "**Selbstbehalt**: Die ersten Kosten zahlst du vollständig selbst. In vielen mexikanischen Policen gilt er pro Krankheit oder Unfall; in anderen, etwa in den USA, pro Jahr [f2]." },
+            { "texto": "**Kostenbeteiligung**: Vom Betrag über dem Selbstbehalt zahlst du einen Prozentsatz (häufig 10 % oder 20 %), der Versicherer den Rest [f1]." },
+            { "texto": "**Obergrenze der Kostenbeteiligung** (oder Höchstbetrag der Eigenkosten): Erreicht deine Kostenbeteiligung dieses Maximum, zahlt der Versicherer 100 % des Übrigen [f1][f2]." },
+            { "texto": "**Versicherungssumme**: Das ist das Maximum, das der Versicherer pro Erkrankung oder pro Jahr zahlt; was darüber hinausgeht, trägst wieder du." }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Die genaue Rechnung mit Formel und Grafik findest du unter [[deducible-y-coaseguro|Selbstbehalt und Kostenbeteiligung]]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Klausel", "Was du prüfen solltest"],
+          "filas": [
+            ["Krankenhausnetz oder -stufe", "In welchen Krankenhäusern sie gilt; ein Haus einer höheren Stufe kann deine Kostenbeteiligung erhöhen oder gar nicht gedeckt sein."],
+            ["Direktabrechnung oder Erstattung", "Bei Direktabrechnung zahlt der Versicherer das Krankenhaus; bei Erstattung zahlst du und bekommst danach den entsprechenden Anteil zurück."],
+            ["Wartezeiten", "Zeit vom Abschluss bis zur Deckung bestimmter Erkrankungen (zum Beispiel Geburt oder manche geplante Operationen)."],
+            ["Vorerkrankungen", "Krankheiten, die du schon vor dem Abschluss hattest: Sie werden meist ausgeschlossen oder erst nach einer Frist gedeckt; sie wahrheitsgemäß anzugeben verhindert, dass ein Leistungsantrag abgelehnt wird [f5]."],
+            ["Honorartabelle", "Das Maximum, das jedem Arzt pro Eingriff gezahlt wird; verlangt deiner mehr, zahlst du die Differenz."],
+            ["Ausschlüsse", "Unter anderem Schönheitsbehandlungen, experimentelle Therapien und Verletzungen durch Risikosportarten, je nach Police."],
+            ["Verlängerung", "Ob sie lebenslang oder garantiert ist und wie die Prämie mit dem Alter steigt."]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Die **Prämie** hängt vor allem von Alter, Geschlecht, Region, Krankenhausstufe, Versicherungssumme, Selbstbehalt und Kostenbeteiligung ab: Ein höherer Selbstbehalt senkt die Prämie, weil du die kleinen Kosten selbst trägst [f5]."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Eine große Operation oder Intensivbehandlung in einem Privatkrankenhaus kann mehr kosten als mehrere Jahre Ersparnisse; ohne Versicherung geht diese Rechnung zulasten deines Vermögens oder neuer Schulden.",
+            "Sie **jung und gesund** abzuschließen ist wichtig: Die Prämie ist niedriger, es gibt keine Vorerkrankungen auszuschließen, und die Vorversicherungszeit zählt für die Wartezeiten.",
+            "Dein Anteil (Selbstbehalt plus Obergrenze der Kostenbeteiligung) sollte in deinen [[fondo-de-emergencia|Notgroschen]] passen: Sonst schützt dich die Versicherung nicht vollständig.",
+            "**Je nach Land** kann die Prämie Steuern senken. In Mexiko sind Prämien für Krankheitskostenversicherungen persönliche Abzüge in der Jahressteuererklärung (LISR, das Einkommensteuergesetz, Art. 151) [f4]; siehe [[deducciones-personales|persönliche Abzüge]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Deine Police hat einen Selbstbehalt von 20.000, eine Kostenbeteiligung von 10 % und eine Obergrenze der Kostenbeteiligung von 50.000. Eine Blinddarmentzündung mit Operation kostet 150.000. Wie viel zahlst du?",
+      "bloques": [],
+      "pasos": [
+        { "texto": "Selbstbehalt: Du zahlst die ersten 20.000.", "tex": "150\\,000 - 20\\,000 = 130\\,000 \\text{ verbleibend}" },
+        { "texto": "Kostenbeteiligung: 10 % des Rests; die Obergrenze von 50.000 wird nicht erreicht.", "tex": "0{,}10 \\cdot 130\\,000 = 13\\,000" },
+        { "texto": "Du zahlst 20.000 + 13.000 = 33.000; der Versicherer 117.000." }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "„Mit Versicherung zahle ich nichts.“ Du zahlst Selbstbehalt und Kostenbeteiligung sowie alles, was über die Versicherungssumme oder die Honorartabelle hinausgeht.",
+            "„Ich schließe sie ab, wenn ich krank werde.“ Bereits Diagnostiziertes ist eine Vorerkrankung und bleibt meist ausgeschlossen; außerdem gibt es Wartezeiten.",
+            "„Die Versicherung für kleine Krankheitskosten schützt mich vor dem Schlimmsten.“ Sie deckt das Routinemäßige; für einen langen Krankenhausaufenthalt brauchst du eine Versicherung für große Krankheitskosten.",
+            "„Die von meiner Arbeit reicht für immer.“ Sie geht beim Jobwechsel verloren, und ihre Versicherungssumme kann niedrig sein."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "nota",
+          "texto": "Leistungen, Bedingungen und Steuerregeln sind je nach Land und Police verschieden. Verbindlich ist, was in den Allgemeinen Versicherungsbedingungen steht; in Mexiko kannst du sie bei der CONDUSEF, der Verbraucherschutzbehörde für Finanzdienstleistungen, vergleichen und dort Beschwerde einreichen [f1]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Prämie eintragen",
+    "texto": "Trag die Prämie deiner Krankenversicherung und ihre Verlängerung unter Ausgaben im Bereich Finanzen ein und prüfe, ob dein Notgroschen Selbstbehalt plus Obergrenze der Kostenbeteiligung deckt."
+  },
+  "comprueba": [
+    {
+      "p": "Welche Versicherung schützt am besten vor einem mehrtägigen Krankenhausaufenthalt?",
+      "o": ["Versicherung für kleine Krankheitskosten", "Versicherung für große Krankheitskosten", "Unfallversicherung"],
+      "c": 1,
+      "x": "Die Versicherung für große Krankheitskosten ist für das Teure und Schwere gemacht; die anderen decken Routine oder nur Unfälle."
+    },
+    {
+      "p": "Was passiert meist mit der Prämie, wenn du den Selbstbehalt deiner Police erhöhst?",
+      "o": ["Sie steigt", "Sie sinkt", "Sie bleibt gleich"],
+      "c": 1,
+      "x": "Du trägst mehr kleine Kosten selbst; der Versicherer erwartet, weniger zu zahlen, und verlangt weniger."
+    },
+    {
+      "p": "Bei dir wird Diabetes diagnostiziert, und danach schließt du die Versicherung ab. Was ist wahrscheinlich?",
+      "o": ["Dass sie ab dem ersten Tag gedeckt ist", "Dass sie als Vorerkrankung gilt und ausgeschlossen wird oder eine Wartezeit hat", "Dass sie doppelt gedeckt ist"],
+      "c": 1,
+      "x": "Was vor dem Abschluss diagnostiziert wurde, ist eine Vorerkrankung; sie zu verschweigen kann den Leistungsanspruch zunichtemachen."
+    },
+    {
+      "p": "Selbstbehalt 10.000, Kostenbeteiligung 10 %, Obergrenze 30.000. Eine Rechnung über 1.000.000. Wie viel zahlst du?",
+      "o": ["40.000", "109.000", "10.000"],
+      "c": 0,
+      "x": "10.000 Selbstbehalt plus die Kostenbeteiligung, die 99.000 betragen würde, aber bei der Obergrenze von 30.000 stoppt."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "error", "texto": "Die Krankenversicherung erst abschließen, wenn die Diagnose schon da ist: Dann kommt sie zu spät." },
+    { "tipo": "dato", "texto": "Die Obergrenze der Kostenbeteiligung ist die Zahl, die dich bei einer Millionenrechnung am meisten schützt." },
+    { "tipo": "mito", "texto": "„Mit Versicherung zahle ich im Krankenhaus nichts“: Selbstbehalt und Kostenbeteiligung sagen etwas anderes." }
+  ]
+}

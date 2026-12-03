@@ -1,0 +1,212 @@
+{
+  "titulo": "Real estate as an investment",
+  "esencial": "Investing in real estate means buying property —or shares in it— to earn rent and capital appreciation. Its real return is measured after subtracting every cost (purchase, taxes, maintenance, vacant months, loan), and in exchange it requires a lot of capital, is illiquid and concentrates risk.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "An investment property makes money in two ways: the **rent** tenants pay and **appreciation**, the increase in its value over time. Your own home is also an asset, but it produces no cash rent: its benefit is not paying rent (compared in [[rentar-o-comprar|rent or buy?]])."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Way to invest",
+            "What it is",
+            "Features"
+          ],
+          "filas": [
+            [
+              "Direct property",
+              "Buying a house, apartment, commercial space or land to rent out or resell.",
+              "Full control; a lot of capital, management and little liquidity."
+            ],
+            [
+              "Listed real estate trusts",
+              "Vehicles that own and rent out properties and distribute most of their income; they trade on the stock exchange. In the US they are called REITs; in Mexico, FIBRAS [f3].",
+              "Small amounts, stock-market liquidity and diversification across many properties; their price moves like that of stocks."
+            ],
+            [
+              "Unlisted real estate funds and crowdfunding platforms",
+              "Stakes in projects or property portfolios.",
+              "They can be hard to sell and less transparent [f3]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "The basic measure is the **net rental yield** (*cap rate*): what the property brings in over a year after operating expenses, divided by its value [f4]. The change in the property's value is then added or subtracted."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Annual item (example)",
+            "Amount"
+          ],
+          "filas": [
+            [
+              "Price of the apartment",
+              "2,000,000"
+            ],
+            [
+              "Gross rent: 12,000 × 12 months",
+              "144,000"
+            ],
+            [
+              "One vacant month a year",
+              "−12,000"
+            ],
+            [
+              "[[predial-y-mantenimiento|Property tax, maintenance fees]] and repairs",
+              "−20,000"
+            ],
+            [
+              "Insurance and management",
+              "−8,000"
+            ],
+            [
+              "Net operating income",
+              "104,000"
+            ],
+            [
+              "Net yield on the price",
+              "5.2%"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "The 7.2% gross (144,000 / 2,000,000) shrinks to 5.2% net, before taxes on rental income, which depend on the country (see [[impuesto-sobre-la-renta|income tax]]). In addition, in the first year you have to subtract the [[enganche-y-gastos-de-compra|closing costs]] (transfer taxes, notary, appraisal), which are recovered only after years of rent. The figures are illustrative."
+        },
+        {
+          "t": "p",
+          "texto": "With a [[credito-hipotecario|mortgage]], **leverage** comes in: you invest only the down payment and the bank puts up the rest. If the property yields more than the loan rate, the gain on your money is multiplied; if it yields less or loses value, so is the loss, and the monthly payment is due even when there is no tenant."
+        },
+        {
+          "t": "p",
+          "texto": "Over the long run, a study of 16 advanced economies between 1870 and 2015 found that housing returned on average about 7% a year in real terms, counting rent and appreciation, similar to stocks and with about half their volatility [f1] [f2]. These are national, diversified indexes: a single property can turn out much better or much worse."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**It is the largest investment of many families**, so it often dominates their net worth and their risk: little [[diversificacion|diversification]] if everything is in one property or one city.",
+            "**Rent tends to adjust with inflation** over time, which protects part of purchasing power, although leases fix the rent for set periods.",
+            "**It is illiquid**: selling can take months and costs commissions and taxes; it doesn't work as emergency money.",
+            "**It takes work**: finding tenants, collecting rent, making repairs and knowing the rules of the [[contrato-de-arrendamiento|lease agreement]], or paying someone to do it.",
+            "**Listed trusts** let you gain exposure to the sector with little money, spread across many properties [f3]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "What actually happens"
+          ],
+          "filas": [
+            [
+              "“Property never goes down”",
+              "It does: in the [[crisis-financiera-de-2008|2008 crisis]] house prices fell sharply in several countries and many owners ended up owing more than their home was worth."
+            ],
+            [
+              "“Rent is pure profit”",
+              "You have to subtract vacancies, maintenance, property tax, insurance, taxes and the cost of the loan."
+            ],
+            [
+              "“Buying off-plan always wins”",
+              "It adds the risk of delays, of changes to the project or of it never being delivered."
+            ],
+            [
+              "“My home is my best investment”",
+              "It is a valuable asset, but it costs money to maintain and produces no income while you live in it."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Historical housing returns are hard to measure precisely (maintenance costs, imputed rents, data quality) and vary greatly by country, city and period [f1]. Tax, rental and lending rules depend on the country."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Record my properties",
+    "texto": "In Net worth · Assets, add the property under “Property and belongings” with the annual percentage you expect it to rise or fall, and its mortgage under Liabilities."
+  },
+  "comprueba": [
+    {
+      "p": "A commercial space is worth 1,000,000, rents for 90,000 a year and its annual expenses add up to 30,000. What is its net yield on the price?",
+      "o": [
+        "9%",
+        "6%",
+        "3%"
+      ],
+      "c": 1,
+      "x": "(90,000 − 30,000) / 1,000,000 = 6%."
+    },
+    {
+      "p": "What does leverage do with a mortgage?",
+      "o": [
+        "It removes the risk",
+        "It multiplies both the gain and the loss on your money",
+        "It only lowers taxes"
+      ],
+      "c": 1,
+      "x": "You invest less of your own money, so any change in value weighs more on it."
+    },
+    {
+      "p": "Why doesn't a property work as an emergency fund?",
+      "o": [
+        "Because it loses value",
+        "Because selling it takes time and costs money",
+        "Because it pays taxes"
+      ],
+      "c": 1,
+      "x": "It is illiquid: you can't turn it into cash quickly at no cost."
+    },
+    {
+      "p": "What advantage does a listed real estate trust (FIBRA or REIT) have over buying an apartment?",
+      "o": [
+        "It can't go down",
+        "You invest little money in many properties and can sell on the exchange",
+        "It never pays taxes"
+      ],
+      "c": 1,
+      "x": "It diversifies and is liquid, although its price fluctuates like that of stocks."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "A 7.2% gross rental yield can end up at 5.2% net before taxes."
+    },
+    {
+      "tipo": "mito",
+      "texto": "“Property never goes down”: ask someone who bought in 2006."
+    },
+    {
+      "tipo": "error",
+      "texto": "Calculating an apartment's return without subtracting vacant months or maintenance."
+    }
+  ]
+}

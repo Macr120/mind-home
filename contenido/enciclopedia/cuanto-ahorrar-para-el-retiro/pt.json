@@ -1,0 +1,158 @@
+{
+  "titulo": "Quanto poupar para a aposentadoria",
+  "esencial": "O quanto você precisa poupar depende de quanto quer gastar ao se aposentar, de quanto a sua aposentadoria pública vai pagar, de quantos anos você viverá da poupança, de quanto ela rende e, sobretudo, da idade em que você começa. Uma referência comum é juntar umas 25 vezes o gasto anual que a sua aposentadoria pública não cobre (a regra dos 4 %); começando aos 25 anos, isso pode ser alcançado poupando cerca de 10–12 % do salário, e aos 45, perto de um terço.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "É o cálculo da sua **meta de aposentadoria** e da **taxa de poupança** necessária para alcançá-la. Combina cinco peças:"
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Peça", "O que é", "Como estimá-la"],
+          "filas": [
+            ["**Renda desejada** ($R$)", "A parte do seu salário atual que você quer ter ao se aposentar (taxa de reposição desejada).", "Parta do seu [[presupuesto-personal|orçamento]]: sem filhos para sustentar nem financiamento imobiliário, muitos gastos caem; os de saúde sobem."],
+            ["**Aposentadoria esperada** ($p$)", "A parte do salário que o sistema obrigatório e a pensão não contributiva vão cobrir.", "O seu extrato e as calculadoras oficiais; no México, as da CONSAR, a comissão reguladora do sistema de aposentadoria [f4]."],
+            ["**Anos de aposentadoria** ($N$)", "Por quanto tempo você viverá da poupança.", "Use uma expectativa de vida generosa: ficar sem dinheiro aos 85 é pior do que sobrar."],
+            ["**Rendimento real** ($r$)", "O que o investimento rende descontada a [[rendimiento-real-e-inflacion|inflação]].", "Suposições moderadas; melhor errar para menos."],
+            ["**Anos de poupança** ($T$)", "De hoje até a idade de aposentadoria.", "É a peça que mais mexe no resultado."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**1. A meta: de quanto capital você precisa.** Depois de se aposentar, você vai sacando dinheiro da sua poupança. A **regra dos 4 %** vem de estudos com dados históricos dos Estados Unidos: sacar 4 % do saldo inicial no primeiro ano, e depois essa quantia corrigida pela inflação, bastou para pelo menos 30 anos em todos os períodos analisados por Bengen [f1], resultado confirmado pelo chamado estudo Trinity [f2]. Ao contrário: você precisa de umas $1 / 0{,}04 = 25$ vezes o gasto anual que a sua aposentadoria pública não cobrir."
+        },
+        {
+          "t": "p",
+          "texto": "**2. O ritmo: quanto poupar por ano.** O capital se forma com aportes que rendem juros compostos até a aposentadoria, e depois é consumido como uma renda periódica (anuidade) [f5]. Igualando o que você acumula com o que precisa, sai a taxa de poupança (veja a fórmula). O gráfico mostra essa taxa conforme a idade em que você começa, com aposentadoria aos 65."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": { "var": "e", "nombre": "Idade em que você começa", "desde": 20, "hasta": 55 },
+          "y": { "nombre": "Poupança necessária (% do salário)" },
+          "series": [
+            { "expr": "100 * (R - p) * (1 - (1 + r)^(-N)) / ((1 + r)^(65 - e) - 1)", "nombre": "Taxa de poupança necessária" }
+          ],
+          "parametros": [
+            { "var": "R", "nombre": "Renda desejada (% do salário)", "min": 0.5, "max": 1, "paso": 0.05, "valor": 0.7, "formato": "%" },
+            { "var": "p", "nombre": "Aposentadoria esperada (% do salário)", "min": 0, "max": 0.4, "paso": 0.05, "valor": 0.2, "formato": "%" },
+            { "var": "r", "nombre": "Rendimento real anual", "min": 0.01, "max": 0.06, "paso": 0.005, "valor": 0.03, "formato": "%" },
+            { "var": "N", "nombre": "Anos de aposentadoria", "min": 15, "max": 35, "paso": 1, "valor": 25 }
+          ],
+          "pie": "Supõe salário constante em dinheiro de hoje, rendimento real fixo e que a poupança é consumida por completo em N anos. Mexa na idade: a curva dispara depois dos 40."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Começa aos", "Anos de poupança", "Poupança necessária (70 % desejado, 20 % de aposentadoria, 3 % real, 25 anos de aposentadoria)"],
+          "filas": [
+            ["25", "40", "≈ 11,5 % do salário"],
+            ["35", "30", "≈ 18,3 %"],
+            ["45", "20", "≈ 32,4 %"]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "s = (R - p)\\,\\frac{1-(1+r)^{-N}}{(1+r)^{T}-1}",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$s$: parte do salário que você deve poupar por ano.",
+            "$R$: renda desejada na aposentadoria, como fração do salário (70 % = 0,7).",
+            "$p$: aposentadoria esperada, como fração do salário.",
+            "$r$: rendimento real anual.",
+            "$N$: anos de aposentadoria; $T$: anos de poupança.",
+            "O numerador é o valor, no momento de se aposentar, de receber $R - p$ durante $N$ anos; o denominador, quanto cresce uma poupança anual durante $T$ anos, ambos divididos por $r$, que se cancela [f5]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Você gasta 20.000 por mês e espera uma aposentadoria de 8.000. De que capital você precisa pela regra dos 4 %?",
+      "bloques": [],
+      "pasos": [
+        { "texto": "O que a sua poupança deve cobrir por ano.", "tex": "(20.000 - 8.000) \\cdot 12 = 144.000" },
+        { "texto": "Multiplique por 25 (equivale a dividir por 0,04).", "tex": "144.000 \\cdot 25 = 3.600.000" },
+        { "texto": "Essa é a meta em dinheiro de hoje. A [[interes-compuesto|capitalização]] dos seus aportes faz o resto: o gráfico diz que parte do salário separar conforme a sua idade." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Sem um número, poupar para a aposentadoria é um desejo; com ele, é uma [[metas-de-ahorro|meta de poupança]] mensurável.",
+            "O cálculo mostra o **custo de esperar**: entre começar aos 25 e aos 45, a taxa necessária quase triplica.",
+            "Ajuda a decidir entre alavancas reais: poupar mais, se aposentar mais tarde (mais anos de poupança e menos de aposentadoria), gastar menos na aposentadoria ou investir com mais risco, conforme o seu [[perfil-de-inversionista|perfil]].",
+            "A sua aposentadoria obrigatória conta: em muitos países ela cobre uma parte importante da renda [f3], então conhecê-la evita poupar demais ou de menos. Veja [[sistemas-de-pensiones|sistemas previdenciários]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "A regra dos 4 % se baseia em dados históricos dos mercados dos Estados Unidos e numa carteira com uma parte importante em ações; não garante nada em outros países, com outras carteiras ou no futuro [f1][f2].",
+            "Para aposentadorias de mais de 30 anos, ou com taxas altas, muitas análises sugerem uma taxa de saque menor, ou seja, uma meta maior.",
+            "A fórmula supõe rendimentos constantes. Na realidade, uma fase ruim do mercado logo no início da aposentadoria pode prejudicar muito o plano (risco de sequência).",
+            "Os gastos com saúde na velhice e a longevidade são incertos: um [[seguro-de-gastos-medicos|seguro de despesas médicas]] e uma margem extra reduzem esse risco."
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "É uma estimativa educativa, não um plano pessoal. As aposentadorias, os impostos e os produtos disponíveis dependem do país."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Calcular minha meta",
+    "texto": "Nas calculadoras financeiras de Finanças, use «Independência financeira»: coloque o gasto mensal que a sua aposentadoria pública não cobrirá e a taxa de saque, e crie a meta com o resultado."
+  },
+  "comprueba": [
+    {
+      "p": "Pela regra dos 4 %, de quanto capital você precisa para sacar 100.000 por ano?",
+      "o": ["400.000", "2.500.000", "4.000.000"],
+      "c": 1,
+      "x": "100.000 / 0,04 = 2.500.000, ou seja, 25 vezes o gasto anual."
+    },
+    {
+      "p": "Que mudança reduz mais a taxa de poupança necessária?",
+      "o": ["Começar 10 anos antes", "Trocar de banco", "Poupar em dinheiro vivo"],
+      "c": 0,
+      "x": "Mais anos de poupança dão mais tempo aos juros compostos e distribuem o esforço."
+    },
+    {
+      "p": "Se a sua aposentadoria esperada sobe, o que acontece com o que você deve poupar?",
+      "o": ["Sobe", "Baixa", "Não muda"],
+      "c": 1,
+      "x": "A aposentadoria cobre uma parte maior da renda desejada; a sua poupança precisa cobrir menos."
+    },
+    {
+      "p": "Por que a regra dos 4 % não é uma garantia?",
+      "o": ["Porque é ilegal", "Porque se baseia em dados históricos de um país e supõe certa carteira", "Porque só vale para jovens"],
+      "c": 1,
+      "x": "Funcionou no passado dos mercados dos EUA; o futuro, outros mercados e outras taxas podem ser diferentes."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Para gastar 144.000 por ano da sua poupança você precisa de uns 3,6 milhões: 25 vezes o gasto." },
+    { "tipo": "pregunta", "texto": "Que parte do seu salário você teria que poupar se começasse aos 45 em vez de aos 25?" },
+    { "tipo": "mito", "texto": "«A regra dos 4 % é uma garantia»: é uma lição da história, não uma promessa." }
+  ]
+}

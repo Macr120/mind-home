@@ -1,0 +1,256 @@
+{
+  "titulo": "How a loan works",
+  "esencial": "A loan is money someone lends you today in exchange for paying it back in the future, over an agreed term and at a cost: interest and fees. Each payment first covers the period's interest, and the rest reduces what you owe (the principal).",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "A loan is a contract between a **creditor** (a bank, finance company, cooperative, store or person) and a **debtor**. The creditor hands over money or goods and the debtor agrees to pay it back, plus its cost, on the agreed dates. It lets you bring a purchase forward or cover a need, but it commits your future income: what you pay on credit tomorrow you can no longer spend or save."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Term",
+            "Meaning"
+          ],
+          "filas": [
+            [
+              "Principal",
+              "The amount borrowed; what you still owe of it is called the **outstanding balance**."
+            ],
+            [
+              "Interest rate",
+              "The price of the loan, as a percentage per period. See [[tasa-de-interes-y-costo-total|interest rate and total cost]]."
+            ],
+            [
+              "Term",
+              "The time to pay it back, usually in months."
+            ],
+            [
+              "Monthly payment or installment",
+              "What you pay each period: part is interest and part goes toward principal."
+            ],
+            [
+              "Fees and insurance",
+              "Charges apart from interest (origination, annual fee, life or property insurance) that raise the real cost [f2]."
+            ],
+            [
+              "Collateral",
+              "An asset or a person that backs the payment: the house in a mortgage, the car in an auto loan, a guarantor."
+            ],
+            [
+              "CAT",
+              "In Mexico, the Costo Anual Total (total annual cost): an annual percentage that adds up interest, fees and insurance to compare loans, similar to an APR [f2]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "There are two big families. In **installment** (fixed-payment) credit you receive all the money at the start and pay it back in equal installments over a closed term: personal loans, auto loans, mortgages [f1]. In **revolving** credit you have a credit line that you use, pay off and use again; you pay interest only on what you owe at the statement date if you don't pay it off in full: this is the case of the [[tarjeta-de-credito|credit card]]."
+        },
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Application**: you provide your details and income and authorize them to check your [[historial-crediticio|credit history]] [f4]."
+            },
+            {
+              "texto": "**Assessment**: the creditor estimates your ability to pay (how much you have left after your expenses and other debts) and your risk; with that it decides whether to lend, how much and at what rate."
+            },
+            {
+              "texto": "**Contract**: it sets the amount, rate, term, fees, insurance, payment dates, penalties and what happens if you pay early. Read it [[antes-de-firmar|before signing]]."
+            },
+            {
+              "texto": "**Disbursement**: you receive the money or the goods."
+            },
+            {
+              "texto": "**Payments**: each period interest is calculated on the balance, your payment covers it and the rest reduces the principal."
+            },
+            {
+              "texto": "**Payoff**: when you pay the last peso, ask for your payoff letter or certificate of no debt and check that your credit history reflects it."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "In installment loans the payment is usually calculated with the **French amortization system**: the same monthly payment over the whole term. At first the balance is large, so almost all of the payment goes to interest; as the balance falls, interest falls and the amount going to principal rises [f3]. That is why extra payments toward principal save more early in the term."
+        },
+        {
+          "t": "p",
+          "texto": "If you don't pay on time, **default interest** and late fees are charged, and unpaid interest can be added to the balance and in turn generate interest: it is [[interes-compuesto|compound interest]] working against you."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "C = P\\,\\dfrac{i}{1-(1+i)^{-n}}",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$C$: fixed payment per period.",
+            "$P$: amount borrowed.",
+            "$i$: rate per period as a decimal (the nominal annual rate divided by 12 if you pay monthly).",
+            "$n$: number of payments.",
+            "Interest for one period: $\\text{balance} \\times i$; payment toward principal: $C - \\text{balance} \\times i$ [f3]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "You borrow 100,000 over 24 months at 24% a year (2% a month), with no fees. How much do you pay each month, how much in total, and how are the first payments split?",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Month",
+            "Interest",
+            "Toward principal",
+            "Ending balance"
+          ],
+          "filas": [
+            [
+              "1",
+              "2,000.00",
+              "3,287.11",
+              "96,712.89"
+            ],
+            [
+              "2",
+              "1,934.26",
+              "3,352.85",
+              "93,360.04"
+            ],
+            [
+              "3",
+              "1,867.20",
+              "3,419.91",
+              "89,940.13"
+            ]
+          ]
+        }
+      ],
+      "pasos": [
+        {
+          "texto": "Payment with the French amortization formula.",
+          "tex": "C = 100{,}000 \\cdot \\frac{0.02}{1-1.02^{-24}} \\approx 5{,}287.11"
+        },
+        {
+          "texto": "Total paid and interest.",
+          "tex": "24 \\cdot 5{,}287.11 = 126{,}890.63 \\;\\Rightarrow\\; \\text{interest} = 26{,}890.63"
+        },
+        {
+          "texto": "Month 1: interest is 2% of 100,000 = 2,000; the rest of the payment, 3,287.11, reduces the balance. Each month the interest falls and the principal portion rises (table)."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**A healthy loan** finances something that lasts longer than the debt or that generates income (a house, an education, a work tool) and whose payment fits in your [[presupuesto-personal|budget]].",
+            "**An expensive loan for everyday spending** makes you pay more for the same things and shrinks your margin for the unexpected; having an [[fondo-de-emergencia|emergency fund]] keeps you from borrowing in an emergency.",
+            "**Compare by total cost**, not by the monthly payment: stretching the term lowers the payment but raises the interest [f2].",
+            "**Paying on time builds a credit history**, and a good history makes future loans cheaper [f4]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "What actually happens"
+          ],
+          "filas": [
+            [
+              "“If I can afford the monthly payment, the loan is good”",
+              "A low payment can hide a long term and a very high total cost."
+            ],
+            [
+              "“The rate is the whole cost”",
+              "Fees and insurance count too; that is why the CAT exists [f2]."
+            ],
+            [
+              "“Paying early is pointless: the interest is already calculated”",
+              "In the French system interest is calculated on the balance; if you pay down principal, future interest falls. Check your contract for any prepayment penalty."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Record my debt in Finance",
+    "texto": "Record each loan with its balance and log your payments in Finance's debt plan to see the principal go down."
+  },
+  "comprueba": [
+    {
+      "p": "In a fixed-payment loan, when does the payment include the most interest?",
+      "o": [
+        "At the start of the term",
+        "In the middle",
+        "At the end"
+      ],
+      "c": 0,
+      "x": "Interest is calculated on the balance, which is largest at the start; that is why the first payments are almost all interest."
+    },
+    {
+      "p": "You owe 50,000 at 2% a month. How much interest accrues this month?",
+      "o": [
+        "100",
+        "1,000",
+        "2,000"
+      ],
+      "c": 1,
+      "x": "50,000 × 0.02 = 1,000; whatever you pay above that reduces the principal."
+    },
+    {
+      "p": "What sets revolving credit apart?",
+      "o": [
+        "It is paid in a single payment",
+        "You can use, pay off and use the line again",
+        "It charges no interest"
+      ],
+      "c": 1,
+      "x": "As with a credit card: the line frees up as you pay."
+    },
+    {
+      "p": "Two loans have the same rate, but one charges an origination fee and insurance. Which one costs more?",
+      "o": [
+        "They are the same",
+        "The one with the fee and insurance",
+        "It depends only on the term"
+      ],
+      "c": 1,
+      "x": "Extra charges raise the total cost; the CAT includes them so you can compare."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "On a 100,000 loan at 24% a year, 2,000 of your first month's payment is pure interest."
+    },
+    {
+      "tipo": "error",
+      "texto": "Choosing a loan just because you “can afford” the monthly payment."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Why does paying down principal early save more than doing it at the end?"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "ahorro-automatico",
+  "codigo": "8.1.08",
+  "temaId": "eco-presupuesto",
+  "plantilla": "procedimiento",
+  "cuartos": [{ "plantillaId": "despacho", "seccion": "ahorro" }],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    { "id": "f1", "titulo": "An essential guide to building an emergency fund", "autor": "Consumer Financial Protection Bureau (CFPB)", "url": "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/" },
+    { "id": "f2", "titulo": "The Power of Suggestion: Inertia in 401(k) Participation and Savings Behavior (Quarterly Journal of Economics 116 (4), 2001; NBER Working Paper 7682)", "autor": "Brigitte C. Madrian y Dennis F. Shea", "url": "https://www.nber.org/papers/w7682" },
+    { "id": "f3", "titulo": "Save More Tomorrow: Using Behavioral Economics to Increase Employee Saving, Journal of Political Economy 112 (S1): S164–S187", "autor": "Richard H. Thaler y Shlomo Benartzi", "url": "https://www.chicagobooth.edu/research/rustandy/social-impact-research/research-papers/2004/save-more-tomorrow-using-behavioral-economics-to-increase-employee-saving" },
+    { "id": "f4", "titulo": "Instituto para la Protección al Ahorro Bancario (seguro de depósitos)", "autor": "IPAB, Gobierno de México", "url": "https://www.gob.mx/ipab" }
+  ],
+  "imagenes": [],
+  "revisada": "2026-12-02",
+  "version": 1
+}

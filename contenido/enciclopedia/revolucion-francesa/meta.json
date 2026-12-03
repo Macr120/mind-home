@@ -1,0 +1,55 @@
+{
+  "id": "revolucion-francesa",
+  "temaId": "hum-moderna",
+  "plantilla": "hecho",
+  "cuartos": [],
+  "relacionadas": [],
+  "fuentes": [
+    {
+      "id": "f1",
+      "titulo": "French Revolution",
+      "autor": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/French-Revolution"
+    },
+    {
+      "id": "f2",
+      "titulo": "Déclaration des Droits de l'Homme et du Citoyen de 1789",
+      "autor": "Conseil constitutionnel (Francia)",
+      "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789"
+    },
+    {
+      "id": "f3",
+      "titulo": "The Incidence of the Terror during the French Revolution",
+      "autor": "Donald Greer",
+      "anio": 1935
+    },
+    {
+      "id": "f4",
+      "titulo": "Penser la Révolution française",
+      "autor": "François Furet",
+      "anio": 1978
+    },
+    {
+      "id": "f5",
+      "titulo": "Quatre-vingt-neuf (1789)",
+      "autor": "Georges Lefebvre",
+      "anio": 1939
+    }
+  ],
+  "imagenes": [
+    {
+      "archivo": "toma-bastilla.jpg",
+      "autor": "Anonymous (unidentified painter)",
+      "licencia": "PD",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Prise_de_la_Bastille.jpg"
+    },
+    {
+      "archivo": "declaracion-1789.jpg",
+      "autor": "Jean-Jacques-François Le Barbier",
+      "licencia": "PD",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg"
+    }
+  ],
+  "revisada": "2026-12-01",
+  "version": 1
+}

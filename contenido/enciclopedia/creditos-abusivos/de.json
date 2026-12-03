@@ -1,0 +1,204 @@
+{
+  "titulo": "Wucherkredite und informelle Darlehen",
+  "esencial": "Ein Kredit ist missbräuchlich, wenn seine Kosten unverhältnismäßig sind, seine Bedingungen verschleiert werden oder er mit Drohungen eingetrieben wird; informelle Darlehen (private Geldverleiher, „gota a gota“, nicht registrierte Apps) vereinen oft alle drei Merkmale. Prüfe vor dem Aufnehmen, ob der Gläubiger registriert ist, verlange die jährlichen Kosten schriftlich und zahle nie im Voraus oder gib Zugriff auf deine Kontakte.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Als **Wucherkredit** bezeichnen wir einen Kredit, der die Not oder Unwissenheit des Kreditnehmers ausnutzt: Er verlangt Zinsen und Kosten weit über dem Üblichen, verschleiert die tatsächlichen Kosten, setzt [[clausulas-abusivas|missbräuchliche Klauseln]] durch oder treibt mit Einschüchterung ein. Ein **informelles Darlehen** gibt jemand außerhalb des regulierten Finanzsystems: Es wird nicht beaufsichtigt, es gibt weder einen klaren Vertrag noch Angaben zu den jährlichen Kosten, und bei Missbrauch kannst du dich schwerer wehren."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Form",
+            "Wie sie funktioniert"
+          ],
+          "filas": [
+            [
+              "Privater Geldverleiher („agiotista“, „usurero“, also Wucherer)",
+              "Verleiht Bargeld zu extrem hohen Wochen- oder Monatszinsen; verlangt manchmal, Blanko-Schuldscheine zu unterschreiben oder Dokumente oder Wertgegenstände zu hinterlegen."
+            ],
+            [
+              "„Gota a gota“ („Tropfen für Tropfen“)",
+              "Informelles Darlehen mit täglichem Inkasso vor Ort; Verzug wird mit Aufschlägen und Drohungen bestraft."
+            ],
+            [
+              "„Montadeudas“-Apps (Schuldenfallen-Apps)",
+              "Versprechen Expresskredite ohne Voraussetzungen, verlangen Zugriff auf Kontakte, Fotos und Dateien und erpressen dann das Opfer, indem sie es und seine Bekannten bloßstellen oder bedrohen; sie sind nicht bei der CONDUSEF, Mexikos Verbraucherschutzbehörde für Finanzdienstleistungen, registriert [f1]."
+            ],
+            [
+              "Zahltagdarlehen (payday loans)",
+              "Mancherorts legal: wenige Tage Laufzeit und eine feste Gebühr, die aufs Jahr gerechnet Zinssätze von mehreren Hundert Prozent ergibt [f2]."
+            ],
+            [
+              "Vorschussbetrug",
+              "Dir wird ein Darlehen „genehmigt“, das nie ankommt, nachdem man dir eine Gebühr, eine Versicherung oder „Prüfkosten“ abgenommen hat [f1]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**Die Kosten verstecken sich in der kurzen Laufzeit.** Eine scheinbar kleine Gebühr wird riesig, wenn man sie aufs Jahr hochrechnet: In den USA entspricht eine Gebühr von 15 pro 100 bei einem Zwei-Wochen-Darlehen einer APR von fast 400 % [f2]. Siehe [[tasa-de-interes-y-costo-total|Zinssatz und Gesamtkosten]]."
+        },
+        {
+          "t": "p",
+          "texto": "**Der Verlängerungskreislauf.** Weil die Laufzeit so kurz ist, können viele Menschen nicht zurückzahlen und nehmen ein weiteres Darlehen auf, um das erste zu begleichen, wodurch sich Gebühr auf Gebühr häuft. Das Eintreiben mit Drohungen setzt sie unter Druck, zuerst den Wucherer zu bezahlen und andere Schulden und Grundausgaben zu vernachlässigen."
+        },
+        {
+          "t": "p",
+          "texto": "**Warnsignale** [f1] [f5]:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "Er steht nicht im offiziellen Register der Finanzinstitute (in Mexiko das SIPRES der CONDUSEF).",
+            "Er verlangt Geld im Voraus, um das Darlehen „freizugeben“.",
+            "Die App verlangt Zugriff auf deine Kontakte, Galerie, Dateien oder dein Mikrofon. Siehe [[proteccion-de-datos-personales|Schutz personenbezogener Daten]].",
+            "Es gibt keinen Vertrag, keinen Zinssatz und keine jährlichen Gesamtkosten (CAT) schriftlich, oder man drängt dich, sofort zu entscheiden.",
+            "Deine Zahlungsfähigkeit und deine Kreditgeschichte sind egal: „ohne Auskunftei, ohne Voraussetzungen“.",
+            "Laufzeiten von Tagen oder tägliches Inkasso und Aufschläge bei jedem Verzug."
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Was das Gesetz sagt (Mexiko als Beispiel).** Der Oberste Gerichtshof entschied 2014, dass die Freiheit, Zinsen zu vereinbaren, ihre Grenze im Wucher findet und dass der Richter offenkundig wucherische Zinsen von Amts wegen in angemessener Weise herabsetzen kann [f3]. Außerdem bestraft das Bundesstrafgesetzbuch als Betrug, wer sich wucherische Vorteile verschafft, indem er die Unwissenheit oder schlechte wirtschaftliche Lage einer Person ausnutzt [f4]. In anderen Ländern gibt es gesetzliche Zinsobergrenzen oder Gesetze gegen Wucher; die Regeln hängen vom Land ab."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Eine App „leiht“ dir 1.000 für 7 Tage, überweist dir aber nur 700, weil sie 300 Gebühr abzieht, und verlangt nach 7 Tagen 1.000 zurück. Wie viel kostet das aufs Jahr gerechnet?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Kosten pro Woche bezogen auf das, was du tatsächlich erhalten hast.",
+          "tex": "\\frac{300}{700} \\approx 42{,}86\\,\\% \\text{ in 7 Tagen}"
+        },
+        {
+          "texto": "Einfach aufs Jahr hochgerechnet, so wie eine APR berechnet wird.",
+          "tex": "42{,}86\\,\\% \\cdot \\frac{365}{7} \\approx 2\\,235\\,\\% \\text{ pro Jahr}"
+        },
+        {
+          "texto": "Nimmst du bei Fälligkeit ein gleiches Darlehen auf, um es zu bezahlen, wiederholt sich die Gebühr jede Woche: In einem Monat hättest du mehr gezahlt, als du erhalten hast."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Prüfe, bevor du leihst**: Sieh im Register der CONDUSEF (SIPRES) oder einer entsprechenden Stelle nach und vergleiche Zinssatz und CAT [f1] [f5].",
+            "**Such regulierte Alternativen**: einen [[prestamos-personales|Privatkredit]] oder Gehaltskredit, eine registrierte Genossenschaft, die Pfandleihe bei einem beaufsichtigten Institut oder Verhandlungen mit deinen Gläubigern.",
+            "**Wenn du schon hineingeraten bist**: Zahl keine „Freigabegebühren“; sichere Beweise (Screenshots, Nachrichten, Nummern); reiche Beschwerde bei der CONDUSEF ein und erstatte bei Drohungen oder Erpressung Anzeige bei der Polizei oder der Staatsanwaltschaft. Siehe [[presentar-una-queja|Eine Beschwerde einreichen]].",
+            "**Vorbeugen ist am billigsten**: Ein [[fondo-de-emergencia|Notgroschen]], auch ein kleiner, erspart dir, in einem Notfall von Geldverleihern abhängig zu sein."
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "casa-empeno.jpg",
+          "alt": "Blaue Fassade eines Pfandhauses mit roten Schildern, die sofortiges Bargeld und Darlehen ankündigen.",
+          "pie": "Ein Pfandhaus in Louisiana, USA, wirbt mit „sofortigem Bargeld“. Schnelle Darlehen kommen meist teuer: Vergleiche ihre Gesamtkosten, bevor du annimmst."
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Annahme",
+            "Was tatsächlich passiert"
+          ],
+          "filas": [
+            [
+              "„Wenn sie im App-Store ist, ist sie legal“",
+              "Veröffentlicht zu sein heißt nicht, zugelassen zu sein; prüfe das offizielle Register [f1]."
+            ],
+            [
+              "„Es ist wenig Geld, der Zins spielt keine Rolle“",
+              "Bei kurzen Laufzeiten entsprechen kleine Gebühren Jahreszinsen von Hunderten oder Tausenden Prozent [f2]."
+            ],
+            [
+              "„Ich habe unterschrieben, also muss ich zahlen, was sie verlangen“",
+              "In Mexiko können offenkundig wucherische Zinsen vor Gericht herabgesetzt werden [f3]; hol dir Rat, bevor du unter Druck zahlst."
+            ],
+            [
+              "„Auch Banken können Zugriff auf meine Kontakte verlangen“",
+              "Regulierte Institute verlangen weder, dass du eine weitere App herunterlädst, noch Zugriff auf deine vertraulichen Daten [f1]."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Meine Schulden im Bereich Finanzen ansehen",
+    "texto": "Erfasse im Schuldenplan des Bereichs Finanzen jedes informelle Darlehen mit seinen tatsächlichen Kosten, um zu entscheiden, welches du zuerst tilgst."
+  },
+  "comprueba": [
+    {
+      "p": "Eine App bietet dir ein Sofortdarlehen an, wenn du ihr Zugriff auf deine Kontakte gibst. Was tust du?",
+      "o": [
+        "Ich akzeptiere: So prüfen sie meine Identität",
+        "Ich deinstalliere sie: Das ist ein typisches Betrugsanzeichen",
+        "Ich gebe ihr nur Zugriff auf die Galerie"
+      ],
+      "c": 1,
+      "x": "Der Zugriff auf Kontakte, Fotos oder Dateien ist das Tor zur Erpressung; regulierte Institute verlangen das nicht."
+    },
+    {
+      "p": "Ein Zwei-Wochen-Darlehen kostet 15 pro 100. Welchem Jahreszins entspricht das ungefähr?",
+      "o": [
+        "15 %",
+        "30 %",
+        "Fast 400 %"
+      ],
+      "c": 2,
+      "x": "15 % alle zwei Wochen, multipliziert mit den etwa 26 Zwei-Wochen-Zeiträumen des Jahres, ergibt fast 400 %."
+    },
+    {
+      "p": "Was solltest du als Erstes prüfen, bevor du bei einem unbekannten Institut ein Darlehen aufnimmst?",
+      "o": [
+        "Dass es gute Bewertungen hat",
+        "Dass es im offiziellen Register steht (in Mexiko im SIPRES)",
+        "Dass es schnell auszahlt"
+      ],
+      "c": 1,
+      "x": "Das Register bestätigt, dass es eine bei der Behörde anerkannte Einrichtung ist und du dich dort beschweren kannst."
+    },
+    {
+      "p": "Man verlangt Aufschläge von dir und droht, deine Fotos zu veröffentlichen, wenn du nicht zahlst. Was ist zu tun?",
+      "o": [
+        "Zahlen, was sie verlangen, damit sie aufhören",
+        "Beweise sichern, bei der Finanzaufsicht Beschwerde einlegen und die Erpressung anzeigen",
+        "Ein weiteres Darlehen aufnehmen, um sie zu bezahlen"
+      ],
+      "c": 1,
+      "x": "Die Drohung ist eine Straftat, unabhängig von der Schuld; wer unter Druck zahlt, bekommt meist neue Forderungen."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "700 erhalten und nach einer Woche 1.000 zurückzahlen entspricht mehr als 2.000 % pro Jahr."
+    },
+    {
+      "tipo": "mito",
+      "texto": "„Wenn die App im Store ist, ist sie legal“: nicht unbedingt."
+    },
+    {
+      "tipo": "error",
+      "texto": "Einer Kredit-App Zugriff auf deine Kontakte und Fotos geben."
+    }
+  ]
+}

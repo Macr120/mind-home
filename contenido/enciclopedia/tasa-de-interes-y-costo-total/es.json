@@ -1,0 +1,151 @@
+{
+  "titulo": "Tasa de interés y costo total del crédito",
+  "esencial": "La tasa de interés es solo una parte del precio de un crédito: el costo total suma intereses, comisiones y seguros, y crece con el plazo. Para comparar créditos usa un indicador anual que lo incluya todo (el CAT en México, la APR en EE. UU., la TAE en España) y el total que pagarás en pesos.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "La **tasa de interés** es el porcentaje que cobra el acreedor por prestarte dinero durante un periodo. El **costo total** del crédito es todo lo que pagas por encima de lo que recibiste: intereses, comisiones, seguros obligatorios y, según el país, impuestos sobre los intereses [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Tipo de tasa", "Qué significa"],
+          "filas": [
+            ["Nominal anual", "La tasa anunciada por año; si se cobra cada mes, la tasa mensual es la anual entre 12."],
+            ["Efectiva anual", "Lo que realmente cuesta en un año al componer los periodos: $(1+r/m)^m - 1$ [f3]."],
+            ["Fija", "No cambia durante el plazo: la cuota se conoce desde el inicio."],
+            ["Variable", "Se ajusta a una tasa de referencia más un margen; la cuota puede subir si las [[banco-central-y-tasas|tasas del banco central]] suben."],
+            ["Ordinaria", "La que se cobra mientras pagas a tiempo."],
+            ["Moratoria", "Una tasa mayor que se cobra sobre lo vencido cuando te atrasas."]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**CAT, APR y TAE.** En México el **Costo Anual Total (CAT)** es una medida estandarizada del costo del financiamiento, en porcentaje anual, que incorpora intereses, comisiones, gastos y seguros cuando aplican; se calcula sin el IVA de intereses y comisiones [f1]. En EE. UU. su equivalente es la **APR** (annual percentage rate) y en España la **TAE**. Sirven para comparar productos con plazos y cargos distintos en la misma escala [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Con tasa nominal anual del 30 % pagada cada mes, la tasa mensual es 2,5 % y la efectiva anual $1{,}025^{12}-1 \\approx 34{,}49\\,\\%$: los intereses se componen como en el [[interes-compuesto|interés compuesto]] [f3]. Por eso dos créditos con la misma tasa nominal pero distinta frecuencia de cobro no cuestan lo mismo."
+        },
+        {
+          "t": "p",
+          "texto": "El **plazo** es la palanca más engañosa: estirarlo baja la mensualidad, pero el saldo tarda más en bajar y pagas intereses durante más meses. La gráfica muestra los intereses totales de un crédito con cuota fija según el plazo."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": { "var": "n", "nombre": "Plazo (meses)", "desde": 6, "hasta": 72 },
+          "y": { "nombre": "Pesos" },
+          "series": [
+            { "expr": "P*(n*(r/12)/(1-(1+r/12)^(-n)) - 1)", "nombre": "Intereses totales" },
+            { "expr": "P + 0*n", "nombre": "Monto prestado" }
+          ],
+          "parametros": [
+            { "var": "r", "nombre": "Tasa anual", "min": 0.05, "max": 0.8, "paso": 0.01, "valor": 0.3, "formato": "%" },
+            { "var": "P", "nombre": "Monto prestado", "min": 10000, "max": 200000, "paso": 5000, "valor": 50000 }
+          ],
+          "pie": "Sube la tasa o alarga el plazo: con tasas altas y plazos largos los intereses llegan a superar lo que te prestaron."
+        },
+        {
+          "t": "p",
+          "texto": "**Cómo leer el CAT.** Es útil para comparar créditos del mismo tipo, monto y plazo: entre dos ofertas, la de menor CAT es la más barata. No sustituye al total en pesos: un CAT bajo a un plazo muy largo puede costarte más dinero que un CAT algo mayor a un plazo corto. Banco de México publica calculadoras del CAT para créditos y tarjetas [f1] [f4]."
+        },
+        {
+          "t": "nota",
+          "texto": "En plazos muy cortos la tasa anualizada se dispara aunque el cargo parezca pequeño: un cargo de 15 por cada 100 en un préstamo de dos semanas equivale a una APR de casi 400 % [f2]. Ver [[creditos-abusivos|créditos abusivos]]."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Te prestan 50 000 al 30 % anual (2,5 % mensual) con cuota fija y sin comisiones. ¿Cuánto pagas según el plazo?",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Plazo", "Cuota mensual", "Total pagado", "Intereses"],
+          "filas": [
+            ["12 meses", "4 874,36", "58 492,28", "8 492,28"],
+            ["24 meses", "2 795,64", "67 095,38", "17 095,38"],
+            ["36 meses", "2 122,58", "76 412,84", "26 412,84"],
+            ["48 meses", "1 800,30", "86 414,39", "36 414,39"],
+            ["60 meses", "1 617,67", "97 060,19", "47 060,19"]
+          ]
+        }
+      ],
+      "pasos": [
+        { "texto": "Cuota a 24 meses con la fórmula del sistema francés.", "tex": "C = 50\\,000 \\cdot \\frac{0{,}025}{1-1{,}025^{-24}} \\approx 2\\,795{,}64" },
+        { "texto": "Total e intereses: multiplica la cuota por el número de pagos y resta lo prestado.", "tex": "24 \\cdot 2\\,795{,}64 - 50\\,000 \\approx 17\\,095{,}38" },
+        { "texto": "Pasar de 12 a 60 meses baja la cuota a un tercio, pero multiplica los intereses por más de cinco." }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Comparar bien ahorra dinero**: pide el CAT (o la APR o TAE) y el total a pagar de cada oferta, al mismo monto y plazo [f1].",
+            "**Elige el plazo más corto cuya cuota te permita seguir pagando tus gastos y ahorrando**; ver [[presupuesto-personal|presupuesto personal]].",
+            "**Pregunta si la tasa es fija o variable**: con tasa variable tu cuota futura no está garantizada.",
+            "**Las comisiones pesan más en créditos pequeños y cortos**, porque se reparten entre menos intereses."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "El CAT supone que pagas puntualmente y según el contrato; no incluye intereses moratorios ni cargos por atraso, ni el IVA de intereses y comisiones [f1]. En tarjetas de crédito depende de cuánto uses la línea y de si pagas el total, así que es un dato de referencia, no tu costo exacto."
+        },
+        {
+          "t": "p",
+          "texto": "Una deuda a tasa fija se abarata en términos reales cuando hay [[inflacion|inflación]], porque devuelves pesos que compran menos; pero eso no hace barato un crédito caro: lo que cuenta es la tasa menos la inflación y lo que pagas en pesos."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Registrar la tasa en el Despacho",
+    "texto": "Anota cada deuda con su tasa y su cuota en el plan de deudas del Despacho para ver cuál te cuesta más."
+  },
+  "comprueba": [
+    {
+      "p": "Dos créditos de 50 000 a 24 meses: uno con CAT de 35 % y otro con CAT de 42 %. ¿Cuál cuesta menos?",
+      "o": ["El de 35 %", "El de 42 %", "No se puede saber"],
+      "c": 0,
+      "x": "Con el mismo monto y plazo, el CAT menor implica menor costo total."
+    },
+    {
+      "p": "Alargas un préstamo de 12 a 60 meses con la misma tasa. ¿Qué pasa?",
+      "o": ["Baja la cuota y bajan los intereses", "Baja la cuota y suben los intereses", "Sube la cuota y bajan los intereses"],
+      "c": 1,
+      "x": "Pagas menos cada mes, pero durante más meses y sobre un saldo que baja más lento."
+    },
+    {
+      "p": "Una tasa nominal de 24 % anual cobrada cada mes, ¿qué tasa efectiva anual da?",
+      "o": ["Menos de 24 %", "Exactamente 24 %", "Más de 24 %"],
+      "c": 2,
+      "x": "1,02¹² − 1 ≈ 26,8 %: los intereses de cada mes generan intereses."
+    },
+    {
+      "p": "¿Qué NO incluye el CAT?",
+      "o": ["Las comisiones", "Los intereses moratorios por pagar tarde", "Los seguros obligatorios"],
+      "c": 1,
+      "x": "El CAT supone pagos puntuales; si te atrasas, el costo real sube por encima del CAT."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "Un préstamo de 50 000 a 60 meses al 30 % te cuesta más de 47 000 solo en intereses." },
+    { "tipo": "error", "texto": "Elegir el crédito con la mensualidad más baja sin mirar el total a pagar." },
+    { "tipo": "pregunta", "texto": "¿Cómo un cargo de 15 por cada 100 puede ser una tasa de casi 400 % anual?" }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "perfil-de-inversionista",
+  "codigo": "8.1.15",
+  "temaId": "eco-inversion",
+  "plantilla": "procedimiento",
+  "cuartos": [{ "plantillaId": "despacho", "seccion": "ahorro" }],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    { "id": "f1", "titulo": "Risk Tolerance", "autor": "U.S. Securities and Exchange Commission (Investor.gov)", "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/risk-tolerance" },
+    { "id": "f2", "titulo": "Asset Allocation and Diversification", "autor": "U.S. Securities and Exchange Commission (Investor.gov)", "url": "https://www.investor.gov/introduction-investing/getting-started/asset-allocation" },
+    { "id": "f3", "titulo": "Rule 2111. Suitability", "autor": "FINRA", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2111" },
+    { "id": "f4", "titulo": "Disposiciones de carácter general aplicables a las entidades financieras y demás personas que proporcionen servicios de inversión", "autor": "Comisión Nacional Bancaria y de Valores (CNBV)", "anio": 2015 },
+    { "id": "f5", "titulo": "Ponzi Scheme", "autor": "U.S. Securities and Exchange Commission (Investor.gov)", "url": "https://www.investor.gov/protect-your-investments/fraud/types-fraud/ponzi-scheme" }
+  ],
+  "imagenes": [],
+  "revisada": "2026-12-02",
+  "version": 1
+}

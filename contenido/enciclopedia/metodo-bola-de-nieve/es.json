@@ -1,0 +1,282 @@
+{
+  "titulo": "Salir de deudas: método bola de nieve",
+  "esencial": "Pagas el mínimo de todas tus deudas y todo el dinero extra a la de menor saldo; al liquidarla, sumas lo que le pagabas a la siguiente más pequeña, y así sucesivamente. No es el orden que ahorra más intereses, pero las victorias tempranas ayudan a muchas personas a no abandonar el plan.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Un orden claro para pagar varias deudas a la vez que te da resultados visibles pronto: cada deuda que cierras libera su pago, que se suma al ataque contra la siguiente y hace crecer la «bola» [f1]. Un estudio con unas 6 000 personas en un programa de pago de deudas de tarjeta encontró que el número de cuentas cerradas, más que su monto, predecía que terminaran el programa [f2]."
+        },
+        {
+          "t": "p",
+          "texto": "El precio de esa motivación es que puedes pagar más intereses que con el [[metodo-avalancha|método avalancha]], que empieza por la deuda más cara [f1]. El ejemplo de abajo lo mide."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "La lista completa de tus deudas: acreedor, saldo actual, tasa de interés y pago mínimo o cuota (lo encuentras en tus estados de cuenta).",
+            "Tu [[presupuesto-personal|presupuesto]] mensual, para saber cuánto puedes destinar en total a deudas cada mes.",
+            "Un lugar para registrar saldos y pagos: una hoja, una libreta o el plan de deudas del Despacho.",
+            "Recordatorios o domiciliación de los pagos mínimos para no atrasarte en ninguno."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Nunca dejes de pagar los mínimos** de las demás deudas para acelerar una: el atraso trae intereses moratorios, comisiones y daño a tu [[historial-crediticio|historial crediticio]].",
+            "**Primero un colchón pequeño**: si no tienes ahorro, junta un mínimo de emergencia antes de acelerar; si no, el primer imprevisto vuelve a la tarjeta. Ver [[fondo-de-emergencia|fondo de emergencia]].",
+            "**Prioridades aparte**: las deudas con garantía (casa, auto), las pensiones alimenticias y los impuestos tienen consecuencias graves si fallas; mantenlas al corriente sin importar el orden del método.",
+            "**Si no alcanzas ni los mínimos**, el método no basta: habla con tus acreedores para reestructurar, busca asesoría gratuita y evalúa [[consolidar-deudas|consolidar]]; no recurras a prestamistas que agraven el problema ([[creditos-abusivos|créditos abusivos]])."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Deja de endeudarte**: no cargues compras nuevas a las tarjetas que estás pagando."
+            },
+            {
+              "texto": "**Haz la lista** de todas tus deudas y ordénalas de **menor a mayor saldo**, sin mirar la tasa (si dos tienen saldo parecido, pon primero la de tasa más alta)."
+            },
+            {
+              "texto": "**Fija tu pago total mensual** para deudas según tu presupuesto. La diferencia entre ese total y la suma de los mínimos es tu **pago extra**."
+            },
+            {
+              "texto": "**Cada mes paga el mínimo de todas** y destina el pago extra completo a la primera de la lista [f1]."
+            },
+            {
+              "texto": "**Al liquidar una deuda**, toma todo lo que le pagabas (su mínimo más el extra) y súmalo al mínimo de la siguiente de la lista."
+            },
+            {
+              "texto": "**Repite** hasta liquidar la última. Mantén el mismo pago total aunque los mínimos bajen: eso es lo que acelera la bola."
+            },
+            {
+              "texto": "**Registra los saldos cada mes** y actualiza el orden si algo cambia (un saldo nuevo, una tasa distinta)."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Ejemplo.** Tienes tres deudas y puedes pagar 3 500 al mes; los mínimos suman 2 300, así que tu extra es 1 200. Para simplificar, los mínimos son fijos y no hay IVA ni compras nuevas; el interés de cada mes es la tasa anual entre 12 sobre el saldo."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Deuda",
+            "Saldo",
+            "Tasa anual",
+            "Mínimo"
+          ],
+          "filas": [
+            [
+              "A · préstamo",
+              "4 000",
+              "30 %",
+              "300"
+            ],
+            [
+              "B · tarjeta",
+              "18 000",
+              "65 %",
+              "900"
+            ],
+            [
+              "C · crédito de nómina",
+              "30 000",
+              "25 %",
+              "1 100"
+            ]
+          ]
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Método",
+            "Orden",
+            "Deudas liquidadas (mes)",
+            "Meses en total",
+            "Intereses pagados"
+          ],
+          "filas": [
+            [
+              "Bola de nieve",
+              "A → B → C",
+              "A: 3 · B: 13 · C: 21",
+              "21",
+              "18 023"
+            ],
+            [
+              "Avalancha",
+              "B → A → C",
+              "B: 12 · A: 13 · C: 20",
+              "20",
+              "16 764"
+            ],
+            [
+              "Solo mínimos",
+              "—",
+              "B nunca baja",
+              "Nunca terminas",
+              "Sin límite"
+            ]
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "bola-de-nieve.jpg",
+          "alt": "Fotografía en blanco y negro de 1914: mujeres con vestidos largos inclinadas para hacer rodar bolas de nieve en una ladera.",
+          "pie": "Una bola de nieve empieza chica y crece al rodar. El método toma de ahí su nombre: cada deuda saldada libera dinero que se suma al pago de la siguiente."
+        },
+        {
+          "t": "p",
+          "texto": "La bola de nieve te da la primera victoria en el mes 3, frente al mes 12 de la avalancha, a cambio de 1 259 más de intereses y un mes más. Pagando solo los mínimos, la tarjeta B no baja nunca: su primer interés, 18 000 × 0,65 / 12 = 975, ya supera su mínimo de 900. Así trabaja el [[interes-compuesto|interés compuesto]] en tu contra."
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Error",
+            "Qué pasa",
+            "Cómo evitarlo"
+          ],
+          "filas": [
+            [
+              "Seguir usando la tarjeta que pagas",
+              "El saldo vuelve a subir y la bola no avanza.",
+              "Guarda la tarjeta o pásala a una cuenta de solo pagos."
+            ],
+            [
+              "Bajar el pago total cuando bajan los mínimos",
+              "Pierdes el efecto acumulativo y el plan se alarga.",
+              "Mantén fijo el total mensual hasta el final."
+            ],
+            [
+              "Ignorar una deuda carísima porque es grande",
+              "Sus intereses pueden crecer más rápido de lo que pagas.",
+              "Si un mínimo no cubre los intereses, súbelo o adelanta esa deuda (variante híbrida)."
+            ],
+            [
+              "Atrasar un mínimo para pagar más a la pequeña",
+              "Moratorios y daño al historial borran lo ganado.",
+              "Primero todos los mínimos, luego el extra."
+            ],
+            [
+              "No tener colchón",
+              "Un imprevisto te devuelve a la tarjeta.",
+              "Junta un ahorro de emergencia pequeño antes de acelerar."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Avalancha**: el mismo procedimiento ordenando por tasa, de mayor a menor; ahorra más intereses. Ver [[metodo-avalancha|método avalancha]].",
+            "**Híbrida**: liquida primero una o dos deudas muy pequeñas para ganar impulso y luego sigue por tasa.",
+            "**Con consolidación**: si consigues un préstamo a menor tasa para juntar varias deudas, te quedan menos pagos que ordenar. Ver [[consolidar-deudas|consolidar deudas]].",
+            "La tendencia a pagar primero las deudas pequeñas aunque no sean las más caras está documentada en experimentos de economía conductual [f3]: conocerla te ayuda a decidir a conciencia."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Tu saldo total de deudas baja cada mes; si algún mes sube, revisa compras nuevas o intereses moratorios.",
+            "El número de deudas activas baja según el calendario que calculaste.",
+            "Todos los mínimos se pagan a tiempo; tu historial no muestra atrasos.",
+            "Al terminar, el dinero que pagabas en deudas pasa a ahorro en vez de a nuevas compras a crédito."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Armar mi bola de nieve",
+    "texto": "Registra tus deudas en el plan de deudas del Despacho, ordénalas de menor a mayor saldo y anota cada pago para ver cómo se van cerrando."
+  },
+  "comprueba": [
+    {
+      "p": "En la bola de nieve, ¿a qué deuda va el dinero extra?",
+      "o": [
+        "A la de mayor tasa",
+        "A la de menor saldo",
+        "A la más antigua"
+      ],
+      "c": 1,
+      "x": "Se ordena por saldo, de menor a mayor; la avalancha es la que ordena por tasa."
+    },
+    {
+      "p": "Liquidaste la deuda más pequeña, a la que pagabas 1 500 al mes. ¿Qué haces con ese dinero?",
+      "o": [
+        "Lo gasto: ya terminé una",
+        "Lo sumo al pago de la siguiente deuda de la lista",
+        "Lo reparto entre todas"
+      ],
+      "c": 1,
+      "x": "Ese pago liberado es lo que hace crecer la bola."
+    },
+    {
+      "p": "En el ejemplo, ¿qué cuesta elegir bola de nieve en vez de avalancha?",
+      "o": [
+        "Nada: dan lo mismo",
+        "Unos 1 259 más de intereses y un mes más",
+        "El doble de intereses"
+      ],
+      "c": 1,
+      "x": "18 023 frente a 16 764 de intereses y 21 meses frente a 20; a cambio, la primera deuda cae en el mes 3."
+    },
+    {
+      "p": "Una tarjeta cobra 975 de interés al mes y su mínimo es 900. Si solo pagas el mínimo, ¿qué pasa?",
+      "o": [
+        "Baja despacio",
+        "No baja nunca: crece",
+        "Se liquida en un año"
+      ],
+      "c": 1,
+      "x": "Si el pago no cubre el interés, la diferencia se suma al saldo y la deuda crece."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Con bola de nieve cierras tu primera deuda en el mes 3; con avalancha, en el mes 12. ¿Cuál eliges?"
+    },
+    {
+      "tipo": "error",
+      "texto": "Bajar lo que pagas cuando bajan los mínimos: así la bola de nieve se derrite."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "¿Vale la pena pagar un poco más de intereses a cambio de ver victorias pronto?"
+    }
+  ]
+}

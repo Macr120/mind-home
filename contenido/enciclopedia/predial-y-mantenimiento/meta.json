@@ -1,0 +1,17 @@
+{
+  "id": "predial-y-mantenimiento",
+  "codigo": "8.1.50",
+  "temaId": "eco-vivienda",
+  "plantilla": "concepto",
+  "cuartos": [{ "plantillaId": "despacho", "seccion": "gastos" }],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    { "id": "f1", "titulo": "Constitución Política de los Estados Unidos Mexicanos, art. 115, fracción IV", "autor": "Cámara de Diputados del H. Congreso de la Unión", "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf" },
+    { "id": "f2", "titulo": "Ley de Propiedad en Condominio de Inmuebles para el Distrito Federal (hoy Ciudad de México)", "autor": "Asamblea Legislativa del Distrito Federal", "anio": 2011 },
+    { "id": "f3", "titulo": "Owning a Home: property taxes, homeowners association fees and maintenance", "autor": "Consumer Financial Protection Bureau (CFPB)", "url": "https://www.consumerfinance.gov/owning-a-home/" }
+  ],
+  "imagenes": [],
+  "revisada": "2026-12-02",
+  "version": 1
+}

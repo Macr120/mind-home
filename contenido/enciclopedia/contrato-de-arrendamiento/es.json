@@ -1,0 +1,217 @@
+{
+  "titulo": "Contrato de arrendamiento",
+  "esencial": "Es el contrato por el que el arrendador te concede el uso temporal de un inmueble a cambio de una renta. Debe fijar por escrito la renta, el plazo, la garantía, el estado del inmueble y las obligaciones de cada parte; la ley civil de cada país (en México, de cada estado) pone reglas mínimas que el contrato no puede quitar.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Hay arrendamiento cuando una parte se obliga a conceder el uso o goce temporal de una cosa y la otra a pagar por ello un precio cierto, la **renta** [f1]. Es un [[que-es-un-contrato|contrato]] bilateral y oneroso: los dos se obligan y los dos obtienen algo. No transmite la propiedad: el inquilino solo usa el inmueble durante un tiempo."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Término",
+            "Significado"
+          ],
+          "filas": [
+            [
+              "Arrendador",
+              "Quien da el inmueble en renta; suele ser el dueño o alguien autorizado por él."
+            ],
+            [
+              "Arrendatario o inquilino",
+              "Quien usa el inmueble y paga la renta."
+            ],
+            [
+              "Fiador u obligado solidario",
+              "Tercero que responde si el inquilino no paga. Ver [[deposito-fiador-y-aval|depósito, fiador y aval]]."
+            ],
+            [
+              "Depósito en garantía",
+              "Dinero que el inquilino entrega al inicio para cubrir adeudos o daños; se devuelve al final si no los hay."
+            ],
+            [
+              "Plazo",
+              "Tiempo que dura el contrato. En el Código Civil Federal de México, el arrendamiento de vivienda no puede exceder de 10 años [f1]."
+            ],
+            [
+              "Subarriendo",
+              "Rentar a otro todo o parte del inmueble. Sin consentimiento del arrendador no se permite [f1]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Los [[elementos-de-un-contrato|elementos]] de cualquier contrato se aplican aquí, pero la vivienda tiene reglas propias, porque está en juego dónde vive una familia. Las fija la ley civil, cambia **según el país** y, en México, según el estado. Como ejemplo, el Código Civil Federal exige que el contrato de vivienda se haga **por escrito** (si falta, la culpa se imputa al arrendador) y que contenga, como mínimo [f1]:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "Nombres del arrendador y del arrendatario.",
+            "Ubicación y descripción detallada del inmueble, sus instalaciones y accesorios, y el estado en que están.",
+            "Monto de la renta (en moneda nacional), forma y fecha de pago.",
+            "La garantía, si la hay.",
+            "Mención expresa de que el destino es habitacional.",
+            "El plazo del contrato.",
+            "Las obligaciones adicionales que acuerden las partes."
+          ]
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "El arrendador debe",
+            "El inquilino debe"
+          ],
+          "filas": [
+            [
+              "Entregar el inmueble en estado de servir para vivir, con higiene y seguridad.",
+              "Pagar la renta en la forma y el tiempo convenidos."
+            ],
+            [
+              "Hacer las reparaciones necesarias para conservarlo.",
+              "Responder de los daños que cause por su culpa o la de quienes viven con él."
+            ],
+            [
+              "No estorbar el uso del inmueble, salvo reparaciones urgentes, y garantizar su uso pacífico.",
+              "Usarlo solo para lo convenido (vivienda) y hacer las reparaciones menores de uso diario."
+            ],
+            [
+              "Responder por defectos ocultos anteriores a la renta.",
+              "Devolverlo como lo recibió, salvo el desgaste por el tiempo."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Así lo establece, por ejemplo, el Código Civil Federal [f1]. Otras reglas del mismo código para vivienda: la duración mínima es de **un año** para ambas partes salvo pacto en contrario; la renta se paga por meses vencidos si no se acordó otra cosa; el contrato no termina por la muerte del arrendador ni del inquilino, y quienes vivían con este pueden continuarlo; y si el plazo termina y el inquilino sigue sin oposición, el contrato continúa por tiempo indeterminado [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "En la **Ciudad de México**, desde la reforma de 2024 la renta de vivienda solo puede subir una vez al año y el aumento no puede superar la [[inflacion|inflación]] del año anterior que reporta el Banco de México; la Suprema Corte validó esa regla en 2026 y también un registro digital de contratos a cargo del gobierno local [f2][f3]."
+        },
+        {
+          "t": "imagen",
+          "archivo": "cartel-renta.jpg",
+          "alt": "Placa metálica en la fachada de un edificio con la leyenda «Ministerio de Trabajo. Esta casa goza de los beneficios de la Ley de 23 de nov. de 1944 y es de renta limitada», sobre el número 517.",
+          "pie": "Placa de un edificio «de renta limitada» por una ley de 1944: un ejemplo histórico de control de rentas."
+        },
+        {
+          "t": "p",
+          "texto": "Cómo termina: al cumplirse el plazo; por acuerdo de las partes; o por **rescisión**. El arrendador puede pedirla, entre otras causas, por falta de pago, por usar el inmueble para otro fin, por subarrendar sin permiso o por daños graves; el inquilino, por ejemplo, si el arrendador no hace las reparaciones necesarias [f1]. Ver [[incumplimiento-de-contrato|incumplimiento de contrato]]."
+        },
+        {
+          "t": "nota",
+          "texto": "Según el país, la ley de vivienda en renta puede ser muy distinta: plazos mínimos más largos, topes al depósito o a los aumentos, o procedimientos especiales de desalojo. Revisa la de tu país o estado antes de firmar."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Es tu prueba**: si hay conflicto, lo escrito y los recibos de pago valen más que cualquier acuerdo de palabra.",
+            "**El inventario protege tu depósito**: si recibiste el inmueble sin una descripción de su estado, la ley presume que lo recibiste en buen estado [f1]. Anota y fotografía todo al entrar.",
+            "**Las cláusulas que contradicen la ley no valen**: por ejemplo, renunciar a reglas que la ley declara irrenunciables. Ver [[clausulas-abusivas|cláusulas abusivas]].",
+            "**Leerlo antes de firmar evita sorpresas** con aumentos, penas por salir antes, quién paga mantenimiento, predial o reparaciones, y cómo se devuelve el depósito. Ver [[antes-de-firmar|antes de firmar un contrato]].",
+            "Si rentas mediante una inmobiliaria que cobra por su servicio, en México puedes presentar queja ante Profeco por ese servicio; los conflictos entre arrendador e inquilino se resuelven ante los tribunales civiles o por mediación [f4]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "Lo que dice la ley (ejemplo: México)"
+          ],
+          "filas": [
+            [
+              "«Si no hay contrato firmado, no hay arrendamiento.»",
+              "El arrendamiento existe si hay uso y renta; la falta de forma escrita se le imputa al arrendador [f1]."
+            ],
+            [
+              "«El dueño puede entrar cuando quiera, es su casa.»",
+              "Mientras dure el contrato debe garantizar el uso pacífico y no estorbarlo, salvo reparaciones urgentes [f1]."
+            ],
+            [
+              "«El casero puede subir la renta cuando quiera.»",
+              "Durante el plazo rige la renta pactada; en la Ciudad de México, además, el aumento anual tiene tope [f3]."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Anotar la renta en el Despacho",
+    "texto": "Registra la renta como gasto fijo mensual en Gastos para ver cuánto pesa en tu presupuesto."
+  },
+  "comprueba": [
+    {
+      "p": "Recibiste el departamento sin inventario ni fotos y al salir el dueño reclama daños. ¿Qué presume la ley mexicana?",
+      "o": [
+        "Que lo recibiste en mal estado",
+        "Que lo recibiste en buen estado, salvo prueba en contrario",
+        "Nada: el dueño debe demostrarlo todo"
+      ],
+      "c": 1,
+      "x": "Sin descripción del estado, se presume que lo recibiste en buen estado; por eso el inventario te protege a ti también."
+    },
+    {
+      "p": "¿Quién debe hacer las reparaciones necesarias para que la vivienda siga siendo habitable?",
+      "o": [
+        "El inquilino",
+        "El arrendador",
+        "Quien las note primero"
+      ],
+      "c": 1,
+      "x": "El arrendador debe conservar el inmueble; al inquilino le tocan solo los deterioros menores del uso diario."
+    },
+    {
+      "p": "Termina el plazo del contrato y sigues viviendo ahí pagando, sin que nadie se oponga. ¿Qué pasa según el Código Civil Federal?",
+      "o": [
+        "Debes salir de inmediato",
+        "El contrato continúa por tiempo indeterminado",
+        "Se renueva automáticamente por otro año con aumento libre"
+      ],
+      "c": 1,
+      "x": "Sigue por tiempo indeterminado y cualquiera de las partes puede darlo por terminado con aviso previo."
+    },
+    {
+      "p": "¿Puedes subarrendar un cuarto del departamento sin permiso del arrendador?",
+      "o": [
+        "Sí, si pagas la renta a tiempo",
+        "No: hace falta su consentimiento y hacerlo sin él es causa de rescisión",
+        "Sí, si es por menos de un año"
+      ],
+      "c": 1,
+      "x": "Subarrendar sin consentimiento te hace responder de los daños y permite al arrendador rescindir el contrato."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "error",
+      "texto": "No hacer inventario con fotos al entrar: la ley presume que recibiste todo en buen estado."
+    },
+    {
+      "tipo": "dato",
+      "texto": "En la Ciudad de México la renta de vivienda no puede subir más que la inflación del año anterior."
+    },
+    {
+      "tipo": "mito",
+      "texto": "«El dueño puede entrar cuando quiera»: la ley le obliga a respetar tu uso pacífico."
+    }
+  ]
+}

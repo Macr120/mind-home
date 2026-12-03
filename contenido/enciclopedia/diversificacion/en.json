@@ -1,0 +1,237 @@
+{
+  "titulo": "Diversification",
+  "esencial": "Diversifying means spreading money across investments that don't rise and fall at the same time, so that the poor result of one weighs little on the total. It reduces risk without necessarily lowering expected return, but it doesn't eliminate the risk of the whole market falling.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "It is \"don't put all your eggs in one basket\" turned into numbers. A diversified portfolio combines different investments —companies, sectors, countries, asset types— so that their ups and downs partly offset each other [f3]. The idea was formalized by Harry Markowitz in 1952: a portfolio's risk is not the average of its parts' risks, because it depends on how they move relative to one another [f1]."
+        },
+        {
+          "t": "imagen",
+          "archivo": "frontera-eficiente.png",
+          "alt": "Chart with expected return on the vertical axis and standard deviation on the horizontal axis; several scattered points and a curve enclosing them from above.",
+          "pie": "Markowitz's efficient frontier. The points are individual investments; the curve, the best possible combinations: the most return for each level of risk."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Level",
+            "Example of spreading"
+          ],
+          "filas": [
+            [
+              "Within an asset class",
+              "Many companies instead of just one; bonds from several issuers."
+            ],
+            [
+              "Across asset classes",
+              "Stocks, bonds, cash, real estate. This is called **asset allocation** [f2]."
+            ],
+            [
+              "Geographic and by currency",
+              "Markets in several countries, paying attention to the [[tipo-de-cambio|exchange rate]]."
+            ],
+            [
+              "Over time",
+              "Investing on several dates instead of all at once (reduces the risk of getting in at a bad moment)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "The key is **correlation** ($\\rho$), which ranges from −1 to 1 and measures how much two investments move together. With $\\rho = 1$ they rise and fall identically and combining them does nothing; with $\\rho$ below 1 their ups and downs partly cancel out; with a negative $\\rho$ they tend to move in opposite directions [f4]."
+        },
+        {
+          "t": "p",
+          "texto": "In a simple case —$n$ equally weighted investments with the same volatility $\\sigma$ and the same correlation $\\rho$ between each pair— the portfolio's volatility is $\\sigma_p = \\sigma\\sqrt{1/n + (1-1/n)\\rho}$. As $n$ grows, the first term vanishes and a floor remains: $\\sigma\\sqrt{\\rho}$ [f4]."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "n",
+            "nombre": "Number of investments",
+            "desde": 1,
+            "hasta": 50
+          },
+          "y": {
+            "nombre": "Portfolio volatility (%)"
+          },
+          "series": [
+            {
+              "expr": "100*s*sqrt(1/n+(1-1/n)*q)",
+              "nombre": "Equally weighted portfolio"
+            },
+            {
+              "expr": "100*s*sqrt(q)",
+              "nombre": "Floor: market risk"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "s",
+              "nombre": "Volatility of each investment",
+              "min": 0.1,
+              "max": 0.6,
+              "paso": 0.01,
+              "valor": 0.3,
+              "formato": "%"
+            },
+            {
+              "var": "q",
+              "nombre": "Correlation between them",
+              "min": 0,
+              "max": 1,
+              "paso": 0.05,
+              "valor": 0.3
+            }
+          ],
+          "pie": "Most of the reduction comes with the first few investments. Raise the correlation to 1: the curve goes flat and spreading out no longer helps."
+        },
+        {
+          "t": "p",
+          "texto": "With the starting values (30% volatility and a correlation of 0.3), a single stock has 30% volatility; ten, about 18.2%; twenty, about 17.4%; and the floor is 16.4%. The part that doesn't go away is **systematic** or market risk; the part that does is each company's **specific risk** [f4]."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "You have 100,000 in the stock of a single company and the company goes bankrupt. What if you had instead spread it equally across 25 companies?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Concentrated: you lose what you invested in that company.",
+          "tex": "100{,}000 \\to 0"
+        },
+        {
+          "texto": "Spread out: each company weighs 4%; one bankruptcy costs you 4,000, and the other 24 carry on.",
+          "tex": "100{,}000 / 25 = 4{,}000"
+        },
+        {
+          "texto": "Diversification doesn't prevent the bankruptcy, but it means a single blow doesn't decide your result."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**It's the closest thing to a free improvement**: removing specific risk doesn't require giving up expected return, because the market pays no premium for a risk that can be eliminated [f4]. More in [[riesgo-y-rendimiento|risk and return]].",
+            "**Funds make it accessible**: with little money, a [[fondos-de-inversion|mutual fund]] or an [[fondos-indexados-y-etf|index fund or ETF]] gives you hundreds of companies at once.",
+            "**Asset allocation dominates the long-term result** and is matched to your [[horizonte-de-inversion|horizon]] and risk tolerance [f2].",
+            "**Rebalancing maintains it**: over time, whatever rises most weighs more; periodically returning to your chosen percentages keeps the portfolio from concentrating on its own [f2]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "What actually happens"
+          ],
+          "filas": [
+            [
+              "\"I have five funds, so I'm diversified\"",
+              "If all five invest in the same large companies of one country, you're concentrated and paying more fees."
+            ],
+            [
+              "\"Diversifying protects me from any drop\"",
+              "Not from market risk: in the [[crisis-financiera-de-2008|2008 crisis]] almost all stocks fell at once, and correlations tend to rise in crises."
+            ],
+            [
+              "\"My house and my job don't count\"",
+              "They do: if you work for a company and also have almost everything invested in its stock, a bad year hits you twice. The same goes for having everything in [[bienes-raices-como-inversion|real estate]] in a single city."
+            ],
+            [
+              "\"More pieces is always better\"",
+              "Beyond a few dozen well-spread investments, adding more barely reduces risk and can add costs."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Correlations and volatilities are estimated from past data and change over time; the formula in the example is a teaching simplification. Diversifying doesn't guarantee gains or protect against losses in a falling market [f2]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "See my net worth",
+    "texto": "In Net worth · Assets, record your investments separately and see what part of your money depends on a single thing."
+  },
+  "comprueba": [
+    {
+      "p": "Two investments have a correlation of 1. How much risk does combining them remove?",
+      "o": [
+        "A lot",
+        "None",
+        "Half"
+      ],
+      "c": 1,
+      "x": "With a correlation of 1 they move exactly alike: their ups and downs don't offset each other."
+    },
+    {
+      "p": "What risk remains even if you own hundreds of companies?",
+      "o": [
+        "Each company's specific risk",
+        "Market or systematic risk",
+        "None"
+      ],
+      "c": 1,
+      "x": "Specific risk gets diluted; the risk that affects the whole market at once remains."
+    },
+    {
+      "p": "You work for a company and have almost all your savings in its stock. What's the problem?",
+      "o": [
+        "None, you know it well",
+        "If the company does badly, you lose your job and your savings at the same time",
+        "Only a tax problem"
+      ],
+      "c": 1,
+      "x": "Your income and your investment depend on the same risk: it's double concentration."
+    },
+    {
+      "p": "What does rebalancing a portfolio do?",
+      "o": [
+        "Sell everything every year",
+        "Return to the percentages you chose",
+        "Buy whatever rose the most"
+      ],
+      "c": 1,
+      "x": "It corrects the extra weight gained by the pieces that rose most and keeps the risk you chose."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "With 25 equally weighted companies, one bankruptcy costs you only 4% of the total."
+    },
+    {
+      "tipo": "error",
+      "texto": "Having five funds that buy the same companies and believing you're diversified."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Why didn't owning a hundred stocks save you in 2008?"
+    }
+  ]
+}

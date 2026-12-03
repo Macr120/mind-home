@@ -1,0 +1,204 @@
+{
+  "titulo": "Créditos abusivos e empréstimos informais",
+  "esencial": "Um crédito é abusivo quando seu custo é desproporcional, suas condições são escondidas ou ele é cobrado com ameaças; os empréstimos informais (agiotas, «gota a gota», aplicativos não registrados) costumam reunir as três coisas. Antes de pedir, verifique se o credor está registrado, exija o custo anual por escrito e nunca pague adiantado nem dê acesso aos seus contatos.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Chamamos de **crédito abusivo** aquele que se aproveita da necessidade ou da desinformação de quem pede: cobra juros e encargos muito acima do usual, esconde o custo real, impõe [[clausulas-abusivas|cláusulas abusivas]] ou cobra com intimidação. Um **empréstimo informal** é aquele concedido por alguém de fora do sistema financeiro regulado: não é supervisionado, não oferece contrato claro nem custo anual e, se houver abuso, é mais difícil se defender."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Forma",
+            "Como opera"
+          ],
+          "filas": [
+            [
+              "Credor particular («agiota», «usurário»)",
+              "Empresta em dinheiro vivo com juros semanais ou mensais altíssimos; às vezes exige assinar notas promissórias em branco ou deixar documentos ou bens."
+            ],
+            [
+              "«Gota a gota»",
+              "Empréstimo informal com cobrança diária em pessoa; o atraso é punido com multas e ameaças."
+            ],
+            [
+              "Aplicativos «montadeudas» (de cobrança extorsiva)",
+              "Prometem crédito expresso sem requisitos, pedem acesso a contatos, fotos e arquivos e depois extorquem expondo ou ameaçando a vítima e seus conhecidos; não são registrados na CONDUSEF, o órgão mexicano de defesa do consumidor financeiro [f1]."
+            ],
+            [
+              "Empréstimos de dia de pagamento (payday)",
+              "Legais em alguns lugares: poucos dias de prazo e uma cobrança fixa que, anualizada, dá taxas de centenas por cento [f2]."
+            ],
+            [
+              "Golpe do adiantamento",
+              "Aprovam um empréstimo que nunca chega depois de cobrar de você tarifa, seguro ou «despesas de análise» [f1]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**O custo se esconde no prazo curto.** Uma cobrança que parece pequena se torna enorme ao ser anualizada: nos EUA, uma cobrança de 15 a cada 100 em um empréstimo de duas semanas equivale a uma APR de quase 400 % [f2]. Ver [[tasa-de-interes-y-costo-total|taxa de juros e custo total]]."
+        },
+        {
+          "t": "p",
+          "texto": "**O ciclo de renovação.** Como o prazo é muito curto, muitas pessoas não conseguem devolver o dinheiro e pedem outro empréstimo para pagar o primeiro, somando encargos sobre encargos. As cobranças com ameaças pressionam a pagar primeiro o credor abusivo e a deixar de lado outras dívidas e gastos básicos."
+        },
+        {
+          "t": "p",
+          "texto": "**Sinais de alerta** [f1] [f5]:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "Não aparece no registro oficial de instituições financeiras (no México, o SIPRES da CONDUSEF).",
+            "Pede dinheiro adiantado para «liberar» o empréstimo.",
+            "O aplicativo pede acesso aos seus contatos, galeria, arquivos ou microfone. Ver [[proteccion-de-datos-personales|proteção de dados pessoais]].",
+            "Não há contrato, nem taxa, nem custo anual (CAT) por escrito, ou pressionam você a decidir na hora.",
+            "Não se importa com a sua capacidade de pagamento nem com o seu histórico: «sem consulta, sem requisitos».",
+            "Prazos de dias ou cobranças diárias, e multas por qualquer atraso."
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**O que diz a lei (o México como exemplo).** A Suprema Corte decidiu em 2014 que a liberdade de pactuar juros tem como limite a usura e que o juiz pode reduzir de ofício, de maneira prudente, juros notoriamente usurários [f3]. Além disso, o Código Penal Federal pune como fraude obter vantagens usurárias aproveitando-se da ignorância ou das más condições econômicas de uma pessoa [f4]. Em outros países há tetos legais de taxa ou leis contra a usura; as regras mudam conforme o país."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Um aplicativo «empresta» 1.000 a você por 7 dias, mas deposita só 700 porque desconta 300 de tarifa, e depois de 7 dias cobra 1.000. Quanto isso custa em termos anuais?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Custo por semana sobre o que você realmente recebeu.",
+          "tex": "\\frac{300}{700} \\approx 42{,}86\\,\\% \\text{ em 7 dias}"
+        },
+        {
+          "texto": "Anualizado de forma simples, como se calcula uma APR.",
+          "tex": "42{,}86\\,\\% \\cdot \\frac{365}{7} \\approx 2.235\\,\\% \\text{ ao ano}"
+        },
+        {
+          "texto": "Se, no vencimento, você pedir outro empréstimo igual para pagá-lo, a cobrança se repete toda semana: em um mês você teria pago mais do que recebeu."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Verifique antes de pedir**: consulte o registro da CONDUSEF (SIPRES) ou de um órgão equivalente e compare a taxa e o CAT [f1] [f5].",
+            "**Procure alternativas reguladas**: um [[prestamos-personales|empréstimo pessoal]] ou consignado, uma cooperativa registrada, o penhor em uma instituição supervisionada ou negociar com seus credores.",
+            "**Se você já caiu**: não pague «tarifas para liberar»; guarde provas (capturas de tela, mensagens, números); registre sua reclamação na CONDUSEF e, se houver ameaças ou extorsão, denuncie à polícia ou ao Ministério Público. Ver [[presentar-una-queja|registrar uma reclamação]].",
+            "**Prevenir é o mais barato**: uma [[fondo-de-emergencia|reserva de emergência]], mesmo pequena, evita depender de agiotas em uma urgência."
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "casa-empeno.jpg",
+          "alt": "Fachada azul de uma casa de penhores com letreiros vermelhos que anunciam dinheiro imediato e empréstimos.",
+          "pie": "Uma casa de penhores na Louisiana, Estados Unidos, anuncia «dinheiro imediato». O empréstimo rápido costuma sair caro: compare seu custo total antes de aceitar."
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Ideia",
+            "O que acontece na realidade"
+          ],
+          "filas": [
+            [
+              "«Se está na loja de aplicativos, é legal»",
+              "Estar publicado não significa estar autorizado; verifique o registro oficial [f1]."
+            ],
+            [
+              "«É pouco dinheiro, os juros não importam»",
+              "Em prazos curtos, encargos pequenos equivalem a taxas anuais de centenas ou milhares por cento [f2]."
+            ],
+            [
+              "«Assinei, então tenho que pagar o que disserem»",
+              "No México, juros notoriamente usurários podem ser reduzidos na Justiça [f3]; procure orientação antes de pagar sob pressão."
+            ],
+            [
+              "«Os bancos também podem me pedir acesso aos meus contatos»",
+              "As instituições reguladas não pedem que você baixe outro aplicativo nem acesso às suas informações confidenciais [f1]."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Ver minhas dívidas em Finanças",
+    "texto": "Registre no plano de dívidas de Finanças qualquer empréstimo informal com o seu custo real, para decidir qual quitar primeiro."
+  },
+  "comprueba": [
+    {
+      "p": "Um aplicativo oferece um empréstimo imediato se você der acesso aos seus contatos. O que você faz?",
+      "o": [
+        "Aceito: assim verificam minha identidade",
+        "Desinstalo: é um sinal típico de fraude",
+        "Dou acesso só à galeria"
+      ],
+      "c": 1,
+      "x": "Pedir contatos, fotos ou arquivos é a porta para a extorsão; as instituições reguladas não fazem isso."
+    },
+    {
+      "p": "Um empréstimo de 2 semanas cobra 15 a cada 100. A que taxa anual isso equivale aproximadamente?",
+      "o": [
+        "15 %",
+        "30 %",
+        "Quase 400 %"
+      ],
+      "c": 2,
+      "x": "15 % a cada duas semanas, multiplicado pelas cerca de 26 quinzenas do ano, dá quase 400 %."
+    },
+    {
+      "p": "Qual é a primeira coisa a verificar antes de pedir um empréstimo a uma instituição desconhecida?",
+      "o": [
+        "Se tem boas avaliações",
+        "Se está no registro oficial (no México, o SIPRES)",
+        "Se deposita rápido"
+      ],
+      "c": 1,
+      "x": "O registro confirma que é uma entidade reconhecida pela autoridade e que você pode reclamar junto a ela."
+    },
+    {
+      "p": "Cobram multas de você e ameaçam publicar suas fotos se você não pagar. O que cabe fazer?",
+      "o": [
+        "Pagar o que pedirem para que parem",
+        "Guardar provas, reclamar à autoridade financeira e denunciar a extorsão",
+        "Pedir outro empréstimo para pagá-los"
+      ],
+      "c": 1,
+      "x": "A ameaça é um crime à parte da dívida; pagar sob pressão costuma trazer novas exigências."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Receber 700 e devolver 1.000 em uma semana equivale a mais de 2.000 % ao ano."
+    },
+    {
+      "tipo": "mito",
+      "texto": "«Se o aplicativo está na loja, é legal»: não necessariamente."
+    },
+    {
+      "tipo": "error",
+      "texto": "Dar a um aplicativo de empréstimos acesso aos seus contatos e fotos."
+    }
+  ]
+}

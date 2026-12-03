@@ -1,0 +1,150 @@
+{
+  "titulo": "Poupança automática",
+  "esencial": "Programe uma transferência recorrente, no mesmo dia em que você recebe, da sua conta-salário para uma conta de poupança separada. Assim a poupança sai antes que você possa gastá-la («pague-se primeiro») e não depende da sua força de vontade a cada mês.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Fazer com que poupar seja o que acontece **se você não fizer nada**, em vez de algo que precisa decidir a cada quinzena. A inércia, que costuma jogar contra, trabalha a seu favor: quando uma empresa nos Estados Unidos inscreveu por padrão seus novos funcionários no plano de aposentadoria, a participação chegou a 86 %, contra 37 % entre os que precisavam se inscrever por conta própria, e muitos ficaram com a contribuição predefinida [f2]."
+        },
+        {
+          "t": "p",
+          "texto": "É uma aplicação direta da [[economia-del-comportamiento|economia comportamental]]: decidir uma vez, quando você está tranquilo, protege a poupança das decisões do dia a dia. O CFPB, órgão de proteção ao consumidor financeiro dos Estados Unidos, recomenda automatizar transferências como uma das formas de construir a [[fondo-de-emergencia|reserva de emergência]] [f1]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "A conta onde você recebe, com acesso ao app ou internet banking oficial.",
+            "Uma conta ou subconta de poupança separada, numa instituição regulada. Melhor se não tiver cartão de débito vinculado, para não ser tão fácil gastá-la.",
+            "A data do seu pagamento e um valor ou porcentagem que caiba no seu [[presupuesto-personal|orçamento]].",
+            "Se o seu empregador permitir, a opção de dividir o depósito do salário entre duas contas [f1]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Programe a transferência **depois** que o pagamento cair e fique de olho no saldo da conta de origem: se não for suficiente, você pode gerar tarifas ou cheque especial [f1].",
+            "Configure-a você mesmo no app ou portal oficial do seu banco; ninguém legítimo vai pedir suas senhas ou códigos para fazer isso por você.",
+            "Guarde a poupança em instituições reguladas: no México, o IPAB, o fundo garantidor de depósitos, protege os depósitos bancários até 400.000 UDIS por pessoa e por banco [f4].",
+            "Antes de contratar um produto de poupança programada, veja se ele cobra tarifa ou penaliza o resgate antecipado; sua reserva de emergência deve poder ser sacada sem castigo.",
+            "Mantenha sempre a possibilidade de pausar ou cancelar a transferência se a sua situação mudar."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            { "texto": "**Decida quanto.** Uma porcentagem da renda líquida é mais fácil de aumentar que um valor fixo. Se você está começando do zero, um valor pequeno que você nem note é melhor que um grande que você cancele no segundo mês; a [[regla-50-30-20|regra 50/30/20]] sugere chegar a 20 % entre poupança e dívidas." },
+            { "texto": "**Decida para onde.** Uma conta por objetivo: primeiro a reserva de emergência, depois as suas [[metas-de-ahorro|metas]]. Dê a cada subconta o nome do seu propósito." },
+            { "texto": "**Escolha a data**: o próprio dia do pagamento ou o dia útil seguinte. Se você recebe por quinzena, programe uma transferência em cada quinzena." },
+            { "texto": "**Programe-a** no internet banking como transferência recorrente, ou peça ao seu empregador para dividir o depósito do salário [f1]." },
+            { "texto": "**Ajuste o orçamento**: o que fica na conta-salário é o que existe para o mês. Não conte com a poupança para gastos." },
+            { "texto": "**Faça-a subir sozinha.** Comprometa-se hoje a aumentar a porcentagem a cada aumento de salário. Com esse esquema («Poupe Mais Amanhã»), os participantes de um estudo passaram de poupar em média 3,5 % do salário para 13,6 % em 40 meses [f3]." },
+            { "texto": "**Revise a cada seis meses** ou quando sua renda mudar: valor, destino e se você já chegou a alguma meta para redirecionar a transferência." }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Erro", "O que acontece", "Como evitar"],
+          "filas": [
+            ["Programá-la antes do dia do pagamento", "Saldo insuficiente, recusa ou tarifa.", "Ponha-a no dia do pagamento ou no dia útil seguinte."],
+            ["Começar com um valor que não cabe", "Em dois meses você saca o dinheiro ou cancela.", "Comece baixo e aumente a cada reajuste."],
+            ["Poupança e gasto na mesma conta", "A «poupança» é gasta sem você perceber.", "Conta separada, de preferência sem cartão."],
+            ["Automatizar e esquecer para sempre", "Metas cumpridas que continuam recebendo dinheiro ou valores que ficaram pequenos.", "Revisão a cada seis meses."],
+            ["Sacar da poupança para gastos correntes", "O hábito se rompe e a reserva nunca cresce.", "Se você saca todo mês, o valor está alto demais: reduza-o, não saque."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Forma", "Como funciona", "Observação"],
+          "filas": [
+            ["Transferência recorrente", "Seu banco move um valor fixo na data que você escolher.", "A mais comum; muda-se pelo app."],
+            ["Salário dividido", "Seu empregador deposita uma parte direto na conta de poupança [f1].", "Nem todos os empregadores oferecem."],
+            ["Arredondamento", "Cada compra no débito é arredondada e a diferença vai para a poupança.", "Útil para começar; costuma dar valores pequenos."],
+            ["Contribuições voluntárias para a aposentadoria", "Agendar um débito periódico para a sua conta de aposentadoria, conforme o sistema do seu país permita.", "Veja [[ahorro-para-el-retiro|poupança para a aposentadoria]]; confira as regras de resgate antecipado."],
+            ["Inscrição automática pelo empregador", "O plano da empresa inscreve você por padrão e você pode sair [f2].", "Comum em alguns países; confira a porcentagem que lhe atribuem."]
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Se sua renda muda muito de um mês para outro, automatize um valor baixo e seguro e complemente à mão nos meses bons; veja [[presupuesto-con-ingresos-variables|orçamento com renda variável]]."
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "A transferência aparece nos seus lançamentos a cada período sem que você precise fazer nada.",
+            "Você está há três meses ou mais sem sacar dinheiro da poupança para gastos correntes.",
+            "O saldo da conta de poupança cresce no ritmo esperado (aporte × períodos, mais rendimentos).",
+            "Você sabe em que data fará o próximo aumento da porcentagem."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Registrar meus aportes em Finanças",
+    "texto": "Em Metas › Poupança/Investimento crie a meta para a qual vai a sua transferência e registre cada aporte para ver quanto falta e quando você chega lá."
+  },
+  "comprueba": [
+    {
+      "p": "Em que dia convém programar a transferência automática?",
+      "o": ["Cinco dias antes do pagamento", "No dia do pagamento ou no dia útil seguinte", "No último dia do mês, com o que sobrar"],
+      "c": 1,
+      "x": "Assim o dinheiro já caiu e a poupança sai antes que você o gaste."
+    },
+    {
+      "p": "No estudo de Madrian e Shea, o que aumentou a participação no plano de aposentadoria?",
+      "o": ["Um bônus em dinheiro", "Inscrever os funcionários por padrão, com opção de sair", "Uma palestra de educação financeira"],
+      "c": 1,
+      "x": "Com a inscrição automática participaram 86 %, contra 37 % quando era preciso se inscrever por conta própria."
+    },
+    {
+      "p": "Todo mês você acaba sacando dinheiro da poupança para chegar ao fim do mês. O que você ajusta?",
+      "o": ["Reduzo o valor automático para um que realmente caiba", "Cancelo a poupança", "Continuo igual: é normal"],
+      "c": 0,
+      "x": "Um valor menor que é respeitado constrói mais do que um grande que se desfaz todo mês."
+    },
+    {
+      "p": "Que ideia o esquema «Poupe Mais Amanhã» usa?",
+      "o": ["Poupar todo o aumento de salário de uma vez", "Comprometer-se hoje a aumentar a porcentagem a cada aumento futuro", "Poupar só em dezembro"],
+      "c": 1,
+      "x": "Aumentar a poupança quando o salário sobe evita a sensação de que a renda disponível diminui."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "dato", "texto": "A inscrição por padrão elevou a participação num plano de poupança de 37 % para 86 %." },
+    { "tipo": "mito", "texto": "«Para poupar é preciso força de vontade»: é preciso uma transferência programada." },
+    { "tipo": "pregunta", "texto": "E se a sua poupança subisse sozinha toda vez que o seu salário aumenta?" }
+  ]
+}

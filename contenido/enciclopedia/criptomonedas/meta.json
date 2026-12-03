@@ -1,0 +1,56 @@
+{
+  "id": "criptomonedas",
+  "codigo": "8.1.21",
+  "temaId": "eco-inversion",
+  "plantilla": "concepto",
+  "cuartos": [
+    {
+      "plantillaId": "despacho",
+      "seccion": "criptos"
+    }
+  ],
+  "relacionadas": [],
+  "aviso": "finanzas",
+  "fuentes": [
+    {
+      "id": "f1",
+      "titulo": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+      "autor": "Satoshi Nakamoto",
+      "url": "https://bitcoin.org/bitcoin.pdf"
+    },
+    {
+      "id": "f2",
+      "titulo": "Annual Economic Report 2018, cap. V: Cryptocurrencies: looking beyond the hype",
+      "autor": "Banco de Pagos Internacionales (BIS)",
+      "url": "https://www.bis.org/publ/arpdf/ar2018e5.htm"
+    },
+    {
+      "id": "f3",
+      "titulo": "Crypto Assets",
+      "autor": "U.S. Securities and Exchange Commission (Investor.gov)",
+      "url": "https://www.investor.gov/additional-resources/spotlight/crypto-assets"
+    },
+    {
+      "id": "f4",
+      "titulo": "Crypto Assets",
+      "autor": "FINRA",
+      "url": "https://www.finra.org/investors/investing/investment-products/crypto-assets"
+    },
+    {
+      "id": "f5",
+      "titulo": "Circular 4/2019: disposiciones aplicables a las instituciones de crédito e instituciones de tecnología financiera en las operaciones que realicen con activos virtuales",
+      "autor": "Banco de México",
+      "url": "https://www.banxico.org.mx/marco-normativo/normativa-emitida-por-el-banco-de-mexico/circular-4-2019/%7B8D7769AF-03F6-701A-68AA-EF25A73AD035%7D.pdf"
+    }
+  ],
+  "imagenes": [
+    {
+      "archivo": "cartera-papel.png",
+      "autor": "LoganDeveloper",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:A_paper_printable_Bitcoin_wallet_consisting_of_one_bitcoin_address_for_receiving_and_the_corresponding_private_key_for_spending.svg"
+    }
+  ],
+  "revisada": "2026-12-02",
+  "version": 1
+}

@@ -1,0 +1,231 @@
+{
+  "titulo": "The 50/30/20 rule",
+  "esencial": "A guide for dividing net income: about 50% for needs, 30% for wants and 20% for savings and extra debt payments. It is a starting point, not a law: on low incomes, needs often exceed 50%.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "It was proposed by Elizabeth Warren and her daughter Amelia Warren Tyagi in the book *All Your Worth* (2005) as a simple way to balance a [[presupuesto-personal|personal budget]] without keeping dozens of categories [f1]. It applies to **net income**, that is, what arrives after taxes and payroll deductions."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Block",
+            "What goes in",
+            "Test for classifying"
+          ],
+          "filas": [
+            [
+              "50% Needs",
+              "Housing, basic utilities, groceries, transportation to work, mandatory insurance, childcare and the [[pago-minimo|minimum payment]] on debts.",
+              "Would you have to pay it even if you lost your job tomorrow? [f1]"
+            ],
+            [
+              "30% Wants",
+              "Eating out, entertainment, subscriptions, clothing beyond the basics, travel, upgrades you could put off.",
+              "Could you go without it for a month with no serious consequences?"
+            ],
+            [
+              "20% Savings and debt",
+              "[[fondo-de-emergencia|Emergency fund]], [[ahorro-para-el-retiro|retirement savings]], goals and investing; also what you pay on your debts **above** the minimum.",
+              "Does it improve your future situation?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "Work out your monthly net income (if you're paid twice a month, add both paychecks; if your income varies, use a low month)."
+            },
+            {
+              "texto": "Multiply by 0.5, 0.3 and 0.2 to get the three caps."
+            },
+            {
+              "texto": "Classify each expense with the test in the table. A single item can be split: groceries are a need; food delivery is a want."
+            },
+            {
+              "texto": "Compare your actual split with the ideal one and decide which block to adjust."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "The rule doesn't say what to spend on within each block: it only sets limits on the three big ones. That makes it easy to keep up, and for the same reason it is no substitute for detailed tracking when you need to find out where the money goes."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "I",
+            "nombre": "Monthly net income",
+            "desde": 5000,
+            "hasta": 60000
+          },
+          "y": {
+            "nombre": "% of income"
+          },
+          "series": [
+            {
+              "expr": "100*N/I",
+              "nombre": "Share taken by your needs"
+            },
+            {
+              "expr": "50",
+              "nombre": "Rule's cap (50%)"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "N",
+              "nombre": "Monthly cost of your needs",
+              "min": 3000,
+              "max": 20000,
+              "paso": 500,
+              "valor": 8000
+            }
+          ],
+          "pie": "Needs that cost the same weigh much more on a small income: to the left of where the curve crosses the 50% line, the rule can't be followed as is."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "N = 0.5\\,I \\qquad D = 0.3\\,I \\qquad A = 0.2\\,I",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$I$: net income for the month.",
+            "$N$: cap for needs.",
+            "$D$: cap for wants (*deseos*).",
+            "$A$: minimum for savings (*ahorro*) and extra debt payments."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Your net income is 20,000 a month. Today you spend 11,500 on needs, 6,500 on wants and save 2,000. How do you compare with the rule?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "The rule's caps.",
+          "tex": "N = 10{,}000 \\quad D = 6{,}000 \\quad A = 4{,}000"
+        },
+        {
+          "texto": "Needs: you're over by 1,500 (57.5% of income)."
+        },
+        {
+          "texto": "Wants: you're over by 500 (32.5%). Savings: you're 2,000 short (10%)."
+        },
+        {
+          "texto": "The quickest block to move is usually wants; needs come down more slowly (moving, switching phone plans, renegotiating a loan)."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**It sets a clear order of priorities**: first the essentials, then the future, and everything else with what's left.",
+            "**It protects savings**: by setting 20%, saving stops being \"whatever is left over\".",
+            "**It puts debts in their place**: the minimum is an obligation (a need); whatever you pay on top speeds up your exit and counts as progress, for example with the [[metodo-avalancha|avalanche method]].",
+            "**It works as a quick diagnosis**: if needs exceed 50%, the problem is structural (housing, car, debts) and won't be fixed by cutting back on coffee."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "The percentages came from the reality of the middle class in the United States. In Mexico, in 2024, food, beverages and tobacco took 37.7% of households' monetary spending, and transportation and communications 19.5%: those two items alone already add up to more than half of average spending [f2]. On low incomes, needs can easily exceed 50%."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Adjust the proportions to your situation**: 60/20/20 or 70/20/10 are common adaptations; what matters is that savings exist and that wants don't eat up the future.",
+            "**With expensive debts or no emergency fund**, it's wise to move part of the 30% to the 20% until you're out of them.",
+            "**With income that goes up and down**, the rule is applied to a prudent base income, not to the good month (see [[presupuesto-con-ingresos-variables|budgeting on a variable income]]).",
+            "**The line between need and want is personal**: the rule works if you classify honestly, not if everything ends up under \"needs\"."
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "It is a practical rule of financial education, not an official standard; public agencies generally recommend tracking expenses and setting goals, with whatever split each household can sustain [f3]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Check my split in Finance",
+    "texto": "In Cash flow › Balance, look at your spending by category and compare the total with 50% and 30% of your income for the month."
+  },
+  "comprueba": [
+    {
+      "p": "With a net income of 15,000, how much should go to savings and debt according to the rule?",
+      "o": [
+        "1,500",
+        "3,000",
+        "4,500"
+      ],
+      "c": 1,
+      "x": "20% of 15,000 is 3,000."
+    },
+    {
+      "p": "Which block does your card's minimum payment go in?",
+      "o": [
+        "Needs",
+        "Wants",
+        "Savings and debt"
+      ],
+      "c": 0,
+      "x": "The minimum is an obligation; only what you pay above the minimum counts toward the 20%."
+    },
+    {
+      "p": "Your fixed needs cost 9,000 and your net income is 12,000. What does that tell you?",
+      "o": [
+        "That you spend too much on wants",
+        "That the rule doesn't fit as is and the adjustment is structural",
+        "That you already save 25%"
+      ],
+      "c": 1,
+      "x": "9,000 / 12,000 = 75% on needs: cutting wants isn't enough; you have to change housing, transportation, debts or income."
+    },
+    {
+      "p": "What income is the rule calculated on?",
+      "o": [
+        "Gross, before taxes",
+        "Net, what actually arrives",
+        "The best month of the year"
+      ],
+      "c": 1,
+      "x": "Warren and Tyagi frame it on after-tax income."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "In Mexico, food and transportation already take more than half of an average household's spending."
+    },
+    {
+      "tipo": "error",
+      "texto": "Putting Netflix and eating out under \"needs\" so the rule adds up."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Would you have to pay it even if you lost your job tomorrow? That's how you tell a need from a want."
+    }
+  ]
+}

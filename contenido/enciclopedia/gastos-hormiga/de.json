@@ -1,0 +1,252 @@
+{
+  "titulo": "Kleinstausgaben",
+  "esencial": "Kleine, häufige Käufe (der Kaffee, die Limo, der Snack, die Liefergebühr, die App, die du nicht nutzt), die einzeln unbedeutend wirken, aber übers Jahr zusammen eine große Summe ergeben können. Man bekämpft sie, indem man sie sichtbar macht, nicht indem man sie verbietet.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "In Mexiko nennt man **gasto hormiga** („Ameisenausgabe“) die kleinen alltäglichen Ausgaben, die man fast ohne nachzudenken tätigt und die zusammen die Finanzen schmälern [f3]. Der Name kommt von dem Bild: Eine Ameise trägt wenig, aber viele leeren die Speisekammer. Viele entdecken sie erst, wenn sie einen ganzen Monat lang [[registrar-los-gastos|ihre Ausgaben erfassen]]: kleine Ausgaben, die sich summieren und nicht zu ihren Prioritäten passen [f1]."
+        },
+        {
+          "t": "imagen",
+          "archivo": "hormigas.jpg",
+          "alt": "Viele rote Ameisen, die gemeinsam einen Zweig über einen Baumstamm tragen.",
+          "pie": "Eine einzelne Ameise trägt wenig; viele zusammen bewegen viel. Genauso ist es mit kleinen, wiederholten Ausgaben."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Art",
+            "Beispiele"
+          ],
+          "filas": [
+            [
+              "Aus Lust",
+              "Kaffee zum Mitnehmen, Limonaden, Snacks, Süßigkeiten, Zigaretten."
+            ],
+            [
+              "Aus Bequemlichkeit",
+              "Essen vom Lieferdienst und seine Liefergebühr, kurze Fahrten per App, die du zu Fuß gehen könntest, Parkgebühren aus fehlender Planung."
+            ],
+            [
+              "Finanzielle",
+              "Gebühren fürs Abheben an Automaten anderer Banken, Mahngebühren, Zinsen auf kleine Kartenkäufe."
+            ],
+            [
+              "Digitale („Vampire“)",
+              "Abos, die du nicht nutzt, In-App- und In-Game-Käufe, Gratis-Testzeiträume, die sich von selbst verlängert haben."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Das Problem ist nicht der Betrag, sondern **die Häufigkeit mal die Zeit**: $G_{\\text{Jahr}} = g \\times f$, wobei $g$ ist, was es jedes Mal kostet, und $f$, wie oft im Jahr. Außerdem bewertet das Gehirn jeden Kauf für sich: Ein „pro Tag“ angegebener Preis wirkt belanglos, auch wenn er aufs Jahr gerechnet groß ist, und deshalb heißt es in der Werbung „weniger als ein Kaffee am Tag“ [f2]. Diese Verzerrung untersucht die [[economia-del-comportamiento|Verhaltensökonomie]]."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "t",
+            "nombre": "Jahre",
+            "desde": 0,
+            "hasta": 10
+          },
+          "y": {
+            "nombre": "Pesos"
+          },
+          "series": [
+            {
+              "expr": "d*365*t",
+              "nombre": "Insgesamt ausgegeben"
+            },
+            {
+              "expr": "d*365*((1+r)^t-1)/r",
+              "nombre": "Wenn du es angelegt hättest"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "d",
+              "nombre": "Kleinstausgaben pro Tag",
+              "min": 10,
+              "max": 300,
+              "paso": 5,
+              "valor": 60
+            },
+            {
+              "var": "r",
+              "nombre": "Jahresrendite",
+              "min": 0.01,
+              "max": 0.12,
+              "paso": 0.005,
+              "valor": 0.07,
+              "formato": "%"
+            }
+          ],
+          "pie": "Die Gerade ist das, was aus deiner Tasche geht; die Kurve das, was du hättest, wenn dieses Geld jedes Jahr zum gewählten Zinssatz angelegt worden wäre. Der Abstand zwischen beiden sind die Opportunitätskosten."
+        },
+        {
+          "t": "p",
+          "texto": "Dieses Geld hat [[escasez-y-costo-de-oportunidad|Opportunitätskosten]]: das, was du damit nicht getan hast. Wird es gespart statt ausgegeben, kommt außerdem der [[interes-compuesto|Zinseszins]] hinzu. Die Kurve unterstellt einen konstanten Zinssatz und jährliche Einzahlungen; sie ist eine Veranschaulichung, kein Renditeversprechen."
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Du kaufst an jedem Arbeitstag (260 im Jahr) einen Kaffee für 55 und jeden Tag eine Limo mit Snack für 25. Wie viel macht das in einem Jahr und in fünf?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Kaffee.",
+          "tex": "55 \\times 260 = 14\\,300"
+        },
+        {
+          "texto": "Limo und Snack.",
+          "tex": "25 \\times 365 = 9\\,125"
+        },
+        {
+          "texto": "Summe pro Jahr.",
+          "tex": "14\\,300 + 9\\,125 = 23\\,425"
+        },
+        {
+          "texto": "In fünf Jahren, ohne Preiserhöhungen.",
+          "tex": "23\\,425 \\times 5 = 117\\,125"
+        },
+        {
+          "texto": "Den Kaffee auf zweimal pro Woche zu reduzieren (104 im Jahr) macht 55 × 156 = 8.580 im Jahr frei, ohne ihn zu streichen."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Sie sind unsichtbar, bis man sie misst**: Sie stehen nicht im [[presupuesto-personal|Budget]], weil niemand sie plant, und bar bezahlt hinterlassen sie nicht einmal eine Spur auf dem Kontoauszug.",
+            "**Sie gehören zum am leichtesten Veränderbaren**: Anders als Miete oder Kredit erfordern sie keine großen Entscheidungen; sie sind verzichtbare [[gastos-fijos-y-variables|variable Kosten]].",
+            "**Sie machen Geld für Ziele frei**: Das Eingesparte kann direkt in ein [[metas-de-ahorro|Sparziel]] fließen, damit es nicht in einer anderen Ausgabe versickert.",
+            "**Die digitalen häufen sich von selbst an**: Ein vergessenes Abo bucht jeden Monat ab, ohne dass du etwas tust."
+          ]
+        },
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "Erfasse zwei bis vier Wochen lang alles, auch Kleines und Bargeld [f1]."
+            },
+            {
+              "texto": "Markiere die Ausgaben, die sich mehrmals pro Woche wiederholen, und rechne sie auf Monat und Jahr hoch."
+            },
+            {
+              "texto": "Prüfe deine Abos und automatischen Abbuchungen auf den Kontoauszügen; kündige, was du im letzten Monat nicht genutzt hast."
+            },
+            {
+              "texto": "Entscheide, welche du behalten willst, weil sie dir wichtig sind, und setz dem Rest eine Wochengrenze."
+            },
+            {
+              "texto": "Überweise das Freigewordene noch am selben Tag auf dein Sparkonto, damit es nicht für etwas anderes draufgeht."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Annahme",
+            "Was tatsächlich passiert"
+          ],
+          "filas": [
+            [
+              "„Beim Kaffee zu sparen macht mich reich“",
+              "Es hilft, aber die großen Ausgaben (Wohnen, Auto, Schulden) wiegen meist viel schwerer. Prüfe beides."
+            ],
+            [
+              "„Man muss sich jeden kleinen Genuss verbieten“",
+              "Das Ziel ist, dass deine Ausgaben zu deinen Prioritäten passen [f1], nicht ohne Genüsse zu leben; ein unmöglicher Plan wird aufgegeben."
+            ],
+            [
+              "„Das ist wenig Geld, es lohnt sich nicht, es zu notieren“",
+              "Gerade weil es wenig und häufig ist, entwischt es; es zu notieren ist die einzige Möglichkeit, es zu sehen."
+            ],
+            [
+              "„Mit Karte gibt es keine Kleinstausgaben“",
+              "Mit Karte oder Handy fallen sie noch weniger auf und können Zinsen kosten, wenn du nicht den vollen Betrag zahlst."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "In Finanzen aufspüren",
+    "texto": "Erfasse einen Monat lang unter Cashflow › Ausgaben jeden kleinen Kauf mit seiner Kategorie und sieh unter Saldo nach, wie viel „Essen außer Haus“ und „Sonstiges“ zusammen ausmachen."
+  },
+  "comprueba": [
+    {
+      "p": "Du gibst an 5 Tagen pro Woche 40 für einen Snack aus. Wie viel ist das im Jahr (52 Wochen)?",
+      "o": [
+        "2.080",
+        "10.400",
+        "14.600"
+      ],
+      "c": 1,
+      "x": "40 × 5 × 52 = 10.400."
+    },
+    {
+      "p": "Warum überzeugt „weniger als ein Kaffee am Tag“ in der Werbung?",
+      "o": [
+        "Weil Kaffee überall billig ist",
+        "Weil ein pro Tag angegebener Preis belanglos wirkt, auch wenn er aufs Jahr gerechnet groß ist",
+        "Weil das Gesetz den Vergleich vorschreibt"
+      ],
+      "c": 1,
+      "x": "Einen Preis in tägliche Beträge aufzuteilen lässt ihn unbedeutend erscheinen: Diesen Effekt hat Gourville untersucht."
+    },
+    {
+      "p": "Was ist der erste Schritt gegen Kleinstausgaben?",
+      "o": [
+        "Sich jeden Gelüst verbieten",
+        "Alle Ausgaben erfassen, auch die kleinen",
+        "Alles mit Karte bezahlen"
+      ],
+      "c": 1,
+      "x": "Was man nicht sieht, darüber kann man nicht entscheiden; die Erfassung macht sie sichtbar."
+    },
+    {
+      "p": "Du hast 800 im Monat bei Kleinstausgaben eingespart. Was verhindert, dass dieses Geld für etwas anderes draufgeht?",
+      "o": [
+        "Es auf dem Ausgabenkonto lassen",
+        "Es noch am selben Tag auf ein Sparziel überweisen",
+        "Es bar abheben"
+      ],
+      "c": 1,
+      "x": "Bleibt das freigewordene Geld dort, wo du ausgibst, findet es meist einen anderen Zweck."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Ein Kaffee für 55 an jedem Arbeitstag macht 14.300 im Jahr."
+    },
+    {
+      "tipo": "mito",
+      "texto": "„Auf Kaffee zu verzichten macht dich reich“: Es hilft, aber schau zuerst auf Miete, Auto und Schulden."
+    },
+    {
+      "tipo": "error",
+      "texto": "Der Gratis-Test, der sich vor sechs Monaten von selbst verlängert hat und immer noch abbucht."
+    }
+  ]
+}

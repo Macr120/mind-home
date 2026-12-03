@@ -1,0 +1,284 @@
+{
+  "titulo": "Metas de ahorro",
+  "esencial": "Convierte un deseo en una meta con monto, fecha y propósito; divide lo que falta entre los meses que quedan para obtener una cuota mensual, apártala en cuanto cobras en una cuenta separada y revisa el avance cada mes.",
+  "partes": [
+    {
+      "tipo": "queLogras",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Pasar de «quiero ahorrar» a un plan medible: cuánto, para qué, para cuándo y cuánto al mes. Las metas específicas y exigentes, con seguimiento del avance, producen mejores resultados que el vago «haré lo que pueda» [f1]; y decidir de antemano **cuándo y cómo** vas a actuar («el día de pago, transfiero 1 000») aumenta la probabilidad de cumplir [f2]."
+        }
+      ]
+    },
+    {
+      "tipo": "queNecesitas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Tu [[presupuesto-personal|presupuesto]] o al menos un mes de gastos registrado, para saber cuánto puedes apartar sin desbalancearte.",
+            "El precio aproximado de la meta (cotizaciones, el enganche que pide el banco, el costo de la colegiatura).",
+            "Una cuenta o apartado separado para cada meta grande, en una institución regulada.",
+            "Una fecha límite realista."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "seguridad",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Guarda el ahorro en instituciones autorizadas y supervisadas. En México, el IPAB protege los depósitos en bancos hasta 400 000 UDIS por persona y por banco [f4]; los esquemas informales (tandas, cajas sin registro, dinero en casa) no tienen esa protección.",
+            "Desconfía de quien promete rendimientos altos «garantizados» o pide reclutar a otros: es la señal típica de un fraude piramidal.",
+            "Para metas de menos de dos o tres años, no uses inversiones que puedan bajar justo antes de la fecha; el [[horizonte-de-inversion|horizonte de inversión]] decide cuánto riesgo cabe.",
+            "Antes de una meta de consumo, ten al menos el inicio de tu [[fondo-de-emergencia|fondo de emergencia]]: si no, el primer imprevisto se come la meta."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "pasos",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "**Escribe la meta en una frase completa**: específica, medible, alcanzable, relevante y con fecha (el formato SMART que usa el CFPB [f3]). «Juntar 30 000 para el enganche de una moto antes del 30 de junio de 2028», no «ahorrar para una moto»."
+            },
+            {
+              "texto": "**Calcula lo que falta**: monto de la meta menos lo que ya tienes apartado para ella."
+            },
+            {
+              "texto": "**Calcula la cuota**: lo que falta entre los meses que quedan. Si la cuota no cabe en tu presupuesto, mueve la fecha, baja el monto o busca ingreso extra; no la dejes en «lo que se pueda»."
+            },
+            {
+              "texto": "**Ordena tus metas** si tienes varias: primero el fondo de emergencia, luego las de fecha cercana o con costo de no cumplir (enganche, colegiatura), al final las de gusto."
+            },
+            {
+              "texto": "**Decide cuándo y cómo aportas**: un día fijo (el de pago) y un medio fijo (transferencia programada). Mejor aún, automatízalo (ver [[ahorro-automatico|ahorro automático]]) [f2]."
+            },
+            {
+              "texto": "**Separa el dinero** en una cuenta o apartado con el nombre de la meta, para no confundirlo con el gasto diario."
+            },
+            {
+              "texto": "**Registra cada aportación y revisa el avance** cada mes: el seguimiento es parte de lo que hace funcionar una meta [f1]."
+            },
+            {
+              "texto": "**Ajusta sin abandonar**: si un mes no puedes, recalcula la cuota con los meses que quedan en vez de dar la meta por perdida."
+            }
+          ]
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "n",
+            "nombre": "Meses hasta la fecha meta",
+            "desde": 1,
+            "hasta": 60
+          },
+          "y": {
+            "nombre": "Cuota mensual"
+          },
+          "series": [
+            {
+              "expr": "M/n",
+              "nombre": "Sin rendimiento"
+            },
+            {
+              "expr": "M*(R/12)/((1+R/12)^n-1)",
+              "nombre": "Con rendimiento anual R"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "M",
+              "nombre": "Monto que falta",
+              "min": 5000,
+              "max": 200000,
+              "paso": 5000,
+              "valor": 30000
+            },
+            {
+              "var": "R",
+              "nombre": "Rendimiento anual",
+              "min": 0.01,
+              "max": 0.12,
+              "paso": 0.005,
+              "valor": 0.07,
+              "formato": "%"
+            }
+          ],
+          "pie": "Alargar el plazo baja la cuota muchísimo al principio y cada vez menos después. En plazos cortos el rendimiento casi no cambia la cuota: lo que manda es cuánto y por cuánto tiempo aportas."
+        },
+        {
+          "t": "nota",
+          "texto": "La curva con rendimiento supone aportaciones al final de cada mes y una tasa constante: $c = M\\,\\frac{r}{(1+r)^n - 1}$ con $r = R/12$. Es el [[interes-compuesto|interés compuesto]] aplicado a aportaciones periódicas; en la realidad la tasa varía y hay que descontar la [[inflacion|inflación]]."
+        }
+      ]
+    },
+    {
+      "tipo": "errores",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Error",
+            "Qué pasa",
+            "Cómo evitarlo"
+          ],
+          "filas": [
+            [
+              "Meta sin monto ni fecha",
+              "No hay cuota ni forma de saber si vas bien.",
+              "Escríbela con número y fecha."
+            ],
+            [
+              "Ahorrar «lo que sobre»",
+              "A fin de mes rara vez sobra.",
+              "Aparta la cuota el día de pago."
+            ],
+            [
+              "Todo en la misma cuenta",
+              "El ahorro se mezcla con el gasto y se va.",
+              "Una cuenta o apartado por meta grande."
+            ],
+            [
+              "Demasiadas metas a la vez",
+              "Las cuotas no caben y abandonas todas.",
+              "Prioriza dos o tres; las demás esperan turno."
+            ],
+            [
+              "Meta de corto plazo en inversión volátil",
+              "Puede estar abajo justo cuando la necesitas.",
+              "Corto plazo, instrumentos estables; largo plazo, más margen."
+            ],
+            [
+              "Olvidar los costos extra",
+              "El enganche llega, pero faltan los gastos de compra o el seguro.",
+              "Cotiza el costo completo; ver [[enganche-y-gastos-de-compra|enganche y gastos de compra]]."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "variantes",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Tipo de meta",
+            "Plazo típico",
+            "Dónde suele guardarse"
+          ],
+          "filas": [
+            [
+              "Fondo de emergencia",
+              "Lo antes posible",
+              "Cuenta de ahorro líquida y regulada."
+            ],
+            [
+              "Compra o viaje",
+              "Meses a 2 años",
+              "Cuenta o apartado estable; quizá un plazo que venza antes de la fecha."
+            ],
+            [
+              "Enganche de vivienda o auto",
+              "2 a 5 años",
+              "Instrumentos estables o de bajo riesgo que venzan cerca de la fecha."
+            ],
+            [
+              "Retiro o educación de los hijos",
+              "Más de 10 años",
+              "Inversión de largo plazo; ver [[ahorro-para-el-retiro|ahorro para el retiro]]."
+            ]
+          ]
+        },
+        {
+          "t": "imagen",
+          "archivo": "libreta-ahorro.jpg",
+          "alt": "Libreta de ahorro verde de 1953 de un banco de Allentown, Pensilvania, junto a su funda.",
+          "pie": "Libreta de ahorro de 1953: cada depósito se anotaba a mano. Hoy la aplicación del banco hace lo mismo, y ponerle un nombre a la cuenta ayuda a no tocarla."
+        }
+      ]
+    },
+    {
+      "tipo": "comoSaber",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "Puedes decir el monto, la fecha y la cuota de cada meta sin consultarlas.",
+            "El saldo de la meta coincide con la suma de tus aportaciones (más rendimientos, si los hay).",
+            "Llevas al menos tres meses seguidos aportando la cuota.",
+            "Si te desviaste, recalculaste la cuota con lo que falta y los meses que quedan."
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Crear una meta en el Despacho",
+    "texto": "En Metas › Ahorro e inversión crea la meta con su monto y registra cada abono; si la guardas donde rinde, ponle su tasa para ver el avance real."
+  },
+  "comprueba": [
+    {
+      "p": "Te faltan 24 000 y tu fecha es dentro de 16 meses. ¿Qué cuota mensual necesitas, sin contar rendimientos?",
+      "o": [
+        "1 200",
+        "1 500",
+        "2 400"
+      ],
+      "c": 1,
+      "x": "24 000 / 16 = 1 500 al mes."
+    },
+    {
+      "p": "¿Cuál meta está mejor planteada?",
+      "o": [
+        "Ahorrar más este año",
+        "Juntar 18 000 para una laptop antes de agosto de 2027",
+        "Ahorrar lo que pueda para la laptop"
+      ],
+      "c": 1,
+      "x": "Tiene monto, propósito y fecha: se puede convertir en cuota y medir."
+    },
+    {
+      "p": "Necesitas el dinero en 8 meses para un viaje. ¿Dónde lo guardas?",
+      "o": [
+        "En acciones, que rinden más",
+        "En una cuenta o instrumento estable y regulado",
+        "En una tanda con desconocidos"
+      ],
+      "c": 1,
+      "x": "En plazos cortos, el riesgo de una baja pesa más que el rendimiento extra."
+    },
+    {
+      "p": "Un mes no pudiste aportar. ¿Qué haces?",
+      "o": [
+        "Abandono la meta",
+        "Recalculo la cuota con lo que falta y los meses que quedan, o muevo la fecha",
+        "Pido un préstamo para ponerme al día"
+      ],
+      "c": 1,
+      "x": "Ajustar mantiene la meta viva; endeudarse para ahorrar suele salir caro."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "Decidir «el día de pago transfiero 1 000» funciona mejor que «voy a ahorrar más»."
+    },
+    {
+      "tipo": "error",
+      "texto": "Guardar el dinero de las vacaciones del próximo año en acciones."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "¿Tu meta tiene fecha? Sin fecha no hay cuota, y sin cuota no hay meta."
+    }
+  ]
+}

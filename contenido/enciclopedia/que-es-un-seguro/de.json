@@ -1,0 +1,243 @@
+{
+  "titulo": "Was ist eine Versicherung?",
+  "esencial": "Eine Versicherung ist ein Vertrag, bei dem du einen kleinen, sicheren Betrag (die Prämie) zahlst, damit ein Versicherer dir einen großen, ungewissen Schaden ersetzt, falls eintritt, was die Police abdeckt. Sie funktioniert, weil der Versicherer viele Menschen mit ähnlichen Risiken zusammenfasst und die Schäden einiger weniger aus den Prämien aller bezahlt werden.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Eine Versicherung **überträgt ein Risiko**: Du tauschst die Möglichkeit eines großen Verlusts (ein Krankenhausaufenthalt, ein Unfall, ein Brand, der Tod der Person, die die Familie ernährt) gegen eine feste, bekannte Ausgabe. Sie ist ein [[que-es-un-contrato|Vertrag]]: Die **Police** legt fest, welche Risiken sie abdeckt, bis zu welcher Höhe, unter welchen Bedingungen und was ausgeschlossen ist [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Begriff",
+            "Bedeutung"
+          ],
+          "filas": [
+            [
+              "Versicherte Person / Versicherungsnehmer",
+              "Wer geschützt ist und wer unterschreibt und zahlt; das können verschiedene Personen sein."
+            ],
+            [
+              "Begünstigter",
+              "Wer die Leistung erhält (bei der Lebensversicherung zum Beispiel die Personen, die du bestimmst)."
+            ],
+            [
+              "Prämie",
+              "Was du für den Schutz zahlst, jährlich oder in Raten."
+            ],
+            [
+              "Versicherungsfall",
+              "Das gedeckte Ereignis, das eintritt: der Unfall, die Krankheit, der Diebstahl."
+            ],
+            [
+              "Versicherungssumme",
+              "Das Maximum, das der Versicherer pro Ereignis oder pro Laufzeit zahlt."
+            ],
+            [
+              "[[deducible-y-coaseguro|Selbstbehalt und Kostenbeteiligung]]",
+              "Der Teil des Schadens, den du selbst trägst, bevor und nachdem die Versicherung zahlt."
+            ],
+            [
+              "Ausschlüsse",
+              "Was die Police nicht abdeckt, auch wenn es eintritt."
+            ],
+            [
+              "Allgemeine Versicherungsbedingungen",
+              "Das Dokument mit allen Regeln; es ist maßgeblich, wenn du einen Schaden meldest."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Man unterscheidet zwei große Gruppen: **Personenversicherungen** (Leben, Krankheitskosten, Unfall) und **Schadenversicherungen** (Auto, Hausrat und Gebäude, Haftpflicht), die den Wert des Verlorenen ersetzen und dich nicht besser stellen dürfen, als du vorher warst [f1]."
+        },
+        {
+          "t": "imagen",
+          "archivo": "cafe-lloyds.jpg",
+          "alt": "Kolorierter Stich eines Londoner Kaffeehauses aus dem 18. Jahrhundert voller Männer mit Dreispitz, die Nachrichtenblätter lesen und sich unterhalten.",
+          "pie": "Das Kaffeehaus von Edward Lloyd in London auf einem Stich von 1789: Hier trafen sich Kaufleute und Schiffsversicherer – der Ursprung des Versicherungsmarkts Lloyd's."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**Risikoausgleich im Kollektiv.** Niemand weiß, ob sein Haus in diesem Jahr abbrennt, aber unter 10.000 ähnlichen Häusern ist der Anteil, der abbrennt, recht stabil. Diese Regelmäßigkeit ist das **Gesetz der großen Zahlen**: Je mehr Versicherte, desto näher liegt der tatsächliche Schaden am erwarteten, und der Versicherer kann berechnen, wie viel er verlangen muss [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "Die Prämie setzt sich aus dem **erwarteten Schaden** (Wahrscheinlichkeit × Kosten des Schadens) zusammen, plus den Kosten des Versicherers, den Vertriebsprovisionen, einem Sicherheitszuschlag und seinem Gewinn. Deshalb **zahlt der Versicherte im Durchschnitt mehr, als er zurückbekommt**: Was er kauft, ist kein Gewinn, sondern die Gewissheit, nicht ruiniert zu sein, wenn es ihn trifft [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Rechenbeispiel (vereinfacht)",
+            "Wert"
+          ],
+          "filas": [
+            [
+              "Wahrscheinlichkeit eines Brandes in einem Jahr",
+              "1 zu 1.000 (0,1 %)"
+            ],
+            [
+              "Kosten, falls er eintritt",
+              "800.000"
+            ],
+            [
+              "Erwarteter Schaden pro Haus",
+              "0,001 × 800.000 = 800"
+            ],
+            [
+              "Prämie mit Kosten und Zuschlag (angenommen 40 % mehr)",
+              "1.120"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Zwei Probleme zwingen Versicherer dazu, Regeln aufzustellen [f1]:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "**Adverse Selektion**: Wer weiß, dass er ein höheres Risiko hat, ist eher daran interessiert, sich zu versichern. Deshalb gibt es Fragebögen, ärztliche Untersuchungen, Vorerkrankungen und Wartezeiten, und deshalb kann das Verschweigen oder Verfälschen von Angaben die Police unwirksam machen.",
+            "**Moral Hazard (subjektives Risiko)**: Versichert zu sein kann dich weniger vorsichtig machen. Selbstbehalt und Kostenbeteiligung sorgen dafür, dass du immer einen Teil zahlst und ein Interesse daran hast, den Schaden zu vermeiden."
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Tritt der Versicherungsfall ein, meldest du ihn dem Versicherer innerhalb der in der Police genannten Frist, reichst Nachweise ein (Rechnungen, Protokolle, Gutachten), und er zahlt direkt an den Leistungserbringer oder erstattet dir den Betrag abzüglich deines Anteils. Verweigert er die Zahlung ohne Grund, kannst du dich bei der Finanzaufsicht deines Landes beschweren; in Mexiko bei der CONDUSEF, der Verbraucherschutzbehörde für Finanzdienstleistungen [f2] (siehe [[presentar-una-queja|eine Beschwerde einreichen]])."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Die Faustregel lautet: Versichere, was du **nicht bezahlen könntest**, und trage selbst, was du bezahlen kannst. Eine Versicherung lohnt sich, wenn der Verlust deine Finanzen zerstören würde, auch wenn er unwahrscheinlich ist [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "",
+            "Kleiner Verlust",
+            "Großer Verlust"
+          ],
+          "filas": [
+            [
+              "**Häufig**",
+              "Aus deinem Budget und deinem [[fondo-de-emergencia|Notgroschen]] bezahlen.",
+              "Vorbeugen und das Risiko senken; die Versicherung wäre sehr teuer."
+            ],
+            [
+              "**Selten**",
+              "Selbst tragen; eine Versicherung lohnt sich meist nicht.",
+              "**Versichern**: der Idealfall für eine Versicherung."
+            ]
+          ]
+        },
+        {
+          "t": "lista",
+          "items": [
+            "Ein schwerer Krankenhausaufenthalt, ein Prozess, weil du jemanden angefahren hast, oder der Tod des Hauptverdieners können mehrere Jahreseinkommen kosten: Hier schützt die Versicherung alles andere, was du aufgebaut hast.",
+            "Manche Versicherungen sind **je nach Land Pflicht** (zum Beispiel vielerorts die Kfz-Haftpflicht) oder werden von einem Kredit verlangt, etwa die Gebäudeversicherung bei einem [[credito-hipotecario|Hypothekenkredit]].",
+            "Die Prämie ist eine feste Ausgabe: Trag sie in dein [[presupuesto-personal|Budget]] ein, damit dich die Verlängerung nicht überrascht."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "„Wenn ich sie nicht nutze, war das Geld verloren.“ Du hast dafür bezahlt, in diesem Jahr nicht das Risiko zu tragen; das ist wie der Sicherheitsgurt, den du zum Glück nicht gebraucht hast.",
+            "„Meine Versicherung deckt alles ab.“ Jede Police hat Ausschlüsse, Höchstgrenzen und Bedingungen: Maßgeblich ist, was in den Allgemeinen Versicherungsbedingungen steht, nicht was der Verkäufer versprochen hat [f2].",
+            "„Billiger ist besser.“ Hinter einer niedrigen Prämie können eine knappe Versicherungssumme, ein hoher Selbstbehalt oder weitreichende Ausschlüsse stecken. Verglichen werden gleiche Leistungen.",
+            "„Am besten versichert man alles.“ Kleine Verluste zu versichern (ein billiges Handy, eine verlängerte Garantie) kostet im Durchschnitt meist mehr, als man zurückbekommt."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Manche Risiken lassen sich kaum versichern, weil sie die Bedingungen eines versicherbaren Risikos nicht erfüllen: Der Verlust muss zufällig und messbar sein, es muss viele ähnlich Betroffene geben, und er darf nicht alle gleichzeitig treffen [f1]. Deshalb sind Kriege, Pandemien oder Inflation meist ausgeschlossen, und für Naturkatastrophen gelten besondere Regeln und Selbstbehalte."
+        },
+        {
+          "t": "nota",
+          "texto": "Die Gesetze zum Versicherungsvertrag, die Pflichtversicherungen und die zuständige Aufsichtsbehörde sind je nach Land verschieden. In Mexiko beaufsichtigt die Comisión Nacional de Seguros y Fianzas (die nationale Versicherungsaufsicht), Beschwerden bearbeitet die CONDUSEF [f2]; die Versicherer sind in der AMIS, ihrem Branchenverband, organisiert [f4]."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Meine Prämien eintragen",
+    "texto": "Trag jede Versicherung, die du zahlst, mit ihrem Verlängerungsdatum unter Ausgaben im Bereich Finanzen ein, um sie in deinem Budget zu sehen."
+  },
+  "comprueba": [
+    {
+      "p": "Warum kann ein Versicherer berechnen, wie viel er verlangen muss, wenn er nicht weiß, wen ein Schaden treffen wird?",
+      "o": [
+        "Weil er errät, wer den Unfall haben wird",
+        "Weil bei vielen Versicherten der Anteil der Schäden stabil ist",
+        "Weil der Staat ihm sagt, wie viel er verlangen soll"
+      ],
+      "c": 1,
+      "x": "Das ist das Gesetz der großen Zahlen: Der Gesamtschaden einer großen Gruppe lässt sich vorhersagen, der jedes Einzelnen nicht."
+    },
+    {
+      "p": "Welches Risiko solltest du am ehesten versichern?",
+      "o": [
+        "Ein seltenes, das dich ruinieren würde",
+        "Ein häufiges und billiges",
+        "Jedes, je mehr, desto besser"
+      ],
+      "c": 0,
+      "x": "Die Versicherung bringt am meisten, wo der Verlust unbezahlbar und wenig wahrscheinlich wäre; Kleines deckt der Notgroschen."
+    },
+    {
+      "p": "Ein Kunde verschweigt beim Abschluss einer Krankenversicherung eine Krankheit. Welches Problem will der Versicherer mit seinem Fragebogen vermeiden?",
+      "o": [
+        "Moral Hazard",
+        "Adverse Selektion",
+        "Inflation"
+      ],
+      "c": 1,
+      "x": "Adverse Selektion bedeutet, dass sich vor allem diejenigen versichern, die wissen, dass sie ein höheres Risiko haben; Verschweigen kann den Versicherungsschutz unwirksam machen."
+    },
+    {
+      "p": "Wer verdient im Durchschnitt Geld mit einer Versicherung?",
+      "o": [
+        "Der Versicherte",
+        "Niemand",
+        "Der Versicherer"
+      ],
+      "c": 2,
+      "x": "Die Prämie enthält Kosten und Gewinn zusätzlich zum erwarteten Schaden; der Versicherte kauft Schutz, keine Rendite."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "mito",
+      "texto": "„Wenn ich meine Versicherung nicht genutzt habe, war das Geld weg“: Gekauft hast du, das Risiko nicht selbst zu tragen."
+    },
+    {
+      "tipo": "dato",
+      "texto": "Im Durchschnitt zahlst du mehr, als du zurückbekommst – und trotzdem kann eine Versicherung eine sehr gute Entscheidung sein."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "Würdest du dein Handy versichern oder dein Haus? Die Regel „selten und unbezahlbar“ gibt die Antwort."
+    }
+  ]
+}

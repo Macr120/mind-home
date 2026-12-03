@@ -1,0 +1,191 @@
+{
+  "titulo": "Credit history",
+  "esencial": "Your credit history is the record of how you have borrowed and repaid your loans, kept by specialized companies (credit bureaus) and checked by lenders, with your authorization, to decide whether to lend to you and at what rate. It is built by paying on time and damaged by late payments, which stay on record for years.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "It is the file of your behavior as a borrower: what loans you have or had, with whom, for how much, how much you owe and whether you paid on time [f2]. It is compiled by **credit information companies** (commonly called \"bureaus\"), which receive data from the banks, finance companies and stores that grant credit. In Mexico there are two: **Buró de Crédito** and **Círculo de Crédito**; in the US, Equifax, Experian and TransUnion. How they operate is regulated by each country's law [f1]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "What it contains",
+            "Example"
+          ],
+          "filas": [
+            [
+              "Identification data",
+              "Name, address, RFC (Mexican tax ID) or identification number."
+            ],
+            [
+              "Credit accounts",
+              "Cards, loans, mortgages, store credit and some services, with their limit or amount and their balance."
+            ],
+            [
+              "Payment behavior",
+              "Whether each payment arrived on time or how many days late."
+            ],
+            [
+              "Inquiries",
+              "Who checked your history and when."
+            ],
+            [
+              "Remark codes",
+              "Notes such as account in collections, partial forgiveness or settlement at a discount."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "A **credit score** is calculated from that history: a number that estimates how likely you are to pay. In the US FICO model, the weights are payment history (35%), amounts owed and how much of your credit lines you use (30%), length of history (15%), new credit (10%) and credit mix (10%) [f3]. Each bureau and country uses its own model, but the factors are similar."
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "pasos",
+          "items": [
+            {
+              "texto": "When you apply for credit, the lender needs your **express authorization** to check your history (in Mexico the law requires it for individuals) [f1]."
+            },
+            {
+              "texto": "With your history and your income it decides whether to lend to you, how much and at what rate; a good history usually translates into better terms."
+            },
+            {
+              "texto": "Every month your lenders report the status of your accounts to the bureau."
+            },
+            {
+              "texto": "Records are kept for periods set by law; late payments are erased after those periods even if the debt still exists."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Time limits in Mexico** (Law to Regulate Credit Information Companies, Ley para Regular las Sociedades de Información Crediticia) [f1]:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "Information about a default is deleted **72 months (6 years)** after the first default was recorded, even if you later pay part of it or sign a settlement.",
+            "Loans under 1,000 UDIS (an inflation-indexed unit of account) are erased after shorter periods set by Banco de México according to the amount.",
+            "Defaults on loans of 400,000 UDIS or more are not erased, nor are those of a person convicted of a property crime related to the loan; if a lawsuit is pending, the deletion is postponed.",
+            "You are entitled to your **Special Credit Report free every 12 months** by email or at the bureau's office, delivered within 5 business days, and to file a complaint if there is an error (arts. 40 to 42)."
+          ]
+        },
+        {
+          "t": "nota",
+          "texto": "Paying an overdue debt doesn't erase it from your history: it stays recorded as paid, with its late payment, until the period runs out. Even so, it is worth paying, because the debt doesn't expire just because it leaves the bureau, and a history with the account settled looks better."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**It makes your money cheaper or more expensive**: a [[credito-hipotecario|mortgage]] or an [[credito-automotriz|auto loan]] can cost very different amounts depending on your history.",
+            "**Others besides banks check it**: in some countries landlords, insurers or phone companies do too, when the law allows it [f2].",
+            "**How to build it**: use a [[tarjeta-de-credito|credit card]] for expenses you were going to make anyway, pay the full balance on time and don't use a high proportion of your credit lines [f3].",
+            "**How to look after it**: check your report at least once a year, dispute errors and be wary of charges or loans you don't recognize: they may be identity theft; see [[proteccion-de-datos-personales|personal data protection]]."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Idea",
+            "What actually happens"
+          ],
+          "filas": [
+            [
+              "“Being in the credit bureau is bad”",
+              "Everyone who has or had credit is in the bureau; what matters is how they paid."
+            ],
+            [
+              "“Having no history is better”",
+              "With no history the lender has no way to assess you and usually turns you down or charges you more."
+            ],
+            [
+              "“Someone can clean up my history for a fee”",
+              "No one can erase accurate records before the legal period; those offers are usually scams. See [[creditos-abusivos|predatory loans]] and CONDUSEF, Mexico's financial consumer protection agency [f4]."
+            ],
+            [
+              "“If I pay, they take me out of the bureau right away”",
+              "The record follows the legal period; paying improves your situation but doesn't erase the late payment [f1]."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Track my payments in Finance",
+    "texto": "Record your loans in Finance's debt plan and log each payment so you don't miss any due date."
+  },
+  "comprueba": [
+    {
+      "p": "Which factor weighs the most in a FICO-type score?",
+      "o": [
+        "Income",
+        "Payment history",
+        "The number of cards"
+      ],
+      "c": 1,
+      "x": "Paying on time is the main factor (35% in FICO); income isn't even in the history."
+    },
+    {
+      "p": "In Mexico, how often can you request your Special Credit Report for free?",
+      "o": [
+        "Every month",
+        "Every 12 months",
+        "Only once in your life"
+      ],
+      "c": 1,
+      "x": "The law gives you the right to one free report each time 12 months have passed."
+    },
+    {
+      "p": "You fell behind and then paid off the whole debt. What does your history show?",
+      "o": [
+        "Nothing: it is erased when you pay",
+        "The paid account, with its late payment, until the legal period runs out",
+        "Only the final payment"
+      ],
+      "c": 1,
+      "x": "Paying doesn't erase the late payment; it stays recorded until the retention period expires."
+    },
+    {
+      "p": "Someone offers to erase your bad history in exchange for a payment. What is most likely?",
+      "o": [
+        "A legal, fast service",
+        "A scam",
+        "A CONDUSEF procedure"
+      ],
+      "c": 1,
+      "x": "Accurate records are only erased when the legal period runs out; what you can do for free is dispute errors."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "mito",
+      "texto": "“Being in the credit bureau is bad”: everyone who has had credit is there."
+    },
+    {
+      "tipo": "dato",
+      "texto": "In Mexico you can request your credit report for free every 12 months."
+    },
+    {
+      "tipo": "error",
+      "texto": "Paying someone to “clean up” your credit history."
+    }
+  ]
+}

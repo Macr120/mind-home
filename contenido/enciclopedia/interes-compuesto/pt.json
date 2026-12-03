@@ -1,0 +1,258 @@
+{
+  "titulo": "Juros compostos",
+  "esencial": "São os juros calculados sobre o capital inicial mais os juros já acumulados: a cada período rendem sobre uma base maior, por isso o saldo cresce de forma exponencial, e não em linha reta.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Os juros são o preço do dinheiro no tempo: o que cobra quem empresta e o que paga quem pede emprestado. Nos juros **simples**, só o capital inicial gera juros. Nos juros **compostos**, os juros de cada período se somam ao capital (são *capitalizados*) e, a partir desse momento, também geram juros [f2]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Termo",
+            "Significado"
+          ],
+          "filas": [
+            [
+              "Capital inicial ($C_0$)",
+              "A quantia com que você começa."
+            ],
+            [
+              "Taxa ($r$)",
+              "A porcentagem paga por período, em decimal (7 % = 0,07)."
+            ],
+            [
+              "Período ($n$)",
+              "Quantas vezes há capitalização: anos, meses, dias."
+            ],
+            [
+              "Capitalização",
+              "O momento em que os juros se somam ao capital."
+            ],
+            [
+              "Taxa efetiva anual",
+              "A taxa anual equivalente que resulta de capitalizar várias vezes por ano; serve para comparar produtos."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "A cada período o saldo é multiplicado por $(1 + r)$. Depois de $n$ períodos o capital vale $C_n = C_0(1+r)^n$ [f2]. Como o expoente é o tempo, o crescimento se acelera: os últimos anos contribuem muito mais que os primeiros."
+        },
+        {
+          "t": "grafica",
+          "tipo": "funcion",
+          "x": {
+            "var": "n",
+            "nombre": "Anos",
+            "desde": 0,
+            "hasta": 40
+          },
+          "y": {
+            "nombre": "Capital"
+          },
+          "series": [
+            {
+              "expr": "C*(1+r)^n",
+              "nombre": "Juros compostos"
+            },
+            {
+              "expr": "C*(1+r*n)",
+              "nombre": "Juros simples"
+            }
+          ],
+          "parametros": [
+            {
+              "var": "r",
+              "nombre": "Taxa anual",
+              "min": 0,
+              "max": 0.15,
+              "paso": 0.005,
+              "valor": 0.07,
+              "formato": "%"
+            },
+            {
+              "var": "C",
+              "nombre": "Capital inicial",
+              "min": 1000,
+              "max": 100000,
+              "paso": 1000,
+              "valor": 10000
+            }
+          ],
+          "pie": "Mexa na taxa: com juros simples a reta só se inclina; com os compostos a curva dispara e a distância entre as duas se abre a cada ano."
+        },
+        {
+          "t": "p",
+          "texto": "Se o banco capitaliza $m$ vezes por ano com uma taxa nominal anual $r$, a fórmula é $C_t = C_0(1+r/m)^{mt}$. Quanto mais frequente a capitalização, maior o resultado, com um teto: a capitalização contínua, $C_t = C_0 e^{rt}$ [f2]."
+        },
+        {
+          "t": "tabla",
+          "cabecera": [
+            "Capitalização de 10 % nominal",
+            "Taxa efetiva anual"
+          ],
+          "filas": [
+            [
+              "Anual",
+              "10,00 %"
+            ],
+            [
+              "Mensal",
+              "10,47 %"
+            ],
+            [
+              "Diária",
+              "10,52 %"
+            ],
+            [
+              "Contínua",
+              "10,52 %"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "**Regra do 72**: o dinheiro dobra em cerca de $72 / (\\text{taxa em \\%})$ períodos. A 7 % ao ano, $72/7 \\approx 10{,}3$ anos; o valor exato é $\\ln 2 / \\ln 1{,}07 \\approx 10{,}24$ anos. A aproximação é boa entre 4 % e 12 %."
+        },
+        {
+          "t": "p",
+          "texto": "Funciona igual contra você: numa dívida, os juros não pagos se somam ao saldo e geram novos juros. Por isso um [[tarjeta-de-credito|cartão de crédito]] que só recebe o [[pago-minimo|pagamento mínimo]] pode levar anos para ser quitado."
+        }
+      ]
+    },
+    {
+      "tipo": "formula",
+      "tex": "C_n = C_0\\,(1+r)^n",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "$C_n$: capital ao final do período $n$.",
+            "$C_0$: capital inicial.",
+            "$r$: taxa por período, em decimal.",
+            "$n$: número de períodos.",
+            "Para isolar o tempo: $n = \\ln(C_n/C_0) / \\ln(1+r)$."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplo",
+      "enunciado": "Você investe 10.000 a 7 % ao ano durante 10 anos, sem retirar os juros. Quanto você tem no final, e quanto teria com juros simples?",
+      "bloques": [],
+      "pasos": [
+        {
+          "texto": "Juros compostos: aplique a fórmula.",
+          "tex": "C_{10} = 10.000 \\cdot 1{,}07^{10} = 10.000 \\cdot 1{,}96715 \\approx 19.671{,}51"
+        },
+        {
+          "texto": "Juros simples: os juros de cada ano são sempre 700.",
+          "tex": "10.000 + 10 \\cdot 700 = 17.000"
+        },
+        {
+          "texto": "A diferença, 2.671,51, são juros gerados por juros anteriores."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**O tempo pesa mais que a quantia**: começar a poupar antes costuma importar mais do que aportar mais tarde, porque dá mais períodos ao expoente [f1].",
+            "**As taxas de administração também se compõem**: uma [[comisiones-de-inversion|taxa anual]] de 1 % é descontada todo ano do saldo que já cresceu, e seu efeito acumulado em décadas é grande.",
+            "**As dívidas caras viram bola de neve**: [[metodo-avalancha|pagar primeiro as de maior taxa]] reduz o montante que se compõe contra você.",
+            "**Comparar produtos exige olhar a taxa efetiva anual**, não a taxa nominal, porque a frequência de capitalização muda o resultado."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "limites",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "A fórmula supõe uma taxa constante e que tudo é reinvestido. Em investimentos reais a rentabilidade varia de um ano para outro e pode ser negativa: os juros compostos descrevem a média geométrica, não garantem um resultado."
+        },
+        {
+          "t": "p",
+          "texto": "O que importa para o seu poder de compra é a taxa **real**, descontada a [[inflacion|inflação]]: $(1+i)/(1+\\pi) - 1$, onde $i$ é a taxa nominal e $\\pi$ a inflação [f3]. Com juros de 5 % e inflação de 6 % você perde poder aquisitivo, mesmo que o saldo suba."
+        },
+        {
+          "t": "nota",
+          "texto": "Os impostos sobre os rendimentos reduzem a taxa efetiva; são calculados conforme a lei de cada país."
+        }
+      ]
+    }
+  ],
+  "hazloAqui": {
+    "boton": "Calcular em Finanças",
+    "texto": "Teste com a sua própria poupança e taxa nas calculadoras financeiras de Finanças."
+  },
+  "comprueba": [
+    {
+      "p": "Você investe 1.000 a 10 % ao ano, compostos. Quanto você tem depois de 2 anos?",
+      "o": [
+        "1.200",
+        "1.210",
+        "1.100"
+      ],
+      "c": 1,
+      "x": "No primeiro ano você ganha 100; no segundo, 10 % de 1.100, ou seja, 110: 1.000 · 1,1² = 1.210."
+    },
+    {
+      "p": "Pela regra do 72, em quanto tempo o dinheiro dobra a 6 % ao ano?",
+      "o": [
+        "6 anos",
+        "12 anos",
+        "72 anos"
+      ],
+      "c": 1,
+      "x": "72 / 6 = 12 anos; o valor exato é ln 2 / ln 1,06 ≈ 11,9."
+    },
+    {
+      "p": "Com a mesma taxa nominal, qual capitalização rende mais ao final do ano?",
+      "o": [
+        "Anual",
+        "Mensal",
+        "Diária"
+      ],
+      "c": 2,
+      "x": "Quanto mais vezes os juros se somam ao capital, maior é a taxa efetiva."
+    },
+    {
+      "p": "Sua poupança rende 5 % e a inflação é de 6 %. O que acontece com o seu poder de compra?",
+      "o": [
+        "Sobe 5 %",
+        "Fica igual",
+        "Cai"
+      ],
+      "c": 2,
+      "x": "A taxa real é (1,05 / 1,06) − 1 ≈ −0,94 %: o saldo cresce, mas compra menos."
+    }
+  ],
+  "ganchos": [
+    {
+      "tipo": "dato",
+      "texto": "A 7 % ao ano, seu dinheiro dobra em uns 10 anos sem que você faça nada."
+    },
+    {
+      "tipo": "error",
+      "texto": "Pagar só o mínimo do cartão: os juros compostos trabalham contra você."
+    },
+    {
+      "tipo": "pregunta",
+      "texto": "O que vale mais: poupar 10 anos a partir dos 25 ou 30 anos a partir dos 35?"
+    }
+  ]
+}

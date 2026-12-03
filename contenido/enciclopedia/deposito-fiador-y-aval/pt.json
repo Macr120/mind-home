@@ -1,0 +1,112 @@
+{
+  "titulo": "Caução, fiador e aval",
+  "esencial": "São garantias para que o locador receba se o inquilino não cumprir: o **depósito-caução** é dinheiro do inquilino que fica retido e é devolvido no fim se não houver dívidas nem danos; o **fiador** é uma pessoa que se obriga a pagar se o inquilino não pagar; e o **aval**, em sentido estrito, garante uma nota promissória ou uma letra de câmbio, embora, nos aluguéis, se costume chamar assim o fiador.",
+  "partes": [
+    {
+      "tipo": "queEs",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "Quem aluga um imóvel corre o risco de o inquilino deixar de pagar ou devolvê-lo danificado. Por isso o [[contrato-de-arrendamiento|contrato de locação]] costuma pedir uma ou várias garantias. No dia a dia os nomes são usados sem rigor, mas juridicamente são figuras diferentes, com efeitos diferentes para quem as dá. Os exemplos legais são do México; as figuras existem com variações **conforme o país**."
+        },
+        {
+          "t": "tabla",
+          "cabecera": ["Garantia", "O que é", "Quem responde e como"],
+          "filas": [
+            ["Depósito-caução", "Dinheiro que o inquilino entrega ao assinar; o valor é fixado no contrato (com frequência, um aluguel mensal).", "O locador o retém e no fim desconta só dívidas comprovadas e danos; o resto é devolvido."],
+            ["Fiador (fiança civil)", "Contrato pelo qual uma pessoa se compromete com o credor a pagar pelo devedor se este não o fizer [f1].", "Em princípio, só depois de se cobrar o inquilino e de se executar os bens dele (benefícios de ordem e de excussão), salvo se o fiador renunciar a eles [f1]."],
+            ["Devedor solidário", "Pessoa que se obriga junto com o inquilino, como devedor no mesmo nível.", "O locador pode cobrar dela o total diretamente, sem cobrar antes o inquilino."],
+            ["Aval", "Garantia de um título de crédito, como a letra de câmbio ou a nota promissória, que se assina no próprio documento [f2].", "O avalista fica obrigado solidariamente com quem ele garante, e a sua obrigação vale mesmo que a obrigação garantida seja nula [f2]."],
+            ["Fiança de uma afiançadora", "Empresa autorizada que, em troca de um prêmio, garante o pagamento; no México é regulada pela Ley de Instituciones de Seguros y de Fianzas [f3].", "A afiançadora paga e depois cobra do inquilino o que pagou."],
+            ["Póliza jurídica", "Serviço privado que imobiliárias ou escritórios mexicanos costumam oferecer: investigação do inquilino e assessoria jurídica.", "O seu alcance depende do contrato de serviço: leia o que cobre e o que não cobre antes de aceitá-la como substituta do fiador."]
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comoFunciona",
+      "bloques": [
+        {
+          "t": "p",
+          "texto": "**O depósito.** Não é pagamento de aluguel: é dinheiro seu dado em garantia. Ao terminar o contrato, o locador vistoria o imóvel e desconta só o que precisa ser reparado por danos ou dívidas (aluguel, luz, água, condomínio). O desgaste normal pelo uso e pelo tempo não é cobrado: o inquilino deve devolver o imóvel tal como o recebeu, salvo o que se deteriorou pelo tempo ou por causa inevitável [f1]. Se não houve descrição do estado na entrada, a lei presume que você o recebeu em bom estado [f1]; um inventário com fotos assinado por ambos evita discussões."
+        },
+        {
+          "t": "p",
+          "texto": "**O fiador.** A sua obrigação é acessória: não existe sem uma obrigação válida do inquilino [f1]. Ele tem duas proteções a que o contrato costuma pedir que **renuncie**: o benefício de **ordem** (que primeiro se cobre o inquilino) e o de **excussão** (que primeiro se executem os bens do inquilino e só se peça a ele o que faltar) [f1]. Se o fiador pagar, pode cobrar depois do inquilino tudo o que pagou [f1]. No Código Civil Federal do México, as garantias de terceiros numa locação terminam ao vencer o prazo determinado, salvo acordo em contrário [f1]."
+        },
+        {
+          "t": "p",
+          "texto": "Na prática, muitos locadores pedem um fiador que tenha um imóvel em seu nome, livre de dívidas e na mesma cidade, porque assim podem penhorá-lo se houver processo. Essa exigência é um costume do mercado, não uma regra legal geral."
+        },
+        {
+          "t": "p",
+          "texto": "**O aval.** É uma figura do direito dos títulos de crédito: assina-se na nota promissória ou na letra, com a fórmula «por aval» ou com a simples assinatura quando não se lhe puder dar outro significado [f2]. Quando um contrato de aluguel pede, além disso, notas promissórias assinadas pelo inquilino e avalizadas por um terceiro, esse terceiro pode ser processado pela via rápida dos títulos de crédito. Em [[como-funciona-un-credito|créditos]] e empréstimos o aval é frequente."
+        },
+        {
+          "t": "nota",
+          "texto": "Conforme o país, a lei pode limitar o depósito (por exemplo, a um ou dois aluguéis), obrigar a guardá-lo numa conta pública ou fixar prazos para devolvê-lo. Consulte a lei de locação do seu país ou estado."
+        }
+      ]
+    },
+    {
+      "tipo": "porQueImporta",
+      "bloques": [
+        {
+          "t": "lista",
+          "items": [
+            "**Ser fiador ou devedor solidário é um risco real**: você pode ser processado e os seus bens podem ser penhorados pela dívida de outra pessoa. Assine só se você conseguiria pagar essa dívida.",
+            "**Leia a que você renuncia**: uma cláusula que faz você renunciar aos benefícios de ordem e de excussão o transforma, na prática, em devedor direto. Veja [[antes-de-firmar|antes de assinar um contrato]].",
+            "**Peça recibo do depósito** e que o contrato diga quando e como ele é devolvido e o que pode ser descontado. Se retiverem o depósito sem justificativa, é um [[incumplimiento-de-contrato|descumprimento de contrato]].",
+            "**Exigências desproporcionais** (vários depósitos, notas promissórias por todo o prazo, renúncias a direitos irrenunciáveis) podem ser [[clausulas-abusivas|cláusulas abusivas]] ou inválidas conforme a lei local.",
+            "Uma fiança de afiançadora não é um [[que-es-un-seguro|seguro]] para o inquilino: se a afiançadora pagar, vai cobrar de você."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "ideasErroneas",
+      "bloques": [
+        {
+          "t": "tabla",
+          "cabecera": ["Ideia", "O que acontece na realidade"],
+          "filas": [
+            ["«Aval e fiador são a mesma coisa.»", "O fiador garante um contrato e tem benefícios de ordem e de excussão; o aval garante um título de crédito e responde solidariamente [f1][f2]."],
+            ["«O depósito serve para pagar o último mês.»", "Só se o contrato permitir; se não, o último mês é pago e o depósito é devolvido depois da vistoria do imóvel."],
+            ["«Ser fiador é só pôr uma assinatura.»", "É comprometer o seu patrimônio: se o inquilino não pagar, podem cobrar de você."]
+          ]
+        }
+      ]
+    }
+  ],
+  "comprueba": [
+    {
+      "p": "Você devolve o apartamento com as paredes um pouco gastas pelos anos de uso normal. O locador pode descontar isso do depósito?",
+      "o": ["Sim, qualquer desgaste é cobrado", "Não, a deterioração pelo tempo não é cobrada", "Só se passou mais de um ano"],
+      "c": 1,
+      "x": "Você deve devolver o imóvel como o recebeu, salvo o que se deteriora pelo tempo ou por causa inevitável."
+    },
+    {
+      "p": "O fiador NÃO renunciou ao benefício de excussão. Se o inquilino deixar de pagar, o que o locador deve fazer primeiro?",
+      "o": ["Cobrar diretamente do fiador", "Executar os bens do inquilino e pedir ao fiador só o que faltar", "Rescindir e esquecer a dívida"],
+      "c": 1,
+      "x": "A excussão consiste em aplicar primeiro ao pagamento os bens livres do devedor; o fiador responde pelo que não for coberto."
+    },
+    {
+      "p": "Em que um devedor solidário se diferencia de um fiador comum?",
+      "o": ["O devedor solidário pode ser cobrado diretamente pelo total", "O devedor solidário só paga a metade", "Não há nenhuma diferença"],
+      "c": 0,
+      "x": "Como se obriga no mesmo nível que o devedor, o credor pode exigir dele tudo sem cobrar antes o inquilino."
+    },
+    {
+      "p": "Onde se dá um aval em sentido estrito?",
+      "o": ["No contrato de locação", "No título de crédito, como uma nota promissória ou uma letra de câmbio", "Perante o Registro Público de la Propiedad"],
+      "c": 1,
+      "x": "O aval deve constar do próprio título ou de uma folha anexa, com a fórmula «por aval» ou a assinatura."
+    }
+  ],
+  "ganchos": [
+    { "tipo": "mito", "texto": "«Aval e fiador são a mesma coisa»: não são, e a diferença pode custar a sua casa." },
+    { "tipo": "error", "texto": "Assinar como fiador sem ler que você renuncia aos benefícios de ordem e de excussão." },
+    { "tipo": "pregunta", "texto": "Podem descontar do depósito o desgaste normal do apartamento?" }
+  ]
+}
